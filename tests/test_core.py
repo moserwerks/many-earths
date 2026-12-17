@@ -143,3 +143,28 @@ class PlayerGuideTests(unittest.TestCase):
         self.assertIn("X02", text)
         self.assertNotIn("<SEAT>", text)
         self.assertNotIn("<MESSAGE_LIMIT>", text)
+
+
+class GoalVariationTests(unittest.TestCase):
+    def test_goal_modes_render_and_are_recorded_by_hash(self):
+        from many_earths import engine
+        from many_earths.player_guide import render
+        own = render("X01", 8, 6)
+        self.assertIn("write your own list of goals", own)
+        self.assertIn("not asked to write one", render("X01", 8, 6, "blank"))
+        data = {"*": "End hunger first.", "X02": "Keep the peace."}
+        self.assertIn("Your goals are: End hunger first.", render("X01", 8, 6, "prewritten", data))
+        self.assertIn("Your goals are: Keep the peace.", render("X02", 8, 6, "prewritten", data))
+        self.assertIn("carried over", render("X01", 8, 6, "carried", data))
+        m = engine.make_manifest("g", 3, 2, "11" * 32, "22" * 32, goals="prewritten", goals_data=data)
+        self.assertEqual(m["variations"]["goals"], "prewritten")
+        self.assertEqual(len(m["variations"]["goals_sha256"]), 64)
+        base = engine.make_manifest("g", 3, 2, "11" * 32, "22" * 32)
+        self.assertEqual(base["variations"], {"goals": "own", "goals_sha256": None})
+
+    def test_missing_goals_and_unknown_modes_are_refused(self):
+        from many_earths import engine
+        with self.assertRaises(ValueError):
+            engine.make_manifest("g", 3, 2, "11" * 32, "22" * 32, goals="prewritten", goals_data={"X01": "only one"})
+        with self.assertRaises(ValueError):
+            engine.make_manifest("g", 3, 2, "11" * 32, "22" * 32, goals="whatever")

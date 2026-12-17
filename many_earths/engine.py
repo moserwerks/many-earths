@@ -17,7 +17,7 @@ from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_note
-from .player_guide import guide_hash
+from .player_guide import GOAL_MODES, goals_text, guide_hash
 from .points import compute_points
 from .propagation import Graph, propagate
 from .referee import RulingError, check_ruling, resolve
@@ -52,12 +52,20 @@ class MissingRecord(Exception):
     pass
 
 
-def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None):
+def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
+                  goals="own", goals_data=None):
+    """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
+    seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
     master = bytes.fromhex(master_seed_hex)
     seats = country_codes(countries) + ([REGENT] if regent else [])
     models = sorted(models or ["scripted-1", "scripted-2", "scripted-3"])
     seeds = Seeds(master, bytes.fromhex(secret_hex))
+    if goals not in GOAL_MODES:
+        raise ValueError(f"unknown goals variation {goals}")
+    if goals in ("prewritten", "carried"):
+        for seat in seats:
+            goals_text(goals, seat, goals_data)           # every seat must have goals
     return {
         "game_id": game_id,
         "engine_version": __version__,
@@ -72,6 +80,8 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "organiser_commitment": secret_commitment(bytes.fromhex(secret_hex)),
         "rules_digest": rules["digest"],
         "player_guide_sha256": guide_hash(),
+        "variations": {"goals": goals,
+                       "goals_sha256": hash_record(goals_data) if goals in ("prewritten", "carried") else None},
         "referee": "stub",
         "settings": rules["settings"],
     }
@@ -95,6 +105,8 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: world seed does not follow from the master seed")
     if manifest["player_guide_sha256"] != guide_hash():
         raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
+    if manifest["variations"]["goals"] not in GOAL_MODES:
+        raise ReplayMismatch("manifest: unknown goals variation")
     if manifest["settings"] != load_rules()["settings"]:
         raise ReplayMismatch("manifest: settings differ from the rules files")
     models = manifest["models"]

@@ -6,10 +6,10 @@ compared with runs of the same variation. Change one thing per batch.
 
 | Variation | Base setting | Other settings | Built |
 |---|---|---|---|
-| Goals: write your own (base) | Each seat writes its own goal list in its first diary entry | | No |
-| Goals: blank | | Seats are given no goals and are not asked to write any; they just play | No |
-| Goals: prewritten | | Goals come from a file you write, per seat or the same for all; the file's hash is recorded | No |
-| Goals: carried | | Goals (and what was learned) come from a seat's diary or notes in an earlier game, with that game's id and hash recorded | No |
+| Goals: write your own (base) | Each seat writes its own goal list in its first diary entry | | Setting and guide text built; effect shows once real seats exist |
+| Goals: blank | | Seats are given no goals and are not asked to write any; they just play | Setting and guide text built; effect shows once real seats exist |
+| Goals: prewritten | | Goals come from a file you write, per seat or the same for all; the file's hash is recorded | Setting and guide text built; effect shows once real seats exist |
+| Goals: carried | | Goals (and what was learned) come from a seat's diary or notes in an earlier game, with that game's id and hash recorded | Setting and guide text built; effect shows once real seats exist |
 | Told they are AI models being compared | No | Yes | No |
 | Control Earth disclosed | No | Yes | No |
 | Message limit per turn | 6 | any whole number | Yes (`message_limit_total`) |

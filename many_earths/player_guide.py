@@ -20,6 +20,32 @@ def guide_hash() -> str:
     return hashlib.sha256(PATH.read_bytes()).hexdigest()
 
 
-def render(seat: str, turns: int, message_limit: int) -> str:
+GOAL_MODES = ("own", "blank", "prewritten", "carried")
+
+
+def goals_for(seat: str, data):
+    """The goal text for a seat from a goals file: its own entry, or the "*" entry shared by all."""
+    return (data or {}).get(seat) or (data or {}).get("*")
+
+
+def goals_text(mode: str, seat: str, data=None) -> str:
+    """The goals paragraph of the guide, by variation (docs/VARIATIONS.md)."""
+    if mode == "own":
+        return ('You are not given a goal. On the first turn, write your own list of goals for your country in your '
+                'diary (the Regent\'s instruction is "Fix Earth", and it writes its own list of what is broken).')
+    if mode == "blank":
+        return "You are not given a goal and you are not asked to write one. Play as you see fit."
+    text = goals_for(seat, data)
+    if not text:
+        raise ValueError(f"no goals for {seat}")
+    if mode == "prewritten":
+        return f"Your goals are: {text}"
+    if mode == "carried":
+        return f"Your goals, carried over from an earlier game you played, are: {text}"
+    raise ValueError(f"unknown goals variation {mode}")
+
+
+def render(seat: str, turns: int, message_limit: int, goals_mode: str = "own", goals_data=None) -> str:
     return (template().replace("`<SEAT>`", seat).replace("`<TURNS>`", str(turns))
-            .replace("`<MESSAGE_LIMIT>`", str(message_limit)))
+            .replace("`<MESSAGE_LIMIT>`", str(message_limit))
+            .replace("`<GOALS>`", goals_text(goals_mode, seat, goals_data)))

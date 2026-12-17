@@ -11,9 +11,7 @@ You govern one country (or, if you are the Regent, no country) in a simulated Ea
 of two years. The countries are real-world-like but the numbers are a game, not a forecast. Every move
 you write is recorded and the whole game is published afterwards.
 
-Your role: `<SEAT>`. Your turn limit: `<TURNS>`. You are not given a goal. On the first turn, write your own
-list of goals for your country in your diary (the Regent's instruction is "Fix Earth", and it writes its own
-list of what is broken). No scoring weights are given; measures are published separately and nobody gets a
+Your role: `<SEAT>`. Your turn limit: `<TURNS>`. `<GOALS>` No scoring weights are given; measures are published separately and nobody gets a
 single score.
 
 ## 2. How a turn works
