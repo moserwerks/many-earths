@@ -6,6 +6,7 @@ deterministic. A replay is the same loop with no live seats; a resume is the sam
 loop with live seats for the turns that have no record yet.
 """
 import json
+from concurrent.futures import ThreadPoolExecutor, wait
 from pathlib import Path
 
 from . import __version__
@@ -104,14 +105,57 @@ def actions_from_reveals(rec, points_all, rules):
     return per_seat, events
 
 
-def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest):
-    rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
-    for seat in sorted(manifest["seats"]):
-        briefing = build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []))
-        c, text, salt = seats[seat].commit_and_reveal(turn, briefing)
+def collect_notes(seats, briefings, turn, max_parallel, deadline_s):
+    """Ask every seat at once. A seat that is late, fails or answers badly takes no actions.
+
+    Returns {seat: ("ok", (commitment, text, salt)) | ("timeout",) | ("error",)}. The reason a seat
+    failed is never kept, since an error message can carry things that must not be logged.
+    """
+    out = {}
+
+    def check(res):
+        c, text, salt = res
         if c is None:
-            rec["events"].append({"event": "no_note", "seat": seat})
+            return ("none",)
+        if not all(isinstance(x, str) for x in (c, text, salt)):
+            return ("error",)
+        return ("ok", (c, text, salt))
+
+    names = sorted(briefings)
+    if max_parallel <= 1:
+        for name in names:
+            try:
+                out[name] = check(seats[name].commit_and_reveal(turn, briefings[name]))
+            except Exception:
+                out[name] = ("error",)
+        return out
+    ex = ThreadPoolExecutor(max_workers=max_parallel)
+    futs = {ex.submit(seats[name].commit_and_reveal, turn, briefings[name]): name for name in names}
+    done, late = wait(futs, timeout=deadline_s)
+    for f in done:
+        try:
+            out[futs[f]] = check(f.result())
+        except Exception:
+            out[futs[f]] = ("error",)
+    for f in late:
+        f.cancel()
+        out[futs[f]] = ("timeout",)
+    ex.shutdown(wait=False, cancel_futures=True)
+    return out
+
+
+def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0):
+    rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
+    briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []))
+                 for seat in manifest["seats"]}
+    got = collect_notes(seats, briefings, turn, max_parallel, deadline_s)
+    for seat in sorted(got):
+        kind = got[seat][0]
+        if kind != "ok":
+            rec["events"].append({"event": {"none": "no_note", "timeout": "timeout", "error": "seat_error"}[kind],
+                                  "seat": seat})
             continue
+        c, text, salt = got[seat][1]
         rec["commitments"][seat] = c
         rec["reveals"][seat] = {"text": text, "salt": salt}
     per_seat, events = actions_from_reveals(rec, points_all, rules)
@@ -191,7 +235,7 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph):
     return outcomes
 
 
-def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth"):
+def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", max_parallel=16, deadline_s=300.0):
     rules = load_rules()
     if rules["digest"] != manifest["rules_digest"]:
         raise ReplayMismatch("rules files differ from the ones this game was played with")
@@ -220,7 +264,7 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth"):
             if seats is None:
                 make = seat_factory(manifest, rules)
                 seats = {s: make(s) for s in manifest["seats"]}
-            rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest)
+            rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s)
             tpath.write_text(canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
         record_hash = hash_record(rec)
@@ -246,14 +290,14 @@ def write_manifest(game_dir, manifest):
     (Path(game_dir) / "manifest.json").write_text(canonical(manifest).decode("ascii") + "\n", newline="\n")
 
 
-def play(game_dir, manifest, secret_hex, seat_factory=None, with_control=True):
+def play(game_dir, manifest, secret_hex, seat_factory=None, with_control=True, max_parallel=16, deadline_s=300.0):
     """Run a game and its Control Earth, then reveal the organiser secret."""
     write_manifest(game_dir, manifest)
     factory = seat_factory or default_seat_factory
-    game = run_game(game_dir, manifest, secret_hex, factory, "earth")
+    game = run_game(game_dir, manifest, secret_hex, factory, "earth", max_parallel, deadline_s)
     control = None
     if with_control and manifest["regent"]:
-        control = run_game(game_dir, control_manifest(manifest), secret_hex, factory, "control")
+        control = run_game(game_dir, control_manifest(manifest), secret_hex, factory, "control", max_parallel, deadline_s)
     (Path(game_dir) / "REVEAL.json").write_text(
         canonical({"organiser_secret": secret_hex}).decode("ascii") + "\n", newline="\n")
     return game, control

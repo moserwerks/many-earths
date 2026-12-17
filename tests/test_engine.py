@@ -10,7 +10,7 @@ from many_earths import engine
 from many_earths.briefing import build_briefing
 from many_earths.canon import MICRO
 from many_earths.ledger import loads, verify_chain
-from many_earths.seats import CheatingSeat, ScriptedSeat, SilentSeat
+from many_earths.seats import BrokenSeat, CheatingSeat, ScriptedSeat, SilentSeat, SlowSeat
 from many_earths.world import build_toy_world
 
 MASTER = hashlib.sha256(b"test master").hexdigest()
@@ -164,6 +164,38 @@ class EngineTests(unittest.TestCase):
         rec = json.loads((d / "earth" / "turn_001.json").read_text())
         self.assertIn({"event": "no_note", "seat": "X01"}, rec["events"])
         engine.run_game(d, m, SECRET, None, "earth")  # and it replays from the record
+
+    def _mixed_factory(self, **special):
+        def factory(manifest, rules):
+            master = bytes.fromhex(manifest["master_seed_hex"])
+
+            def make(s):
+                cls, kw = special.get(s, (ScriptedSeat, {}))
+                return cls(s, master, rules["menu"], **kw)
+            return make
+        return factory
+
+    def test_slow_and_broken_seats_do_not_stall_the_game(self):
+        m = manifest(countries=5, turns=3, regent=False)
+        f = self._mixed_factory(X01=(SlowSeat, {"slow_turn": 2, "delay_s": 1.5}),
+                                X02=(BrokenSeat, {"broken_turn": 2}))
+        d = self.tmp / "slow"
+        engine.write_manifest(d, m)
+        t = time.time()
+        engine.run_game(d, m, SECRET, f, "earth", max_parallel=8, deadline_s=0.3)
+        self.assertLess(time.time() - t, 1.4)
+        rec = json.loads((d / "earth" / "turn_002.json").read_text())
+        self.assertIn({"event": "timeout", "seat": "X01"}, rec["events"])
+        self.assertIn({"event": "seat_error", "seat": "X02"}, rec["events"])
+        self.assertNotIn("NEVER-LOG", json.dumps(rec))
+        self.assertTrue(any(r["seat"] == "X03" for r in rec["rulings"]))   # the rest played on
+        engine.run_game(d, m, SECRET, None, "earth")                       # and it replays from the record
+
+    def test_parallel_and_serial_collection_give_the_same_game(self):
+        m = manifest(countries=20, turns=6)
+        a = engine.run_game(self.tmp / "p", m, SECRET, engine.default_seat_factory, "earth", max_parallel=16)
+        b = engine.run_game(self.tmp / "s", m, SECRET, engine.default_seat_factory, "earth", max_parallel=1)
+        self.assertEqual(a.game_head, b.game_head)
 
     def test_briefings_do_not_leak_private_parameters(self):
         w = build_toy_world(3, bytes.fromhex("55" * 32))

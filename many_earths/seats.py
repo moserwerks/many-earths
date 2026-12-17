@@ -60,3 +60,30 @@ class SilentSeat(ScriptedSeat):
         if turn == self.silent_turn:
             return None, None, None
         return super().commit_and_reveal(turn, briefing)
+
+
+class SlowSeat(ScriptedSeat):
+    """Answers late on one turn (for tests of deadlines)."""
+
+    def __init__(self, *a, slow_turn: int = 1, delay_s: float = 1.0, **k):
+        super().__init__(*a, **k)
+        self.slow_turn, self.delay_s = slow_turn, delay_s
+
+    def commit_and_reveal(self, turn, briefing):
+        if turn == self.slow_turn:
+            import time
+            time.sleep(self.delay_s)
+        return super().commit_and_reveal(turn, briefing)
+
+
+class BrokenSeat(ScriptedSeat):
+    """Raises on one turn, with text that must never reach a log."""
+
+    def __init__(self, *a, broken_turn: int = 1, **k):
+        super().__init__(*a, **k)
+        self.broken_turn = broken_turn
+
+    def commit_and_reveal(self, turn, briefing):
+        if turn == self.broken_turn:
+            raise RuntimeError("api key sk-test-NEVER-LOG-THIS")
+        return super().commit_and_reveal(turn, briefing)
