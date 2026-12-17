@@ -17,6 +17,7 @@ from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_note
+from .player_guide import guide_hash
 from .points import compute_points
 from .propagation import Graph, propagate
 from .referee import RulingError, check_ruling, resolve
@@ -70,6 +71,7 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "beacon": beacon or {"source": "manual"},
         "organiser_commitment": secret_commitment(bytes.fromhex(secret_hex)),
         "rules_digest": rules["digest"],
+        "player_guide_sha256": guide_hash(),
         "referee": "stub",
         "settings": rules["settings"],
     }
@@ -91,6 +93,8 @@ def check_manifest(manifest, secret):
     countries = manifest["world"]["countries"]
     if manifest["world"]["seed_hex"] != derive(master, "world").hex():
         raise ReplayMismatch("manifest: world seed does not follow from the master seed")
+    if manifest["player_guide_sha256"] != guide_hash():
+        raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
     if manifest["settings"] != load_rules()["settings"]:
         raise ReplayMismatch("manifest: settings differ from the rules files")
     models = manifest["models"]

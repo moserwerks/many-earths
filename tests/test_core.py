@@ -5,6 +5,7 @@ from many_earths.canon import MICRO, round_div
 from many_earths.ledger import GENESIS, Ledger, LedgerError, verify_chain
 from many_earths.points import compute_points
 from many_earths.rules_load import load_rules
+from many_earths.world import build_toy_world
 
 MASTER = bytes.fromhex("11" * 32)
 SECRET = bytes.fromhex("22" * 32)
@@ -123,3 +124,22 @@ class PointsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PlayerGuideTests(unittest.TestCase):
+    def test_a_briefing_holds_only_what_the_guide_says(self):
+        from many_earths.briefing import build_briefing
+        from many_earths.player_guide import BRIEFING_KEYS
+        w = build_toy_world(3, bytes.fromhex("55" * 32))
+        for seat in ("X01", "REGENT"):
+            self.assertEqual(set(build_briefing(w, seat, 1, {}, [])), BRIEFING_KEYS)
+
+    def test_the_guide_is_hashed_into_the_manifest_and_renders_for_a_seat(self):
+        from many_earths import engine
+        from many_earths.player_guide import guide_hash, render
+        m = engine.make_manifest("g", 3, 4, "11" * 32, "22" * 32)
+        self.assertEqual(m["player_guide_sha256"], guide_hash())
+        text = render("X02", 8, 6)
+        self.assertIn("X02", text)
+        self.assertNotIn("<SEAT>", text)
+        self.assertNotIn("<MESSAGE_LIMIT>", text)
