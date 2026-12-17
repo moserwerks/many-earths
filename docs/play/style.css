@@ -42,3 +42,4 @@ pre { white-space:pre-wrap; background:rgba(0,0,0,.35); border:1px solid var(--l
 a { color:#8fb6ff; }
 footer { max-width:1100px; margin:0 auto; padding:0 20px 30px; color:var(--mute); font-size:13px; }
 @media (prefers-reduced-transparency:reduce){ .card { background:#0e1220; -webkit-backdrop-filter:none; backdrop-filter:none; } }
+[hidden] { display:none !important; }

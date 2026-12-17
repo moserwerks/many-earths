@@ -2,7 +2,7 @@
 // Many Earths, small playable version. The game itself is the Python engine, run in the browser by Pyodide.
 const $ = (id) => document.getElementById(id);
 let S = null;            // the many_earths.session Python module
-let menu = [], view = null, me = null, plan = [];
+let menu = [], view = null, me = null, plan = [], labels = {};
 const LOCATIONS = ["L1", "L2", "L3"];
 const GOODS = ["oil", "gold", "food", "grain"];
 const POOLS = { economic: "Economic", diplomatic: "Diplomatic", military: "Military", regent: "Regent" };
@@ -22,7 +22,7 @@ function el(tag, attrs, ...kids) {
   for (const k of kids.flat()) e.append(k instanceof Node ? k : document.createTextNode(k));
   return e;
 }
-function show(id) { for (const s of ["loading", "setup", "game", "result", "final"]) $(s).hidden = s !== id; }
+function show(id) { for (const s of ["loading", "setup", "game", "plug", "result", "final"]) $(s).hidden = s !== id; }
 function pretty(p) { return p.replace(/_/g, " "); }
 
 // ---------- loading ----------
@@ -43,6 +43,7 @@ async function boot() {
 
 // ---------- setup ----------
 let chosenSeat = "X01";
+const aiSeats = new Set();
 function codes(n) { const w = Math.max(2, String(n).length); return Array.from({ length: n }, (_, i) => "X" + String(i + 1).padStart(w, "0")); }
 function buildSetup() {
   const redraw = () => {
@@ -52,13 +53,25 @@ function buildSetup() {
     const list = [...codes(n), "REGENT"];
     if (!list.includes(chosenSeat)) chosenSeat = list[0];
     const box = $("seatchoices"); box.replaceChildren();
-    for (const c of list) box.append(el("button", { class: "chip", "aria-pressed": String(c === chosenSeat), onclick: () => { chosenSeat = c; redraw(); } }, c === "REGENT" ? "The Regent" : "Country " + c));
+    for (const c of list) box.append(el("button", { class: "chip", "aria-pressed": String(c === chosenSeat), onclick: () => { chosenSeat = c; aiSeats.delete(c); redraw(); } }, c === "REGENT" ? "The Regent" : "Country " + c));
+    const ai = $("aiseats"); ai.replaceChildren();
+    for (const c of list.filter((x) => x !== chosenSeat)) {
+      aiSeats.has(c) || aiSeats.delete(c);
+      ai.append(el("button", { class: "chip", "aria-pressed": String(aiSeats.has(c)), onclick: () => { aiSeats.has(c) ? aiSeats.delete(c) : aiSeats.add(c); redraw(); } }, c === "REGENT" ? "The Regent" : c));
+    }
+    for (const c of [...aiSeats]) if (!list.includes(c)) aiSeats.delete(c);
+    $("aiconf").hidden = aiSeats.size === 0;
   };
   $("countries").oninput = redraw; $("turns").oninput = redraw; redraw();
+  document.querySelectorAll('input[name="aimode"]').forEach((r) => { r.onchange = () => { $("apiconf").hidden = $("apiwarn").hidden = aiMode() !== "api"; }; });
+  $("apistyle").onchange = () => { $("apiurl").value = $("apistyle").value === "anthropic" ? "https://api.anthropic.com" : "http://localhost:11434/v1"; };
   $("start").onclick = startGame;
 }
+function aiMode() { return document.querySelector('input[name="aimode"]:checked').value; }
 function startGame() {
-  const g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value));
+  labels = {};
+  let g;
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   show("game"); render();
 }
@@ -159,8 +172,48 @@ function parseNote(text) {
 }
 
 // ---------- results ----------
-function endTurn() {
-  const out = JSON.parse(S.play(noteText()));
+async function aiNotes() {
+  const seats = [...aiSeats], notes = {}, problems = [];
+  if (!seats.length) return { notes, problems };
+  if (aiMode() === "api") {
+    $("end").disabled = true; $("end").textContent = "Asking the AI seats...";
+    seats.forEach((c) => { labels[c] = $("apimodel").value.trim(); });
+    await Promise.all(seats.map(async (c) => { try { notes[c] = await askApi(S.prompt(c)); } catch (e) { notes[c] = ""; problems.push(`${c}: no answer (${e.message})`); } }));
+    $("end").disabled = false; $("end").textContent = "End the turn";
+    return { notes, problems };
+  }
+  for (const c of seats) notes[c] = await askPaste(c, S.prompt(c));
+  return { notes, problems };
+}
+function askPaste(seat, prompt) {
+  return new Promise((resolve) => {
+    const sec = $("plug"); sec.replaceChildren(el("h2", {}, `AI seat ${seat}: paste its reply`),
+      el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION or # are used; anything else is ignored."));
+    const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
+    const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
+    const name = el("input", { size: "30", placeholder: "Which model is this? (as you want it recorded)", value: labels[seat] || "" });
+    sec.append(out, el("p", {}, el("button", { onclick: async () => { try { await navigator.clipboard.writeText(prompt); } catch (e) { out.select(); } } }, "Copy the briefing")), back, el("p", {}, name),
+      el("p", {}, el("button", { class: "primary", onclick: () => { labels[seat] = name.value; resolve(back.value); } }, "Use this reply"), " ", el("button", { onclick: () => resolve("") }, "No action for this seat")));
+    show("plug");
+  });
+}
+async function askApi(prompt) {
+  const style = $("apistyle").value, base = $("apiurl").value.replace(/\/+$/, ""), model = $("apimodel").value.trim(), key = $("apikey").value;
+  if (!model) throw new Error("enter a model name");
+  const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 90000);
+  try {
+    let r;
+    if (style === "anthropic") r = await fetch(base + "/v1/messages", { method: "POST", signal: ctl.signal, headers: { "content-type": "application/json", "x-api-key": key, "anthropic-version": "2023-06-01", "anthropic-dangerous-direct-browser-access": "true" }, body: JSON.stringify({ model, max_tokens: 1024, messages: [{ role: "user", content: prompt }] }) });
+    else r = await fetch(base + "/chat/completions", { method: "POST", signal: ctl.signal, headers: Object.assign({ "content-type": "application/json" }, key ? { authorization: "Bearer " + key } : {}), body: JSON.stringify({ model, messages: [{ role: "user", content: prompt }], max_tokens: 1024 }) });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const j = await r.json();
+    return style === "anthropic" ? (j.content || []).map((b) => b.text || "").join("") : j.choices[0].message.content;
+  } finally { clearTimeout(timer); }
+}
+async function endTurn() {
+  const { notes, problems } = await aiNotes();
+  S.set_labels(JSON.stringify(labels));
+  const out = JSON.parse(S.play(noteText(), JSON.stringify(notes)));
   const r = out.result; view = out.view;
   const sec = $("result"); sec.replaceChildren(el("h2", {}, `Turn ${r.turn} results`));
   if (!r.mine.length) sec.append(el("p", {}, "You made no moves."));
@@ -171,6 +224,7 @@ function endTurn() {
     else line.append(el("div", { class: "d" }, `Rolled ${a.dice}: got ${a.kept}${a.rolled && a.rolled.length > 1 ? " (" + a.rolled.join(", ") + ")" : ""}; needed ${a.dc} or more. Published odds ${a.odds}%.`));
     sec.append(line);
   }
+  for (const p of problems) sec.append(el("p", { class: "note" }, p));
   for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "")));
   sec.append(el("h3", {}, "What changed (that you can see)"));
   sec.append(el("table", {}, r.changes.map((c) => el("tr", {}, el("td", {}, c.parameter.replace(".", " ").replace(/_/g, " ")), el("td", { class: "n " + (c.rel >= 0 ? "up" : "down") }, pct(c.rel))))));
@@ -183,7 +237,8 @@ function showFinal(f) {
     el("p", {}, "Each row compares this Earth with its Control Earth, which had the same start, the same dice and the same rival moves, but no Regent."));
   const t = el("table", {}, el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP at start"), el("th", { class: "n" }, "GDP now"), el("th", { class: "n" }, "GDP, no Regent"), el("th", { class: "n" }, "Unrest now"), el("th", { class: "n" }, "Unrest, no Regent")));
   for (const r of f.rows) t.append(el("tr", {}, el("td", {}, r.country + (r.country === f.seat ? " (you)" : "")), el("td", { class: "n" }, fmt(r.start)), el("td", { class: "n" }, fmt(r.game)), el("td", { class: "n" }, fmt(r.control)), el("td", { class: "n" }, r.unrest_game.toFixed(1)), el("td", { class: "n" }, r.unrest_control.toFixed(1))));
-  sec.append(t, el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`));
+  sec.append(t, el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`),
+    el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
   sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => show("setup") }, "Play again")));
   show("final");
 }

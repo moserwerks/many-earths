@@ -5,6 +5,7 @@ the other seats are the scripted seats. A Control Earth (no Regent) runs alongsi
 game can say what the Regent changed. Nothing here calls the network.
 """
 import json
+import os
 
 from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, sha256_hex
@@ -24,7 +25,7 @@ from .world import build_toy_world
 SHOWN = ("gdp", "population", "workforce", "military_spending", "partners", "unrest")
 
 
-class _HumanSeat:
+class _PlugSeat:
     def __init__(self, seed):
         self.seed, self.pending = seed, ""
 
@@ -34,9 +35,10 @@ class _HumanSeat:
 
 
 class _Earth:
-    def __init__(self, manifest, rules, secret, human):
+    def __init__(self, manifest, rules, secret, plugged):
+        """plugged: the seats whose notes come from outside (the human and any AI model)."""
         check_manifest(manifest, secret)
-        self.manifest, self.rules, self.human = manifest, rules, human
+        self.manifest, self.rules = manifest, rules
         master = bytes.fromhex(manifest["master_seed_hex"])
         self.seeds = Seeds(master, secret)
         self.world = build_toy_world(manifest["world"]["countries"], bytes.fromhex(manifest["world"]["seed_hex"]))
@@ -46,18 +48,20 @@ class _Earth:
         self.last_turn = {}
         self.head = sha256_hex((GENESIS + hash_record(manifest)).encode("ascii"))
         self.seats = {s: ScriptedSeat(s, master, rules["menu"], is_regent=(s == REGENT)) for s in manifest["seats"]}
-        self.human_seat = None
-        if human in self.seats:
-            self.human_seat = _HumanSeat(derive(master, f"human|{human}"))
-            self.seats[human] = self.human_seat
+        self.plug = {}
+        for seat in plugged:
+            if seat in self.seats:
+                self.plug[seat] = _PlugSeat(derive(master, f"plug|{seat}"))
+                self.seats[seat] = self.plug[seat]
 
     def points(self):
         return {s: compute_points(self.world.values, s, self.rules["points"], regent=(s == REGENT))
                 for s in self.manifest["seats"]}
 
-    def step(self, turn, note):
-        if self.human_seat is not None:
-            self.human_seat.pending = note
+    def step(self, turn, notes):
+        """notes: {seat: note text} for the plugged seats. A plugged seat with no note takes no action."""
+        for seat, plug in self.plug.items():
+            plug.pending = notes.get(seat, "")
         pts = self.points()
         rec = produce_turn(turn, self.world, self.seats, self.rules, pts, self.last_turn, self.manifest, 0)
         self.last_turn = apply_turn(self.world, self.ledger, self.queue, rec, self.rules, self.seeds, self.graph)
@@ -67,8 +71,7 @@ class _Earth:
 
 
 class Session:
-    def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web"):
-        import os
+    def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=()):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.rules = load_rules()
@@ -76,9 +79,12 @@ class Session:
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
         self.me, self.turns, self.turn = seat, turns, 1
+        self.ai_seats = [x for x in ai_seats if x in self.manifest["seats"] and x != seat]
+        self.labels = {}      # what the player says each AI seat is (a model name they typed)
+        plugged = [seat] + self.ai_seats
         secret = bytes.fromhex(self.secret_hex)
-        self.game = _Earth(self.manifest, self.rules, secret, seat)
-        self.control = _Earth(control_manifest(self.manifest), self.rules, secret, seat)
+        self.game = _Earth(self.manifest, self.rules, secret, plugged)
+        self.control = _Earth(control_manifest(self.manifest), self.rules, secret, plugged)
 
     # ---- what the page shows ----
     def _num(self, v):
@@ -116,7 +122,7 @@ class Session:
                 row["oil_export_volume"] = self._num(w.values[f"{c}.oil_export_volume"])
             countries[c] = row
         return {
-            "turn": self.turn, "turns": self.turns, "done": self.turn > self.turns,
+            "turn": self.turn, "turns": self.turns, "done": self.turn > self.turns, "world_code": self.manifest["master_seed_hex"],
             "year": 2027 + 2 * (self.turn - 1), "seat": self.me, "regent": self.me == REGENT,
             "points": pts, "countries": countries, "country_order": w.countries,
             "world": {k: self._num(w.values[f"WORLD.{k}"]) for k in ("oil_price", "food_price")},
@@ -145,13 +151,46 @@ class Session:
                          is_regent=(self.me == REGENT)).note(self.turn, b)
 
     # ---- playing ----
-    def play(self, note):
+    def prompt(self, seat):
+        """The message to give an AI model for one seat this turn: the player guide, then the briefing."""
+        from .player_guide import render
+        w = self.game.world
+        pts = self.game.points()[seat]
+        regent = seat == REGENT
+        own = {k.split(".", 1)[1]: round(v / MICRO, 2) for k, v in w.values.items()
+               if k.startswith(seat + ".")} if not regent else {}
+        public = {c: {k: round(w.values[f"{c}.{k}"] / MICRO, 2) for k in SHOWN
+                      if f"{c}.{k}" in w.params and w.params[f"{c}.{k}"]["visibility"] == "public"}
+                  for c in w.countries if c != seat}
+        menu = [{"action": m["name"], "cost": f'{m["cost"]} {m["pool"]}', "params": m["params"],
+                 "dice": m["dice"] or "none"} for m in self._menu_for(seat)]
+        brief = {"turn": self.turn, "of": self.turns, "year": 2027 + 2 * (self.turn - 1), "your_seat": seat,
+                 "points": pts, "your_numbers": own, "other_countries_public": public,
+                 "world": {k: round(w.values[f"WORLD.{k}"] / MICRO, 2) for k in ("oil_price", "food_price")},
+                 "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu}
+        return (render(seat, self.turns, self.rules["settings"]["message_limit_total"]) +
+                "\n\n---\n\n# Your briefing for this turn\n\n```json\n" + json.dumps(brief, indent=1) +
+                "\n```\n\nReply with your note only: the ACTION lines (and any `#` comment lines for your diary).\n")
+
+    def _menu_for(self, seat):
+        keep, me = self.me, self.me
+        self.me = seat
+        try:
+            return self.menu()
+        finally:
+            self.me = keep
+
+    def play(self, note, ai_notes=None):
         if self.turn > self.turns:
             raise ValueError("the game is over")
         turn = self.turn
         before = dict(self.game.world.values)
-        rec = self.game.step(turn, note)
-        self.control.step(turn, note)
+        notes = {self.me: note}
+        for seat, text in (ai_notes or {}).items():
+            if seat in self.ai_seats:
+                notes[seat] = extract_note(text)
+        rec = self.game.step(turn, notes)
+        self.control.step(turn, notes)
         self.turn += 1
         mine = []
         for r in sorted((r for r in rec["rulings"] if r["seat"] == self.me), key=lambda r: r["slot"]):
@@ -195,17 +234,34 @@ class Session:
     def export(self):
         """Everything needed to check the game later; the organiser secret is revealed in it."""
         return canonical({"manifest": self.manifest, "organiser_secret": self.secret_hex,
+                          "world_code": self.manifest["master_seed_hex"], "your_seat": self.me,
+                          "ai_seats": self.ai_seats, "ai_models_as_typed": self.labels,
                           "turns_played": self.turn - 1, "game_head": self.game.head,
                           "records": self.game.records, "ledger": self.game.ledger.entries}).decode("ascii")
+
+
+def extract_note(reply):
+    """Keep only what the engine can read from a model's reply: ACTION lines and # comment lines."""
+    if not isinstance(reply, str):
+        return ""
+    lines = [l.strip() for l in reply.replace("\r\n", "\n").split("\n")]
+    return "\n".join(l for l in lines if l.startswith("ACTION ") or l.startswith("#"))[:4000] + "\n"
 
 
 # ---- thin JSON wrappers, easiest to call from JavaScript ----
 _S = None
 
 
-def new_game(countries, seat, turns):
+def new_game(countries, seat, turns, ai_seats="[]", world_code=""):
+    """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
+    organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
-    _S = Session(int(countries), seat, int(turns))
+    import hashlib
+    code = world_code.strip().lower() or os.urandom(32).hex()
+    if len(code) != 64 or any(ch not in "0123456789abcdef" for ch in code):
+        raise ValueError("a world code is 64 hexadecimal characters")
+    secret = hashlib.sha256((code + ":web").encode()).hexdigest()
+    _S = Session(int(countries), seat, int(turns), master_hex=code, secret_hex=secret, ai_seats=json.loads(ai_seats))
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 
@@ -221,8 +277,16 @@ def suggest():
     return _S.suggest()
 
 
-def play(note):
-    r = _S.play(note)
+def prompt(seat):
+    return _S.prompt(seat)
+
+
+def set_labels(labels):
+    _S.labels = {k: str(v)[:80] for k, v in json.loads(labels).items()}
+
+
+def play(note, ai_notes="{}"):
+    r = _S.play(note, json.loads(ai_notes))
     return json.dumps({"result": r, "view": _S.view(), "final": _S.final() if _S.turn > _S.turns else None})
 
 
