@@ -1,0 +1,54 @@
+# Many Earths
+
+A proposed test of AI models: a different model governs each country on a simulated Earth from
+2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
+runs on the same start and the same dice as the control. Every change to the world is written
+to a hash-chained ledger with the move that caused it, so a finished game can be replayed and
+checked by someone who did not run it.
+
+This is an AI experiment, and free to use. Credit the sources (NOTICE, SOURCES.md) and the project.
+
+**Status: step M5 of the build guide.** The engine runs a full 37-turn game on a made-up
+Toy World with scripted seats, replays it and checks every hash, and resumes after a crash.
+No model is called, no key is needed and nothing costs money. Models, the referee and real
+data come next.
+
+## Try it
+
+```
+python -m many_earths demo
+python -m many_earths replay games/demo-001
+python -m unittest discover -s tests
+```
+
+`demo` plays Toy World with scripted seats plus its Control Earth and prints what the
+Regent changed. `replay` rebuilds the game from its records and checks every hash.
+Python 3.11 or newer, standard library only. For more seats: `demo --countries 8`
+(any number from 3 to 193).
+
+## What is here
+
+| Path | What |
+|---|---|
+| `many_earths/rules/*.json` | The rules as data: action menu, points, causal graph, drift, settings |
+| `many_earths/engine.py` | The turn loop. One code path runs, replays and resumes a game |
+| `many_earths/seeds.py` | Seeds, action-keyed dice, seating |
+| `many_earths/ledger.py` | The append-only hash chain |
+| `many_earths/propagation.py` | Knock-on effects through the causal graph, with delays |
+| `many_earths/referee.py` | A stub referee: odds from the rules table. The model referee comes later |
+| `tests/` | Golden hashes, replay equals run, tamper checks, hostile notes, 193 seats |
+
+## Ideas that matter
+
+- **Only the engine writes the world**, and only by appending ledger entries. Models propose.
+- **Everything stored is an integer** (fixed point), so hashes agree on every machine.
+- **Dice are keyed to the action**: seat, turn, action type, target and a repeat count. Not
+  amounts and not list position. The dice seed mixes the public beacon value with an organiser
+  value that is published as a hash before play and revealed after.
+- **A game can be replayed** from its recorded notes and rulings, and a replay with a changed
+  note, ruling or ledger line fails.
+
+## Licences
+
+Code: Apache-2.0 (LICENSE). Documents and game records: CC BY 4.0 (LICENSE-docs.md).
+Third-party data keeps its own licence (SOURCES.md).

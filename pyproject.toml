@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "many-earths"
+version = "0.1.0"
+description = "A deterministic engine for a multi-model world simulation test"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+many-earths = "many_earths.__main__:main"
+
+[tool.setuptools]
+packages = ["many_earths"]
+
+[tool.setuptools.package-data]
+many_earths = ["rules/*.json"]

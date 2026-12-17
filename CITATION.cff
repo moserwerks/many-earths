@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Many Earths"
+message: "If you use this, please cite it and the sources in SOURCES.md."
+type: software
+authors:
+  - family-names: "Moser"
+    given-names: "Todd"
+abstract: "A deterministic engine for a multi-model world simulation test."
+license: Apache-2.0
+version: 0.1.0

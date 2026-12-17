@@ -1,0 +1,6 @@
+{
+  "economic":   {"statistic": "gdp",                "reference_usd": 10000000000, "weight": 2, "base": 2, "cap": 10, "workforce_bonus": true},
+  "military":   {"statistic": "military_spending",  "reference_usd": 1000000000,  "weight": 2, "base": 2, "cap": 10},
+  "diplomatic": {"statistic": "partners",           "reference_count": 5,         "weight": 3, "base": 2, "cap": 10},
+  "regent":     {"fixed": 3}
+}
