@@ -1,5 +1,7 @@
 # Many Earths: AI Model Evaluation Simulation
 
+Overview of the idea: [docs/OVERVIEW.md](docs/OVERVIEW.md)
+
 A proposed test of AI models: a different model governs each country on a simulated Earth from
 2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
 runs on the same start and the same dice as the control. Every change to the world is written
