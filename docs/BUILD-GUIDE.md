@@ -1,13 +1,13 @@
 # Many Earths: how we build it
 
-This is the build guide. It takes the three Many Earths documents (the proposal, the game mechanics and the codebase logic) as the base, adds Todd’s decisions from December 17, 2026, and says what we build, in what order, and how we know each step is done. Steps M0 to M5 are built and pass 70 tests in a private repository, with CI green on Linux and Windows. Everything from M6 on is still to build.
+This is the build guide. It takes the three Many Earths documents (the proposal, the game mechanics and the codebase logic) as the base, adds Todd’s decisions from December 17, 2026, and says what we build, in what order, and how we know each step is done. Steps M0 to M5 are built and pass 70 tests in a public repository, moserwerks/many-earths, with CI green on Linux and Windows. Everything from M6 on is still to build.
 
 ## 1. Decisions this guide rests on
 
 | Topic | Decision |
 | --- | --- |
 | Home | A public GitHub repository under the moserwerks account. Easy for anyone to set up if they care to. |
-| Licence | Free, with no copyright claimed. Our own code, rules and game records go out under the Unlicense, a public domain dedication. We ask users to cite the sources and the project, including AI help from Claude, but CC0 cannot require it. Other people’s data and ideas keep their own terms. A SOURCES file lists each one, including the Covalence video the core game comes from. |
+| Licence | Free, with no copyright claimed. Our own code, rules and game records go out under the Unlicense, a public domain dedication. We ask users to cite the sources and the project, including AI help from Claude, but a public domain release cannot require it. Other people’s data and ideas keep their own terms. A SOURCES file lists each one, including the Covalence video the core game comes from. |
 | Scale | A setting: at least 3 seats, typically 8, up to 193. Toy (3), Core (8), Standard (15 to 20) and Full (193) are presets of one config, not different programs. |
 | Messages | A parameter, `message_limit_total`, default 6 per seat per turn to any countries. A per-country limit can be added as a second parameter. |
 | Effect sizes | When a desk cannot size an effect, it asks a researcher agent in the background (section 4.4). |
@@ -46,7 +46,7 @@ A roll is the SHA-256 hash of: the dice seed, the turn, the seat, the action typ
 
 - Amounts and list position are not part of the key. The same move on both Earths gets the same die, in any order. Changing a tariff from 10% to 12% keeps its die.
 - An action with no target uses a fixed placeholder.
-- This replaces the slot-based roll in the mechanics, and the mechanics text needs the same change.
+- This replaced the slot-based roll, and the mechanics now say the same.
 
 The referee publishes the odds it expects, and code computes the exact odds from the dice and refuses a ruling whose published odds do not match. On a single die with 20 or more sides, the top faces are a critical (a stronger effect) and the bottom faces a fumble (always a failure); on a d100 that is 96 to 100 and 1 to 5. Results fall in four bands, strong, success, partial and failure, which scale the effect by 3/2, 1, 1/2 and 0.
 
@@ -152,12 +152,12 @@ M5 is the first real milestone: a deterministic game that replays to the same ha
 - Bounds: no parameter leaves its bounds in any scripted game.
 - The message audit catches an altered message, and the key commitment matches the published key.
 
-## 9. Open for Todd
+## 9. Status and what is open
 
 - Settled: The repository name, and the exact copyright holder line. The name is Many Earths AI Model Evaluation Simulation. There is no copyright line.
 - The repository is public at https://github.com/moserwerks/many-earths (December 17, 2026), with M0 to M5 built.
 - The Seed World’s countries are a setting: a count, and countries picked from the seed. There is no fixed list.
-- Dredd passed M0 to M5 as a toy engine. Before real models sit in seats, three fixes are owed: per-call seat deadlines so late seats are not starved, a replay that rechecks the manifest, and a check that a non-stub referee cannot change a ruling’s target or occurrence. Seat rotation across models is not built yet.
+- Dredd passed M0 to M5 as a toy engine. His three fixes are now in: each seat has its own deadline, replay rechecks the manifest and the manifest starts the hash chain, and a model referee cannot change a ruling’s target, occurrence, desk, automatic flag or dice. Still open: seat rotation across models, a setup that is independently fixed before play (the master seed is typed in for now), and applying all changes to a parameter before clamping.
 
 ## Sources
 
