@@ -2,7 +2,7 @@
 
 Dec 17, 2026 · @Todd
 
-This is the proposed logic for the code that runs a game of Many Earths. It turns the rules in Doc into components, data shapes and algorithms, for the evaluation described in [PROPOSAL.md](PROPOSAL.md). The first steps are now built, in the repository’s many\_earths folder. Where this design and the built code differ, the code is right: the rules are JSON files, not YAML, dice can be other than a d100, stored numbers are whole numbers and the folder layout is flatter.
+This is the proposed logic for the code that runs a game of Many Earths. It turns the rules in [MECHANICS.md](MECHANICS.md) into components, data shapes and algorithms, for the evaluation described in [PROPOSAL.md](PROPOSAL.md). The first steps are now built, in the repository’s many\_earths folder. Where this design and the built code differ, the code is right: the rules are JSON files, not YAML, dice can be other than a d100, stored numbers are whole numbers and the folder layout is flatter.
 
 ## Design rules
 
