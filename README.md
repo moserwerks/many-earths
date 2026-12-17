@@ -15,6 +15,14 @@ Toy World with scripted seats, replays it and checks every hash, and resumes aft
 No model is called, no key is needed and nothing costs money. Models, the referee and real
 data come next.
 
+## Play it in a browser
+
+`docs/play/` is a small playable version: pick a country (or the Regent), make moves each turn, and see
+what the Regent changed at the end. It runs the real engine in your browser with Pyodide, so it needs no
+server. Locally: `python -m http.server -d docs/play` and open http://localhost:8000. On GitHub Pages
+(Settings, Pages, branch `main`, folder `/docs`) it is served at `/play/`. After any engine change run
+`python docs/play/build.py` (a test checks the bundle is current).
+
 ## Try it
 
 ```

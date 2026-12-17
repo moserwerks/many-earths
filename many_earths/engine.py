@@ -163,6 +163,15 @@ def collect_notes(seats, briefings, turn, max_parallel, deadline_s, order=None):
         return ("ok", (c, text, salt))
 
     waiting = list(order if order is not None else sorted(briefings))
+    if max_parallel <= 0:
+        # No threads (for example in a browser): ask one seat at a time, with no deadline.
+        out = {}
+        for name in waiting:
+            try:
+                out[name] = check(seats[name].commit_and_reveal(turn, briefings[name]))
+            except Exception:
+                out[name] = ("error",)
+        return out
     out, active = {}, {}
     wake = threading.Event()
     limit = max(1, max_parallel)
