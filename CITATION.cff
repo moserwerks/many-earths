@@ -1,10 +1,11 @@
 cff-version: 1.2.0
-title: "Many Earths"
+title: "Many Earths AI Model Evaluation Simulation"
 message: "If you use this, please cite it and the sources in SOURCES.md."
 type: software
 authors:
   - family-names: "Moser"
     given-names: "Todd"
+  - name: "Claude (AI model made by Anthropic)"
 abstract: "A deterministic engine for a multi-model world simulation test."
 license: Unlicense
 version: 0.1.0

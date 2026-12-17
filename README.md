@@ -8,7 +8,7 @@ runs on the same start and the same dice as the control. Every change to the wor
 to a hash-chained ledger with the move that caused it, so a finished game can be replayed and
 checked by someone who did not run it.
 
-This is an AI experiment, and free to use. Credit the sources (NOTICE, SOURCES.md) and the project.
+This is an AI experiment, and free to use. Designed by Todd Moser and written with Claude (an AI model made by Anthropic), who is credited as a co-author. Credit the sources (NOTICE, SOURCES.md) and the project.
 
 **Status: step M5 of the build guide.** The engine runs a full 37-turn game on a made-up
 Toy World with scripted seats, replays it and checks every hash, and resumes after a crash.
