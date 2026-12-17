@@ -209,7 +209,7 @@ function askPaste(seat, prompt) {
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
     const name = el("input", { size: "30", placeholder: "Which model is this? (as you want it recorded)", value: labels[seat] || "" });
-    sec.append(out, el("p", {}, el("button", { onclick: async () => { try { await navigator.clipboard.writeText(prompt); } catch (e) { out.select(); } } }, "Copy the briefing")), back, el("p", {}, name),
+    sec.append(out, el("p", {}, el("button", { onclick: async (ev) => { const btn = ev.currentTarget; let ok = false; try { await navigator.clipboard.writeText(prompt); ok = true; } catch (e) { try { out.focus(); out.select(); ok = document.execCommand("copy"); } catch (e2) { ok = false; } } out.focus(); out.select(); btn.textContent = ok ? "Copied. Now paste it into your AI chat window." : "Couldn't copy. The text is selected, press Ctrl+C."; } }, "Copy the briefing")), back, el("p", {}, name),
       el("p", {}, el("button", { class: "primary", onclick: () => { labels[seat] = name.value; resolve(back.value); } }, "Use this reply"), " ", el("button", { onclick: () => resolve("") }, "No action for this seat")));
     show("plug");
   });
