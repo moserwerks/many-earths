@@ -1,4 +1,4 @@
-# Sector rules: draft for review (nothing is built from this yet)
+# Sector rules (built Dec 17; numbers are draft starting points)
 
 All numbers are draft starting points to tune in play. The toy countries get sector values from the seed;
 later the Seed World takes them from the World Bank snapshot in `data/worldbank/`.
@@ -50,4 +50,4 @@ unrest to GDP (one turn later), GDP to military spending.
 2. Should energy also move the world oil price? I left it out so only the one oil exporter does.
 3. Do sector indices decay each turn if not funded (so spending must continue)? I left drift off.
 
-When you approve or change this, I add the parameters, the sector menu choices and the links, with tests.
+Built as written, with Todd's go: other = industry only for now, energy does not move the world oil price, no decay. The amount (1 to 10) scales a fund_programme effect; 5 is the base.

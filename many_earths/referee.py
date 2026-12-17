@@ -44,6 +44,20 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
             raise RulingError("effect larger than the cap")
 
 
+def effect_templates(spec, params):
+    """The effect list for an action, and the scale (num, den) applied to it. An action may pick its effects
+    by one of its parameters (fund_programme by sector) and scale them by another (the amount)."""
+    if "effects_by" not in spec:
+        return spec["effects"], 1, 1
+    eb = spec["effects_by"]
+    templates = eb["options"].get(params.get(eb["param"]))
+    if templates is None:
+        return None, 1, 1
+    amount = params.get(eb["scale_by"], "")
+    n = int(amount) if amount.isdigit() else eb["per"]
+    return templates, min(10, max(1, n)), eb["per"]
+
+
 def resolve(actions_by_seat, world, menu, settings, turn):
     """Returns rulings in fixed order (seat, slot)."""
     rulings = []
@@ -52,14 +66,17 @@ def resolve(actions_by_seat, world, menu, settings, turn):
             spec = menu[a["action"]]
             entries = []
             possible = True
-            for t in spec["effects"]:
+            templates, scale_num, scale_den = effect_templates(spec, a["params"])
+            if templates is None:
+                possible = False
+            for t in templates or []:
                 param = t["parameter"].format(seat=seat, **a["params"])
                 if param not in world.params:
                     if t.get("optional"):
                         continue
                     possible = False
                     break
-                change = round_div(world.values[param] * t["ratio_ppm"], MICRO)
+                change = round_div(world.values[param] * t["ratio_ppm"] * scale_num, MICRO * scale_den)
                 entries.append({"parameter": param, "change": change})
             dice = spec.get("dice", "1d100")
             dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")

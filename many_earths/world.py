@@ -3,6 +3,7 @@ from .canon import MICRO
 from .seeds import uniform
 
 WORLD = "WORLD"
+SECTORS = ("industry", "agriculture", "energy", "health", "education")
 
 
 def split_id(param: str):
@@ -58,6 +59,8 @@ def build_toy_world(n_countries: int, world_seed: bytes) -> World:
         add(c, "military_spending", "security", "USD", mil * MICRO, 0, mil * 100 * MICRO, "private")
         add(c, "partners", "governance", "count", (3 + u("partners", 40)) * MICRO, 0, 200 * MICRO, "public")
         add(c, "unrest", "governance", "index", (10 + u("unrest", 40)) * MICRO, 0, 100 * MICRO, "private")
+        for sector in SECTORS:     # sector indices, 0 to 100, public (Dec 17 sector rules)
+            add(c, sector, "sectors", "index", (20 + u(sector, 61)) * MICRO, 0, 100 * MICRO, "public")
         if idx == 0:
             add(c, "oil_export_volume", "energy", "million barrels per year", 900 * MICRO, 0, 5000 * MICRO, "public")
     add(WORLD, "oil_price", "energy", "USD per barrel", 80 * MICRO, 10 * MICRO, 400 * MICRO, "public")

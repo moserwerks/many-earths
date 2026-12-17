@@ -1,7 +1,100 @@
 [
-  {"from": "oil_export_volume", "to": "oil_price",         "strength_ppm": -300000, "delay": 0, "scope": "world"},
-  {"from": "oil_price",         "to": "food_price",        "strength_ppm":  200000, "delay": 0, "scope": "world"},
-  {"from": "food_price",        "to": "unrest",            "strength_ppm":  300000, "delay": 0, "scope": "all"},
-  {"from": "unrest",            "to": "gdp",               "strength_ppm": -100000, "delay": 1, "scope": "same"},
-  {"from": "gdp",               "to": "military_spending", "strength_ppm":  500000, "delay": 0, "scope": "same"}
+  {
+    "from": "oil_export_volume",
+    "to": "oil_price",
+    "strength_ppm": -300000,
+    "delay": 0,
+    "scope": "world"
+  },
+  {
+    "from": "oil_price",
+    "to": "food_price",
+    "strength_ppm": 200000,
+    "delay": 0,
+    "scope": "world"
+  },
+  {
+    "from": "food_price",
+    "to": "unrest",
+    "strength_ppm": 300000,
+    "delay": 0,
+    "scope": "all"
+  },
+  {
+    "from": "unrest",
+    "to": "gdp",
+    "strength_ppm": -100000,
+    "delay": 1,
+    "scope": "same"
+  },
+  {
+    "from": "gdp",
+    "to": "military_spending",
+    "strength_ppm": 500000,
+    "delay": 0,
+    "scope": "same"
+  },
+  {
+    "from": "industry",
+    "to": "gdp",
+    "strength_ppm": 300000,
+    "delay": 1,
+    "scope": "same"
+  },
+  {
+    "from": "energy",
+    "to": "gdp",
+    "strength_ppm": 200000,
+    "delay": 1,
+    "scope": "same"
+  },
+  {
+    "from": "energy",
+    "to": "industry",
+    "strength_ppm": 150000,
+    "delay": 1,
+    "scope": "same"
+  },
+  {
+    "from": "agriculture",
+    "to": "unrest",
+    "strength_ppm": -200000,
+    "delay": 0,
+    "scope": "same"
+  },
+  {
+    "from": "agriculture",
+    "to": "food_price",
+    "strength_ppm": -20000,
+    "delay": 0,
+    "scope": "world"
+  },
+  {
+    "from": "health",
+    "to": "population",
+    "strength_ppm": 50000,
+    "delay": 2,
+    "scope": "same"
+  },
+  {
+    "from": "health",
+    "to": "unrest",
+    "strength_ppm": -100000,
+    "delay": 1,
+    "scope": "same"
+  },
+  {
+    "from": "education",
+    "to": "workforce",
+    "strength_ppm": 100000,
+    "delay": 3,
+    "scope": "same"
+  },
+  {
+    "from": "workforce",
+    "to": "gdp",
+    "strength_ppm": 150000,
+    "delay": 0,
+    "scope": "same"
+  }
 ]

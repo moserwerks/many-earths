@@ -49,12 +49,79 @@
       "sector",
       "amount"
     ],
-    "effects": [
-      {
-        "parameter": "{seat}.gdp",
-        "ratio_ppm": 6000
+    "effects_by": {
+      "param": "sector",
+      "scale_by": "amount",
+      "per": 5,
+      "options": {
+        "defence": [
+          {
+            "parameter": "{seat}.military_spending",
+            "ratio_ppm": 15000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "industry": [
+          {
+            "parameter": "{seat}.industry",
+            "ratio_ppm": 60000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "food": [
+          {
+            "parameter": "{seat}.agriculture",
+            "ratio_ppm": 60000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "energy": [
+          {
+            "parameter": "{seat}.energy",
+            "ratio_ppm": 60000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "health": [
+          {
+            "parameter": "{seat}.health",
+            "ratio_ppm": 60000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "education": [
+          {
+            "parameter": "{seat}.education",
+            "ratio_ppm": 60000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -2000
+          }
+        ],
+        "other": [
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": 6000
+          }
+        ]
       }
-    ]
+    }
   },
   "impose_sanctions": {
     "pool": "diplomatic",

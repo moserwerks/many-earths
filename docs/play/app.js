@@ -3,7 +3,6 @@
 const $ = (id) => document.getElementById(id);
 let S = null;            // the many_earths.session Python module
 let menu = [], view = null, me = null, plan = [];
-const SECTORS = ["health", "education", "industry", "energy"];
 const LOCATIONS = ["L1", "L2", "L3"];
 const GOODS = ["oil", "gold", "food", "grain"];
 const POOLS = { economic: "Economic", diplomatic: "Diplomatic", military: "Military", regent: "Regent" };
@@ -66,16 +65,17 @@ function startGame() {
 
 // ---------- the turn screen ----------
 function others() { return view.country_order.filter((c) => c !== me); }
-function paramInput(k) {
+function paramInput(k, m) {
   if (k === "partner" || k === "target") return el("select", { "data-k": k }, others().map((c) => el("option", { value: c }, c)));
-  if (k === "sector") return el("select", { "data-k": k }, SECTORS.map((c) => el("option", { value: c }, c)));
+  if (k === "sector") return el("select", { "data-k": k }, Object.keys(m.effects_by.options).map((c) => el("option", { value: c }, c)));
   if (k === "location") return el("select", { "data-k": k }, LOCATIONS.map((c) => el("option", { value: c }, c)));
   if (k === "gives" || k === "gets") return el("select", { "data-k": k }, GOODS.map((c, i) => el("option", Object.assign({ value: c }, (k === "gets" && i === 1) ? { selected: "" } : {}), c)));
   const i = el("input", { type: "number", min: "0", max: "100", value: k === "rate" ? "10" : "5", "data-k": k }); return i;
 }
-function effectText(m) {
+function effectText(m, sector) {
   const who = { seat: "your", target: "the target's", partner: "the partner's" };
-  return m.effects.map((e) => {
+  const list = m.effects_by ? m.effects_by.options[sector || Object.keys(m.effects_by.options)[0]] : m.effects;
+  return list.map((e) => {
     const [o, p] = e.parameter.split(".");
     const key = o.replace(/[{}]/g, "");
     return `${who[key] || key} ${pretty(p)} ${pct(e.ratio_ppm / 1e6)}`;
@@ -113,15 +113,20 @@ function renderMenu() {
   sel.onchange = () => { picked = sel.value; renderMenu(); };
   box.append(sel);
   const m = menu.find((x) => x.name === picked);
-  const inputs = m.params.map((k) => el("label", {}, pretty(k) + " ", paramInput(k)));
+  const inputs = m.params.map((k) => el("label", {}, pretty(k) + " ", paramInput(k, m)));
   const odds = m.automatic ? "No roll: it always happens." : `Rolls ${m.dice}, about ${m.base_odds}% to succeed.`;
+  const desc = el("div", { class: "d" });
+  const setDesc = (sector) => { desc.textContent = `${odds} Effect: ${effectText(m, sector)}.` + (m.deal ? " Counts only if the partner offers the mirror deal." : "") + (m.effects_by ? " The amount (1 to 10) scales the effect; 5 is the base." : ""); };
+  setDesc();
   const card = el("div", { class: "mv" },
     el("div", { class: "t" }, el("strong", {}, pretty(m.name)), el("span", {}, `${m.cost} ${m.pool} point${m.cost > 1 ? "s" : ""}`)),
-    el("div", { class: "d" }, `${odds} Effect: ${effectText(m)}.` + (m.deal ? " Counts only if the partner offers the mirror deal." : "")),
+    desc,
     el("div", { class: "f" }, inputs, el("button", { class: "primary", onclick: () => {
       const params = {}; card.querySelectorAll("[data-k]").forEach((i) => { params[i.dataset.k] = i.value; });
       plan.push({ name: m.name, params }); renderPlan();
     } }, "Add to plan")));
+  const sectorSel = card.querySelector('[data-k="sector"]');
+  if (sectorSel) sectorSel.onchange = () => setDesc(sectorSel.value);
   box.append(card);
 }
 

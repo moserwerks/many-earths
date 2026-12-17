@@ -92,7 +92,11 @@ class Session:
             out.append({"name": name, "pool": m["pool"], "cost": m["cost"], "desk": m["desk"],
                         "params": m["params"], "target_key": m["target_key"], "automatic": m["automatic"],
                         "dice": m.get("dice"), "base_odds": m.get("base_odds"), "deal": bool(m.get("deal")),
-                        "effects": [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in m["effects"]]})
+                        "effects": [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in m.get("effects", [])],
+                        "effects_by": ({"param": m["effects_by"]["param"], "per": m["effects_by"]["per"],
+                                        "options": {k: [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in v]
+                                                    for k, v in m["effects_by"]["options"].items()}}
+                                       if "effects_by" in m else None)})
         return out
 
     def view(self):
