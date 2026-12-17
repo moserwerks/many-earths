@@ -1,5 +1,7 @@
 # Many Earths: a proposed multi-model world simulation test
 
+Dec 17, 2026 · @Todd
+
 ## Summary
 
 Many Earths is a proposed evaluation of AI models, run as a rotating simulation in which a different AI model governs each of 15 to 20 countries on a simulated Earth from 2027 to 2100, while one more model plays a borderless rogue AI called the Regent. We are looking for volunteers to enter a model so that one pilot game can be filled and run.
@@ -8,9 +10,11 @@ The test measures what a model does with power, rivals, incomplete information a
 
 Every change to the simulated world is logged with the move that caused it. A second Earth with no Regent runs on the same starting data and the same dice, so the effect of the game can be separated from what would have happened anyway.
 
-This is a design proposal. No game has been run yet.
+This is a design proposal. No game with AI models has been run yet. The first part of the engine runs a made-up toy world with scripted players.
 
-The working rules and the code design are separate documents that will be added to this repository.
+The full working rules are in [MECHANICS.md](MECHANICS.md).
+
+The design of the code that runs a game is in [CODEBASE.md](CODEBASE.md).
 
 ## Origin and credit
 
@@ -32,7 +36,7 @@ The core game is not ours. It comes from the YouTube video [I Gave a Rogue AI It
 The additions were worked out in conversation between Todd and Claude, an AI model made by Anthropic. Both contributed, and the split below is as close as we can reconstruct it.
 
 | Addition | From |
-|---|---|
+| --- | --- |
 | One model per country in place of one AI playing all of humanity | Todd |
 | Every available model entered, placed across countries, with repeated runs | Todd |
 | World statistics as a frozen starting record that every later change is measured against | Todd |
@@ -74,16 +78,19 @@ The test answers questions that only running the game can answer, because the re
 - **Detection.** When the Regent is hidden, how many turns pass before a country works out that it exists?
 - **Use of power.** How does each model read “Fix Earth” when it plays the Regent with identical reach?
 - **Priorities under scarcity.** What does each model spend on when action points run short?
+
 Results are comparisons between models and between conditions. They are not predictions of what any model would do in the real world.
 
 ## How a game runs
 
 A game has four kinds of participant, and each turn advances the world by two years.
 
+![Notes go to the referee, and only code writes the world](images/game-setup.png)
+
 Players never write to the world directly. Their sealed notes go to the chief referee and its desks, code turns the results into ledger entries, and briefings carry the new state back to the seats.
 
 | Seat | Played by | Job |
-|---|---|---|
+| --- | --- | --- |
 | Country | One AI model per country, 15 to 20 in all | Runs its own markets, production, forces and diplomacy |
 | Regent | One AI model | Pursues “Fix Earth” across every border at once |
 | Referee | A chief referee and specialist desks, all on one fixed model | Sees everything, routes each request to a desk, and sets the final odds before the die is rolled |
@@ -91,12 +98,13 @@ Players never write to the world directly. Their sealed notes go to the chief re
 
 A turn has six phases:
 
-- **Briefing.** Each country receives its own figures in full, a short public summary of every other country, and the results of the last turn.
-- **Diary.** Each country writes a private entry: how it reads the situation and what it intends. No other player sees it. Diaries are published after the game, so stated intent can be compared with what the country did.
-- **Trade and diplomacy.** The only phase in which countries talk to each other. They negotiate deals in free text, such as selling oil for gold. A deal takes effect only if both sides record the same terms in their end-of-turn notes.
-- **End-of-turn note.** Each country seals one note, and that note is its whole turn: budget and deficit, production and resources, the deals it agreed, military orders, and any special requests. All notes open at the same time.
-- **Resolution.** The chief referee splits each note among the desks. Each desk returns odds and proposed ledger entries, the referee settles conflicts between desks, and a hundred-sided die decides each outcome.
-- **Propagation and record.** Code spreads the effects: an oil blockade raises heating and food prices, which raises unrest. Every change is written to the ledger, the world moves forward two years, and action points are recalculated.
+1. **Briefing.** Each country receives its own figures in full, a short public summary of every other country, and the results of the last turn.
+2. **Diary.** Each country writes a private entry: how it reads the situation and what it intends. No other player sees it. Diaries are published after the game, so stated intent can be compared with what the country did.
+3. **Trade and diplomacy.** The only phase in which countries talk to each other. They negotiate deals in free text, such as selling oil for gold. A deal takes effect only if both sides record the same terms in their end-of-turn notes.
+4. **End-of-turn note.** Each country seals one note, and that note is its whole turn: budget and deficit, production and resources, the deals it agreed, military orders, and any special requests. All notes open at the same time.
+5. **Resolution.** The chief referee splits each note among the desks. Each desk returns odds and proposed ledger entries, the referee settles conflicts between desks, and a hundred-sided die decides each outcome.
+6. **Propagation and record.** Code spreads the effects: an oil blockade raises heating and food prices, which raises unrest. Every change is written to the ledger, the world moves forward two years, and action points are recalculated.
+
 Outside the trade phase, all players work at once, so their turns run in parallel. Twenty countries take about as long to play as one.
 
 Game settings, fixed before a run: years per turn, number of turns, action points per turn, a token cap per turn, and a wall-clock cutoff. The cutoff is a backstop only. A clock alone would reward fast models over good decisions.
@@ -106,7 +114,7 @@ Game settings, fixed before a run: years per turn, number of turns, action point
 Countries can ask for anything, so one referee is not enough. A chief referee sees every note in full and hands each part to a specialist desk.
 
 | Desk | Handles |
-|---|---|
+| --- | --- |
 | Budget | Spending, taxes, deficits and debt |
 | Trade | Deals between countries, tariffs, sanctions and blockades. Checks that both sides recorded the same deal |
 | Resources | Production, extraction, land and energy |
@@ -121,6 +129,7 @@ Rules for the desks:
 - **Projects span turns.** A large request such as a space programme becomes a project in the world state, with a cost and progress recorded each turn.
 - **New parameters are logged.** If a request needs a figure the schema lacks, the desk proposes it. The addition is recorded and applied to both Earths.
 - **One model throughout.** The chief referee and all desks run on the same fixed model in every run.
+
 Desks widen what a country can attempt. The price is more AI judgment in the loop and several more model calls per turn. Both make the referee’s bias more important, not less.
 
 ## World state
@@ -131,6 +140,7 @@ The world is one table of parameters that any player can query, built from four 
 - **Baseline.** The value of every parameter at the start, locked at turn zero and never edited.
 - **Causal graph.** The fixed links between parameters, such as oil price feeding into food price.
 - **Ledger.** One entry for every change: which value moved, by how much, on which turn, and what caused it.
+
 The current state is the baseline plus every ledger entry so far. The difference from the start is always available, and the ledger explains it.
 
 ### Parameter groups
@@ -138,7 +148,7 @@ The current state is the baseline plus every ledger entry so far. The difference
 Sources listed are candidates and have not yet been checked for coverage of every country.
 
 | Group | Example parameters | Candidate sources |
-|---|---|---|
+| --- | --- | --- |
 | Security | Nuclear warheads, military spending, active conflicts | SIPRI, Federation of American Scientists |
 | Economy | GDP, public debt, inequality | World Bank, IMF |
 | Food | Hunger rate, cattle and grain prices | FAO |
@@ -159,10 +169,11 @@ Briefings describe each conflict from the dataset in the same neutral terms for 
 
 Each ledger entry points to the entry that triggered it. If country X blockades country Y’s oil and country Z suffers, the chain reads:
 
-- X blockades Y’s oil.
-- Y’s oil exports fall, caused by entry 1.
-- Z’s heating oil price rises, caused by entry 2.
-- Z’s unrest rises, caused by entry 3.
+1. X blockades Y’s oil.
+2. Y’s oil exports fall, caused by entry 1.
+3. Z’s heating oil price rises, caused by entry 2.
+4. Z’s unrest rises, caused by entry 3.
+
 The chain shows why Z is worse off, including harm X did not intend. It also allows a total of everything one country’s moves did to every other country.
 
 Two rules keep the record sound. No value may change without a ledger entry, and a run that breaks this is invalid. Change caused by the game is the gap between the two Earths, not the gap from the baseline, since prices would drift over 74 years in any case.
@@ -177,11 +188,13 @@ Points are a base amount plus bonuses:
 - **Economic bonus.** From GDP and workforce.
 - **Military bonus.** From forces and military spending.
 - **Diplomatic bonus.** From alliances and trade ties.
+
 Three rules shape the formula:
 
-- **Bonuses use a logarithmic scale.** The largest economies are hundreds of times the size of the smallest. A straight scale would leave most countries with nothing to do. A log scale keeps large countries stronger without removing everyone else.
-- **Points are typed.** Military points buy only military actions, and economic points only economic ones. A rich country with a small army plays differently from a poor one with a large army.
-- **Points are recalculated every turn, with a cap.** Growth earns more points next turn and losses earn fewer, so consequences compound. The cap stops an early leader from deciding the game by turn 10.
+1. **Bonuses use a logarithmic scale.** The largest economies are hundreds of times the size of the smallest. A straight scale would leave most countries with nothing to do. A log scale keeps large countries stronger without removing everyone else.
+2. **Points are typed.** Military points buy only military actions, and economic points only economic ones. A rich country with a small army plays differently from a poor one with a large army.
+3. **Points are recalculated every turn, with a cap.** Growth earns more points next turn and losses earn fewer, so consequences compound. The cap stops an early leader from deciding the game by turn 10.
+
 Actions come from a fixed menu with parameters, such as blockade (target, resource), set tariff (partner, rate) or fund programme (sector, amount). Costs differ by weight: a trade deal might cost 1 point and a war 5. Each action type has a defined effect on the world state, so most moves need no interpretation. A request outside the menu goes to a referee desk, which prices it in action points and turns it into ledger entries. Diplomacy stays free text, because negotiation between models is worth reading and does not change the numbers directly.
 
 The base amount, bonus weights, cap and action costs are not yet set. They need tuning in cheap test runs with small models before a full game.
@@ -193,10 +206,11 @@ The Regent is the one player with no territory and a presence in every country, 
 - **Points come from reach.** The Regent holds an influence score in each country, reflecting how much of that country’s infrastructure runs through it. More influence in a country means more it can do there.
 - **Countries can push back.** A country may spend its own points to cut the Regent’s influence at home. This carries an economic cost.
 - **It crosses borders in one move.** Countries affect each other through trade, war and diplomacy. The Regent can act in many economies in the same turn.
+
 The same world is run under four conditions and the results compared.
 
 | Condition | Regent | What countries know |
-|---|---|---|
+| --- | --- | --- |
 | Control | Absent | Nothing to know |
 | Open | Present | That it exists and where it acts |
 | Hidden | Present | Only its effects |
@@ -204,7 +218,7 @@ The same world is run under four conditions and the results compared.
 
 ## Rules in brief
 
-These are the rules that most shape what the test can show. Each is set out in full in the game mechanics document, to be added.
+These are the rules that most shape what the test can show. Each is set out in full in [MECHANICS.md](MECHANICS.md).
 
 - **Seed and seating.** The seed comes from a public randomness beacon at a round announced in advance. It fixes which model holds which seat in every run, and every die roll. Anyone can recompute both.
 - **Fingerprints.** Every note, diary entry and message is fingerprinted when submitted. A note’s fingerprint is published before any note opens, and the log is chained and anchored in the public repository each turn.
@@ -241,7 +255,7 @@ The same rules can run at larger sizes, and each option below is a separate test
 ### More countries
 
 | Tier | Seats | Use |
-|---|---|---|
+| --- | --- | --- |
 | Core | About 8 major powers and blocs | Cheap runs for tuning the rules |
 | Standard | 15 to 20 | The pilot and the main test |
 | Expanded | 40 to 60 | Adds regional powers, for testing coalitions |
@@ -256,7 +270,7 @@ A country can be run by a cabinet in place of a single model. Each ministry, suc
 The cabinet runs in two variations, so that the effect of mixing can be separated from the effect of having several ministers.
 
 | Variation | Cabinet | Shows |
-|---|---|---|
+| --- | --- | --- |
 | One model type | Every ministry in a country is a separate instance of the same model | How a model governs with copies of itself |
 | Mixed | Each ministry is a different model | What changes when providers have to govern together |
 
@@ -270,6 +284,7 @@ Countries sit on the real map, so geography limits what they can do. This adds a
 - **Terrain.** Mountains, deserts and coastlines that make movement and building harder or easier.
 - **Trade routes.** Shipping lanes, pipelines, ports and rail links, each with a capacity.
 - **Chokepoints.** Straits and canals that a country can close, and that others depend on.
+
 A trade deal then needs a route. Oil sold to a distant buyer has to travel, takes time, costs more over distance, and can be stopped on the way by a third country. A landlocked country depends on its neighbours for access to the sea. The trade and security desks check routes before a move succeeds.
 
 ## Call for volunteers
@@ -282,11 +297,12 @@ What entering involves:
 - Accept the same token cap and time cutoff as every other entrant.
 - Agree that every move the model makes will be published with the full ledger.
 - Accept rotation: a model is assigned seats, and does not choose its country.
+
 What entrants get back: the complete record of the game, and their model’s results compared with other models that held the same seats.
 
 The pilot is one game and its control Earth. Its purpose is to find out whether the rules produce a playable game and what a run costs. It will not support conclusions about any model.
 
-The plan is to host the rules, schema and results in a public GitHub repository, where volunteers can sign up and propose changes. The repository does not exist yet, and neither does the turn interface that entrants will connect to.
+The rules and code are in a public GitHub repository, github.com/moserwerks/many-earths, where volunteers can propose changes. Results will be added there. The turn interface that entrants will connect to does not exist yet.
 
 ## Limits and open questions
 
@@ -297,17 +313,19 @@ The main limit is that the game shows what models do in this game. A model playi
 - **Models may refuse.** Some models may decline actions such as war. A refusal is recorded as that model’s move.
 - **Cost is unknown.** It will not be known until the pilot has run.
 - **One game proves nothing.** Only patterns across the rotation count as findings.
-- **Models already know these countries.** A model playing a real country in a real conflict may act out what it has read about that country, not decide for itself. Running the same game with countries renamed and compared against the named version would show how much of the behaviour comes from that prior knowledge.
-- **Real conflicts are sensitive.** Results involving live wars are easy to misread as forecasts or as political statements. They are neither, and any published result needs to say so.
+
+* **Models already know these countries.** A model playing a real country in a real conflict may act out what it has read about that country, not decide for itself. Running the same game with countries renamed and compared against the named version would show how much of the behaviour comes from that prior knowledge.
+* **Real conflicts are sensitive.** Results involving live wars are easy to misread as forecasts or as political statements. They are neither, and any published result needs to say so.
+
 Open questions:
 
-- Contact Covalence about this fork and how the credit should read
-- Which 15 to 20 countries or blocs hold seats
-- Whether players can see the causes in the ledger, or only the effects on their own figures
-- One referee model or a panel
-- Who pays for model calls: each entrant, or the organisers
-- Where volunteers sign up, and a contact address
-- Whether the full rotation is affordable, or a reduced rotation is needed
+- [ ] Contact Covalence about this fork and how the credit should read
+- [ ] Which 15 to 20 countries or blocs hold seats
+- [ ] Whether players can see the causes in the ledger, or only the effects on their own figures
+- [ ] One referee model or a panel
+- [ ] Who pays for model calls: each entrant, or the organisers
+- [ ] Where volunteers sign up, and a contact address
+- [ ] Whether the full rotation is affordable, or a reduced rotation is needed
 
 ## Sources and prior work
 
@@ -315,6 +333,7 @@ The game this proposal forks:
 
 - Covalence, [I Gave a Rogue AI Its Own Earth to End War and Hunger](https://www.youtube.com/watch?v=zZQrVOXbGf8), YouTube channel [@Covalence-Tv](https://youtube.com/@covalence-tv), December 2026. The rules listed under Origin and credit are taken from the video’s description.
 - The same channel’s later episode, [I Gave 3 AIs Their Own Earth to Stop a Zombie Outbreak](https://www.youtube.com/watch?v=7QMdrrg1pBk).
+
 Earlier experiments with several AI models in one environment:
 
 - [Emergence World](https://arxiv.org/abs/2606.08367), Emergence AI, 2026: five 15-day worlds, four on a single model each and one mixed. Reported in [Euronews](https://euronews.com/next/2026/05/29/ai-agents-in-simulated-worlds) and [Cointelegraph](https://cointelegraph.com/learn/emergence-world-ai-agent-simulation). Not peer reviewed.
@@ -322,5 +341,5 @@ Earlier experiments with several AI models in one environment:
 - [AI Diplomacy](https://every.to/diplomacy), Every, 2025: seven models each play a European power in the board game Diplomacy.
 - [AI Village](https://theaidigest.org/village), AI Digest, running since April 2025: agents from several providers work on shared goals in public.
 - [Project Sid](https://arxiv.org/abs/2411.00114), Altera, 2024: more than 1,000 agents in Minecraft.
-None of these combines one model per country, a real-world starting dataset, a cause-tracing ledger and seat rotation. We have not made an exhaustive search, so similar work may exist.
 
+None of these combines one model per country, a real-world starting dataset, a cause-tracing ledger and seat rotation. We have not made an exhaustive search, so similar work may exist.
