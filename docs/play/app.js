@@ -65,7 +65,8 @@ function buildSetup() {
   $("countries").oninput = redraw; $("turns").oninput = redraw; redraw();
   document.querySelectorAll('input[name="aimode"]').forEach((r) => { r.onchange = () => { $("apiconf").hidden = $("apiwarn").hidden = aiMode() !== "api"; }; });
   $("apistyle").onchange = () => { $("apiurl").value = $("apistyle").value === "anthropic" ? "https://api.anthropic.com" : "http://localhost:11434/v1"; };
-  $("start").onclick = startGame;
+  $("start").onclick = () => { watch = false; startGame(); };
+  $("watch").onclick = () => { watch = true; aiSeats.clear(); startGame(); };
 }
 function aiMode() { return document.querySelector('input[name="aimode"]:checked').value; }
 function startGame() {
@@ -73,7 +74,19 @@ function startGame() {
   let g;
   try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
+  if (watch) { watchTurn(); return; }
   show("game"); render();
+}
+let watch = false;
+// Watch mode: the built-in script plays your seat too, and you read the results turn by turn.
+function watchTurn(toEnd) {
+  do {
+    plan = parseNote(S.suggest());
+    const out = JSON.parse(S.play(noteText(), "{}"));
+    view = out.view;
+    if (out.final) { showFinal(out.final); return; }
+    if (!toEnd) { showResult(out, [], true); return; }
+  } while (toEnd);
 }
 
 // ---------- the turn screen ----------
@@ -230,7 +243,11 @@ async function endTurn() {
   const { notes, problems } = await aiNotes();
   S.set_labels(JSON.stringify(labels));
   const out = JSON.parse(S.play(noteText(), JSON.stringify(notes)));
-  const r = out.result; view = out.view;
+  view = out.view;
+  showResult(out, problems, false);
+}
+function showResult(out, problems, watching) {
+  const r = out.result;
   const sec = $("result"); sec.replaceChildren(el("h2", {}, `Turn ${r.turn} results`));
   if (!r.mine.length) sec.append(el("p", {}, "You made no moves."));
   for (const a of r.mine) {
@@ -244,6 +261,7 @@ async function endTurn() {
   for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "")));
   sec.append(el("h3", {}, "What changed (that you can see)"));
   sec.append(el("table", {}, r.changes.map((c) => el("tr", {}, el("td", {}, c.parameter.replace(".", " ").replace(/_/g, " ")), el("td", { class: "n " + (c.rel >= 0 ? "up" : "down") }, pct(c.rel))))));
+  if (watching) { sec.append(el("p", {}, el("button", { class: "primary", onclick: () => watchTurn(false) }, "Next turn"), " ", el("button", { onclick: () => watchTurn(true) }, "Run to the end"))); show("result"); return; }
   sec.append(el("p", {}, el("button", { class: "primary", onclick: () => { plan = []; if (out.final) showFinal(out.final); else { show("game"); render(); } } }, out.final ? "See the end of the game" : "Next turn")));
   show("result");
 }
