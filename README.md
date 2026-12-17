@@ -1,4 +1,4 @@
-# Many Earths
+# Many Earths: AI Model Evaluation Simulation
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
 2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
@@ -56,5 +56,5 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 
 ## Licences
 
-Code: Apache-2.0 (LICENSE). Documents and game records: CC BY 4.0 (LICENSE-docs.md).
+Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
 Third-party data keeps its own licence (SOURCES.md).

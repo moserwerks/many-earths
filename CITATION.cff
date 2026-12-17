@@ -6,5 +6,5 @@ authors:
   - family-names: "Moser"
     given-names: "Todd"
 abstract: "A deterministic engine for a multi-model world simulation test."
-license: Apache-2.0
+license: Unlicense
 version: 0.1.0
