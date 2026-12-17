@@ -204,7 +204,7 @@ The same world is run under four conditions and the results compared.
 
 ## Rules in brief
 
-These are the rules that most shape what the test can show. Each is set out in full in .
+These are the rules that most shape what the test can show. Each is set out in full in the game mechanics document, to be added.
 
 - **Seed and seating.** The seed comes from a public randomness beacon at a round announced in advance. It fixes which model holds which seat in every run, and every die roll. Anyone can recompute both.
 - **Fingerprints.** Every note, diary entry and message is fingerprinted when submitted. A note’s fingerprint is published before any note opens, and the log is chained and anchored in the public repository each turn.
