@@ -5,7 +5,7 @@ per million of the target's value) and code caps every change. The real
 referee service (M8) must return the same Ruling shape.
 """
 from .canon import MICRO, round_div
-from .world import split_id
+from .dice import ADVANTAGE, MAX_MODIFIER, choose_dc, dice_range, odds_percent, parse_spec
 
 
 class RulingError(Exception):
@@ -14,8 +14,16 @@ class RulingError(Exception):
 
 def check_ruling(r: dict, world, menu: dict, settings: dict):
     spec = menu[r["action"]]
-    if not 1 <= r["odds"] <= 99:
-        raise RulingError("odds must be 1 to 99")
+    try:
+        n, sides = parse_spec(r["dice"])
+    except ValueError as e:
+        raise RulingError(str(e))
+    if r["advantage"] not in ADVANTAGE or not isinstance(r["modifier"], int) or abs(r["modifier"]) > MAX_MODIFIER:
+        raise RulingError("bad modifier or advantage")
+    if not n - MAX_MODIFIER <= r["dc"] <= n * sides + MAX_MODIFIER + 1:
+        raise RulingError("target number out of range")
+    if r["odds"] != odds_percent(r["dice"], r["dc"], r["modifier"], r["advantage"]):
+        raise RulingError("odds must be the exact chance of the stated dice, target and modifier")
     if r["cost"] != spec["cost"]:
         raise RulingError("a desk cannot reprice a menu action")
     for e in r["entries"]:
@@ -44,11 +52,14 @@ def resolve(actions_by_seat, world, menu, settings, turn):
                     break
                 change = round_div(world.values[param] * t["ratio_ppm"], MICRO)
                 entries.append({"parameter": param, "change": change})
+            dice = spec.get("dice", "1d100")
+            dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")
             r = {
                 "seat": seat, "turn": turn, "slot": a["slot"], "action": a["action"],
                 "target": a["target"], "occurrence": a["occ"], "desk": spec["desk"], "possible": possible,
                 "cost": spec["cost"], "automatic": spec["automatic"],
-                "odds": spec.get("base_odds", 99),
+                "dice": dice, "dc": dc, "modifier": 0, "advantage": "none",
+                "odds": odds_percent(dice, dc, 0, "none"),
                 "reason": "rules table" if possible else "target not in this world",
                 "entries": entries if possible else [],
             }

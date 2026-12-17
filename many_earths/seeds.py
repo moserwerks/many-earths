@@ -40,17 +40,6 @@ class Seeds:
         self.audit = derive(mixed, "audit")
 
 
-def roll(dice_seed: bytes, turn: int, seat: str, action: str, target: str, occurrence: int) -> int:
-    """A die from 1 to 100, keyed to the action itself.
-
-    Amounts and list position are not part of the key, so the same move on both
-    Earths gets the same die in any order. `occurrence` counts earlier uses of
-    the same (action, target) in the seat's note this turn, starting at 0.
-    """
-    label = f"{turn}|{seat}|{action}|{target}|{occurrence}"
-    return uniform(dice_seed, label, 100) + 1
-
-
 def seating(assign_seed: bytes, models, seats, run: int):
     """Shuffle the model list once (Fisher-Yates), then shift it by `run`."""
     order = sorted(models)

@@ -32,7 +32,8 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 |---|---|
 | `many_earths/rules/*.json` | The rules as data: action menu, points, causal graph, drift, settings |
 | `many_earths/engine.py` | The turn loop. One code path runs, replays and resumes a game |
-| `many_earths/seeds.py` | Seeds, action-keyed dice, seating |
+| `many_earths/seeds.py` | Seeds, seating |
+| `many_earths/dice.py` | Dice of several sizes, modifiers, advantage, exact odds |
 | `many_earths/ledger.py` | The append-only hash chain |
 | `many_earths/propagation.py` | Knock-on effects through the causal graph, with delays |
 | `many_earths/referee.py` | A stub referee: odds from the rules table. The model referee comes later |
@@ -42,6 +43,11 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 
 - **Only the engine writes the world**, and only by appending ledger entries. Models propose.
 - **Everything stored is an integer** (fixed point), so hashes agree on every machine.
+- **Real dice, rolled by code.** A ruling names the dice (`1d100`, `3d6`, `1d20`...), a target
+  number, a modifier and advantage or disadvantage. One big die is swingy, several small dice
+  pull results to the middle, and a natural top or bottom roll on a big die is a critical or a
+  fumble. The referee states all of this before the roll, and the published odds are computed
+  exactly from it, so a model cannot fudge a result.
 - **Dice are keyed to the action**: seat, turn, action type, target and a repeat count. Not
   amounts and not list position. The dice seed mixes the public beacon value with an organiser
   value that is published as a hash before play and revealed after.

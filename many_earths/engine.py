@@ -16,11 +16,12 @@ from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_note
 from .points import compute_points
 from .propagation import Graph, propagate
-from .referee import check_ruling, resolve
-from .resolver import outcome, scaled
+from .referee import RulingError, check_ruling, resolve
+from .dice import classify, roll_raw
+from .resolver import scaled
 from .rules_load import load_rules
 from .seats import ScriptedSeat
-from .seeds import Seeds, derive, roll, seating, secret_commitment
+from .seeds import Seeds, derive, seating, secret_commitment
 from .validator import match_deals, trim_overspend
 from .world import build_toy_world, country_codes
 
@@ -124,7 +125,10 @@ def verify_rulings(rec, world, points_all, rules, manifest):
     per_seat, _ = actions_from_reveals(rec, points_all, rules)
     for r in rec["rulings"]:
         if r["possible"]:
-            check_ruling(r, world, rules["menu"], rules["settings"])
+            try:
+                check_ruling(r, world, rules["menu"], rules["settings"])
+            except RulingError as e:
+                raise ReplayMismatch(f"turn {rec['turn']}: bad ruling: {e}")
     if manifest.get("referee") == "stub":
         expect = resolve(per_seat, world, rules["menu"], rules["settings"], rec["turn"])
         if expect != rec["rulings"]:
@@ -151,16 +155,22 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph):
         if not r["possible"]:
             outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible"})
             continue
-        die = None if r["automatic"] else roll(seeds.dice, turn, r["seat"], r["action"], r["target"], r["occurrence"])
-        label, scale = outcome(r, die or 0)
+        if r["automatic"]:
+            raw, label, detail = None, "automatic", None
+        else:
+            raw, rolled = roll_raw(seeds.dice, turn, r["seat"], r["action"], r["target"], r["occurrence"],
+                                   r["dice"], r["advantage"])
+            label = classify(raw, r["dice"], r["dc"], r["modifier"])
+            detail = {"dice": r["dice"], "dc": r["dc"], "mod": r["modifier"], "adv": r["advantage"],
+                      "rolled": rolled, "kept": raw, "odds": r["odds"], "outcome": label}
         outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": label})
         for e in r["entries"]:
-            ch = scaled(e["change"], scale)
+            ch = scaled(e["change"], label)
             if ch == 0:
                 continue
             seeds_list.append((new_entry(kind="change", parameter=e["parameter"], change=ch, cause_type="move",
                                          caused_by=None, actor=r["seat"],
-                                         roll={"odds": r["odds"], "die": die, "outcome": label}, land_turn=None), 0))
+                                         roll=detail, land_turn=None), 0))
     due = sorted((q for q in queue if q["land_turn"] == turn), key=lambda q: q["scheduled"])
     for q in due:
         queue.remove(q)

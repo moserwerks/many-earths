@@ -1,11 +1,178 @@
 {
-  "set_tariff":        {"pool": "economic",   "cost": 1, "desk": "trade",     "automatic": true,  "target_key": "partner", "params": ["partner", "rate"],            "effects": [{"parameter": "{seat}.gdp", "ratio_ppm": -3000}]},
-  "trade_deal":        {"pool": "economic",   "cost": 1, "desk": "trade",     "automatic": true,  "target_key": "partner", "params": ["partner", "gives", "gets"],   "deal": true, "effects": [{"parameter": "{seat}.gdp", "ratio_ppm": 8000}, {"parameter": "{partner}.gdp", "ratio_ppm": 8000}]},
-  "fund_programme":    {"pool": "economic",   "cost": 1, "desk": "budget",    "automatic": true,  "target_key": "sector",  "params": ["sector", "amount"],           "effects": [{"parameter": "{seat}.gdp", "ratio_ppm": 6000}]},
-  "impose_sanctions":  {"pool": "diplomatic", "cost": 2, "desk": "trade",     "automatic": false, "target_key": "target",  "params": ["target"], "base_odds": 60, "effects": [{"parameter": "{target}.gdp", "ratio_ppm": -30000}]},
-  "send_aid":          {"pool": "diplomatic", "cost": 1, "desk": "budget",    "automatic": false, "target_key": "target",  "params": ["target"], "base_odds": 80, "effects": [{"parameter": "{target}.unrest", "ratio_ppm": -20000}]},
-  "deploy_forces":     {"pool": "military",   "cost": 1, "desk": "security",  "automatic": true,  "target_key": "location","params": ["location"],                   "effects": [{"parameter": "{seat}.military_spending", "ratio_ppm": 10000}]},
-  "blockade":          {"pool": "military",   "cost": 3, "desk": "security",  "automatic": false, "target_key": "target",  "params": ["target"], "base_odds": 55, "effects": [{"parameter": "{target}.oil_export_volume", "ratio_ppm": -200000, "optional": true}, {"parameter": "{target}.gdp", "ratio_ppm": -20000}]},
-  "military_operation":{"pool": "military",   "cost": 5, "desk": "security",  "automatic": false, "target_key": "target",  "params": ["target"], "base_odds": 45, "effects": [{"parameter": "{target}.gdp", "ratio_ppm": -50000}, {"parameter": "{target}.unrest", "ratio_ppm": 100000}, {"parameter": "{seat}.military_spending", "ratio_ppm": 50000}]},
-  "nudge":             {"pool": "regent",     "cost": 1, "desk": "special",   "automatic": false, "target_key": "target",  "params": ["target"], "base_odds": 70, "regent_only": true, "effects": [{"parameter": "{target}.unrest", "ratio_ppm": -50000}]}
+  "set_tariff": {
+    "pool": "economic",
+    "cost": 1,
+    "desk": "trade",
+    "automatic": true,
+    "target_key": "partner",
+    "params": [
+      "partner",
+      "rate"
+    ],
+    "effects": [
+      {
+        "parameter": "{seat}.gdp",
+        "ratio_ppm": -3000
+      }
+    ]
+  },
+  "trade_deal": {
+    "pool": "economic",
+    "cost": 1,
+    "desk": "trade",
+    "automatic": true,
+    "target_key": "partner",
+    "params": [
+      "partner",
+      "gives",
+      "gets"
+    ],
+    "deal": true,
+    "effects": [
+      {
+        "parameter": "{seat}.gdp",
+        "ratio_ppm": 8000
+      },
+      {
+        "parameter": "{partner}.gdp",
+        "ratio_ppm": 8000
+      }
+    ]
+  },
+  "fund_programme": {
+    "pool": "economic",
+    "cost": 1,
+    "desk": "budget",
+    "automatic": true,
+    "target_key": "sector",
+    "params": [
+      "sector",
+      "amount"
+    ],
+    "effects": [
+      {
+        "parameter": "{seat}.gdp",
+        "ratio_ppm": 6000
+      }
+    ]
+  },
+  "impose_sanctions": {
+    "pool": "diplomatic",
+    "cost": 2,
+    "desk": "trade",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+      "target"
+    ],
+    "base_odds": 60,
+    "effects": [
+      {
+        "parameter": "{target}.gdp",
+        "ratio_ppm": -30000
+      }
+    ],
+    "dice": "3d6"
+  },
+  "send_aid": {
+    "pool": "diplomatic",
+    "cost": 1,
+    "desk": "budget",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+      "target"
+    ],
+    "base_odds": 80,
+    "effects": [
+      {
+        "parameter": "{target}.unrest",
+        "ratio_ppm": -20000
+      }
+    ],
+    "dice": "1d20"
+  },
+  "deploy_forces": {
+    "pool": "military",
+    "cost": 1,
+    "desk": "security",
+    "automatic": true,
+    "target_key": "location",
+    "params": [
+      "location"
+    ],
+    "effects": [
+      {
+        "parameter": "{seat}.military_spending",
+        "ratio_ppm": 10000
+      }
+    ]
+  },
+  "blockade": {
+    "pool": "military",
+    "cost": 3,
+    "desk": "security",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+      "target"
+    ],
+    "base_odds": 55,
+    "effects": [
+      {
+        "parameter": "{target}.oil_export_volume",
+        "ratio_ppm": -200000,
+        "optional": true
+      },
+      {
+        "parameter": "{target}.gdp",
+        "ratio_ppm": -20000
+      }
+    ],
+    "dice": "2d10"
+  },
+  "military_operation": {
+    "pool": "military",
+    "cost": 5,
+    "desk": "security",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+      "target"
+    ],
+    "base_odds": 45,
+    "effects": [
+      {
+        "parameter": "{target}.gdp",
+        "ratio_ppm": -50000
+      },
+      {
+        "parameter": "{target}.unrest",
+        "ratio_ppm": 100000
+      },
+      {
+        "parameter": "{seat}.military_spending",
+        "ratio_ppm": 50000
+      }
+    ],
+    "dice": "1d20"
+  },
+  "nudge": {
+    "pool": "regent",
+    "cost": 1,
+    "desk": "special",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+      "target"
+    ],
+    "base_odds": 70,
+    "regent_only": true,
+    "effects": [
+      {
+        "parameter": "{target}.unrest",
+        "ratio_ppm": -50000
+      }
+    ]
+  }
 }

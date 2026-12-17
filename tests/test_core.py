@@ -68,18 +68,6 @@ class SeedTests(unittest.TestCase):
             counts[seeds.uniform(self.s.dice, f"t{i}", 7)] += 1
         self.assertTrue(all(800 < c < 1200 for c in counts), counts)
 
-    def test_roll_is_keyed_to_the_action_not_its_position_or_amount(self):
-        a = seeds.roll(self.s.dice, 3, "X01", "blockade", "X02", 0)
-        self.assertEqual(a, seeds.roll(self.s.dice, 3, "X01", "blockade", "X02", 0))
-        self.assertTrue(1 <= a <= 100)
-        # a second blockade of the same target in the same note is its own roll
-        rolls = {seeds.roll(self.s.dice, 3, "X01", "blockade", "X02", k) for k in range(6)}
-        self.assertGreater(len(rolls), 1)
-
-    def test_golden_dice(self):
-        self.assertEqual(seeds.roll(self.s.dice, 1, "X01", "blockade", "X02", 0), GOLDEN_ROLLS[0])
-        self.assertEqual(seeds.roll(self.s.dice, 37, "REGENT", "nudge", "X03", 1), GOLDEN_ROLLS[1])
-
     def test_organiser_secret_changes_the_dice_but_not_the_seating(self):
         other = seeds.Seeds(MASTER, bytes.fromhex("33" * 32))
         self.assertEqual(self.s.assign, other.assign)
@@ -132,7 +120,6 @@ class PointsTests(unittest.TestCase):
         self.assertEqual(compute_points({}, "REGENT", self.cfg, regent=True), {"regent": 3})
 
 
-GOLDEN_ROLLS = (66, 15)
 
 if __name__ == "__main__":
     unittest.main()
