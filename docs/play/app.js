@@ -178,7 +178,11 @@ async function aiNotes() {
   if (aiMode() === "api") {
     $("end").disabled = true; $("end").textContent = "Asking the AI seats...";
     seats.forEach((c) => { labels[c] = $("apimodel").value.trim(); });
-    await Promise.all(seats.map(async (c) => { try { notes[c] = await askApi(S.prompt(c)); } catch (e) { notes[c] = ""; problems.push(`${c}: no answer (${e.message})`); } }));
+    let base = null;
+    try { base = checkAddress(); } catch (e) { problems.push(e.message); seats.forEach((c) => { notes[c] = ""; }); }
+    if (base) for (let i = 0; i < seats.length; i += 4) {
+      await Promise.all(seats.slice(i, i + 4).map(async (c) => { apiCalls++; $("end").textContent = `Asking the AI seats... (call ${apiCalls})`; try { notes[c] = await askApi(S.prompt(c), base); } catch (e) { notes[c] = ""; problems.push(`${c}: no answer (${e.message})`); } }));
+    }
     $("end").disabled = false; $("end").textContent = "End the turn";
     return { notes, problems };
   }
@@ -188,7 +192,7 @@ async function aiNotes() {
 function askPaste(seat, prompt) {
   return new Promise((resolve) => {
     const sec = $("plug"); sec.replaceChildren(el("h2", {}, `AI seat ${seat}: paste its reply`),
-      el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION or # are used; anything else is ignored."));
+      el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION or # are used; anything else is ignored. The briefing contains this seat's private numbers, so use a model you trust."));
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
     const name = el("input", { size: "30", placeholder: "Which model is this? (as you want it recorded)", value: labels[seat] || "" });
@@ -197,8 +201,20 @@ function askPaste(seat, prompt) {
     show("plug");
   });
 }
-async function askApi(prompt) {
-  const style = $("apistyle").value, base = $("apiurl").value.replace(/\/+$/, ""), model = $("apimodel").value.trim(), key = $("apikey").value;
+const okHosts = new Set(); let apiCalls = 0;
+function checkAddress() {
+  let u; try { u = new URL($("apiurl").value.trim()); } catch (e) { throw new Error("the address is not a valid URL"); }
+  if (u.username || u.password) throw new Error("the address must not contain a user name or password");
+  const local = ["localhost", "127.0.0.1", "[::1]"].includes(u.hostname);
+  if (u.protocol !== "https:" && !(local && u.protocol === "http:")) throw new Error("the address must be https (plain http only for localhost)");
+  if (!okHosts.has(u.host)) {
+    if (!window.confirm("Your key (if any) and the game briefing will be sent to " + u.host + ". Continue?")) throw new Error("not confirmed");
+    okHosts.add(u.host);
+  }
+  return u.origin + u.pathname.replace(/\/+$/, "");
+}
+async function askApi(prompt, base) {
+  const style = $("apistyle").value, model = $("apimodel").value.trim(), key = $("apikey").value;
   if (!model) throw new Error("enter a model name");
   const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 90000);
   try {
@@ -239,7 +255,7 @@ function showFinal(f) {
   for (const r of f.rows) t.append(el("tr", {}, el("td", {}, r.country + (r.country === f.seat ? " (you)" : "")), el("td", { class: "n" }, fmt(r.start)), el("td", { class: "n" }, fmt(r.game)), el("td", { class: "n" }, fmt(r.control)), el("td", { class: "n" }, r.unrest_game.toFixed(1)), el("td", { class: "n" }, r.unrest_control.toFixed(1))));
   sec.append(t, el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`),
     el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
-  sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => show("setup") }, "Play again")));
+  sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => { $("apikey").value = ""; okHosts.clear(); apiCalls = 0; show("setup"); } }, "Play again")));
   show("final");
 }
 function download() {

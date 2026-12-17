@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
 <link rel="stylesheet" href="style.css">
 </head>
@@ -44,7 +45,7 @@
           <label>Model <input id="apimodel" size="22" placeholder="model name"></label>
           <label>Key <input id="apikey" type="password" size="22" autocomplete="off" placeholder="blank for a local model"></label>
         </div>
-        <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. Results with an AI seat are for fun, not for ranking models.</p>
+        <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. In copy-and-paste mode the briefing shows that AI seat's private numbers, so only paste it into a model you trust. Results with an AI seat are for fun, not for ranking models.</p>
       </div>
     </fieldset>
     <button id="start" class="primary">Start the game</button>
