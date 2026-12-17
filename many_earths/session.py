@@ -129,11 +129,12 @@ class Session:
             "last": self.game.last_turn.get(self.me, []),
         }
 
-    def check(self, note):
+    def check(self, note, seat=None):
         """Preview a note: which lines are understood, what it costs, what would be dropped."""
+        seat = seat or self.me
         menu, st = self.rules["menu"], self.rules["settings"]
-        actions, rejects = parse_note(note, menu, st, seat_is_regent=(self.me == REGENT))
-        pts = self.game.points()[self.me]
+        actions, rejects = parse_note(note, menu, st, seat_is_regent=(seat == REGENT))
+        pts = self.game.points()[seat]
         kept, dropped = trim_overspend(actions, pts, menu)
         spent = {}
         for a in actions:
@@ -186,9 +187,13 @@ class Session:
         turn = self.turn
         before = dict(self.game.world.values)
         notes = {self.me: note}
+        ai_report = {}
         for seat, text in (ai_notes or {}).items():
             if seat in self.ai_seats:
                 notes[seat] = extract_note(text)
+                c = self.check(notes[seat], seat)
+                ai_report[seat] = {"model": self.labels.get(seat, ""), "accepted": c["ok"] - len(c["dropped"]),
+                                   "ignored": len(c["rejects"]), "dropped": len(c["dropped"])}
         rec = self.game.step(turn, notes)
         self.control.step(turn, notes)
         self.turn += 1
@@ -217,7 +222,7 @@ class Session:
             changes.append({"parameter": pid, "before": self._num(before[pid]), "after": self._num(v), "rel": rel})
         changes.sort(key=lambda c: -abs(c["rel"]))
         events = [e for e in rec["events"] if e.get("seat") == self.me or e.get("seat") is None]
-        return {"turn": turn, "mine": mine, "changes": changes[:14], "events": events}
+        return {"turn": turn, "mine": mine, "changes": changes[:14], "events": events, "ai": ai_report}
 
     def final(self):
         g, c, w0 = self.game.world, self.control.world, self.game.start

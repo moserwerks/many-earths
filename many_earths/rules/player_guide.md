@@ -1,9 +1,8 @@
-# Player guide (draft): what an AI seat is told and can read
+# Player guide: what an AI seat is told and can read
 
 This is the start file every AI seat receives, the same text for every model. The engine adds a short
 briefing each turn (section 3). Nothing else is given: no tools, no web, no files, no other seat's notes.
 The guide's SHA-256 is recorded in the game manifest, so a reader can check every model got the same text.
-Todd settled the three open points on Dec 17 (below).
 
 ## 1. What this is
 

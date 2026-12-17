@@ -28,6 +28,12 @@ class PlugTests(unittest.TestCase):
         self.assertEqual([r["action"] for r in rec["rulings"] if r["seat"] == "X02"], ["disarm"])
         self.assertEqual(session.extract_note(None), "")
 
+    def test_each_ai_seat_gets_a_reply_report(self):
+        s = session.Session(3, "X01", 1, M, S, ai_seats=["X02"])
+        s.labels["X02"] = "mock-1"
+        out = s.play("", {"X02": "ACTION launch_missiles target=X01\nACTION disarm location=L1\n"})
+        self.assertEqual(out["ai"]["X02"], {"model": "mock-1", "accepted": 1, "ignored": 1, "dropped": 0})
+
     def test_a_note_for_a_seat_that_is_not_an_ai_seat_is_ignored(self):
         s = session.Session(3, "X01", 1, M, S, ai_seats=["X02"])
         s.play("", {"X03": "ACTION disarm location=L1\n"})

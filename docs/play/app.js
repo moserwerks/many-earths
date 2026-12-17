@@ -257,6 +257,7 @@ function showResult(out, problems, watching) {
     else line.append(el("div", { class: "d" }, `Rolled ${a.dice}: got ${a.kept}${a.rolled && a.rolled.length > 1 ? " (" + a.rolled.join(", ") + ")" : ""}; needed ${a.dc} or more. Published odds ${a.odds}%.`));
     sec.append(line);
   }
+  for (const [seat, x] of Object.entries(r.ai || {})) sec.append(el("p", { class: "note" }, `${seat}${x.model ? " (" + x.model + ")" : ""} reply read: ${x.accepted} action${x.accepted === 1 ? "" : "s"} accepted, ${x.ignored} line${x.ignored === 1 ? "" : "s"} ignored${x.dropped ? ", " + x.dropped + " dropped for cost" : ""}.`));
   for (const p of problems) sec.append(el("p", { class: "note" }, p));
   for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "")));
   sec.append(el("h3", {}, "What changed (that you can see)"));
