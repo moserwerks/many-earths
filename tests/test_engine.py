@@ -197,6 +197,86 @@ class EngineTests(unittest.TestCase):
         b = engine.run_game(self.tmp / "s", m, SECRET, engine.default_seat_factory, "earth", max_parallel=1)
         self.assertEqual(a.game_head, b.game_head)
 
+    def test_seats_waiting_for_a_worker_are_not_timed_out(self):
+        """Dredd F1: 40 seats of 0.1 s on 4 workers with a 0.5 s deadline all get answered."""
+        class Quick:
+            def commit_and_reveal(self, turn, briefing):
+                time.sleep(0.1)
+                return "c", "t", "s"
+        names = [f"X{i:02d}" for i in range(1, 41)]
+        got = engine.collect_notes({n: Quick() for n in names}, {n: {} for n in names}, 1, 4, 0.5)
+        self.assertEqual({k: v[0] for k, v in got.items()}, {n: "ok" for n in names})
+
+    def test_a_late_seat_frees_its_worker(self):
+        class Stuck:
+            def commit_and_reveal(self, turn, briefing):
+                time.sleep(2)
+                return "c", "t", "s"
+        class Quick:
+            def commit_and_reveal(self, turn, briefing):
+                return "c", "t", "s"
+        seats = {"A": Stuck(), "B": Quick(), "C": Quick()}
+        t = time.time()
+        got = engine.collect_notes(seats, {n: {} for n in seats}, 1, 1, 0.2, order=["A", "B", "C"])
+        self.assertLess(time.time() - t, 1.0)
+        self.assertEqual((got["A"][0], got["B"][0], got["C"][0]), ("timeout", "ok", "ok"))
+
+    def test_editing_the_manifest_is_caught_on_replay(self):
+        """Dredd F2: seating, seats, world seed, settings and any other field are checked or chained."""
+        d, m, _, _ = self.play("mf", turns=3)
+        path = d / "manifest.json"
+        original = json.loads(path.read_text())
+
+        def tamper(fn):
+            mm = json.loads(json.dumps(original))
+            fn(mm)
+            path.write_text(json.dumps(mm))
+            with self.assertRaises(engine.ReplayMismatch):
+                engine.replay(d)
+
+        tamper(lambda mm: mm["seating"].update({k: "scripted-1" for k in mm["seating"]}))
+        tamper(lambda mm: mm["seats"].reverse())
+        tamper(lambda mm: mm["world"].update(seed_hex="00" * 32))
+        tamper(lambda mm: mm["settings"].update(note_max_lines=1))
+        tamper(lambda mm: mm.update(beacon={"source": "other"}))   # a field nothing derives: the chain catches it
+        path.write_text(json.dumps(original))
+        engine.replay(d)                                            # and the untouched manifest still replays
+
+    def _first_turn_inputs(self):
+        d, m, _, _ = self.play("rf", turns=2)
+        rules = engine.load_rules()
+        rec = json.loads((d / "earth" / "turn_001.json").read_text())
+        world = build_toy_world(m["world"]["countries"], bytes.fromhex(m["world"]["seed_hex"]))
+        from many_earths.points import compute_points
+        pts = {s: compute_points(world.values, s, rules["points"], regent=(s == "REGENT")) for s in m["seats"]}
+        return rec, world, pts, rules
+
+    def test_a_model_referee_cannot_change_the_roll(self):
+        """Dredd F3: target, occurrence, automatic, desk and dice must match the note and the menu."""
+        rec, world, pts, rules = self._first_turn_inputs()
+        model = {"referee": "model"}
+        engine.verify_rulings(rec, world, pts, rules, model)             # untouched rulings pass
+        idx = next(i for i, r in enumerate(rec["rulings"]) if r["possible"] and not r["automatic"])
+        for field, value in (("target", "X99"), ("occurrence", 5), ("automatic", True),
+                             ("desk", "other"), ("dice", "1d4")):
+            bad = json.loads(json.dumps(rec))
+            bad["rulings"][idx][field] = value
+            with self.assertRaises(engine.ReplayMismatch, msg=field):
+                engine.verify_rulings(bad, world, pts, rules, model)
+
+    def test_a_locked_game_is_not_run_twice_and_writes_are_whole(self):
+        m = manifest(turns=2)
+        d = self.tmp / "lk"
+        engine.write_manifest(d, m)
+        (d / "earth").mkdir(parents=True)
+        (d / "earth" / ".lock").write_text("")
+        with self.assertRaises(engine.GameLocked):
+            engine.run_game(d, m, SECRET, engine.default_seat_factory)
+        (d / "earth" / ".lock").unlink()
+        engine.run_game(d, m, SECRET, engine.default_seat_factory)
+        self.assertFalse((d / "earth" / ".lock").exists())
+        self.assertEqual([p.name for p in (d / "earth").glob("*.tmp")], [])
+
     def test_briefings_do_not_leak_private_parameters(self):
         w = build_toy_world(3, bytes.fromhex("55" * 32))
         canary = 777_777_777 * MICRO
@@ -234,7 +314,7 @@ class EngineTests(unittest.TestCase):
             self.assertTrue(p["min"] <= game.world.values[k] <= p["max"], k)
 
 
-GOLDEN_HEAD = "3c45cfd25d25810ed4077a4ffaecb2bf1b1f72b518c8397dc69ba7571090c1d6"
+GOLDEN_HEAD = "84ce61d02072fce33c978216a60080fe7084ac410ee31ad69aaac3609d5fb96f"
 
 if __name__ == "__main__":
     unittest.main()

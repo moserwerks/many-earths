@@ -34,7 +34,7 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 |---|---|
 | `many_earths/rules/*.json` | The rules as data: action menu, points, causal graph, drift, settings |
 | `many_earths/engine.py` | The turn loop. One code path runs, replays and resumes a game |
-| `many_earths/seeds.py` | Seeds, seating |
+| `many_earths/seeds.py` | Seeds, seating (rotation 0 only so far) |
 | `many_earths/dice.py` | Dice of several sizes, modifiers, advantage, exact odds |
 | `many_earths/ledger.py` | The append-only hash chain |
 | `many_earths/propagation.py` | Knock-on effects through the causal graph, with delays |
@@ -51,12 +51,14 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
   fumble. The referee states all of this before the roll, and the published odds are computed
   exactly from it, so a model cannot fudge a result.
 - **Dice are keyed to the action**: seat, turn, action type, target and a repeat count. Not
-  amounts and not list position. The dice seed mixes the public beacon value with an organiser
-  value that is published as a hash before play and revealed after.
+  amounts and not list position. The dice seed mixes the master seed with an organiser
+  value that is published as a hash before play and revealed after. For now the master seed is
+  typed in, so a game's setup is not yet independently fixed; a public beacon comes in M6.
 - **A game can be replayed** from its recorded notes and rulings, and a replay with a changed
-  note, ruling or ledger line fails.
+  note, ruling, ledger line or manifest field fails. The manifest is part of the hash chain.
+- **A slow or broken seat cannot stall a game.** Each seat has its own deadline; a late or failed
+  seat takes no action that turn and the game goes on.
 
 ## Licences
 
 Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
-Third-party data keeps its own licence (SOURCES.md).

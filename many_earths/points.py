@@ -1,16 +1,16 @@
 """Action points. Integer-safe: Decimal log10 is correctly rounded on every platform."""
-from decimal import ROUND_HALF_UP, Decimal, getcontext
+from decimal import ROUND_HALF_UP, Context, Decimal
 
 from .canon import MICRO
 
-getcontext().prec = 50
+_CTX = Context(prec=50)   # local context: importing this module changes no global setting
 
 
 def _bonus(stat: int, ref: int, weight: int) -> int:
     """round_half_up(weight * log10(stat / ref)), never below zero."""
     if stat <= 0 or ref <= 0:
         return 0
-    v = (Decimal(stat) / Decimal(ref)).log10() * weight
+    v = _CTX.multiply(_CTX.divide(Decimal(stat), Decimal(ref)).log10(_CTX), Decimal(weight))
     return max(0, int(v.quantize(Decimal(1), rounding=ROUND_HALF_UP)))
 
 

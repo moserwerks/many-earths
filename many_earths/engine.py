@@ -6,7 +6,9 @@ deterministic. A replay is the same loop with no live seats; a resume is the sam
 loop with live seats for the turns that have no record yet.
 """
 import json
-from concurrent.futures import ThreadPoolExecutor, wait
+import os
+import threading
+import time
 from pathlib import Path
 
 from . import __version__
@@ -27,6 +29,18 @@ from .validator import match_deals, trim_overspend
 from .world import build_toy_world, country_codes
 
 REGENT = "REGENT"
+
+
+def write_atomic(path, text):
+    """Write to a temporary file, then rename, so a crash never leaves a half-written record (Dredd M3)."""
+    path = Path(path)
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, newline="\n")
+    os.replace(tmp, path)
+
+
+class GameLocked(Exception):
+    pass
 
 
 class ReplayMismatch(Exception):
@@ -69,6 +83,31 @@ def control_manifest(manifest):
     return m
 
 
+def check_manifest(manifest, secret):
+    """Recompute everything the manifest derives from its own inputs (Dredd F2). Seating, seats, the
+    world seed and the settings must follow from the master seed, the organiser secret, the countries
+    and the model list, so editing the manifest after the fact is caught."""
+    master = bytes.fromhex(manifest["master_seed_hex"])
+    countries = manifest["world"]["countries"]
+    if manifest["world"]["seed_hex"] != derive(master, "world").hex():
+        raise ReplayMismatch("manifest: world seed does not follow from the master seed")
+    if manifest["settings"] != load_rules()["settings"]:
+        raise ReplayMismatch("manifest: settings differ from the rules files")
+    models = manifest["models"]
+    if models != sorted(models):
+        raise ReplayMismatch("manifest: model list is not in its fixed order")
+    seeds = Seeds(master, secret)
+    base = country_codes(countries)
+    for with_regent in (True, False):  # a Control Earth manifest is the game's with the Regent removed
+        full = base + ([REGENT] if with_regent else [])
+        full_seating = seating(seeds.assign, models, full, 0)
+        want_seats = full if manifest["regent"] else [x for x in full if x != REGENT]
+        want_seating = {k: v for k, v in full_seating.items() if k in want_seats}
+        if manifest["seats"] == want_seats and manifest["seating"] == want_seating:
+            return
+    raise ReplayMismatch("manifest: seats or seating do not follow from the seed, secret and model list")
+
+
 def default_seat_factory(manifest, rules):
     master = bytes.fromhex(manifest["master_seed_hex"])
 
@@ -105,14 +144,16 @@ def actions_from_reveals(rec, points_all, rules):
     return per_seat, events
 
 
-def collect_notes(seats, briefings, turn, max_parallel, deadline_s):
-    """Ask every seat at once. A seat that is late, fails or answers badly takes no actions.
+def collect_notes(seats, briefings, turn, max_parallel, deadline_s, order=None):
+    """Ask every seat. A seat that is late, fails or answers badly takes no actions.
 
-    Returns {seat: ("ok", (commitment, text, salt)) | ("timeout",) | ("error",)}. The reason a seat
-    failed is never kept, since an error message can carry things that must not be logged.
+    Each seat's deadline starts when its own call starts, so a seat waiting for a free worker is
+    never penalised (Dredd F1). A late call is abandoned and frees its worker; its thread cannot be
+    killed, so real seat adapters must also set their own call timeout. Seats are asked in `order`.
+
+    Returns {seat: ("ok", (commitment, text, salt)) | ("none",) | ("timeout",) | ("error",)}.
+    The reason a seat failed is never kept, since an error message can carry things that must not be logged.
     """
-    out = {}
-
     def check(res):
         c, text, salt = res
         if c is None:
@@ -121,26 +162,36 @@ def collect_notes(seats, briefings, turn, max_parallel, deadline_s):
             return ("error",)
         return ("ok", (c, text, salt))
 
-    names = sorted(briefings)
-    if max_parallel <= 1:
-        for name in names:
-            try:
-                out[name] = check(seats[name].commit_and_reveal(turn, briefings[name]))
-            except Exception:
-                out[name] = ("error",)
-        return out
-    ex = ThreadPoolExecutor(max_workers=max_parallel)
-    futs = {ex.submit(seats[name].commit_and_reveal, turn, briefings[name]): name for name in names}
-    done, late = wait(futs, timeout=deadline_s)
-    for f in done:
+    waiting = list(order if order is not None else sorted(briefings))
+    out, active = {}, {}
+    wake = threading.Event()
+    limit = max(1, max_parallel)
+
+    def run(name, box):
         try:
-            out[futs[f]] = check(f.result())
+            box["res"] = check(seats[name].commit_and_reveal(turn, briefings[name]))
         except Exception:
-            out[futs[f]] = ("error",)
-    for f in late:
-        f.cancel()
-        out[futs[f]] = ("timeout",)
-    ex.shutdown(wait=False, cancel_futures=True)
+            box["res"] = ("error",)
+        wake.set()
+
+    while waiting or active:
+        while waiting and len(active) < limit:
+            name = waiting.pop(0)
+            box = {}
+            t = threading.Thread(target=run, args=(name, box), daemon=True)
+            active[name] = (box, time.monotonic())
+            t.start()
+        for name in list(active):
+            box, began = active[name]
+            if "res" in box:
+                out[name] = box["res"]
+                del active[name]
+            elif time.monotonic() - began > deadline_s:
+                out[name] = ("timeout",)
+                del active[name]
+        if active or waiting:
+            wake.wait(0.01)
+            wake.clear()
     return out
 
 
@@ -148,7 +199,8 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
     briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []))
                  for seat in manifest["seats"]}
-    got = collect_notes(seats, briefings, turn, max_parallel, deadline_s)
+    ask_order = sorted(briefings, key=lambda n: derive(bytes.fromhex(manifest["master_seed_hex"]), f"ask|{turn}|{n}"))
+    got = collect_notes(seats, briefings, turn, max_parallel, deadline_s, ask_order)
     for seat in sorted(got):
         kind = got[seat][0]
         if kind != "ok":
@@ -167,10 +219,14 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
 def verify_rulings(rec, world, points_all, rules, manifest):
     """On replay: the rulings must follow from the recorded notes."""
     per_seat, _ = actions_from_reveals(rec, points_all, rules)
+    parsed = {(seat, a["slot"]): a for seat, acts in per_seat.items() for a in acts}
     for r in rec["rulings"]:
         if r["possible"]:
             try:
-                check_ruling(r, world, rules["menu"], rules["settings"])
+                a = parsed.get((r["seat"], r["slot"]))
+                if a is None:
+                    raise RulingError("ruling answers no legal action")
+                check_ruling(r, world, rules["menu"], rules["settings"], a)
             except RulingError as e:
                 raise ReplayMismatch(f"turn {rec['turn']}: bad ruling: {e}")
     if manifest.get("referee") == "stub":
@@ -236,12 +292,30 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph):
 
 
 def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", max_parallel=16, deadline_s=300.0):
+    """Run, replay or resume one Earth. A lock file stops two runs writing to the same game (Dredd M3).
+    After a crash, delete the .lock file in the Earth's folder once you are sure no run is active."""
+    edir = Path(game_dir) / earth
+    edir.mkdir(parents=True, exist_ok=True)
+    lock = edir / ".lock"
+    try:
+        fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+    except FileExistsError:
+        raise GameLocked(f"{lock} exists: another run is using this game, or a run crashed and left it")
+    os.close(fd)
+    try:
+        return _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s)
+    finally:
+        os.unlink(lock)
+
+
+def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s):
     rules = load_rules()
     if rules["digest"] != manifest["rules_digest"]:
         raise ReplayMismatch("rules files differ from the ones this game was played with")
     secret = bytes.fromhex(secret_hex)
     if secret_commitment(secret) != manifest["organiser_commitment"]:
         raise ReplayMismatch("organiser secret does not match its published commitment")
+    check_manifest(manifest, secret)
     seeds = Seeds(bytes.fromhex(manifest["master_seed_hex"]), secret)
     world = build_toy_world(manifest["world"]["countries"], bytes.fromhex(manifest["world"]["seed_hex"]))
     graph = Graph(rules["graph"])
@@ -250,7 +324,8 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
     edir.mkdir(parents=True, exist_ok=True)
     chain_path = edir / "chain.txt"
     existing = loads(chain_path.read_text()) if chain_path.exists() else []
-    seats, game_head, last_turn = None, GENESIS, {}
+    # the manifest is part of the chain: any edit to it changes every game head
+    seats, game_head, last_turn = None, sha256_hex((GENESIS + hash_record(manifest)).encode("ascii")), {}
     for turn in range(1, manifest["turns"] + 1):
         points_all = {s: compute_points(world.values, s, rules["points"], regent=(s == REGENT))
                       for s in manifest["seats"]}
@@ -265,7 +340,7 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
                 make = seat_factory(manifest, rules)
                 seats = {s: make(s) for s in manifest["seats"]}
             rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s)
-            tpath.write_text(canonical(rec).decode("ascii") + "\n")
+            write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
         record_hash = hash_record(rec)
         game_head = sha256_hex((game_head + ledger.head + record_hash).encode("ascii"))
@@ -274,13 +349,13 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
             if existing[turn - 1] != line:
                 raise ReplayMismatch(f"turn {turn}: chain line does not match")
         else:
-            with chain_path.open("a", newline="\n") as f:
-                f.write(canonical(line).decode("ascii") + "\n")
+            existing.append(line)
+            write_atomic(chain_path, "".join(canonical(x).decode("ascii") + "\n" for x in existing))
     text = ledger.dumps()
     lpath = edir / "ledger.jsonl"
     if lpath.exists() and lpath.read_text() != text:
         raise ReplayMismatch("ledger.jsonl does not match the replayed ledger")
-    lpath.write_text(text, newline="\n")
+    write_atomic(lpath, text)
     verify_chain(ledger.entries)
     return GameResult(world, ledger, game_head, queue)
 

@@ -12,8 +12,17 @@ class RulingError(Exception):
     pass
 
 
-def check_ruling(r: dict, world, menu: dict, settings: dict):
+def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
+    """Check one ruling. With `action` (the parsed note line it answers), the fields that decide the
+    roll must match the note and the menu, so a referee cannot shop for a die (Dredd F3)."""
     spec = menu[r["action"]]
+    if action is not None:
+        same = (r["action"] == action["action"] and r["slot"] == action["slot"]
+                and r["target"] == action["target"] and r["occurrence"] == action["occ"]
+                and r["desk"] == spec["desk"] and r["automatic"] == spec["automatic"]
+                and r["dice"] == spec.get("dice", "1d100"))
+        if not same:
+            raise RulingError("target, occurrence, desk, automatic or dice differ from the note and the menu")
     try:
         n, sides = parse_spec(r["dice"])
     except ValueError as e:
@@ -64,6 +73,6 @@ def resolve(actions_by_seat, world, menu, settings, turn):
                 "entries": entries if possible else [],
             }
             if possible:
-                check_ruling(r, world, menu, settings)
+                check_ruling(r, world, menu, settings, a)
             rulings.append(r)
     return rulings
