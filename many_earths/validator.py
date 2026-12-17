@@ -30,14 +30,17 @@ def match_deals(per_seat_actions, menu):
             if not menu[a["action"]].get("deal"):
                 out[seat].append(a)
                 continue
-            partner = a["params"]["partner"]
-            ok = any(
-                b["action"] == a["action"]
-                and b["params"]["partner"] == seat
-                and b["params"]["gives"] == a["params"]["gets"]
-                and b["params"]["gets"] == a["params"]["gives"]
-                for b in per_seat_actions.get(partner, [])
-            )
+            key = menu[a["action"]]["target_key"]            # the other party: partner or opponent
+            partner = a["params"][key]
+
+            def mirrors(b):
+                if b["action"] != a["action"] or b["params"].get(key) != seat:
+                    return False
+                if "gives" in a["params"]:
+                    return b["params"]["gives"] == a["params"]["gets"] and b["params"]["gets"] == a["params"]["gives"]
+                return True
+
+            ok = any(mirrors(b) for b in per_seat_actions.get(partner, []))
             if ok:
                 out[seat].append(a)
             else:

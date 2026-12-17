@@ -50,7 +50,9 @@
       "amount"
     ],
     "effects_by": {
-      "param": "sector",
+      "param": [
+        "sector"
+      ],
       "scale_by": "amount",
       "per": 5,
       "options": {
@@ -239,6 +241,231 @@
       {
         "parameter": "{target}.unrest",
         "ratio_ppm": -50000
+      }
+    ]
+  },
+  "change_production": {
+    "pool": "economic",
+    "cost": 1,
+    "desk": "resources",
+    "automatic": true,
+    "target_key": "good",
+    "params": [
+      "good",
+      "direction"
+    ],
+    "effects_by": {
+      "param": [
+        "good",
+        "direction"
+      ],
+      "scale_by": null,
+      "per": 1,
+      "options": {
+        "food|up": [
+          {
+            "parameter": "{seat}.agriculture",
+            "ratio_ppm": 50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -1500
+          }
+        ],
+        "food|down": [
+          {
+            "parameter": "{seat}.agriculture",
+            "ratio_ppm": -50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": 1500
+          }
+        ],
+        "goods|up": [
+          {
+            "parameter": "{seat}.industry",
+            "ratio_ppm": 50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -1500
+          }
+        ],
+        "goods|down": [
+          {
+            "parameter": "{seat}.industry",
+            "ratio_ppm": -50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": 1500
+          }
+        ],
+        "energy|up": [
+          {
+            "parameter": "{seat}.energy",
+            "ratio_ppm": 50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -1500
+          }
+        ],
+        "energy|down": [
+          {
+            "parameter": "{seat}.energy",
+            "ratio_ppm": -50000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": 1500
+          }
+        ]
+      }
+    }
+  },
+  "build_infrastructure": {
+    "pool": "economic",
+    "cost": 2,
+    "desk": "resources",
+    "automatic": true,
+    "target_key": "location",
+    "params": [
+      "type",
+      "location"
+    ],
+    "effects_by": {
+      "param": [
+        "type"
+      ],
+      "scale_by": null,
+      "per": 1,
+      "options": {
+        "power": [
+          {
+            "parameter": "{seat}.energy",
+            "ratio_ppm": 80000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -5000
+          }
+        ],
+        "roads": [
+          {
+            "parameter": "{seat}.industry",
+            "ratio_ppm": 80000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -5000
+          }
+        ],
+        "farms": [
+          {
+            "parameter": "{seat}.agriculture",
+            "ratio_ppm": 80000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -5000
+          }
+        ],
+        "clinics": [
+          {
+            "parameter": "{seat}.health",
+            "ratio_ppm": 80000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -5000
+          }
+        ],
+        "schools": [
+          {
+            "parameter": "{seat}.education",
+            "ratio_ppm": 80000
+          },
+          {
+            "parameter": "{seat}.gdp",
+            "ratio_ppm": -5000
+          }
+        ]
+      }
+    }
+  },
+  "propose_treaty": {
+    "pool": "diplomatic",
+    "cost": 2,
+    "desk": "chief",
+    "automatic": true,
+    "target_key": "partner",
+    "params": [
+      "partner"
+    ],
+    "deal": true,
+    "effects": [
+      {
+        "parameter": "{seat}.partners",
+        "ratio_ppm": 30000
+      },
+      {
+        "parameter": "{partner}.partners",
+        "ratio_ppm": 30000
+      },
+      {
+        "parameter": "{seat}.unrest",
+        "ratio_ppm": -20000
+      }
+    ]
+  },
+  "propose_ceasefire": {
+    "pool": "diplomatic",
+    "cost": 2,
+    "desk": "security",
+    "automatic": true,
+    "target_key": "opponent",
+    "params": [
+      "opponent"
+    ],
+    "deal": true,
+    "effects": [
+      {
+        "parameter": "{seat}.unrest",
+        "ratio_ppm": -50000
+      },
+      {
+        "parameter": "{opponent}.unrest",
+        "ratio_ppm": -50000
+      },
+      {
+        "parameter": "{seat}.military_spending",
+        "ratio_ppm": -30000
+      },
+      {
+        "parameter": "{opponent}.military_spending",
+        "ratio_ppm": -30000
+      }
+    ]
+  },
+  "disarm": {
+    "pool": "military",
+    "cost": 1,
+    "desk": "security",
+    "automatic": true,
+    "target_key": "location",
+    "params": [
+      "location"
+    ],
+    "effects": [
+      {
+        "parameter": "{seat}.military_spending",
+        "ratio_ppm": -80000
+      },
+      {
+        "parameter": "{seat}.gdp",
+        "ratio_ppm": 5000
       }
     ]
   }

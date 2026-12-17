@@ -46,13 +46,16 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
 
 def effect_templates(spec, params):
     """The effect list for an action, and the scale (num, den) applied to it. An action may pick its effects
-    by one of its parameters (fund_programme by sector) and scale them by another (the amount)."""
+    by one or more of its parameters (fund_programme by sector, change_production by good and direction) and
+    scale them by another (the amount)."""
     if "effects_by" not in spec:
         return spec["effects"], 1, 1
     eb = spec["effects_by"]
-    templates = eb["options"].get(params.get(eb["param"]))
+    templates = eb["options"].get("|".join(params.get(p, "") for p in eb["param"]))
     if templates is None:
         return None, 1, 1
+    if not eb.get("scale_by"):
+        return templates, 1, 1
     amount = params.get(eb["scale_by"], "")
     n = int(amount) if amount.isdigit() else eb["per"]
     return templates, min(10, max(1, n)), eb["per"]

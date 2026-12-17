@@ -14,10 +14,10 @@ class ScriptedSeat:
     def _value(self, key, turn, i, countries):
         u = lambda label, n: uniform(self.seed, f"{turn}|{i}|{label}", n)
         others = [c for c in countries if c != self.seat_id]
-        if key in ("partner", "target"):
+        if key in ("partner", "target", "opponent"):
             return others[u("who", len(others))]
         return {"rate": "10", "sector": "health", "amount": "5", "location": "L1",
-                "gives": "oil", "gets": "gold"}[key]
+                "gives": "oil", "gets": "gold", "good": "food", "direction": "up", "type": "power"}[key]
 
     def note(self, turn: int, briefing: dict) -> str:
         n = 1 + uniform(self.seed, f"{turn}|count", self.max_actions)

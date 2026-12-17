@@ -66,15 +66,20 @@ function startGame() {
 // ---------- the turn screen ----------
 function others() { return view.country_order.filter((c) => c !== me); }
 function paramInput(k, m) {
-  if (k === "partner" || k === "target") return el("select", { "data-k": k }, others().map((c) => el("option", { value: c }, c)));
-  if (k === "sector") return el("select", { "data-k": k }, Object.keys(m.effects_by.options).map((c) => el("option", { value: c }, c)));
+  const opts = m.param_options && m.param_options[k];
+  if (opts) return el("select", { "data-k": k }, opts.map((c) => el("option", { value: c }, c)));
+  if (k === "partner" || k === "target" || k === "opponent") return el("select", { "data-k": k }, others().map((c) => el("option", { value: c }, c)));
   if (k === "location") return el("select", { "data-k": k }, LOCATIONS.map((c) => el("option", { value: c }, c)));
   if (k === "gives" || k === "gets") return el("select", { "data-k": k }, GOODS.map((c, i) => el("option", Object.assign({ value: c }, (k === "gets" && i === 1) ? { selected: "" } : {}), c)));
-  const i = el("input", { type: "number", min: "0", max: "100", value: k === "rate" ? "10" : "5", "data-k": k }); return i;
+  return el("input", { type: "number", min: "0", max: "100", value: k === "rate" ? "10" : "5", "data-k": k });
 }
-function effectText(m, sector) {
-  const who = { seat: "your", target: "the target's", partner: "the partner's" };
-  const list = m.effects_by ? m.effects_by.options[sector || Object.keys(m.effects_by.options)[0]] : m.effects;
+function effectText(m, chosen) {
+  const who = { seat: "your", target: "the target's", partner: "the partner's", opponent: "the opponent's" };
+  let list = m.effects;
+  if (m.effects_by) {
+    const key = m.effects_by.param.map((p) => (chosen && chosen[p]) || m.param_options[p][0]).join("|");
+    list = m.effects_by.options[key] || [];
+  }
   return list.map((e) => {
     const [o, p] = e.parameter.split(".");
     const key = o.replace(/[{}]/g, "");
@@ -116,8 +121,8 @@ function renderMenu() {
   const inputs = m.params.map((k) => el("label", {}, pretty(k) + " ", paramInput(k, m)));
   const odds = m.automatic ? "No roll: it always happens." : `Rolls ${m.dice}, about ${m.base_odds}% to succeed.`;
   const desc = el("div", { class: "d" });
-  const setDesc = (sector) => { desc.textContent = `${odds} Effect: ${effectText(m, sector)}.` + (m.deal ? " Counts only if the partner offers the mirror deal." : "") + (m.effects_by ? " The amount (1 to 10) scales the effect; 5 is the base." : ""); };
-  setDesc();
+  const chosenNow = () => { const c = {}; card.querySelectorAll("[data-k]").forEach((i) => { c[i.dataset.k] = i.value; }); return c; };
+  const setDesc = () => { desc.textContent = `${odds} Effect: ${effectText(m, card ? chosenNow() : null)}.` + (m.deal ? " Counts only if the other side offers the mirror deal." : "") + (m.scaled ? " The amount (1 to 10) scales the effect; 5 is the base." : ""); };
   const card = el("div", { class: "mv" },
     el("div", { class: "t" }, el("strong", {}, pretty(m.name)), el("span", {}, `${m.cost} ${m.pool} point${m.cost > 1 ? "s" : ""}`)),
     desc,
@@ -125,8 +130,8 @@ function renderMenu() {
       const params = {}; card.querySelectorAll("[data-k]").forEach((i) => { params[i.dataset.k] = i.value; });
       plan.push({ name: m.name, params }); renderPlan();
     } }, "Add to plan")));
-  const sectorSel = card.querySelector('[data-k="sector"]');
-  if (sectorSel) sectorSel.onchange = () => setDesc(sectorSel.value);
+  card.querySelectorAll("select[data-k]").forEach((i) => { i.onchange = setDesc; });
+  setDesc();
   box.append(card);
 }
 

@@ -61,3 +61,35 @@ class SectorTests(unittest.TestCase):
         t.play("ACTION fund_programme sector=energy amount=10")
         t.play("")
         self.assertNotEqual(values(t, "X01")["industry"], i0)
+
+
+class MoreActionTests(unittest.TestCase):
+    def test_change_production_and_infrastructure_move_the_matching_index(self):
+        s = session.Session(3, "X01", 1, M, S)
+        b = values(s, "X01")
+        s.play("ACTION change_production good=food direction=up\nACTION build_infrastructure type=power location=L1")
+        a = values(s, "X01")
+        self.assertGreater(a["agriculture"], b["agriculture"])
+        self.assertGreater(a["energy"], b["energy"])
+        d = session.Session(3, "X01", 1, M, S)
+        d.play("ACTION change_production good=food direction=down")
+        self.assertLess(values(d, "X01")["agriculture"], b["agriculture"])
+
+    def test_treaties_and_ceasefires_need_the_other_side_to_agree(self):
+        from many_earths.engine import actions_from_reveals
+        from many_earths.rules_load import load_rules
+        from many_earths.validator import match_deals
+        menu = load_rules()["menu"]
+        mk = lambda name, k, v: [{"slot": 0, "action": name, "params": {k: v}, "target": v, "occ": 0}]
+        for name, key in (("propose_treaty", "partner"), ("propose_ceasefire", "opponent")):
+            both, void = match_deals({"X01": mk(name, key, "X02"), "X02": mk(name, key, "X01")}, menu)
+            self.assertEqual((len(both["X01"]), len(both["X02"]), void), (1, 1, []))
+            one, void = match_deals({"X01": mk(name, key, "X02"), "X02": []}, menu)
+            self.assertEqual(one["X01"], [])
+            self.assertEqual(len(void), 1)
+
+    def test_disarm_cuts_military_spending(self):
+        s = session.Session(3, "X01", 1, M, S)
+        b = values(s, "X01")["military_spending"]
+        s.play("ACTION disarm location=L1")
+        self.assertLess(values(s, "X01")["military_spending"], b)

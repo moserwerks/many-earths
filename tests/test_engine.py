@@ -314,7 +314,7 @@ class EngineTests(unittest.TestCase):
             self.assertTrue(p["min"] <= game.world.values[k] <= p["max"], k)
 
 
-GOLDEN_HEAD = "d9aa4dcc9b2b941380c2a1599f924fe6ffefdffb39f33fb9df9f24e5b299fd51"
+GOLDEN_HEAD = "45e0aeaf1e02d7af43de42c53bea7d43010662919ebdf2f26ad6c53493f80a21"
 
 if __name__ == "__main__":
     unittest.main()

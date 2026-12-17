@@ -93,6 +93,9 @@ class Session:
                         "params": m["params"], "target_key": m["target_key"], "automatic": m["automatic"],
                         "dice": m.get("dice"), "base_odds": m.get("base_odds"), "deal": bool(m.get("deal")),
                         "effects": [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in m.get("effects", [])],
+                        "param_options": ({p: sorted({k.split("|")[i] for k in m["effects_by"]["options"]})
+                                           for i, p in enumerate(m["effects_by"]["param"])} if "effects_by" in m else {}),
+                        "scaled": bool("effects_by" in m and m["effects_by"].get("scale_by")),
                         "effects_by": ({"param": m["effects_by"]["param"], "per": m["effects_by"]["per"],
                                         "options": {k: [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in v]
                                                     for k, v in m["effects_by"]["options"].items()}}
