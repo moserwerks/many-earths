@@ -25,7 +25,7 @@ table { border-collapse:collapse; width:100%; font-size:14px; } td,th { text-ali
 ol#plan { padding-left:22px; margin:6px 0; } ol#plan li { margin:4px 0; } ol#plan button { padding:1px 8px; margin-left:8px; font-size:13px; }
 .mv { border:1px solid var(--line); border-radius:8px; padding:8px 10px; margin:8px 0; }
 .mv .t { display:flex; justify-content:space-between; gap:8px; flex-wrap:wrap; } .mv .d { color:var(--mute); font-size:14px; }
-.mv .f { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:6px; } select,input[type=number] { font:inherit; padding:4px 6px; }
+.mv .f { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-top:6px; } select,input[type=number] { font:inherit; padding:4px 6px; } #pick { width:100%; padding:8px; margin-bottom:6px; }
 .pool { font-size:13px; text-transform:uppercase; letter-spacing:.05em; color:var(--mute); margin-top:12px; }
 .badge { display:inline-block; padding:1px 8px; border-radius:999px; font-size:13px; font-weight:600; background:#e8ebf1; }
 .badge.strong,.badge.success { background:#dcf1e2; color:var(--good); } .badge.failure { background:#f9dedc; color:var(--bad); } .badge.partial { background:#fbefd0; color:var(--warn); }

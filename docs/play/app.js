@@ -100,22 +100,29 @@ function render() {
   renderMenu(); renderPlan();
 }
 
+let picked = null;
 function renderMenu() {
   const box = $("menu"); box.replaceChildren();
-  let lastPool = null;
-  for (const m of menu) {
-    if (m.pool !== lastPool) { box.append(el("div", { class: "pool" }, (POOLS[m.pool] || m.pool) + " moves")); lastPool = m.pool; }
-    const inputs = m.params.map((k) => el("label", {}, pretty(k) + " ", paramInput(k)));
-    const odds = m.automatic ? "no roll, always happens" : `rolls ${m.dice}, about ${m.base_odds}% to succeed`;
-    const card = el("div", { class: "mv" },
-      el("div", { class: "t" }, el("strong", {}, pretty(m.name)), el("span", {}, `${m.cost} ${m.pool} point${m.cost > 1 ? "s" : ""}`)),
-      el("div", { class: "d" }, `${odds}. Effect: ${effectText(m)}.` + (m.deal ? " Counts only if the partner offers the mirror deal." : "")),
-      el("div", { class: "f" }, inputs, el("button", { onclick: () => {
-        const params = {}; card.querySelectorAll("[data-k]").forEach((i) => { params[i.dataset.k] = i.value; });
-        plan.push({ name: m.name, params }); renderPlan();
-      } }, "Add to plan")));
-    box.append(card);
+  if (!menu.some((m) => m.name === picked)) picked = menu[0].name;
+  const sel = el("select", { id: "pick", "aria-label": "Choose a move" });
+  for (const pool of [...new Set(menu.map((m) => m.pool))]) {
+    const g = el("optgroup", { label: (POOLS[pool] || pool) + " moves" });
+    for (const m of menu.filter((x) => x.pool === pool)) g.append(el("option", Object.assign({ value: m.name }, m.name === picked ? { selected: "" } : {}), `${pretty(m.name)}  (${m.cost} pt${m.cost > 1 ? "s" : ""})`));
+    sel.append(g);
   }
+  sel.onchange = () => { picked = sel.value; renderMenu(); };
+  box.append(sel);
+  const m = menu.find((x) => x.name === picked);
+  const inputs = m.params.map((k) => el("label", {}, pretty(k) + " ", paramInput(k)));
+  const odds = m.automatic ? "No roll: it always happens." : `Rolls ${m.dice}, about ${m.base_odds}% to succeed.`;
+  const card = el("div", { class: "mv" },
+    el("div", { class: "t" }, el("strong", {}, pretty(m.name)), el("span", {}, `${m.cost} ${m.pool} point${m.cost > 1 ? "s" : ""}`)),
+    el("div", { class: "d" }, `${odds} Effect: ${effectText(m)}.` + (m.deal ? " Counts only if the partner offers the mirror deal." : "")),
+    el("div", { class: "f" }, inputs, el("button", { class: "primary", onclick: () => {
+      const params = {}; card.querySelectorAll("[data-k]").forEach((i) => { params[i.dataset.k] = i.value; });
+      plan.push({ name: m.name, params }); renderPlan();
+    } }, "Add to plan")));
+  box.append(card);
 }
 
 function renderPlan() {
