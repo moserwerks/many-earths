@@ -31,7 +31,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t4", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t5", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -197,6 +197,8 @@ function render() {
   if (ib) {
     const got = view.messages_to_you || [];
     ib.replaceChildren(el("h3", {}, "Messages to you"), got.length ? el("ul", {}, got.map((m) => el("li", {}, `From ${m.from}: ${m.text}`))) : el("p", { class: "note" }, "None this turn."));
+    const offs = view.open_offers_to_you || [];
+    if (offs.length) ib.append(el("h3", {}, "Offers to you (this turn only)"), el("ul", {}, offs.map((o) => el("li", {}, `${o.from} offered a ${pretty(o.action)}. To accept, write: `, el("code", {}, o.to_accept_write)))));
     ib.hidden = view.regent;
   }
   const mb = $("msgs"); if (mb) { mb.value = ""; mb.oninput = renderPlan; }
@@ -375,7 +377,7 @@ function showResult(out, problems, watching) {
   for (const a of r.mine) {
     const line = el("div", { class: "mv" }, el("div", { class: "t" }, el("strong", {}, `${pretty(a.action)} ${a.target}`), el("span", { class: "badge " + a.outcome }, a.automatic ? "done" : a.outcome)));
     if (a.action === "attempt") line.append(el("div", { class: "d" }, "Referee: " + (a.reason || "")));
-    if (!a.possible) line.append(el("div", { class: "d" }, a.action === "attempt" ? "Not ruled possible, so nothing happened and it cost nothing." : "That target is not in this world, so nothing happened."));
+    if (!a.possible) line.append(el("div", { class: "d" }, a.action === "attempt" ? "Not ruled possible, so nothing happened (its points were still spent this turn)." : "That target is not in this world, so nothing happened."));
     else if (a.automatic) line.append(el("div", { class: "d" }, "No roll: inside your own authority."));
     else line.append(el("div", { class: "d" }, `Rolled ${a.dice}: got ${a.kept}${a.rolled && a.rolled.length > 1 ? " (" + a.rolled.join(", ") + ")" : ""}; needed ${a.dc} or more. Published odds ${a.odds}%.`));
     sec.append(line);
