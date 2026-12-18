@@ -1,17 +1,29 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Many Earths AI Model Evaluation Simulation</title>
-<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#1d1f23}a{color:#1f5fbf}</style></head>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#1d1f23}a{color:#1f5fbf}h2{font-size:1.1em;margin-top:1.6em}</style></head>
 <body>
 <h1>Many Earths</h1>
-<p><strong>Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals, short messages between seats. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">docs/SCALE.md</a>.</strong></p>
-<p>AI Model Evaluation Simulation. A free, public-domain AI experiment: a different model governs each country on a simulated Earth, and a second Earth with no rogue AI is the control.</p>
-<p><a href="play/"><strong>Play a small version in your browser</strong></a></p>
+<p style="font-size:1.15em;font-style:italic;margin-top:-.6em">Many countries. One rogue AI. A second Earth keeping score.</p>
+<p><strong>Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</strong></p>
+<p>AI Model Evaluation Simulation. A free, public-domain AI experiment: a different model governs each country on a simulated Earth, a rogue AI called the Regent works in the shadows, and a second Earth with no Regent is the control.</p>
+<p><a href="play/"><strong>Play a small version in your browser</strong></a><br><em>A deal is only a deal if both of you write it down.</em></p>
+<h2>Read about it</h2>
 <ul>
-<li><a href="PROPOSAL.md">The proposal</a></li>
-<li><a href="MECHANICS.md">The game rules</a></li>
-<li><a href="CODEBASE.md">The code design</a></li>
-<li><a href="BUILD-GUIDE.md">The build guide</a></li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/PROPOSAL.md">The proposal</a>: the idea, and why it tests something benchmarks miss</li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/MECHANICS.md">The game rules</a></li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/many_earths/rules/player_guide.md">The player guide</a>: what every seat is given, including messages and open moves</li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SECTORS.md">Sectors</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/docs/VARIATIONS.md">variations</a> of the game</li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">Running it at scale</a>, including <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md#frontier-models">frontier models</a></li>
+</ul>
+<h2>Check it and build on it</h2>
+<ul>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/CODEBASE.md">The code design</a>, including the AI referee</li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/BUILD-GUIDE.md">The build guide</a></li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">How to verify a game file</a></li>
+<li><a href="https://github.com/moserwerks/many-earths/tree/main/kits/game1">Game 1 episode kit</a>: a full game file and show template</li>
+<li><a href="https://github.com/moserwerks/many-earths/blob/main/SOURCES.md">Sources and credits</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/SECURITY.md">security notes</a></li>
 <li><a href="https://github.com/moserwerks/many-earths">The code on GitHub</a></li>
 </ul>
+<p style="font-size:.9em;color:#555">The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.<br><em>No Earths were harmed. Several were mildly disappointed.</em></p>
 </body></html>
