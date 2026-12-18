@@ -21,6 +21,18 @@ You are invited to make them. Nobody needs to ask permission.
 - **Commercials and bumpers.** Make the breaks: ads for made-up products from the made-up countries, station
   idents, "previously on" recaps, trailers for the next game. Short pieces are a good way to try a new model.
 
+### A commercial prompt to start with
+
+Paste this into any model along with a game file:
+
+```
+Write a 10-second commercial from a made-up country in this game file. Deadpan and strange.
+An invented product or public notice only: no real brands, people, places or songs.
+Give the picture, the voice line and the sound.
+```
+
+Use any model. Run your own world. Make the episode, make the commercials. Tag it #ManyEarths.
+
 ## Six house rules, so it all feels like one universe
 
 1. **Game facts come only from the file.** Invent the jokes and the commentary, never the results.
