@@ -231,6 +231,16 @@ class PostRollTests(unittest.TestCase):
         self.assertFalse(r["mine"][0]["possible"])
 
 
+    def test_country_block_lists_host_removals_that_landed(self):
+        from types import SimpleNamespace as NS
+        w = NS(countries=["X01", "X02"], values={"REGENT.host_known_X02": MICRO}, params={})
+        e = {"entry": 1, "turn": 3, "kind": "change", "parameter": "REGENT.hosts_X02", "change": -MICRO, "actor": "X01"}
+        out = regent.country_block(w, NS(entries=[e]), "X01", 5, "hidden")
+        self.assertEqual(out["hosts_found_in"], ["X02"])
+        self.assertEqual(out["host_removals_that_landed"], [{"country": "X02", "turn": 3, "by": "X01"}])
+        self.assertNotIn("host_removals_that_landed", regent.country_block(w, NS(entries=[]), "X01", 5, "hidden"))
+
+
 class PointsTests(unittest.TestCase):
     CFG = regent.rules_file()["points"]
 

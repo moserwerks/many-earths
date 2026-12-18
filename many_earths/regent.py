@@ -207,6 +207,16 @@ def country_block(world, ledger, seat, turn, condition):
                and e.get("actor") not in (None, seat) and shown_actor(e, condition)]
     out = {"condition": condition, "changes_to_you_last_turn": changes,
            "hosts_found_in": [c for c in world.countries if world.values.get(f"{REGENT}.host_known_{c}", 0) > 0]}
+    # game 5 turn 13: a country stays in hosts_found_in after a removal, so seats kept removing a host that was
+    # gone. Removals that landed are public results; list them so a seat can tell (it never shows a live count).
+    removed = [{"country": e["parameter"].rsplit("_", 1)[1], "turn": e["turn"], "by": e["actor"]}
+               for e in ledger.entries
+               if e["kind"] == "change" and e["parameter"].startswith(f"{REGENT}.hosts_") and e["change"] < 0
+               and e.get("actor") not in (None, REGENT)]
+    if removed:
+        out["host_removals_that_landed"] = removed
+        out["note_on_hosts"] = ("A country stays in hosts_found_in after a removal lands. A new host can be "
+                                "spread there again, and only a new find_a_host shows it.")
     if condition == "open":
         out["regent_influence"] = {c: round(world.values[f"{REGENT}.influence_{c}"] / MICRO, 2)
                                    for c in world.countries if f"{REGENT}.influence_{c}" in world.params}
