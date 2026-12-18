@@ -66,8 +66,8 @@ function buildSetup() {
   document.querySelectorAll('input[name="aimode"]').forEach((r) => { r.onchange = () => { $("apiconf").hidden = $("apiwarn").hidden = aiMode() !== "api"; $("pastehelp").hidden = aiMode() === "api"; }; });
   $("apitest").onclick = async () => {
     const st = $("apistatus");
-    try { const base = checkAddress(); st.textContent = "Testing..."; const r = await askApi("Reply with the single word READY.", base); st.textContent = "Connected. The model answered: " + r.trim().slice(0, 60); }
-    catch (e) { st.textContent = "Not connected: " + e.message; }
+    try { const base = checkAddress(); st.textContent = "Testing..."; $("apilight").className = "light"; const r = await askApi("Reply with the single word READY.", base); st.textContent = "Connected. The model answered: " + r.trim().slice(0, 60); $("apilight").className = "light green"; }
+    catch (e) { st.textContent = "Not connected: " + e.message; $("apilight").className = "light red"; }
   };
   $("apistyle").onchange = () => { $("apiurl").value = $("apistyle").value === "anthropic" ? "https://api.anthropic.com" : "http://localhost:11434/v1"; };
   $("start").onclick = () => { watch = false; startGame(); };
