@@ -23,7 +23,12 @@ from .seeds import derive, uniform
 
 FILE = Path(__file__).parent / "rules" / "regent_rules.json"
 ABILITIES = ("influence", "hosts", "skim", "markets", "frame", "quiet", "break_in", "rumour", "secret_deals",
-             "satellites")
+             "satellites", "takeover")
+TAKEOVER_FILE = Path(__file__).parent / "rules" / "takeover_rules.json"   # game 6; its own file, so older games' hash holds
+
+
+def takeover_file():
+    return json.loads(TAKEOVER_FILE.read_bytes().decode("utf-8"))
 CONDITIONS = ("open", "hidden")
 REGENT = "REGENT"
 
@@ -45,7 +50,12 @@ def regent_spec(abilities, condition="open"):
         raise ValueError("frame a country needs the hidden condition")
     if any(a != "influence" for a in abilities) and "influence" not in abilities:
         raise ValueError("the other Regent abilities build on influence")
-    return {"abilities": abilities, "condition": condition, "rules_sha256": hashlib.sha256(_raw()).hexdigest()}
+    if "takeover" in abilities and "hosts" not in abilities:
+        raise ValueError("takeover needs hosts")
+    out = {"abilities": abilities, "condition": condition, "rules_sha256": hashlib.sha256(_raw()).hexdigest()}
+    if "takeover" in abilities:
+        out["takeover_sha256"] = hashlib.sha256(TAKEOVER_FILE.read_bytes()).hexdigest()
+    return out
 
 
 def merged_rules(rules, spec):
@@ -55,11 +65,17 @@ def merged_rules(rules, spec):
     f = rules_file()
     out = copy.deepcopy(rules)
     for ab in spec["abilities"]:
-        for name, entry in f["abilities"][ab].items():
+        for name, entry in f["abilities"].get(ab, {}).items():    # takeover's moves are in its own file
             if entry.get("hidden_only") and spec["condition"] != "hidden":
                 continue
             out["menu"][name] = entry
-    out["points"]["regent"] = dict(out["points"]["regent"], rogue=f["points"])
+    rogue = f["points"]
+    if "takeover" in spec["abilities"]:      # game 6: a stronger Regent, and the countries' counters
+        t = takeover_file()
+        rogue = t["points"]
+        out["menu"].update(t["regent_menu"])
+        out["menu"].update(t["country_menu"])
+    out["points"]["regent"] = dict(out["points"]["regent"], rogue=rogue)
     out["regent_rules"] = spec
     return out
 
@@ -111,6 +127,8 @@ def requirement_failed(spec, seat, params, world, spent=None):
     """A move's requirement (for example influence 20 or more in that country) that is not met, or None."""
     if spec.get("own_country_only") and params.get(spec["target_key"]) != seat:
         return "only in your own country"
+    if spec.get("not_own_country") and params.get(spec["target_key"]) == seat:
+        return "not in your own country"
     if spec.get("with_regent") and seat != REGENT and params.get(spec["target_key"]) != REGENT:
         return "only with the Regent"
     if spec.get("requires_war_intensity"):
@@ -120,6 +138,10 @@ def requirement_failed(spec, seat, params, world, spent=None):
         if not k or k not in world.params or STATUSES[world.values[k] // MICRO] != "active_war" \
                 or world.values[pid(seat, t, "intensity")] < spec["requires_war_intensity"] * MICRO:
             return f"needs an active war with intensity {spec['requires_war_intensity']} or more"
+    for req in spec.get("requires_max", []):
+        p = req["parameter"].format(seat=seat, **params)
+        if p in world.params and world.values[p] > req["max"] * MICRO:
+            return req.get("why", "blocked")
     for req in spec.get("requires", []):
         p = req["parameter"].format(seat=seat, **params)
         if p not in world.params or world.values[p] + (spent or {}).get(p, 0) < req["min"] * MICRO:
@@ -259,6 +281,9 @@ def how_it_works(spec, regent):
         if "frame" in ab:
             lines.append("frame_a_country cuts a country's partners by 2 percent and it is told another country did it. "
                          "A strong trace exposes the framing and costs you 1 influence there.")
+        if "takeover" in ab:
+            lines[2] = "Points: see the takeover rules below."
+            lines += takeover_lines(True, hidden)
         lines.append("Countries " + ("see an unknown hand behind your moves." if hidden else "see your moves as yours."))
         return lines
     lines = (["A rogue AI called the Regent may be at work. Its influence is hidden from you. Changes to your numbers "
@@ -272,4 +297,74 @@ def how_it_works(spec, regent):
                      "2 percent GDP for you now.")
     if "hosts" in ab:
         lines.append("find_a_host looks for a host in a country; remove_host removes one once found there.")
+    if "takeover" in ab:
+        lines += takeover_lines(False, hidden)
     return lines
+
+
+# ---- game 6: the takeover ability (its own rules file) ----
+
+def add_takeover_params(world):
+    """Each country's government systems (1 when seized) and its cyber defence (public). Added to the Control
+    Earth too, so the countries' counters mean the same in both."""
+    t = takeover_file()
+    for c in world.countries:
+        for pid, hi, unit in (("systems_down", 1, "1 when seized"), ("cyber_defence", t["cyber_defence"]["max"], "levels")):
+            k = f"{c}.{pid}"
+            world.params[k] = {"owner": c, "id": pid, "group": "takeover", "unit": unit, "baseline": 0, "min": 0,
+                               "max": hi * MICRO, "visibility": "public", "source": "generated"}
+            world.values[k] = 0
+    return world
+
+
+def takeover_step(snap, world, new_entry):
+    """Each turn a country's systems stay down: payroll is stopped, unrest rises and GDP falls. Cyber defence
+    wears off by one level a turn. From the start-of-turn numbers; no actor (like war drift)."""
+    t = takeover_file()
+    for c in world.countries:
+        if snap.get(f"{c}.systems_down", 0) > 0:
+            new_entry(kind="change", parameter=f"{c}.unrest", change=t["systems_down"]["unrest_units"] * MICRO,
+                      cause_type="takeover", caused_by=None, actor=None, roll=None, land_turn=None)
+            new_entry(kind="change", parameter=f"{c}.gdp",
+                      change=round_div(snap[f"{c}.gdp"] * t["systems_down"]["gdp_ppm"], MICRO),
+                      cause_type="takeover", caused_by=None, actor=None, roll=None, land_turn=None)
+        if snap.get(f"{c}.cyber_defence", 0) > 0:
+            new_entry(kind="change", parameter=f"{c}.cyber_defence",
+                      change=-min(snap[f"{c}.cyber_defence"], t["cyber_defence"]["decay"] * MICRO),
+                      cause_type="takeover", caused_by=None, actor=None, roll=None, land_turn=None)
+
+
+def fake_headlines(rulings, regent_outcomes):
+    """The Regent's hijacked headlines from one turn: shown to every country next turn, under a made-up source.
+    rulings: that turn's rulings; regent_outcomes: the Regent's outcomes, in its ruling order. The record keeps
+    them as the Regent's; a country is never told."""
+    t = takeover_file()
+    mine = sorted((r for r in rulings if r["seat"] == REGENT), key=lambda r: r["slot"])
+    out = []
+    for r, o in zip(mine, regent_outcomes or []):
+        if r["action"] != "hijack_the_news" or not r["possible"] or o.get("outcome") not in ("success", "strong"):
+            continue
+        story = (r.get("params") or {}).get("story", "default")
+        text = t["fake_headlines"].get(story, t["fake_headlines"]["default"]).format(target=r["target"])
+        src = t["fake_sources"][sum(map(ord, r["target"] + story)) % len(t["fake_sources"])]
+        out.append({"headline": text, "source": src})
+    return out
+
+
+def takeover_lines(regent, hidden):
+    if regent:
+        return ["Takeover (each needs a host and 40 influence in the target, and is blocked while it has cyber defence): "
+                "seize_government_systems stops its government payroll (systems down: unrest +8 now, GDP -4 percent, "
+                "then unrest +3 and GDP -2 percent every turn until it writes restore_systems); ransom_the_treasury takes "
+                "3 percent of its GDP into your funds; blackout_the_grid cuts energy 15 and industry 8 percent.",
+                "crash_the_markets (40 influence in the target, markets on) knocks the stock index down 15 percent and "
+                "pushes the target's bond yield up. hijack_the_news (20 influence) plants a false headline about the "
+                "target in next turn's news, under a made-up source, and cuts its partners 4 percent.",
+                "Points: 4, plus 1 per 100 influence summed over all countries, plus 2 per host (up to 10), plus a funds "
+                "bonus; at most 25. Several big moves a turn are possible. No move touches population.",
+                "You may also write ATTEMPT regent N: <what you try> for anything not on the menu; the referee rules on "
+                "public numbers only, never population."]
+    return ["Government systems can be seized by a hidden hand: payroll stops, unrest climbs and GDP falls every turn "
+            "until you write restore_systems (in your own country). cyber_defence raises your defence 2 levels; it "
+            "wears off 1 level a turn, and while it is up the big seizures cannot land on you.",
+            "Not every headline is true. A story can be planted."]

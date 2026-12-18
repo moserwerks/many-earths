@@ -47,3 +47,21 @@ Setting `measures` (off by default). It is reporting only: it adds no rule and c
 - With the conflict record on, `seize_territory` (military, cost 6, odds 40, needs an active war with the target at intensity 3 or more): moves 3% of the target's population and 4% of its GDP to the attacker. The receiver's side is not capped.
 - Regent ability `satellites`: `down_a_satellite` (cost 3, needs 40 influence, odds 40): the target's partners and industry fall 3% and its GDP 1%. No one is hurt.
 - With the conflict record on, each country has a private `military_reserve` (0 to 20). `mobilise` (military, cost 1, own country only) adds 1. `mobilised_operation` (cost 1 plus 4 reserve) is a military operation, and `mobilised_seizure` (cost 1 plus 5 reserve) is a seizure; the reserve is spent whatever the roll. This is how a small country masses forces over several turns without anyone seeing it, since points do not carry over and a military operation costs 5.
+
+## Game 6 additions (test branch)
+Todd (Dec 18): make the economy less generous and more like the real one, make the Regent a real threat, and
+give every player more room for creative moves. Each setting is off by default. All numbers are draft values.
+- **Markets** (`markets=True`, rules/markets_rules.json, markets.py):
+  - A stock index with a seeded cycle (drawn from the dice seed) and a rare crash. GDP follows the index.
+  - Debt for every country, with interest that drags on GDP and debt that grows with spending and deficits.
+  - Bond yields that rise with debt, unrest, wars and seized systems.
+  - Shrewd trade: renewals and extra deals pay less, and dear goods pay the seller.
+  - Commodity prices help exporters and hurt importers. GDP drift is set by the rules file.
+  - New moves: buy_bonds, sell_bonds, short_the_market, austerity, stimulus.
+  - Replaying game 5's moves under these rules gives -15% to +17% GDP, against -1% to +71% before.
+- **Regent takeover** (ability `takeover`, which needs `hosts`; rules/takeover_rules.json, so older games keep their hash):
+  - Points rise to base 4, 2 per host, capped at 25.
+  - New moves: seize_government_systems (payroll stops: unrest and GDP keep falling until the country writes restore_systems), ransom_the_treasury, blackout_the_grid, crash_the_markets (needs markets) and hijack_the_news (a false headline next turn, under a made-up source).
+  - Countries get restore_systems and cyber_defence. Cyber defence blocks the big moves and wears off a level a turn.
+  - No move touches population.
+- **Open moves:** the persona frame now says that up to three ATTEMPT lines a turn are welcome.

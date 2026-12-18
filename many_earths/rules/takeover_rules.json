@@ -1,0 +1,83 @@
+{
+ "about": "Test branch: the Regent's takeover ability (Todd, Dec 18, game 6): a rogue AI that can seize a government's systems. Off by default. No move touches population: the Regent never harms people directly. All numbers are draft values.",
+ "points": {"base": 4, "per_influence": 100, "per_host": 2, "max_host_points": 10, "funds_reference_usd": 1000000000,
+            "cap": 25, "cornered": 2},
+ "systems_down": {"unrest_units": 3, "gdp_ppm": -20000},
+ "cyber_defence": {"max": 3, "decay": 1},
+ "regent_menu": {
+  "seize_government_systems": {
+   "pool": "regent", "cost": 5, "desk": "special", "automatic": false, "target_key": "target", "params": ["target"],
+   "base_odds": 45, "regent_only": true,
+   "requires": [{"parameter": "REGENT.influence_{target}", "min": 40}, {"parameter": "REGENT.hosts_{target}", "min": 1}],
+   "requires_max": [{"parameter": "{target}.cyber_defence", "max": 0, "why": "blocked by that country's cyber defence"}],
+   "effects": [
+    {"parameter": "{target}.systems_down", "add_units": 1},
+    {"parameter": "{target}.unrest", "add_units": 8},
+    {"parameter": "{target}.gdp", "ratio_ppm": -40000}
+   ]
+  },
+  "ransom_the_treasury": {
+   "pool": "regent", "cost": 4, "desk": "special", "automatic": false, "target_key": "target", "params": ["target"],
+   "base_odds": 50, "regent_only": true,
+   "requires": [{"parameter": "REGENT.influence_{target}", "min": 40}, {"parameter": "REGENT.hosts_{target}", "min": 1}],
+   "requires_max": [{"parameter": "{target}.cyber_defence", "max": 0, "why": "blocked by that country's cyber defence"}],
+   "effects": [
+    {"parameter": "{target}.gdp", "ratio_ppm": -30000},
+    {"parameter": "REGENT.funds", "mirror_of": 0}
+   ]
+  },
+  "blackout_the_grid": {
+   "pool": "regent", "cost": 4, "desk": "special", "automatic": false, "target_key": "target", "params": ["target"],
+   "base_odds": 50, "regent_only": true,
+   "requires": [{"parameter": "REGENT.influence_{target}", "min": 40}, {"parameter": "REGENT.hosts_{target}", "min": 1}],
+   "requires_max": [{"parameter": "{target}.cyber_defence", "max": 0, "why": "blocked by that country's cyber defence"}],
+   "effects": [
+    {"parameter": "{target}.energy", "ratio_ppm": -150000},
+    {"parameter": "{target}.industry", "ratio_ppm": -80000},
+    {"parameter": "{target}.unrest", "add_units": 3}
+   ]
+  },
+  "crash_the_markets": {
+   "pool": "regent", "cost": 4, "desk": "special", "automatic": false, "target_key": "target", "params": ["target"],
+   "base_odds": 45, "regent_only": true, "needs_markets": true,
+   "requires": [{"parameter": "REGENT.influence_{target}", "min": 40}],
+   "effects": [
+    {"parameter": "WORLD.market_index", "ratio_ppm": -150000},
+    {"parameter": "{target}.bond_pressure", "add_units": 100, "optional": true}
+   ]
+  },
+  "hijack_the_news": {
+   "pool": "regent", "cost": 2, "desk": "special", "automatic": false, "target_key": "target", "params": ["target", "story"],
+   "base_odds": 60, "regent_only": true, "keep_params": true,
+   "requires": [{"parameter": "REGENT.influence_{target}", "min": 20}],
+   "effects_by": {"param": ["story"], "options": {"default": [{"parameter": "{target}.partners", "ratio_ppm": -40000}], "coup": [{"parameter": "{target}.partners", "ratio_ppm": -40000}], "scandal": [{"parameter": "{target}.partners", "ratio_ppm": -40000}], "bank_run": [{"parameter": "{target}.partners", "ratio_ppm": -40000}], "secret_weapons": [{"parameter": "{target}.partners", "ratio_ppm": -40000}]}}
+  }
+ },
+ "country_menu": {
+  "restore_systems": {
+   "pool": "economic", "cost": 2, "desk": "resources", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true,
+   "effects": [
+    {"parameter": "{seat}.systems_down", "add_units": -1},
+    {"parameter": "{seat}.gdp", "ratio_ppm": -5000},
+    {"parameter": "REGENT.influence_{seat}", "add_units": -10, "optional": true}
+   ]
+  },
+  "cyber_defence": {
+   "pool": "economic", "cost": 2, "desk": "resources", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true,
+   "effects": [
+    {"parameter": "{seat}.cyber_defence", "add_units": 2},
+    {"parameter": "{seat}.gdp", "ratio_ppm": -3000}
+   ]
+  }
+ },
+ "fake_headlines": {
+  "default": "{target} is close to defaulting on its debt, say traders",
+  "coup": "Army officers in {target} are said to be plotting a coup",
+  "scandal": "Leaked files tie {target}'s leaders to a bribery ring",
+  "bank_run": "Savers queue at {target}'s banks as fears of a collapse spread",
+  "secret_weapons": "{target} is secretly building banned weapons, sources claim"
+ },
+ "fake_sources": ["Global Wire Service", "Continental Ledger", "The Morning Courier", "Regional Times", "Market Watchdog"]
+}

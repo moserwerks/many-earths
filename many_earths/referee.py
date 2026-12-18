@@ -125,7 +125,7 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 "reason": "rules table" if possible else (why or "target not in this world"),
                 "entries": entries if possible else [],
             }
-            if spec.get("post_roll"):      # moves that read their own parameters after the roll (test branch)
+            if spec.get("post_roll") or spec.get("keep_params"):   # moves read after the roll, or by markets (test)
                 r["params"] = dict(a["params"])
             if possible:
                 check_ruling(r, world, menu, settings, a)

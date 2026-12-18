@@ -16,9 +16,10 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .news import news_spec
-from .regent import add_params, merged_rules, post_roll, regent_spec, shown_actor
+from .regent import add_params, add_takeover_params, merged_rules, post_roll, regent_spec, shown_actor, takeover_step
 from . import conflict as conflict_mod
 from . import feed as feed_mod
+from . import markets as markets_mod
 from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
@@ -60,7 +61,7 @@ class MissingRecord(Exception):
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
                   goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
-                  conflict=None, feed=False, personas=None, standings=False):
+                  conflict=None, feed=False, personas=None, standings=False, markets=False):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -104,6 +105,8 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
                                             "personas": personas})   # salted: short texts can't be guessed
     if standings:  # test branch: a public standings table in every briefing
         m["standings"] = True
+    if markets:    # test branch (game 6): stock index, debt, yields, bonds, shrewd trade; absent key = off
+        m["markets"] = markets_mod.markets_spec()
     if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
         m["referee_feed"] = feed_mod.feed_spec()
     if diary_memory not in DIARY_MEMORY:
@@ -134,6 +137,10 @@ def game_rules(manifest):
     if manifest.get("conflict"):
         menu = dict(rules["menu"], **conflict_mod.rules_file().get("menu", {}))
         rules = dict(rules, conflict=manifest["conflict"], menu=menu)
+    if manifest.get("markets"):
+        rules = markets_mod.merge_rules(rules)
+    else:
+        rules = dict(rules, menu={k: v for k, v in rules["menu"].items() if not v.get("needs_markets")})
     return rules
 
 
@@ -144,6 +151,10 @@ def game_world(manifest):
         add_params(w, manifest["regent_rules"], bytes.fromhex(manifest["master_seed_hex"]))
     if manifest.get("conflict"):
         conflict_mod.add_params(w, manifest["conflict"])
+    if "takeover" in (manifest.get("regent_rules") or {}).get("abilities", []):
+        add_takeover_params(w)
+    if manifest.get("markets"):
+        markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
     return w
 
 
@@ -188,6 +199,8 @@ def check_manifest(manifest, secret):
             raise ReplayMismatch("manifest: unknown conflict setting")
         if cf != want_cf:
             raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
+    if "markets" in manifest and manifest["markets"] != markets_mod.markets_spec():
+        raise ReplayMismatch("manifest: the markets rules differ from this engine's rules file")
     if "referee_feed" in manifest and manifest["referee_feed"] != feed_mod.feed_spec():
         raise ReplayMismatch("manifest: the feed rules differ from this engine's rules file")
     if "news" in manifest:
@@ -496,6 +509,10 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
     propagate(seeds_list, snap, world, graph, turn, new_entry, queue, rules["settings"])
     if rules.get("conflict"):
         conflict_mod.step(landed, snap, world, new_entry, turn)
+    if "takeover" in (rules.get("regent_rules") or {}).get("abilities", []):
+        takeover_step(snap, world, new_entry)
+    if rules.get("markets"):
+        markets_mod.step(landed, snap, world, new_entry, turn, seeds.dice, pending)
     for d in rules["drift"]:
         for c in world.countries:
             param = f"{c}.{d['id']}"
