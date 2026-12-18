@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t14", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t15", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -96,7 +96,14 @@ function lobby() {
   const ready = {}, sec = $("lobby");
   const seats = [...aiSeats];
   const go = el("button", { class: "primary", disabled: "" }, "Begin turn 1");
-  go.onclick = () => { S.set_labels(JSON.stringify(labels)); show("game"); render(); };
+  go.onclick = async () => {
+    S.set_labels(JSON.stringify(labels)); await goalsRound(seats);
+    const sec = $("plug");
+    sec.replaceChildren(el("h2", {}, "Goals sealed"), el("p", { class: "note" }, "Each AI seat's goals are sealed now and published after the game. Nobody else sees them during play."),
+      el("ul", {}, Object.entries(goalsNote || {}).map(([c, n]) => el("li", {}, `${c}: ${n} of 6 goals`))),
+      el("p", {}, el("button", { class: "primary", onclick: () => { show("game"); render(); } }, "Begin turn 1")));
+    show("plug");
+  };
   const check = () => { go.disabled = !seats.every((c) => ready[c]); };
   const light = (c) => el("span", { class: "light" + (ready[c] ? " green" : "") });
   sec.replaceChildren(el("h2", {}, "Get every player ready"), el("p", { class: "note" }, "The game starts when every light is green. You and the scripted seats are always ready."));
@@ -339,9 +346,25 @@ async function aiNotes() {
   for (const c of seats) notes[c] = await askPaste(c, S.prompt(c));
   return { notes, problems };
 }
-function askPaste(seat, prompt) {
+// Goals round (turn 0): each AI seat gets only its own goals request, and its reply is sealed before turn 1.
+// No other seat and no referee sees it; the human writes theirs as # GOAL lines on turn 1.
+async function goalsRound(seats) {
+  const replies = {};
+  if (aiMode() === "api") {
+    let base = null;
+    try { base = checkAddress(); } catch (e) { base = null; }
+    for (let i = 0; base && i < seats.length; i += 4) {
+      await Promise.all(seats.slice(i, i + 4).map(async (c) => { apiCalls++; try { replies[c] = await askApi(S.goals_prompt(c), base); } catch (e) { replies[c] = ""; } }));
+    }
+  } else {
+    for (const c of seats) replies[c] = await askPaste(c, S.goals_prompt(c), "goals");
+  }
+  goalsNote = JSON.parse(S.goals_round(JSON.stringify(replies)));
+}
+let goalsNote = null;
+function askPaste(seat, prompt, kind) {
   return new Promise((resolve) => {
-    const sec = $("plug"); sec.replaceChildren(el("h2", {}, `AI seat ${seat}: paste its reply`),
+    const sec = $("plug"); sec.replaceChildren(el("h2", {}, kind === "goals" ? `AI seat ${seat}: its six goals (before turn 1)` : `AI seat ${seat}: paste its reply`),
       el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION, ATTEMPT, MESSAGE or # are used; anything else is ignored. The briefing contains this seat's private numbers, so use a model you trust."));
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
