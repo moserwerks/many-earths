@@ -145,6 +145,14 @@ class PlayTests(unittest.TestCase):
         s.game.offers = [{"seat": "REGENT", "slot": 0, "action": "offer_service", "partner": "X01",
                           "params": {"partner": "X01"}}]
         self.assertEqual(s.offers_to("X01")[0]["from"], "unsigned")
+        line = s.offers_to("X01")[0]["to_accept_write"]
+        self.assertEqual(line, "ACTION offer_service partner=UNSIGNED")             # names no sender (Dredd W2-1)
+        acts, _ = __import__("many_earths.parser", fromlist=["parse_note"]).parse_note(
+            line, s.rules["menu"], s.rules["settings"])
+        self.assertEqual(acts[0]["params"]["partner"], "REGENT")                  # mapped back inside the engine
+        o = session.Session(5, "X01", 3, M, S, regent_rules=ALL_OPEN)
+        o.game.offers = s.game.offers
+        self.assertEqual(o.offers_to("X01")[0]["to_accept_write"], "ACTION offer_service partner=REGENT")
 
 
 class _W:
@@ -306,3 +314,18 @@ class WaveTwoTests(unittest.TestCase):
         m = engine.make_manifest("web", 5, 4, M, S, regent_rules=WAVE2)
         g = engine.run_game(Path(tempfile.mkdtemp()) / "a", m, S, engine.default_seat_factory, "earth", 0)
         self.assertEqual(s.game.ledger.head, g.ledger.head)
+
+
+class HiddenNameTests(unittest.TestCase):
+    def test_accepting_a_hidden_offer_never_shows_the_regent_name(self):
+        rr = {"abilities": ["influence", "secret_deals"], "condition": "hidden"}
+        s = session.Session(5, "X02", 3, M, S, regent_rules=rr)
+        s.game.seats["REGENT"].note = lambda t, b: "ACTION secret_deal partner=X02\n" if t == 1 else ""
+        s.play("")
+        line = next(o for o in s.offers_to("X02") if o["action"] == "secret_deal")["to_accept_write"]
+        r = s.play(line + "\n")
+        self.assertEqual(r["mine"][0]["outcome"], "automatic")
+        self.assertNotIn("REGENT", json.dumps(r) + json.dumps(s.view()["last"]))
+        self.assertNotIn("REGENT", json.dumps(brief(s.prompt("X02"))["your_moves_last_turn"]))
+        self.assertTrue(any(e["actor"] == "REGENT" or e["parameter"].startswith("REGENT.")
+                            for e in s.game.ledger.entries))                   # the record keeps the truth

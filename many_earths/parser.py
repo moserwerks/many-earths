@@ -67,6 +67,8 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         if bad or set(params) != set(spec["params"]):
             rejects.append({"line": n, "reason": "bad or missing parameters"})
             continue
+        if spec.get("with_regent") and not seat_is_regent and params.get(spec["target_key"]) == "UNSIGNED":
+            params[spec["target_key"]] = "REGENT"   # the neutral name a Hidden offer is shown under (Dredd W2-1)
         target = params[spec["target_key"]]
         occ = seen.get((name, target), 0)
         seen[(name, target)] = occ + 1

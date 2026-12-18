@@ -192,7 +192,7 @@ class Session:
             "year": 2027 + 2 * (self.turn - 1), "seat": self.me, "regent": self.me == REGENT,
             "points": pts, "countries": countries, "country_order": w.countries,
             "world": {k: self._num(w.values[f"WORLD.{k}"]) for k in ("oil_price", "food_price")},
-            "last": self.game.last_turn.get(self.me, []),
+            "last": self._mask(self.game.last_turn.get(self.me, []), self.me),
             "messages_to_you": self.game.inbox.get(self.me, []),
             "stats": self.stats_note(),
             "this_world": self.world_totals(),
@@ -213,6 +213,18 @@ class Session:
                                 "intensity to 0; a treaty between them during the ceasefire settles it. Each turn "
                                 "of active war lowers both sides' population and GDP and raises military spending, "
                                 "more at higher intensity."}
+
+    def _mask(self, obj, seat):
+        """Hidden Regent: a country's own results never name the Regent (an accepted offer shows UNSIGNED)."""
+        if seat == REGENT or (self.manifest.get("regent_rules") or {}).get("condition") != "hidden":
+            return obj
+        if isinstance(obj, str):
+            return obj.replace("REGENT", "UNSIGNED")
+        if isinstance(obj, list):
+            return [self._mask(x, seat) for x in obj]
+        if isinstance(obj, dict):
+            return {k: self._mask(v, seat) for k, v in obj.items()}
+        return obj
 
     def regent_block(self, seat):
         """Test branch, Regent rules on: what this seat is told about the rogue Regent. The Regent sees its own
@@ -289,9 +301,10 @@ class Session:
     def offers_to(self, seat):
         """Deals offered to this seat last turn that it can still accept this turn by writing the matching line."""
         hidden = (self.manifest.get("regent_rules") or {}).get("condition") == "hidden"
+        mask = lambda line: line.replace("=REGENT", "=UNSIGNED") if hidden else line
         return [{"from": "unsigned" if hidden and o["seat"] == REGENT else o["seat"], "action": o["action"],
                  "their_line": o["params"],
-                 "to_accept_write": accept_line(o)} for o in self.game.offers if o["partner"] == seat]
+                 "to_accept_write": mask(accept_line(o))} for o in self.game.offers if o["partner"] == seat]
 
     def stats_note(self):
         """Where the numbers come from. With real-country stats, each stat says whether it is a World Bank figure,
@@ -357,7 +370,7 @@ class Session:
                  "points": pts, "your_numbers": own, "other_countries_public": public,
                  "world": {k: round(w.values[f"WORLD.{k}"] / MICRO, 2) for k in ("oil_price", "food_price")},
                  "world_data": self.world_data(seat),
-                 "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
+                 "your_moves_last_turn": self._mask(self.game.last_turn.get(seat, []), seat), "your_menu": menu,
                  "messages_to_you": self.game.inbox.get(seat, []),
                  "open_offers_to_you": self.offers_to(seat)}
         if self.diary_memory != "off":        # the seat's own diary only, never another seat's (Dredd 6b)
@@ -556,7 +569,8 @@ class Session:
         changes.sort(key=lambda c: -abs(c["rel"]))
         events = [e for e in rec["events"] if e.get("seat") == self.me or e.get("seat") is None
                   or (e["event"] == "offer_accepted" and e.get("partner") == self.me)]
-        return {"turn": turn, "mine": mine, "changes": changes[:14], "events": events, "ai": ai_report}
+        return {"turn": turn, "mine": self._mask(mine, self.me), "changes": changes[:14],
+                "events": self._mask(events, self.me), "ai": ai_report}
 
     def final(self):
         g, c, w0 = self.game.world, self.control.world, self.game.start

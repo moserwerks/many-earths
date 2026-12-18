@@ -247,7 +247,8 @@ def how_it_works(spec, regent):
                  "trace_a_change looks into the largest change another hand made to your numbers last turn; a strong "
                  "result names who started it.")
     if "secret_deals" in ab:
-        lines.append("secret_deal partner=REGENT accepts a secret deal the Regent offered you: 2 percent GDP for you now.")
+        lines.append("secret_deal accepts a secret deal offered to you (write the line shown with the offer): "
+                     "2 percent GDP for you now.")
     if "hosts" in ab:
         lines.append("find_a_host looks for a host in a country; remove_host removes one once found there.")
     return lines
