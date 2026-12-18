@@ -17,3 +17,6 @@ it was given; the names are made up for the story, not to hide the data. Workfor
 exports at $80 a barrel; SIPRI military and IEA energy data are not used until their terms are checked.
 
 Data: World Bank World Development Indicators, CC BY 4.0 (see `data/worldbank/INDICATORS.md`).
+
+## News (test branch)
+A game with News on draws one day from the news library (`many_earths/data/news/`, one file per day) by the world code. Every seat sees the same headline summaries, without the date, the label or the links; those show when the game ends. The manifest records the day's id, the file's sha256, its tier and the library's sha256, and replay recomputes all four, so adding a file to the library means older news games need the engine they were played with. Headlines are cleaned to plain text (200 characters at most) and put in the briefing as data, not instructions. In this phase they change no number. Files are compiled with `data/news/compile_wikipedia.py` and checked by hand before they are marked verified; unverified files show as samples. Wikipedia text is CC BY-SA 4.0 and each file carries its licence line.

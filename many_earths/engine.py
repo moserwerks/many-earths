@@ -15,6 +15,7 @@ from . import __version__
 from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
+from .news import news_spec
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
 from .player_guide import GOAL_MODES, goals_text, guide_hash
@@ -54,7 +55,7 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None, world="toy"):
+                  goals="own", goals_data=None, world="toy", news=False):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -67,7 +68,7 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     if goals in ("prewritten", "carried"):
         for seat in seats:
             goals_text(goals, seat, goals_data)           # every seat must have goals
-    return {
+    m = {
         "game_id": game_id,
         "engine_version": __version__,
         "world": world_spec(world, countries, derive(master, "world")),
@@ -86,6 +87,9 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "referee": "stub",
         "settings": rules["settings"],
     }
+    if news:   # test branch: one day of real headlines, drawn from the world code (absent key = no news)
+        m["news"] = news_spec(derive(master, "news"))
+    return m
 
 
 def world_spec(kind, countries, seed):
@@ -123,6 +127,13 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: unknown world")
     if manifest["world"] != want_world:
         raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
+    if "news" in manifest:
+        try:
+            want_news = news_spec(derive(master, "news"))
+        except ValueError:
+            raise ReplayMismatch("manifest: the news library is missing or out of shape")
+        if manifest["news"] != want_news:
+            raise ReplayMismatch("manifest: the news day, its file or the news library differ from this engine's")
     if manifest["player_guide_sha256"] != guide_hash():
         raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
     if manifest["variations"]["goals"] not in GOAL_MODES:

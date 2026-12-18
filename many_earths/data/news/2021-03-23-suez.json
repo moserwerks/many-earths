@@ -1,0 +1,192 @@
+{
+ "id": "2021-03-23-suez",
+ "date": "2021-03-23",
+ "label": "Suez Canal blocked",
+ "tier": "C",
+ "licence": "Text: Wikipedia contributors, Portal:Current_events/2021_March_23, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Changed: wiki markup and citations removed, items cut to 200 characters, at most 25 items picked one topic at a time.",
+ "page": "https://en.wikipedia.org/wiki/Portal:Current_events/2021_March_23",
+ "compiled": "2026-12-18",
+ "verified": "",
+ "items": [
+  {
+   "title": "Afghanistan President Ashraf Ghani rejects the United States peace plans, but says that he is open to holding a new presidential election in six months.",
+   "source": "Wikipedia Current events",
+   "cites": "Business Recorder",
+   "url": "https://www.brecorder.com/news/40076924/rejecting-us-peace-plan-ghani-to-offer-election-in-six-months",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "armed conflicts and attacks"
+  },
+  {
+   "title": "Investigations into the 2020 fire that destroyed 56,338 acres in northern California conclude that the fire began when a gray pine tree fell on power lines belonging to the Pacific Gas and Electric...",
+   "source": "Wikipedia Current events",
+   "cites": "Bloomberg via MSN",
+   "url": "https://www.msn.com/en-us/news/us/deadly-blaze-caused-by-pg-26e-power-lines-contacting-pine-tree/ar-BB1eRgzf?ocid=uxbndlbing",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "disasters and accidents"
+  },
+  {
+   "title": "President Moon Jae-in receives a dose of the Oxford-AstraZeneca vaccine in preparation for a visit to the United Kingdom to attend the G7 summit in June.",
+   "source": "Wikipedia Current events",
+   "cites": "The Hill",
+   "url": "https://thehill.com/policy/international/asia-pacific/544436-south-koreas-moon-gets-astrazeneca-vaccine",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "The suspect in yesterday's mass shooting at a King Soopers supermarket in Boulder, Colorado, which resulted in the deaths of ten people, is charged with ten counts of murder.",
+   "source": "Wikipedia Current events",
+   "cites": "CNN",
+   "url": "https://edition.cnn.com/2021/03/23/us/boulder-colorado-shooting-tuesday/index.html",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "law and crime"
+  },
+  {
+   "title": "Israelis go to the polls for the fourth time in less than two years.",
+   "source": "Wikipedia Current events",
+   "cites": "BBC News",
+   "url": "https://www.bbc.com/news/world-middle-east-56483277",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "politics and elections"
+  },
+  {
+   "title": "Afghan Foreign Minister Mohammad Hanif Atmar says that China is working closely with the country to restore peace there. He also urges India to play a role in restoring peace in the country.",
+   "source": "Wikipedia Current events",
+   "cites": "The New Indian Express",
+   "url": "https://www.newindianexpress.com/nation/2021/mar/24/hope-india-plays-bigger-role-says-afghan-minister-2280736.html",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "armed conflicts and attacks"
+  },
+  {
+   "title": "The Suez Canal is blocked in both directions after the Panamanian-flagged container ship Ever Given runs aground north of Egypt's Suez Port.",
+   "source": "Wikipedia Current events",
+   "cites": "BBC News",
+   "url": "https://www.bbc.co.uk/news/world-middle-east-56505413",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "disasters and accidents"
+  },
+  {
+   "title": "Chancellor Angela Merkel announces that the country imposes an \"emergency brake\" and extends their nationwide lockdown until April 18, which including the closure of shops from April 1 to April 5,...",
+   "source": "Wikipedia Current events",
+   "cites": "DW",
+   "url": "https://www.dw.com/en/germany-imposes-strict-lockdown-over-easter/a-56948895",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "The Senate of Colombia unanimously votes to approve a bill that prohibits corporal punishment, and any form of violence, as a form of correctional punishment for the upbringing of children and adol...",
+   "source": "Wikipedia Current events",
+   "cites": "DW",
+   "url": "https://www.dw.com/es/proh%C3%ADben-en-colombia-el-castigo-f%C3%ADsico-a-menores-de-edad/a-56974967",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "law and crime"
+  },
+  {
+   "title": "Agnès Callamard, Special Rapporteur appointed by the United Nations Human Rights Council, reveals that a senior Saudi Arabian official twice threatened to have her \"taken care of\" if the UN did not...",
+   "source": "Wikipedia Current events",
+   "cites": "The Guardian",
+   "url": "https://www.theguardian.com/world/2021/mar/23/top-saudi-official-issued-death-threat-against-uns-khashoggi-investigator",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "politics and elections"
+  },
+  {
+   "title": "United Nations special envoy on Afghanistan Deborah Lyons says that efforts by the United States and Russia should be \"focused and coherent\" and complement peace talks between the Afghan government...",
+   "source": "Wikipedia Current events",
+   "cites": "Reuters",
+   "url": "https://www.reuters.com/article/afghanistan-security-un-idUSL1N2LL1IR",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "armed conflicts and attacks"
+  },
+  {
+   "title": "Italy reports 551 new deaths in the past 24 hours, which is the highest single-day figure since January, thus bringing the nationwide death toll to 105,879.",
+   "source": "Wikipedia Current events",
+   "cites": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/europe/italy-reports-highest-covid-19-deaths-since-january/2185716",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "During a news conference in Naypyidaw, the Tatmadaw defended the reimposition of the junta and claimed that ousted national leader Aung San Suu Kyi was corrupt, tantamount to graft. No supporting e...",
+   "source": "Wikipedia Current events",
+   "cites": "AP",
+   "url": "https://apnews.com/article/aung-san-suu-kyi-myanmar-yangon-f2f63948a58ab67781e1763e1b070c61",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "politics and elections"
+  },
+  {
+   "title": "A bombing in Chaman, Balochistan, Pakistan, near the border with Afghanistan, kills three people and injures 13 others. The Tehrik-i-Taliban Pakistan has claimed responsibility for the attack.",
+   "source": "Wikipedia Current events",
+   "cites": "Reuters",
+   "url": "https://www.reuters.com/article/us-pakistan-blast/three-killed-13-injured-in-blast-at-pakistani-afghan-border-idUSKBN2BF2HO",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "armed conflicts and attacks"
+  },
+  {
+   "title": "President Vladimir Putin receives a dose of a domestically-produced COVID-19 vaccine; it is unknown which of Russia's current three vaccine candidates was administered. Earlier in the day, the gove...",
+   "source": "Wikipedia Current events",
+   "cites": "Reuters via MSN",
+   "url": "https://www.msn.com/en-us/news/world/name-of-vaccine-russias-vladimir-putin-to-take-will-be-a-secret-says-kremlin/ar-BB1eRQzR?ocid=uxbndlbing",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "At least five security personnel and a driver are killed when Naxalites attack their bus with an IED as it crossed a bridge over a culvert in Chhattisgarh, India. This is the biggest Naxalite attac...",
+   "source": "Wikipedia Current events",
+   "cites": "Times of India",
+   "url": "https://timesofindia.indiatimes.com/city/raipur/chhattisgarh-5-jawans-killed-as-maoists-target-bus-carrying-security-forces-in-bastar/articleshow/81652848.cms",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "armed conflicts and attacks"
+  },
+  {
+   "title": "Ukraine reports a record 333 deaths from COVID-19 in the past 24 hours, thereby bringing the nationwide death toll to 30,431.",
+   "source": "Wikipedia Current events",
+   "cites": "Kyiv Post",
+   "url": "https://www.kyivpost.com/ukraine-politics/covid-19-in-ukraine-11476-new-cases-333-new-deaths-121928-total-vaccinations.html",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "Georgia reports its first case of the Lineage P.1 variant, which was originally detected in Brazil. It was found in a resident in Newton County.",
+   "source": "Wikipedia Current events",
+   "cites": "WMAZ-TV",
+   "url": "https://www.13wmaz.com/article/news/health/coronavirus/georgia-covid-variant-brazil/85-560c21f1-51f3-476e-bf09-e945638abbc7",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "Brazil reports a record 3,251 deaths from COVID-19 in the past 24 hours, thereby bringing the nationwide death toll to 298,843. It is the first time that Brazil has recorded more than 3,000 deaths...",
+   "source": "Wikipedia Current events",
+   "cites": "France 24",
+   "url": "https://www.france24.com/en/live-news/20210323-brazil-s-24-hour-covid-deaths-surpass-3-000-for-first-time",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  },
+  {
+   "title": "Pfizer says that they plan to develop new vaccines for other viruses following the success of their COVID-19 vaccine candidate.",
+   "source": "Wikipedia Current events",
+   "cites": "CNBC",
+   "url": "https://www.cnbc.com/amp/2021/03/23/pfizer-to-reportedly-develop-new-vaccines-on-its-own-using-mrna-technology.html",
+   "date": "2021-03-23",
+   "tier": "C",
+   "topic": "health and environment"
+  }
+ ]
+}

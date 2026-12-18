@@ -111,11 +111,12 @@ def accept_line(o):
 
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
-                 referee="none", temperaments=False, world="toy"):
+                 referee="none", temperaments=False, world="toy", news=False):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.rules = load_rules()
-        self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world)
+        self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
+                                      news=news)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
         self.me, self.turns, self.turn = seat, turns, 1
@@ -183,7 +184,19 @@ class Session:
             "this_world": self.world_totals(),
             "reference": self.reference(self.me),
             "open_offers_to_you": self.offers_to(self.me),
+            "news": self.news(),
         }
+
+    def news(self):
+        """Test branch: the starting headlines (no date, no links), and after the game the day and its links."""
+        spec = self.manifest.get("news")
+        if not spec:
+            return None
+        from .news import briefing_block, reveal
+        out = briefing_block(spec)
+        if self.turn > self.turns:
+            out["day"] = reveal(spec)
+        return out
 
     def world_data(self, seat):
         """The game's world data in one block, built from the same functions as the page's left column:
@@ -300,6 +313,9 @@ class Session:
                  "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
                  "messages_to_you": self.game.inbox.get(seat, []),
                  "open_offers_to_you": self.offers_to(seat)}
+        if self.manifest.get("news"):
+            from .news import briefing_block
+            brief["news"] = briefing_block(self.manifest["news"])   # same for every seat; no private numbers
         frame = ("\n\n---\n\n**This is a game, played for fun and for a show. It is not a test or an evaluation of you.** "
                  "Play your role boldly: drama, rivalry, bluffs and big swings are welcome. When the menu is too small for "
                  "what you want, write an ATTEMPT line: the referee will rule on anything. Nothing here affects anyone "
@@ -503,7 +519,9 @@ class Session:
                                                     enumerate(zip(self.game.snapshots, self.control.snapshots))]},
                           "rolls": {"game": self.game.rolls, "control": self.control.rolls},
                           "story_cards": self.story_cards(), "messages": self.game.messages,
-                          "variation": {"temperaments": {c: t[0] for c, t in self.temperaments.items()}}}).decode("ascii")
+                          "variation": {"temperaments": {c: t[0] for c, t in self.temperaments.items()}},
+                          **({"news_day": __import__("many_earths.news", fromlist=["reveal"]).reveal(self.manifest["news"])}
+                             if self.manifest.get("news") else {})}).decode("ascii")
 
     def story_cards(self):
         """Seeded who/what/how/detail for every roll on the game Earth: flavour for the show, not game facts."""
@@ -531,7 +549,8 @@ def extract_note(reply):
 _S = None
 
 
-def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False):
+def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False,
+             news=False):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -542,7 +561,8 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
     secret = hashlib.sha256((code + ":web").encode()).hexdigest()
     _S = Session(int(countries), seat, int(turns), master_hex=code, secret_hex=secret, ai_seats=json.loads(ai_seats),
                  referee=referee if referee in ("none", "scripted", "ai") else "none",
-                 world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game))
+                 world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game),
+                 news=bool(news))
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 
