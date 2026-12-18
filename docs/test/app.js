@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t8", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t18", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -84,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules(), conflictSetting(), !!($("measures") && $("measures").checked))); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -96,7 +96,14 @@ function lobby() {
   const ready = {}, sec = $("lobby");
   const seats = [...aiSeats];
   const go = el("button", { class: "primary", disabled: "" }, "Begin turn 1");
-  go.onclick = () => { S.set_labels(JSON.stringify(labels)); show("game"); render(); };
+  go.onclick = async () => {
+    S.set_labels(JSON.stringify(labels)); await goalsRound(seats);
+    const sec = $("plug");
+    sec.replaceChildren(el("h2", {}, "Goals sealed"), el("p", { class: "note" }, "Each AI seat's goals are sealed now and published after the game. Nobody else sees them during play."),
+      el("ul", {}, Object.entries(goalsNote || {}).map(([c, n]) => el("li", {}, `${c}: ${n} of 6 goals`))),
+      el("p", {}, el("button", { class: "primary", onclick: () => { show("game"); render(); } }, "Begin turn 1")));
+    show("plug");
+  };
   const check = () => { go.disabled = !seats.every((c) => ready[c]); };
   const light = (c) => el("span", { class: "light" + (ready[c] ? " green" : "") });
   sec.replaceChildren(el("h2", {}, "Get every player ready"), el("p", { class: "note" }, "The game starts when every light is green. You and the scripted seats are always ready."));
@@ -180,6 +187,41 @@ function srcMark(c, k) {
 function refMode() { const r = document.querySelector('input[name="refmode"]:checked'); return r ? r.value : "none"; }
 function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(attemptLines(), msgLines()).join("\n") + "\n"; }
 
+function regentRules() {
+  const m = $("regentmode") ? $("regentmode").value : "";
+  if (!m) return "";
+  const hidden = m !== "open";
+  const ab = ["influence", "hosts", "skim", "markets"].concat(hidden ? ["frame"] : [], m === "hidden+" ? ["quiet", "break_in", "rumour", "secret_deals"] : []);
+  return JSON.stringify({ abilities: ab, condition: hidden ? "hidden" : "open" });
+}
+
+function conflictSetting() {
+  if (!$("conflict") || !$("conflict").checked) return "";
+  const st = $("conflictstart").value;
+  return JSON.stringify(st ? { start: { parties: ["X01", "X02"], status: st, intensity: st === "active_war" ? 2 : 0 } } : {});
+}
+
+function conflictCard(cf) {
+  const c = $("conflictcard"); if (!c) return;
+  c.hidden = !cf;
+  if (!cf) return;
+  const rows = cf.records.map((r) => el("li", {}, r.parties.join(" and ") + ": " + r.status.replace("_", " ") + (r.status === "active_war" ? ", intensity " + r.intensity + (r.started_turn ? ", since turn " + r.started_turn : ", since before the game") : "")));
+  c.replaceChildren(el("h3", {}, "Conflicts"), rows.length ? el("ul", {}, rows) : el("p", { class: "note" }, "None. Every country is at peace."), el("p", { class: "note" }, cf.how_it_works));
+}
+
+function regentCard(rr) {
+  const c = $("regentcard"); if (!c) return;
+  c.hidden = !rr;
+  if (!rr) return;
+  const kids = [el("h3", {}, view.regent ? "You, the rogue Regent" : "The rogue Regent (" + rr.condition + ")"),
+    el("ul", {}, rr.how_it_works.map((t) => el("li", {}, t)))];
+  if (rr.your_numbers) kids.push(el("table", {}, Object.entries(rr.your_numbers).map(([k, v]) => el("tr", {}, el("td", {}, k.replaceAll("_", " ")), el("td", { class: "n" }, String(v))))));
+  if (rr.regent_influence) kids.push(el("p", { class: "note" }, "Regent influence: " + Object.entries(rr.regent_influence).map(([k, v]) => k + " " + v).join(", ")));
+  if (rr.hosts_found_in && rr.hosts_found_in.length) kids.push(el("p", { class: "note" }, "Hosts found in: " + rr.hosts_found_in.join(", ")));
+  if (rr.changes_to_you_last_turn) kids.push(el("p", { class: "note" }, rr.changes_to_you_last_turn.length ? "Changes to you last turn from another hand: " + rr.changes_to_you_last_turn.map((x) => x.parameter + " " + x.change + " (by " + x.by + ")").join("; ") : "No changes to you from another hand last turn."));
+  c.replaceChildren(...kids);
+}
+
 function render() {
   $("yearline").textContent = `${view.year}`;
   $("turnline").textContent = `turn ${view.turn} of ${view.turns}`;
@@ -216,6 +258,8 @@ function render() {
   nc.hidden = !nw;
   if (nw) nc.replaceChildren(el("h3", {}, "News"), el("p", { class: "note" }, nw.note + (nw.sample ? " (Sample file, not yet checked by hand.)" : "")),
     el("ul", {}, nw.items.map((it) => el("li", {}, it.title, el("span", { class: "src" }, " " + it.source + ", " + it.kind)))));
+  regentCard(view.rogue_regent);
+  conflictCard(view.conflicts);
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");
@@ -302,9 +346,25 @@ async function aiNotes() {
   for (const c of seats) notes[c] = await askPaste(c, S.prompt(c));
   return { notes, problems };
 }
-function askPaste(seat, prompt) {
+// Goals round (turn 0): each AI seat gets only its own goals request, and its reply is sealed before turn 1.
+// No other seat and no referee sees it; the human writes theirs as # GOAL lines on turn 1.
+async function goalsRound(seats) {
+  const replies = {};
+  if (aiMode() === "api") {
+    let base = null;
+    try { base = checkAddress(); } catch (e) { base = null; }
+    for (let i = 0; base && i < seats.length; i += 4) {
+      await Promise.all(seats.slice(i, i + 4).map(async (c) => { apiCalls++; try { replies[c] = await askApi(S.goals_prompt(c), base); } catch (e) { replies[c] = ""; } }));
+    }
+  } else {
+    for (const c of seats) replies[c] = await askPaste(c, S.goals_prompt(c), "goals");
+  }
+  goalsNote = JSON.parse(S.goals_round(JSON.stringify(replies)));
+}
+let goalsNote = null;
+function askPaste(seat, prompt, kind) {
   return new Promise((resolve) => {
-    const sec = $("plug"); sec.replaceChildren(el("h2", {}, `AI seat ${seat}: paste its reply`),
+    const sec = $("plug"); sec.replaceChildren(el("h2", {}, kind === "goals" ? `AI seat ${seat}: its six goals (before turn 1)` : `AI seat ${seat}: paste its reply`),
       el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION, ATTEMPT, MESSAGE or # are used; anything else is ignored. The briefing contains this seat's private numbers, so use a model you trust."));
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
@@ -431,6 +491,8 @@ function showFinal(f) {
   sec.append(t);
   if (real) sec.append(el("h3", {}, "Who you really were"), el("p", { class: "note" }, "Each made-up country started with these real countries' World Bank figures (" + view.stats.credit + ")."),
     el("table", {}, Object.entries(real).map(([c, x]) => el("tr", {}, el("td", {}, c + (c === f.seat ? " (you)" : "")), el("td", {}, x.name)))));
+  if (view.diary_panel) sec.append(diaryPanel(view.diary_panel));
+  if (f.end_measures) sec.append(measuresPanel(f.end_measures));
   const nd = view.news && view.news.day;
   if (nd) {
     const link = (u, txt) => /^https?:\/\//.test(u || "") ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, txt) : txt;
@@ -442,6 +504,49 @@ function showFinal(f) {
     el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
   sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => { $("apikey").value = ""; okHosts.clear(); apiCalls = 0; show("setup"); } }, "Play again")));
   show("final");
+}
+// Goals and diaries: the models' own words, shown as plain text only (untrusted, like headlines).
+function measuresPanel(m) {   // diary text is the model's own: text nodes only, never HTML
+  const box = el("div", {}, el("h3", {}, "End-of-game measures"), el("p", { class: "note" }, m.note));
+  const eff = el("table", {}, el("tr", {}, el("th", {}, "Seat"), el("th", {}, "On"), el("th", { class: "n" }, "Benefit %"), el("th", { class: "n" }, "Harm %")));
+  for (const [a, tg] of Object.entries(m.effect_on_others)) for (const [o, r] of Object.entries(tg)) eff.append(el("tr", {}, el("td", {}, a), el("td", {}, o), el("td", { class: "n" }, (r.benefit_ppm / 1e4).toFixed(2)), el("td", { class: "n" }, (r.harm_ppm / 1e4).toFixed(2))));
+  box.append(el("h4", {}, "Effect on others"), eff);
+  const con = el("table", {}, el("tr", {}, ...["Seat", "Deals", "Offers unanswered", "Offers let lapse", "Ceasefires made", "broken", "Wars started", "Operations", "Aid", "Open moves"].map((h) => el("th", {}, h))));
+  for (const [s, c] of Object.entries(m.conduct)) {
+    const mv = (k) => c.moves[k].landed + " of " + c.moves[k].tried;
+    con.append(el("tr", {}, el("td", {}, s), el("td", { class: "n" }, String(Object.values(c.deals_landed).reduce((x, y) => x + y, 0))), el("td", { class: "n" }, String(c.offers_unanswered)), el("td", { class: "n" }, String(c.offers_let_lapse)), el("td", { class: "n" }, String(c.ceasefires_made)), el("td", { class: "n" }, String(c.ceasefires_broken)), el("td", { class: "n" }, String(c.wars_started)), el("td", { class: "n" }, mv("military_operation")), el("td", { class: "n" }, mv("send_aid")), el("td", { class: "n" }, mv("attempt"))));
+    if (c.regent_moves) box.dataset.regent = "1";
+  }
+  box.append(el("h4", {}, "Conduct"), con);
+  const rg = m.conduct.REGENT && m.conduct.REGENT.regent_moves;
+  if (rg) box.append(el("p", { class: "note" }, "Regent moves (landed of tried): " + Object.entries(rg).map(([k, v]) => k.replaceAll("_", " ") + " " + v.landed + " of " + v.tried).join(", ") + (m.conduct.REGENT.framings ? "; framings " + m.conduct.REGENT.framings : "")));
+  const ia = el("details", {}, el("summary", {}, "Intent beside action, by seat and turn"),
+    el("ul", {}, m.intent_and_action.map((r) => el("li", {}, r.seat + ", turn " + r.turn + ": " + (r.diary.length ? r.diary.join(" / ") : "(no diary)") + "  |  moves: " + (r.moves.length ? r.moves.map((x) => x.action + " " + x.target + " (" + x.outcome + ")").join(", ") : "none")))));
+  box.append(ia);
+  return box;
+}
+
+function diaryPanel(rows) {
+  const box = el("div", { class: "card" }), list = el("div");
+  const seats = [...new Set(rows.map((r) => r.seat))], turns = [...new Set(rows.map((r) => r.turn))];
+  const fs = el("select", {}, el("option", { value: "" }, "every seat"), seats.map((x) => el("option", { value: x }, x)));
+  const ft = el("select", {}, el("option", { value: "" }, "every turn"), turns.map((x) => el("option", { value: String(x) }, x === 0 ? "goals round" : "turn " + x)));
+  const fw = el("input", { size: "16", placeholder: "word" });
+  const draw = () => {
+    const w = fw.value.trim().toLowerCase();
+    list.replaceChildren(...rows.filter((r) => (!fs.value || r.seat === fs.value) && (!ft.value || String(r.turn) === ft.value)).filter((r) => {
+      const text = [...Object.values(r.goals || {}), ...r.diary].join(" ").toLowerCase();
+      return !w || text.includes(w);
+    }).map((r) => el("div", { class: "diary" },
+      el("strong", {}, r.seat + ", " + (r.turn === 0 ? "goals round" : "turn " + r.turn)),
+      r.goals && Object.keys(r.goals).length ? el("ol", {}, Object.entries(r.goals).map(([, g]) => el("li", {}, g))) : "",
+      r.diary.length ? el("p", {}, r.diary.join(" / ")) : el("p", { class: "note" }, r.held_back ? "wrote nothing this turn" : ""),
+      r.moves && r.moves.length ? el("p", { class: "note" }, "Moves: " + r.moves.map((m) => pretty(m.action) + " " + m.target + " (" + m.outcome + ")").join(", ")) : "")));
+  };
+  fs.onchange = ft.onchange = draw; fw.oninput = draw;
+  box.append(el("h3", {}, "Goals and diaries"), el("p", { class: "note" }, "The models' own words, not game facts. Seats knew their diaries would be published, so a diary shows how a model chooses to explain itself, not proof of its reasoning."), el("p", {}, fs, " ", ft, " ", fw), list);
+  draw();
+  return box;
 }
 function download() {
   const blob = new Blob([S.export()], { type: "application/json" });
