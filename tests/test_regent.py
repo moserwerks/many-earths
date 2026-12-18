@@ -177,6 +177,25 @@ class PostRollTests(unittest.TestCase):
         self.assertEqual((rep["started_by"], rep["framed"]), ("REGENT", "X03"))
         self.assertEqual(w.values["REGENT.influence_X02"], 14 * MICRO)    # an exposed framing costs the Regent
 
+    def test_hidden_suspect_names_learn_nothing_more(self):
+        regent_move = dict(self.FRAMED, entry=8, parameter="X02.unrest", change=-5 * MICRO, shown_as=None)
+        ledger = [self.FRAMED, regent_move]
+        plain = self._run(ledger, "success", target="X02")[0]
+        for suspect in ("REGENT", "X01", "X03"):
+            rep = self._run(ledger, "success", target=suspect)[0]
+            if suspect == "X03":           # the name the framing shows: it finds what X02 is already shown
+                self.assertEqual(rep["parameter"], "X02.partners")
+            else:
+                self.assertEqual(rep, plain)
+
+    def test_open_moves_cannot_name_regent_numbers(self):
+        from many_earths import open_referee
+        s = session.Session(5, "X01", 2, M, S, regent_rules=ALL_OPEN)
+        per = {"X01": [{"slot": 0, "action": "attempt", "target": "open", "occ": 0,
+                        "params": {"pool": "economic", "points": "2", "text": "cut the Regent"}}]}
+        req = open_referee.build_requests(per, s.game.world, 1)["X01"]
+        self.assertFalse(any(p.startswith("REGENT.") for p in req["parameters"]))
+
     def test_trace_with_nothing_to_find(self):
         own = dict(self.FRAMED, actor="X02", shown_as=None)
         self.assertIn("no change", self._run([own], "strong")[0]["report"])

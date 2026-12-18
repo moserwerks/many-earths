@@ -74,7 +74,8 @@ def build_requests(per_seat, world, turn):
     for seat, a in open_moves(per_seat):
         req = out.setdefault(seat, {"turn": turn, "seat": seat, "moves": [], "parameters": {
             pid: round(v / MICRO, 4) for pid, v in sorted(world.values.items())
-            if world.params[pid]["visibility"] == "public" or world.params[pid]["owner"] == seat}})
+            if world.params[pid]["owner"] != "REGENT"          # Regent counters move only by menu steps (Dredd R2)
+            and (world.params[pid]["visibility"] == "public" or world.params[pid]["owner"] == seat)}})
         req["moves"].append({"id": f"{seat}.{a['slot']}", "seat": seat, "pool": a["params"]["pool"],
                              "points": int(a["params"]["points"]), "text": a["params"]["text"]})
     return out
@@ -156,7 +157,7 @@ def _read_answer(raw, request, world):
             pct = e.get("percent") if isinstance(e, dict) else None
             if not isinstance(p, str) or p not in request["parameters"]:
                 bad = f"{mid}: unknown parameter {p!r}"
-            elif world.params[p]["id"] in FORBIDDEN:
+            elif world.params[p]["id"] in FORBIDDEN or world.params[p]["owner"] == "REGENT":
                 bad = f"{mid}: {p} may not be changed by any move"
             elif isinstance(pct, bool) or not isinstance(pct, (int, float)) or not math.isfinite(pct):
                 bad = f"{mid}: percent must be a finite number"

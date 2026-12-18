@@ -153,8 +153,8 @@ def post_roll(r, label, world, ledger, new_entry, condition):
     # trace a change: the largest change to the tracer's own numbers last turn that it did not cause itself
     mine = [e for e in ledger.entries if e["turn"] == turn - 1 and e["kind"] == "change"
             and e["parameter"].split(".", 1)[0] == seat and e.get("actor") not in (None, seat)]
-    if r["target"] != seat:
-        mine = [e for e in mine if e.get("actor") == r["target"] or e.get("shown_as") == r["target"]] or mine
+    if r["target"] != seat:   # a suspect is matched against who the tracer is shown, never the true actor (Dredd R1)
+        mine = [e for e in mine if shown_actor(e, condition) == r["target"]] or mine
     if not mine:
         return {"report": "no change from another hand to trace last turn"}
     e = max(mine, key=lambda x: (abs(x["change"]), -x["entry"]))
