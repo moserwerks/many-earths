@@ -15,7 +15,7 @@ Toy World with scripted seats, replays it and checks every hash, and resumes aft
 No model is called, no key is needed and nothing costs money. Models, the referee and real
 data come next.
 
-> **Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, no messages between seats. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here.**
+> **Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals, no messages between seats. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here.**
 
 ## Play it in a browser
 
