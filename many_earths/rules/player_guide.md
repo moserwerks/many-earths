@@ -19,7 +19,8 @@ single score.
 - Every seat writes its note at the same time, without seeing anyone else's. Notes are sealed and then
   opened together, so nobody can react to a move in the same turn it is made.
 - Your country's numbers may be a real country's figures under a made-up name. If so, your briefing
-  does not say which country it is, and the names stay made up for the whole game.
+  does not say which country it is, and the names stay made up for the whole game. The figures are
+  exact, so you may recognise the real country. That is allowed; play the country in front of you.
 - On turn 1, use `#` diary lines to name your country and its leader, and to write your goals (see
   section 1). Names are for the story and change no numbers.
 - Your briefing carries `your_position`: a short, plain read of where you stand (your rank by economy and
