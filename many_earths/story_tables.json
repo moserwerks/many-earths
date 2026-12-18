@@ -1,0 +1,28 @@
+{
+  "about": "Tables for seeded story cards. Every name is built from made-up syllables, so no card names a real person or place. Cards are flavour drawn by the dice from these tables, not game facts.",
+  "given_a": ["Ka", "Mi", "To", "Re", "Sa", "Lu", "Ve", "Da", "Ori", "Be", "Ne", "Fa", "Ili", "Ro", "Ze", "Ama"],
+  "given_b": ["ra", "lo", "nen", "sa", "vin", "dra", "mo", "tis", "lia", "ko", "ren", "na", "bel", "dor", "ya", "sel"],
+  "family_a": ["Hal", "Brem", "Osk", "Tav", "Quel", "Marr", "Ves", "Dun", "Kor", "Ith", "Sorr", "Pell", "Gav", "Arn", "Lisk", "Fenn"],
+  "family_b": ["ow", "ard", "ine", "ett", "aro", "ley", "um", "ick", "esse", "and", "orr", "ali", "ey", "uin", "ath", "ode"],
+  "town_a": ["North", "Low", "Old", "East", "Upper", "Salt", "Stone", "Mill", "Bay", "Red"],
+  "town_b": ["ford", "haven", "mark", "bridge", "wick", "port", "field", "gate", "holm", "ridge"],
+  "jobs": {
+    "trade": ["customs officer", "port clerk", "freight broker", "trade attache", "market inspector"],
+    "budget": ["aid coordinator", "district nurse", "relief truck driver", "warehouse manager", "school principal"],
+    "security": ["border sergeant", "radar operator", "harbour pilot", "field medic", "duty officer"],
+    "special": ["night-shift analyst", "junior archivist", "switchboard operator", "data clerk", "late-shift editor"]
+  },
+  "how": {
+    "impose_sanctions": ["by freezing a shipping licence", "through a list read out in parliament", "with a stamp on every import form"],
+    "send_aid": ["in a convoy of grain trucks", "on a chartered cargo flight", "by river barge", "in crates marked fragile"],
+    "blockade": ["with patrol boats across the harbour mouth", "by closing the only rail bridge", "by turning back tankers at sea"],
+    "military_operation": ["at dawn across the river", "with a column of trucks and no radio chatter", "in a move announced after it began"],
+    "nudge": ["through a rumour nobody can trace", "by a letter with no signature", "by a delay nobody can explain"]
+  },
+  "detail": {
+    "strong": ["it works twice as well as anyone planned", "a stranger helps at exactly the right moment", "the paperwork clears in an hour"],
+    "success": ["it works, mostly as planned", "it lands a day late but lands", "nobody notices how close it came"],
+    "partial": ["half of it arrives", "it works in one province and stalls in the next", "the right people sign, the wrong form is filed"],
+    "failure": ["one missing form stops it on the dock", "the plan is filed and forgotten", "it is turned back at the border"]
+  }
+}

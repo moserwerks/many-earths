@@ -256,7 +256,14 @@ class Session:
                           "both_earths": {"start": {"game": self.game.start, "control": self.control.start},
                                           "turns": [{"turn": i + 1, "game": g, "control": c} for i, (g, c) in
                                                     enumerate(zip(self.game.snapshots, self.control.snapshots))]},
-                          "rolls": {"game": self.game.rolls, "control": self.control.rolls}}).decode("ascii")
+                          "rolls": {"game": self.game.rolls, "control": self.control.rolls},
+                          "story_cards": self.story_cards()}).decode("ascii")
+
+    def story_cards(self):
+        """Seeded who/what/how/detail for every roll on the game Earth: flavour for the show, not game facts."""
+        from .story import card
+        master = bytes.fromhex(self.manifest["master_seed_hex"])
+        return [card(master, self.rules["menu"], r) for r in self.game.rolls]
 
     def regent_player(self):
         if self.me == REGENT:

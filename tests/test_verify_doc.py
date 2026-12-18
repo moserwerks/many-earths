@@ -74,3 +74,27 @@ class VerifyDocTests(unittest.TestCase):
         outcomes = {r["outcome"] for r in x["rolls"]["game"]}
         self.assertTrue(outcomes, "rolls are recorded")
         self.assertTrue(all("kept" in r and "dc" in r for r in x["rolls"]["game"]))
+
+
+class StoryCardTests(unittest.TestCase):
+    def test_cards_are_seeded_same_on_both_earths_and_people_recur(self):
+        from many_earths.story import card, TABLES
+        s = session.Session(5, "X01", 6, M, S)
+        for _ in range(6):
+            s.play(s.suggest())
+        x = json.loads(s.export())
+        cards = x["story_cards"]
+        self.assertEqual(len(cards), len(x["rolls"]["game"]))
+        self.assertTrue(cards)
+        again = json.loads(s.export())["story_cards"]
+        self.assertEqual(cards, again)                      # redrawable from the seed
+        master = bytes.fromhex(x["manifest"]["master_seed_hex"])
+        for r in x["rolls"]["control"]:                     # same move, same story on the Control Earth
+            for c in cards:
+                if (c["turn"], c["seat"], c["action"], c["target"]) == (r["turn"], r["seat"], r["action"], r["target"]):
+                    self.assertEqual(card(master, s.rules["menu"], r)["who"], c["who"])
+        ids = [c["who"]["id"] for c in cards]
+        self.assertLess(len(set(ids)), len(ids), "a small pool means someone turns up twice")
+        for c in cards:
+            self.assertIn(c["detail"], TABLES["detail"][c["outcome"]])
+            self.assertTrue(22 <= c["who"]["age"] <= 71)
