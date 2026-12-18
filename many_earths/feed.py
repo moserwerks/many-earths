@@ -103,7 +103,9 @@ def check_feed(feed, world, seats):
     for seat, items in sorted(planted.items()):
         if seat not in seats or not isinstance(items, list) or len(items) > f["max_planted_per_seat"]:
             raise ValueError(f"planted: bad seat or too many items for {seat!r}")
-        out["planted"][seat] = [clean(x, f["planted_chars"]) for x in items if isinstance(x, str) and x.strip()]
+        if not all(isinstance(x, str) and x.strip() for x in items):
+            raise ValueError(f"planted: each item for {seat!r} is a non-empty string")  # never drop one silently
+        out["planted"][seat] = [clean(x, f["planted_chars"]) for x in items]
     return out
 
 

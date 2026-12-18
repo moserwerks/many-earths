@@ -50,7 +50,7 @@ class FeedTests(unittest.TestCase):
                {"headlines": [{"text": "joke", "source": "funny.fake", "satire": True}]},
                {"headlines": [{"text": "real", "source": "comedysite.fake"}]},
                {"headlines": [{"text": "x", "source": "<script>"}]},
-               {"planted": {"X09": ["x"]}}, {"other": 1}]
+               {"planted": {"X09": ["x"]}}, {"planted": {"X02": [{"text": "x"}]}}, {"planted": {"X02": [""]}}, {"other": 1}]
         for b in bad:
             with self.assertRaises(ValueError, msg=json.dumps(b)):
                 feed.check_feed(b, w, seats)
