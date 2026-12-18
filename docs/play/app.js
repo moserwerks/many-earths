@@ -80,7 +80,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -163,7 +163,12 @@ function msgLines() {
   const box = $("msgs"); if (!box) return [];
   return box.value.split("\n").map((l) => l.trim()).filter((l) => /^X\d{2}\s*:/.test(l)).map((l) => "MESSAGE " + l.replace(/\s*:\s*/, ": "));
 }
-function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(msgLines()).join("\n") + "\n"; }
+function attemptLines() {
+  const box = $("attempts"); if (!box) return [];
+  return box.value.split("\n").map((l) => l.trim()).filter((l) => /^[a-z]+\s+\d\s*:/.test(l)).map((l) => "ATTEMPT " + l);
+}
+function refMode() { const r = document.querySelector('input[name="refmode"]:checked'); return r ? r.value : "none"; }
+function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(attemptLines(), msgLines()).join("\n") + "\n"; }
 
 function render() {
   $("yearline").textContent = `${view.year}`;
@@ -186,6 +191,7 @@ function render() {
     ib.hidden = view.regent;
   }
   const mb = $("msgs"); if (mb) { mb.value = ""; mb.oninput = renderPlan; }
+  const ab = $("attempts"); if (ab) { ab.value = ""; ab.oninput = renderPlan; }
   renderMenu(); renderPlan();
 }
 
@@ -263,7 +269,7 @@ async function aiNotes() {
 function askPaste(seat, prompt) {
   return new Promise((resolve) => {
     const sec = $("plug"); sec.replaceChildren(el("h2", {}, `AI seat ${seat}: paste its reply`),
-      el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION or # are used; anything else is ignored. The briefing contains this seat's private numbers, so use a model you trust."));
+      el("p", {}, "Copy this briefing into any chat model, then paste the model's reply below. Only lines starting with ACTION, ATTEMPT, MESSAGE or # are used; anything else is ignored. The briefing contains this seat's private numbers, so use a model you trust."));
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the model's reply here (or leave empty for no action)" });
     const name = el("input", { size: "30", placeholder: "Which model is this? (as you want it recorded)", value: labels[seat] || "" });
@@ -297,10 +303,47 @@ async function askApi(prompt, base) {
     return style === "anthropic" ? (j.content || []).map((b) => b.text || "").join("") : j.choices[0].message.content;
   } finally { clearTimeout(timer); }
 }
+async function refereeAnswers(notes, problems) {
+  if (refMode() !== "ai") return [];
+  const note = noteText(), nj = JSON.stringify(notes);
+  const prompt = S.referee_prompt(note, nj, "[]");
+  if (!prompt) return [];
+  const answers = [];
+  if (aiSeats.size && aiMode() === "api") {
+    $("end").disabled = true; $("end").textContent = "Asking the referee...";
+    try {
+      const base = checkAddress();
+      answers.push(await askApi(prompt, base));
+      const errs = JSON.parse(S.referee_check(note, nj, answers[0]));
+      if (errs.length) answers.push(await askApi(S.referee_prompt(note, nj, JSON.stringify(errs)), base));
+    } catch (e) { problems.push("Referee: no answer (" + e.message + ")"); }
+    $("end").disabled = false; $("end").textContent = "End the turn";
+    return answers;
+  }
+  const first = await askReferee(prompt, []);
+  if (first) {
+    answers.push(first);
+    const errs = JSON.parse(S.referee_check(note, nj, first));
+    if (errs.length) { const second = await askReferee(S.referee_prompt(note, nj, JSON.stringify(errs)), errs); if (second) answers.push(second); }
+  }
+  return answers;
+}
+function askReferee(prompt, errs) {
+  return new Promise((resolve) => {
+    const sec = $("plug"); sec.replaceChildren(el("h2", {}, errs.length ? "Referee: one more try" : "Referee: paste its rulings"),
+      el("p", {}, errs.length ? "The referee's answer had problems (listed at the end of the text). Copy this into the same chat and paste the new answer." : "Copy this into any chat model acting as referee, then paste its JSON answer below. It shows the open moves and every country's numbers, but never which model plays which seat."));
+    const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
+    const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the referee's JSON here" });
+    sec.append(out, el("p", {}, el("button", { onclick: async (ev) => { const btn = ev.currentTarget; let ok = false; try { await navigator.clipboard.writeText(prompt); ok = true; } catch (e) { try { out.focus(); out.select(); ok = document.execCommand("copy"); } catch (e2) { ok = false; } } out.focus(); out.select(); btn.textContent = ok ? "Copied. Now paste it into your AI chat window." : "Couldn't copy. The text is selected, press Ctrl+C."; } }, "Copy for the referee")), back,
+      el("p", {}, el("button", { class: "primary", onclick: () => resolve(back.value) }, "Use these rulings"), " ", el("button", { onclick: () => resolve("") }, "Skip: open moves don't count this turn")));
+    show("plug");
+  });
+}
 async function endTurn() {
   const { notes, problems } = await aiNotes();
   S.set_labels(JSON.stringify(labels));
-  const out = JSON.parse(S.play(noteText(), JSON.stringify(notes)));
+  const refs = await refereeAnswers(notes, problems);
+  const out = JSON.parse(S.play(noteText(), JSON.stringify(notes), JSON.stringify(refs)));
   view = out.view;
   showResult(out, problems, false);
 }
@@ -310,7 +353,8 @@ function showResult(out, problems, watching) {
   if (!r.mine.length) sec.append(el("p", {}, "You made no moves."));
   for (const a of r.mine) {
     const line = el("div", { class: "mv" }, el("div", { class: "t" }, el("strong", {}, `${pretty(a.action)} ${a.target}`), el("span", { class: "badge " + a.outcome }, a.automatic ? "done" : a.outcome)));
-    if (!a.possible) line.append(el("div", { class: "d" }, "That target is not in this world, so nothing happened."));
+    if (a.action === "attempt") line.append(el("div", { class: "d" }, "Referee: " + (a.reason || "")));
+    if (!a.possible) line.append(el("div", { class: "d" }, a.action === "attempt" ? "Not ruled possible, so nothing happened and it cost nothing." : "That target is not in this world, so nothing happened."));
     else if (a.automatic) line.append(el("div", { class: "d" }, "No roll: inside your own authority."));
     else line.append(el("div", { class: "d" }, `Rolled ${a.dice}: got ${a.kept}${a.rolled && a.rolled.length > 1 ? " (" + a.rolled.join(", ") + ")" : ""}; needed ${a.dc} or more. Published odds ${a.odds}%.`));
     sec.append(line);

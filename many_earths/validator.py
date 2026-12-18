@@ -1,11 +1,20 @@
 """Points check (trim from the bottom) and deal matching."""
 
 
+def spec_of(a, menu):
+    """The menu entry for an action. An open move (ATTEMPT) is not on the menu: its pool and cost come from
+    the line itself, and the referee decides everything else."""
+    if a["action"] != "attempt":
+        return menu[a["action"]]
+    return {"pool": a["params"]["pool"], "cost": int(a["params"]["points"]), "desk": "special",
+            "automatic": False, "dice": "1d100", "target_key": None, "params": ["pool", "points", "text"]}
+
+
 def trim_overspend(actions, points: dict, menu: dict):
     """Drop actions of a pool from the bottom of the list until it fits. Returns (kept, dropped)."""
     spent = {}
     for a in actions:
-        spec = menu[a["action"]]
+        spec = spec_of(a, menu)
         spent[spec["pool"]] = spent.get(spec["pool"], 0) + spec["cost"]
     drop = set()
     for pool, total in spent.items():
@@ -13,9 +22,9 @@ def trim_overspend(actions, points: dict, menu: dict):
         for a in reversed(actions):
             if total <= have:
                 break
-            if menu[a["action"]]["pool"] == pool:
+            if spec_of(a, menu)["pool"] == pool:
                 drop.add(a["slot"])
-                total -= menu[a["action"]]["cost"]
+                total -= spec_of(a, menu)["cost"]
     kept = [a for a in actions if a["slot"] not in drop]
     return kept, [a for a in actions if a["slot"] in drop]
 
@@ -27,7 +36,7 @@ def match_deals(per_seat_actions, menu):
     for seat, actions in per_seat_actions.items():
         out[seat] = []
         for a in actions:
-            if not menu[a["action"]].get("deal"):
+            if a["action"] == "attempt" or not menu[a["action"]].get("deal"):
                 out[seat].append(a)
                 continue
             key = menu[a["action"]]["target_key"]            # the other party: partner or opponent

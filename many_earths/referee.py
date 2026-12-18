@@ -6,6 +6,7 @@ referee service (M8) must return the same Ruling shape.
 """
 from .canon import MICRO, round_div
 from .dice import ADVANTAGE, MAX_MODIFIER, choose_dc, dice_range, odds_percent, parse_spec
+from .validator import spec_of
 
 
 class RulingError(Exception):
@@ -15,12 +16,13 @@ class RulingError(Exception):
 def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
     """Check one ruling. With `action` (the parsed note line it answers), the fields that decide the
     roll must match the note and the menu, so a referee cannot shop for a die (Dredd F3)."""
-    spec = menu[r["action"]]
+    spec = spec_of(action, menu) if action is not None else menu[r["action"]]
     if action is not None:
+        is_open = action["action"] == "attempt"            # the referee picks the desk and dice of an open move
         same = (r["action"] == action["action"] and r["slot"] == action["slot"]
                 and r["target"] == action["target"] and r["occurrence"] == action["occ"]
-                and r["desk"] == spec["desk"] and r["automatic"] == spec["automatic"]
-                and r["dice"] == spec.get("dice", "1d100"))
+                and r["automatic"] == spec["automatic"]
+                and (is_open or (r["desk"] == spec["desk"] and r["dice"] == spec.get("dice", "1d100"))))
         if not same:
             raise RulingError("target, occurrence, desk, automatic or dice differ from the note and the menu")
     try:
@@ -61,11 +63,19 @@ def effect_templates(spec, params):
     return templates, min(10, max(1, n)), eb["per"]
 
 
-def resolve(actions_by_seat, world, menu, settings, turn):
-    """Returns rulings in fixed order (seat, slot)."""
+def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_referee=False):
+    """Returns rulings in fixed order (seat, slot). Open moves (ATTEMPT) take the AI referee's checked
+    rulings from `open_ruled` ({"X01.3": ruling}); the rest use the rules table."""
+    from .open_referee import to_ruling
     rulings = []
     for seat in sorted(actions_by_seat):
         for a in actions_by_seat[seat]:
+            if a["action"] == "attempt":
+                r = to_ruling(seat, a, turn, (open_ruled or {}).get(f"{seat}.{a['slot']}"), world, have_referee)
+                if r["possible"]:
+                    check_ruling(r, world, menu, settings, a)
+                rulings.append(r)
+                continue
             spec = menu[a["action"]]
             entries = []
             possible = True

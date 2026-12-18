@@ -32,6 +32,15 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
             continue
         parts = s.split()
         head = parts[0]
+        if head == "ATTEMPT":
+            a, why = _attempt(s, seat_is_regent)
+            if a is None:
+                rejects.append({"line": n, "reason": why})
+                continue
+            occ = seen.get(("attempt", "open"), 0)
+            seen[("attempt", "open")] = occ + 1
+            actions.append({"slot": len(actions), "action": "attempt", "params": a, "target": "open", "occ": occ})
+            continue
         if head in ("TURN", "MESSAGE"):     # MESSAGE lines are read by parse_messages, which has its own length limit
             continue
         if len(s) > 200:
@@ -64,6 +73,27 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         actions.append({"slot": len(actions), "action": name, "params": params,
                         "target": target, "occ": occ})
     return actions, rejects
+
+
+ATTEMPT_RE = re.compile(r"^ATTEMPT\s+([a-z]+)\s+(\d)\s*:\s*(.+)$")
+ATTEMPT_MAX_CHARS = 300
+ATTEMPT_MAX_POINTS = 3
+COUNTRY_POOLS = ("economic", "military", "diplomatic")
+
+
+def _attempt(line, seat_is_regent):
+    """ATTEMPT <pool> <points>: <what you try>. An open move for the referee. Returns (params, reason)."""
+    m = ATTEMPT_RE.match(line)
+    if not m:
+        return None, "ATTEMPT needs a pool, points and a colon, e.g. ATTEMPT economic 2: build a port"
+    pool, pts, text = m.group(1), int(m.group(2)), m.group(3).strip()
+    if pool not in (("regent",) if seat_is_regent else COUNTRY_POOLS):
+        return None, "ATTEMPT pool not available to this seat"
+    if not 1 <= pts <= ATTEMPT_MAX_POINTS:
+        return None, f"ATTEMPT points must be 1 to {ATTEMPT_MAX_POINTS}"
+    if len(text) > ATTEMPT_MAX_CHARS or not text.isprintable():
+        return None, f"ATTEMPT text longer than {ATTEMPT_MAX_CHARS} characters or not plain text"
+    return {"pool": pool, "points": str(pts), "text": text}, None
 
 
 MESSAGE_MAX_CHARS = 300

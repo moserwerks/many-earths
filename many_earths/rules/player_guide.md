@@ -60,6 +60,18 @@ Overspending a point pool drops the last moves in that pool. Notes are capped in
 format is ignored. A trade deal counts only if the partner writes the mirror deal the same turn: their `gives` must equal your
 `gets` word for word. Agreeing by message is not enough; both notes must hold the line.
 
+**Open moves.** To try something that is not on the menu, write one line:
+
+```
+ATTEMPT economic 2: build a deep-water port at L2 to win the grain trade
+```
+
+Give a pool (`economic`, `military` or `diplomatic`; the Regent uses `regent`), the points you spend (1 to 3)
+and what you try, in up to 300 characters. A referee rules on every open move after all notes are sealed: it
+sets the odds and the effects, which are limited by the points you spend, and dice decide. If there is no
+referee this game, or it cannot rule, the move does not count and costs nothing. No move may aim to harm or
+remove people.
+
 ## 6. Messages
 
 You may send up to `<MESSAGE_LIMIT>` messages per turn, to any country, as lines in your note:

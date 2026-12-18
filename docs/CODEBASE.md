@@ -331,6 +331,14 @@ def chain(prev_hash: str, record: dict) -> str:
 
 The referee service is the only AI inside the engine, so it is wrapped tightly: fixed inputs, a fixed output shape, and code that checks every answer before it counts.
 
+**Built so far (first cut, `many_earths/open_referee.py`):** one referee call a turn for every open move
+(`ATTEMPT` lines); menu moves keep the rules table. The referee returns possible, desk, dice (1d100 or 1d20),
+odds 5 to 95, up to 4 effects as a percent of a parameter (at most 3% a point spent, never population) and a
+reason. Code turns the odds into a target number, refuses anything off-schema, allows one retry with the
+problems listed, and voids a move still without a valid ruling. Answers are stored in the turn record, so
+replay calls no model. The Control Earth reuses the game Earth's last answer. Desks, precedent and parity
+with the nearest menu move come later.
+
 ```python
 def resolve(actions, world):
     rulings = []

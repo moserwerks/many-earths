@@ -20,6 +20,7 @@ from .parser import parse_messages, parse_note
 from .player_guide import GOAL_MODES, goals_text, guide_hash
 from .points import compute_points
 from .propagation import Graph, propagate
+from . import open_referee
 from .referee import RulingError, check_ruling, resolve
 from .dice import classify, roll_raw
 from .resolver import scaled
@@ -237,7 +238,7 @@ def deliver_messages(rec, countries, limit):
 
 
 def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0,
-                 inbox=None):
+                 inbox=None, referee=None):
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
     inbox = inbox or {}
     briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []),
@@ -256,8 +257,30 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
         rec["reveals"][seat] = {"text": text, "salt": salt}
     per_seat, events = actions_from_reveals(rec, points_all, rules)
     rec["events"] += events
-    rec["rulings"] = resolve(per_seat, world, rules["menu"], rules["settings"], turn)
+    open_ruled = {}
+    request = open_referee.build_request(per_seat, world, turn)
+    if request is not None:                     # only a turn with open moves has a referee entry
+        answers = open_referee.ask(referee, request, world)
+        rec["referee"] = open_referee.record(request, answers, referee is not None)
+        open_ruled = open_referee.final_rulings(answers, request, world)
+    rec["rulings"] = resolve(per_seat, world, rules["menu"], rules["settings"], turn, open_ruled,
+                             have_referee=referee is not None)
     return rec
+
+
+def open_ruled_from_record(rec, per_seat, world):
+    """Replay: rebuild the open-move rulings from the recorded referee answers. No model is called."""
+    request = open_referee.build_request(per_seat, world, rec["turn"])
+    if request is None:
+        if "referee" in rec:
+            raise ReplayMismatch(f"turn {rec['turn']}: referee entry but no open moves")
+        return {}, False
+    ref = rec.get("referee")
+    if ref is None:
+        raise ReplayMismatch(f"turn {rec['turn']}: open moves but no referee entry")
+    if ref["request_sha256"] != open_referee.request_sha256(request):
+        raise ReplayMismatch(f"turn {rec['turn']}: the referee request does not follow from the notes and world")
+    return open_referee.final_rulings(ref["answers"], request, world), ref["present"]
 
 
 def verify_rulings(rec, world, points_all, rules, manifest):
@@ -273,8 +296,9 @@ def verify_rulings(rec, world, points_all, rules, manifest):
                 check_ruling(r, world, rules["menu"], rules["settings"], a)
             except RulingError as e:
                 raise ReplayMismatch(f"turn {rec['turn']}: bad ruling: {e}")
+    open_ruled, present = open_ruled_from_record(rec, per_seat, world)
     if manifest.get("referee") == "stub":
-        expect = resolve(per_seat, world, rules["menu"], rules["settings"], rec["turn"])
+        expect = resolve(per_seat, world, rules["menu"], rules["settings"], rec["turn"], open_ruled, present)
         if expect != rec["rulings"]:
             raise ReplayMismatch(f"turn {rec['turn']}: rulings do not follow from the notes")
     else:
@@ -299,7 +323,8 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
     seeds_list, outcomes = [], {}
     for r in sorted(rec["rulings"], key=lambda r: (r["seat"], r["slot"])):
         if not r["possible"]:
-            outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible"})
+            outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible",
+                                                       "why": r.get("reason", "")})
             continue
         if r["automatic"]:
             raw, label, detail = None, "automatic", None
@@ -362,7 +387,8 @@ def notices(rec):
     return out
 
 
-def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", max_parallel=16, deadline_s=300.0):
+def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", max_parallel=16, deadline_s=300.0,
+             referee=None):
     """Run, replay or resume one Earth. A lock file stops two runs writing to the same game (Dredd M3).
     After a crash, delete the .lock file in the Earth's folder once you are sure no run is active."""
     edir = Path(game_dir) / earth
@@ -374,12 +400,12 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
         raise GameLocked(f"{lock} exists: another run is using this game, or a run crashed and left it")
     os.close(fd)
     try:
-        return _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s)
+        return _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s, referee)
     finally:
         os.unlink(lock)
 
 
-def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s):
+def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s, referee=None):
     rules = load_rules()
     if rules["digest"] != manifest["rules_digest"]:
         raise ReplayMismatch("rules files differ from the ones this game was played with")
@@ -412,7 +438,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
                 make = seat_factory(manifest, rules)
                 seats = {s: make(s) for s in manifest["seats"]}
             rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s,
-                               inbox=inbox)
+                               inbox=inbox, referee=referee)
             write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
         inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"])

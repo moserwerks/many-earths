@@ -47,6 +47,20 @@ them. They are delivered from the revealed notes at the start of the next turn (
 `organiser_commitment = sha256_hex(b"many-earths/organiser-secret/v1|" + secret)`, with `secret` as 32
 raw bytes. The commitment is in the manifest before play; the secret is revealed in the export.
 
+## Referee answers (open moves)
+
+A turn with open moves (`ATTEMPT` lines) has a `referee` entry in its record: `answers` (the referee's raw
+replies, at most two: a first try and one retry), `request_sha256` and `present`. The record is part of the
+turn hash, so the answers are sealed into the game head, and the dice seed mixes in the organiser secret,
+which the referee never sees. To check a turn:
+
+1. Rebuild the request from the notes and the world before the turn (`open_referee.build_request`) and
+   compare the SHA-256 of its JSON (sorted keys, no spaces) with `request_sha256`.
+2. Read the last answer with `open_referee.read_answer`. Every open-move ruling in `rulings` must follow from
+   it: the odds become a target number in code, and each effect is a percent of that Earth's own value.
+
+The Control Earth gets the game Earth's last answer, so both Earths use the same odds, dice and percents.
+
 ## Dice
 
 Dice are named per action in `rules/action_menu.json` (1d20, 2d10, 1d100, 3d6 and so on). A single die of

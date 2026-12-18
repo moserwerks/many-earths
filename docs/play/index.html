@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218d">
+<link rel="stylesheet" href="style.css?v=20261218e">
 </head>
 <body>
 <header class="top">
@@ -51,6 +51,13 @@
         <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. In copy-and-paste mode the briefing shows that AI seat's private numbers, so only paste it into a model you trust. Results with an AI seat are for fun, not for ranking models.</p>
       </div>
     </fieldset>
+    <fieldset>
+      <legend>Referee for open moves</legend>
+      <p class="note">Besides menu moves, any seat can try something off the menu, like <code>economic 2: build a deep-water port</code>. A referee sets the odds and effects; code checks them, seals them before the dice roll, and writes the numbers. The referee never learns which model plays which seat.</p>
+      <label><input type="radio" name="refmode" value="none" checked> No referee: open moves don't count</label><br>
+      <label><input type="radio" name="refmode" value="scripted"> Demo referee: fixed rulings, no AI (50% odds, +1% GDP a point)</label><br>
+      <label><input type="radio" name="refmode" value="ai"> AI referee: copy and paste into any chat model (or the API above, if you chose it for the AI seats)</label>
+    </fieldset>
     <button id="start" class="primary">Start the game</button> <button id="watch">Just watch: every seat plays itself</button>
   </section>
 
@@ -78,6 +85,11 @@
           <textarea id="msgs" rows="3" maxlength="2000" aria-label="Messages to send, one per line"></textarea>
         </div>
         <div class="card">
+          <h3>Open moves (off the menu)</h3>
+          <p class="note">One per line: a pool, points (1 to 3) and what you try, like <code>economic 2: build a deep-water port at L2</code>. The referee rules on it after everyone has moved.</p>
+          <textarea id="attempts" rows="2" maxlength="1000" aria-label="Open moves, one per line"></textarea>
+        </div>
+        <div class="card">
           <h3>Your plan</h3>
           <ol id="plan"></ol>
           <p id="planempty" class="note">Nothing yet. Add moves from the menu below. Doing nothing is a legal move.</p>
@@ -102,6 +114,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.</p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218d"></script>
+<script src="app.js?v=20261218e"></script>
 </body>
 </html>

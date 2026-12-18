@@ -48,7 +48,8 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 | `many_earths/dice.py` | Dice of several sizes, modifiers, advantage, exact odds |
 | `many_earths/ledger.py` | The append-only hash chain |
 | `many_earths/propagation.py` | Knock-on effects through the causal graph, with delays |
-| `many_earths/referee.py` | A stub referee: odds from the rules table. The model referee comes later |
+| `many_earths/referee.py` | Menu moves: odds and effects from the rules table |
+| `many_earths/open_referee.py` | Open moves (`ATTEMPT` lines): an AI referee proposes odds and effects, code checks them, seals the answer before the roll, and writes the numbers. Blind to which model plays which seat |
 | `tests/` | Golden hashes, replay equals run, tamper checks, hostile notes, 193 seats |
 
 ## Ideas that matter
