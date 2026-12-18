@@ -40,7 +40,8 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
     for e in r["entries"]:
         if e["parameter"] not in world.params:
             raise RulingError(f"unknown parameter {e['parameter']}")
-        if e["parameter"].startswith("REGENT.") and action is not None and action["action"] != "attempt":
+        if (e["parameter"].startswith("REGENT.") or e.get("mirror")) and action is not None \
+                and action["action"] != "attempt":
             continue                          # Regent counters move by whole steps from the rules file
         cur = world.values[e["parameter"]]
         cap = round_div(abs(cur) * settings["max_effect_ppm"], MICRO)
@@ -99,6 +100,8 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 e = {"parameter": param, "change": change}
                 if t.get("land_in"):
                     e["land_in"] = t["land_in"]
+                if "mirror_of" in t and not param.startswith("REGENT."):
+                    e["mirror"] = True        # a transfer (land seized): the receiver's side is not capped
                 if t.get("shown_as"):
                     e["shown_as"] = t["shown_as"].format(seat=seat, **a["params"])
                 entries.append(e)

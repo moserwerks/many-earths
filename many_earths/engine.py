@@ -18,6 +18,7 @@ from .commits import check_reveal
 from .news import news_spec
 from .regent import add_params, merged_rules, post_roll, regent_spec, shown_actor
 from . import conflict as conflict_mod
+from . import feed as feed_mod
 from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
@@ -59,7 +60,7 @@ class MissingRecord(Exception):
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
                   goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
-                  conflict=None):
+                  conflict=None, feed=False, personas=None, standings=False):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -96,6 +97,14 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     if conflict:   # test branch: the conflict record (True, or {"start": {...}}); absent key = off
         m["conflict"] = conflict_mod.conflict_spec((conflict if isinstance(conflict, dict) else {}).get("start"),
                                                    [s for s in m["seats"] if s != REGENT])
+    if personas:   # test branch: a persona per seat, shown only to that seat; only its hash is published
+        if set(personas) - set(m["seats"]) or REGENT in personas:
+            raise ValueError("personas are for country seats")
+        m["personas_sha256"] = hash_record(personas)
+    if standings:  # test branch: a public standings table in every briefing
+        m["standings"] = True
+    if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
+        m["referee_feed"] = feed_mod.feed_spec()
     if diary_memory not in DIARY_MEMORY:
         raise ValueError(f"unknown diary_memory {diary_memory}")
     if diary_memory != "off":   # test branch: a seat's own goals and diary shown back to it (absent key = off)
@@ -122,7 +131,8 @@ def game_rules(manifest):
     """The rules a game plays by: the rules files, plus the Regent's menu when its rules are on."""
     rules = merged_rules(load_rules(), manifest.get("regent_rules"))
     if manifest.get("conflict"):
-        rules = dict(rules, conflict=manifest["conflict"])
+        menu = dict(rules["menu"], **conflict_mod.rules_file().get("menu", {}))
+        rules = dict(rules, conflict=manifest["conflict"], menu=menu)
     return rules
 
 
@@ -177,6 +187,8 @@ def check_manifest(manifest, secret):
             raise ReplayMismatch("manifest: unknown conflict setting")
         if cf != want_cf:
             raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
+    if "referee_feed" in manifest and manifest["referee_feed"] != feed_mod.feed_spec():
+        raise ReplayMismatch("manifest: the feed rules differ from this engine's rules file")
     if "news" in manifest:
         try:
             want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))
@@ -329,8 +341,12 @@ def deliver_messages(rec, countries, limit):
 
 
 def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0,
-                 inbox=None, referee=None, offers=None):
+                 inbox=None, referee=None, offers=None, feed=None):
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
+    if feed is not None:
+        if "referee_feed" not in manifest:
+            raise ValueError("this game has no referee feed")
+        rec["feed"] = feed_mod.check_feed(feed, world, [s for s in manifest["seats"]])
     inbox = inbox or {}
     briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []),
                                       inbox.get(seat))
@@ -381,6 +397,13 @@ def open_ruled_from_record(rec, per_seat, world):
 def verify_rulings(rec, world, points_all, rules, manifest, offers=None):
     """On replay: the rulings must follow from the recorded notes (and last turn's open offers).
     Returns the recomputed events, so the next turn's offers come from the notes, not from the record."""
+    if "feed" in rec:
+        if "referee_feed" not in manifest:
+            raise ReplayMismatch(f"turn {rec['turn']}: a feed in a game without one")
+        try:
+            feed_mod.check_stored(rec["feed"], world, list(manifest["seats"]))
+        except ValueError as e:
+            raise ReplayMismatch(f"turn {rec['turn']}: feed: {e}")
     per_seat, events = actions_from_reveals(rec, points_all, rules, offers)
     recorded = [e for e in rec["events"] if e["event"] in NOTE_EVENTS]
     if recorded != events:      # catches the produce and replay paths disagreeing (Dredd Q2)
@@ -458,6 +481,8 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         if spec.get("post_roll"):
             cond = rules.get("regent_rules", {}).get("condition", "open")
             out.update(post_roll(dict(r, post_roll=spec["post_roll"]), label, world, ledger, new_entry, cond))
+    if rec.get("feed"):
+        seeds_list += feed_mod.apply(rec["feed"], snap, new_entry)
     due = sorted((q for q in queue if q["land_turn"] == turn), key=lambda q: q["scheduled"])
     for q in due:
         queue.remove(q)

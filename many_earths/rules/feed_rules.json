@@ -1,0 +1,13 @@
+{
+ "about": "Test branch: the referee's feed (world events, current-events headlines, planted situations). Off by default. Draft values.",
+ "max_events": 3,
+ "max_effects_per_event": 4,
+ "cap_percent": 20,
+ "population_cap_percent": 3,
+ "max_headlines": 6,
+ "headline_chars": 120,
+ "max_planted_per_seat": 2,
+ "planted_chars": 600,
+ "satire_sources": ["comedysite.fake"],
+ "satire_pattern": "^buffalo[a-z]+news\\.fake$"
+}

@@ -476,6 +476,40 @@
      }
     ]
    }
+  },
+  "satellites": {
+   "down_a_satellite": {
+    "pool": "regent",
+    "cost": 3,
+    "desk": "special",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+     "target"
+    ],
+    "base_odds": 40,
+    "regent_only": true,
+    "requires": [
+     {
+      "parameter": "REGENT.influence_{target}",
+      "min": 40
+     }
+    ],
+    "effects": [
+     {
+      "parameter": "{target}.partners",
+      "ratio_ppm": -30000
+     },
+     {
+      "parameter": "{target}.industry",
+      "ratio_ppm": -30000
+     },
+     {
+      "parameter": "{target}.gdp",
+      "ratio_ppm": -10000
+     }
+    ]
+   }
   }
  }
 }

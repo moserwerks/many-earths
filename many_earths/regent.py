@@ -22,7 +22,8 @@ from .canon import MICRO, round_div
 from .seeds import derive, uniform
 
 FILE = Path(__file__).parent / "rules" / "regent_rules.json"
-ABILITIES = ("influence", "hosts", "skim", "markets", "frame", "quiet", "break_in", "rumour", "secret_deals")
+ABILITIES = ("influence", "hosts", "skim", "markets", "frame", "quiet", "break_in", "rumour", "secret_deals",
+             "satellites")
 CONDITIONS = ("open", "hidden")
 REGENT = "REGENT"
 
@@ -112,6 +113,13 @@ def requirement_failed(spec, seat, params, world):
         return "only in your own country"
     if spec.get("with_regent") and seat != REGENT and params.get(spec["target_key"]) != REGENT:
         return "only with the Regent"
+    if spec.get("requires_war_intensity"):
+        from .conflict import STATUSES, pid
+        t = params.get(spec["target_key"])
+        k = pid(seat, t, "status") if t else None
+        if not k or k not in world.params or STATUSES[world.values[k] // MICRO] != "active_war" \
+                or world.values[pid(seat, t, "intensity")] < spec["requires_war_intensity"] * MICRO:
+            return f"needs an active war with intensity {spec['requires_war_intensity']} or more"
     for req in spec.get("requires", []):
         p = req["parameter"].format(seat=seat, **params)
         if p not in world.params or world.values[p] < req["min"] * MICRO:
@@ -235,6 +243,9 @@ def how_it_works(spec, regent):
         if "secret_deals" in ab:
             lines.append("secret_deal is a deal only you and that country see: it gets 2 percent GDP now, you get 5 "
                          "influence there now and 10 more two turns later.")
+        if "satellites" in ab:
+            lines.append("down_a_satellite needs 40 influence: it knocks out a country's satellites, cutting partners "
+                         "and industry by 3 percent and GDP by 1 percent. No one is hurt.")
         if "frame" in ab:
             lines.append("frame_a_country cuts a country's partners by 2 percent and it is told another country did it. "
                          "A strong trace exposes the framing and costs you 1 influence there.")

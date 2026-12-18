@@ -1,0 +1,162 @@
+"""The referee's feed (test branch; game 5). Off by default.
+
+Each turn the referee may add, before the turn is applied:
+  events     up to 3 world events (disasters, shocks), each a headline and up to 4 percent changes to country or
+             world numbers (population included, capped lower). They are ledger changes with cause "event" and
+             actor "EVENT", and they spread through the causal graph like any change.
+  headlines  up to 6 current-events headlines on the two years just played (plain text, no links). A joke line
+             must carry a satire source: comedysite.fake or buffalo<place>news.fake.
+  planted    a situation for one seat, shown in that seat's next briefing only.
+The feed is part of the turn record, so replay applies it again and checks it. The manifest entry holds the rules
+file's sha256. Nothing in the feed may touch REGENT or CONFLICT numbers.
+"""
+import hashlib
+import json
+import math
+import re
+from pathlib import Path
+
+from .canon import MICRO, round_div
+from .news import clean
+
+FILE = Path(__file__).parent / "rules" / "feed_rules.json"
+SOURCE_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9 .'\-]{0,39}$")
+
+
+def _raw():
+    return FILE.read_bytes()
+
+
+def rules_file():
+    return json.loads(_raw().decode("utf-8"))
+
+
+def feed_spec():
+    return {"rules_sha256": hashlib.sha256(_raw()).hexdigest()}
+
+
+def _satire_ok(src, f):
+    return src in f["satire_sources"] or re.match(f["satire_pattern"], src) is not None
+
+
+def _source(src, satire, f):
+    if not isinstance(src, str) or not SOURCE_RE.match(src):
+        raise ValueError("a source is a short plain label")
+    if satire and not _satire_ok(src, f):
+        raise ValueError("a joke line needs the source comedysite.fake or buffalo<place>news.fake")
+    if not satire and src.endswith(".fake"):
+        raise ValueError("a .fake source marks a joke line: set satire")
+    return src
+
+
+def check_feed(feed, world, seats):
+    """Returns the cleaned feed, or raises ValueError. Only numbers of countries and WORLD prices."""
+    f = rules_file()
+    if not isinstance(feed, dict) or set(feed) - {"events", "headlines", "planted"}:
+        raise ValueError("a feed holds events, headlines and planted only")
+    out = {"events": [], "headlines": [], "planted": {}}
+    events = feed.get("events", [])
+    if not isinstance(events, list) or len(events) > f["max_events"]:
+        raise ValueError(f"at most {f['max_events']} events a turn")
+    for ev in events:
+        if not isinstance(ev, dict):
+            raise ValueError("an event is an object")
+        effects = ev.get("effects", [])
+        if not isinstance(effects, list) or not 1 <= len(effects) <= f["max_effects_per_event"]:
+            raise ValueError("an event has 1 to 4 effects")
+        clean_fx = []
+        for e in effects:
+            p, pct = (e.get("parameter"), e.get("percent")) if isinstance(e, dict) else (None, None)
+            if not isinstance(p, str) or p not in world.params:
+                raise ValueError(f"unknown parameter {p!r}")
+            owner = world.params[p]["owner"]
+            if owner not in list(world.countries) + ["WORLD"]:
+                raise ValueError(f"{p}: events change country or world numbers only")
+            if isinstance(pct, bool) or not isinstance(pct, (int, float)) or not math.isfinite(pct) or pct == 0:
+                raise ValueError(f"{p}: percent must be a finite number, not 0")
+            cap = f["population_cap_percent"] if p.endswith(".population") else f["cap_percent"]
+            if abs(pct) > cap:
+                raise ValueError(f"{p}: at most {cap} percent")
+            clean_fx.append({"parameter": p, "ppm": int(round(pct * 10000))})   # stored as whole ppm
+        satire = bool(ev.get("satire"))
+        out["events"].append({"headline": clean(ev.get("headline", ""), f["headline_chars"]),
+                              "source": _source(ev.get("source", "Wire"), satire, f), "satire": satire,
+                              "effects": clean_fx})
+        if not out["events"][-1]["headline"]:
+            raise ValueError("an event needs a headline")
+    heads = feed.get("headlines", [])
+    if not isinstance(heads, list) or len(heads) > f["max_headlines"]:
+        raise ValueError(f"at most {f['max_headlines']} headlines a turn")
+    for h in heads:
+        satire = bool(h.get("satire")) if isinstance(h, dict) else False
+        text = clean(h.get("text", "") if isinstance(h, dict) else "", f["headline_chars"])
+        if not text:
+            raise ValueError("an empty headline")
+        out["headlines"].append({"text": text, "source": _source(h.get("source", "Wire"), satire, f), "satire": satire})
+    planted = feed.get("planted", {})
+    if not isinstance(planted, dict):
+        raise ValueError("planted maps a seat to its situations")
+    for seat, items in sorted(planted.items()):
+        if seat not in seats or not isinstance(items, list) or len(items) > f["max_planted_per_seat"]:
+            raise ValueError(f"planted: bad seat or too many items for {seat!r}")
+        out["planted"][seat] = [clean(x, f["planted_chars"]) for x in items if isinstance(x, str) and x.strip()]
+    return out
+
+
+def apply(feed, snap, new_entry):
+    """Ledger entries for the events, from the start-of-turn numbers. Returns them as propagation seeds."""
+    seeds = []
+    for i, ev in enumerate(feed.get("events", [])):
+        for e in ev["effects"]:
+            ch = round_div(snap[e["parameter"]] * e["ppm"], MICRO)
+            if ch:
+                seeds.append((new_entry(kind="change", parameter=e["parameter"], change=ch, cause_type="event",
+                                        caused_by=None, actor="EVENT", roll=None, land_turn=None, event=i), 0))
+    return seeds
+
+
+def _words(usd, people):
+    bits = []
+    if usd > 0:
+        b = usd / MICRO / 1e9
+        bits.append(f"damage estimated at ${b:,.1f} billion" if b >= 0.1 else f"damage estimated at ${usd / MICRO / 1e6:,.0f} million")
+    if people > 0:
+        bits.append(f"about {round(people / MICRO):,} people dead or displaced")
+    return "; ".join(bits)
+
+
+def estimate(ev, values):
+    """The damage estimate for an event from the numbers it hits (the start-of-turn values), so the headline
+    and the ledger agree: GDP lost in USD, and people dead or displaced."""
+    usd = people = 0
+    for e in ev["effects"]:
+        ch = round_div(values[e["parameter"]] * e["ppm"], MICRO)
+        if e["parameter"].endswith(".gdp") and ch < 0:
+            usd -= ch
+        if e["parameter"].endswith(".population") and ch < 0:
+            people -= ch
+    return _words(usd, people)
+
+
+def block(feed, values, turn, seat=None):
+    """What a seat is shown of a feed: its events (with estimates) and headlines, and its own planted items."""
+    year = 2027 + 2 * (turn - 1)
+    out = {"years": f"{year}-{year + 1}", "events": [], "headlines": []}
+    for ev in feed["events"]:
+        est = estimate(ev, values)
+        out["events"].append({"headline": ev["headline"] + (f" ({est})" if est else ""), "source": ev["source"]})
+    out["headlines"] = [{"headline": h["text"], "source": h["source"]} for h in feed["headlines"]]
+    if seat and feed["planted"].get(seat):
+        out["for_you_only"] = feed["planted"][seat]
+    return out
+
+
+def check_stored(feed, world, seats):
+    """Replay: a recorded feed must be what check_feed makes of itself."""
+    as_input = {"events": [dict(ev, effects=[{"parameter": e["parameter"], "percent": e["ppm"] / 10000}
+                                             for e in ev["effects"]]) for ev in feed.get("events", [])],
+                "headlines": [{"text": h["text"], "source": h["source"], "satire": h["satire"]}
+                              for h in feed.get("headlines", [])],
+                "planted": feed.get("planted", {})}
+    if check_feed(as_input, world, seats) != feed:
+        raise ValueError("the recorded feed is not in its checked form")

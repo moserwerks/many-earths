@@ -1,10 +1,60 @@
 {
  "about": "Test branch: a minimal conflict record (Dredd plan item 3). Off by default. All numbers are draft values.",
- "statuses": ["none", "dispute", "active_war", "ceasefire", "settled"],
+ "statuses": [
+  "none",
+  "dispute",
+  "active_war",
+  "ceasefire",
+  "settled"
+ ],
  "max_intensity": 5,
- "raise": {"military_operation": {"success": 1, "strong": 2}},
- "dispute_from": ["impose_sanctions", "blockade"],
+ "raise": {
+  "military_operation": {
+   "success": 1,
+   "strong": 2
+  }
+ },
+ "dispute_from": [
+  "impose_sanctions",
+  "blockade"
+ ],
  "ceasefire": "propose_ceasefire",
  "settle": "propose_treaty",
- "war_drift_per_intensity_ppm": {"population": -2000, "gdp": -5000, "military_spending": 20000}
+ "war_drift_per_intensity_ppm": {
+  "population": -2000,
+  "gdp": -5000,
+  "military_spending": 20000
+ },
+ "menu": {
+  "seize_territory": {
+   "pool": "military",
+   "cost": 6,
+   "desk": "security",
+   "automatic": false,
+   "target_key": "target",
+   "params": [
+    "target"
+   ],
+   "base_odds": 40,
+   "requires_war_intensity": 3,
+   "effects": [
+    {
+     "parameter": "{target}.population",
+     "ratio_ppm": -30000
+    },
+    {
+     "parameter": "{seat}.population",
+     "mirror_of": 0
+    },
+    {
+     "parameter": "{target}.gdp",
+     "ratio_ppm": -40000
+    },
+    {
+     "parameter": "{seat}.gdp",
+     "mirror_of": 2
+    }
+   ]
+  }
+ }
 }
