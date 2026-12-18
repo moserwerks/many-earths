@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218f">
+<link rel="stylesheet" href="style.css?v=20261218g">
 </head>
 <body>
 <header class="top">
@@ -15,6 +15,7 @@
   <p class="sub"><em>They can talk now. So can the thing with no name.</em></p>
 </header>
 <main id="app">
+  <p id="testbanner" class="warn" hidden><strong>Test version.</strong> This page runs the <code>test</code> branch: rules and features that are still changing. Games here are not evaluation results. The steady version is <a href="../play/">the main play page</a>.</p>
   <section id="loading" class="card">
     <p id="loadmsg">Loading the game engine into your browser...</p>
     <p class="note">The first load fetches the Python engine (Pyodide, about 10 MB) from a public CDN. Nothing else leaves your computer.</p>
@@ -52,6 +53,12 @@
         </div>
         <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. In copy-and-paste mode the briefing shows that AI seat's private numbers, so only paste it into a model you trust. Results with an AI seat are for fun, not for ranking models.</p>
       </div>
+    </fieldset>
+    <fieldset>
+      <legend>Country numbers</legend>
+      <label><input type="radio" name="worldkind" value="toy" checked> Made up: every number comes from the world code</label><br>
+      <label><input type="radio" name="worldkind" value="worldbank"> Real-country stats: each made-up country gets one real country's World Bank figures, picked at random. The names stay made up; the real countries are revealed when the game ends.</label>
+      <p class="note"><label><input type="checkbox" id="showgame"> Show game: each country gets a temperament to play, and AI seats are told it is a game for fun, not a test.</label></p>
     </fieldset>
     <fieldset>
       <legend>Referee for open moves</legend>
@@ -116,6 +123,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude. <em>No Earths were harmed. Several were mildly disappointed.</em></p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218f"></script>
+<script src="app.js?v=20261218g"></script>
 </body>
 </html>

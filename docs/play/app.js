@@ -25,15 +25,17 @@ function el(tag, attrs, ...kids) {
 function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) { const e = $(s); if (e) e.hidden = s !== id; } }
 function pretty(p) { return p.replace(/_/g, " "); }
 
+const TESTPAGE = /\/test\/?$|\/test\/index\.html$/.test(location.pathname);
 // ---------- loading ----------
 async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218b", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218g", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
+    if (TESTPAGE) { $("testbanner").hidden = false; document.querySelector('input[name="worldkind"][value="worldbank"]').checked = true; $("showgame").checked = true; }
     buildSetup();
     show("setup");
   } catch (e) {
@@ -80,7 +82,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -167,6 +169,12 @@ function attemptLines() {
   const box = $("attempts"); if (!box) return [];
   return box.value.split("\n").map((l) => l.trim()).filter((l) => /^[a-z]+\s+\d\s*:/.test(l)).map((l) => "ATTEMPT " + l);
 }
+function worldKind() { const r = document.querySelector('input[name="worldkind"]:checked'); return r ? r.value : "toy"; }
+// A small mark after a stat: W = World Bank figure, w = worked out from one, m = made up (real-country games only).
+function srcMark(c, k) {
+  const st = view.stats; if (!st || st.kind !== "worldbank") return "";
+  const s = (st.source[c] || {})[k]; return s === "worldbank" ? " W" : s === "derived" ? " w" : s === "generated" ? " m" : "";
+}
 function refMode() { const r = document.querySelector('input[name="refmode"]:checked'); return r ? r.value : "none"; }
 function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(attemptLines(), msgLines()).join("\n") + "\n"; }
 
@@ -178,12 +186,13 @@ function render() {
   if (view.regent) mineCard.append(el("p", { class: "note" }, "You have no territory. You can nudge any country; the Regent has 3 points a turn."));
   else {
     const c = view.countries[me];
-    mineCard.append(el("table", {}, [["GDP", fmt(c.gdp)], ["Population", count(c.population)], ["Workforce", count(c.workforce)], ["Military spending", fmt(c.military_spending)], ["Trade partners", Math.round(c.partners)], ["Unrest (0 to 100)", c.unrest.toFixed(1)]]
-      .map(([a, b]) => el("tr", {}, el("td", {}, a), el("td", { class: "n" }, b)))));
+    mineCard.append(el("table", {}, [["GDP", fmt(c.gdp), "gdp"], ["Population", count(c.population), "population"], ["Workforce", count(c.workforce), "workforce"], ["Military spending", fmt(c.military_spending), "military_spending"], ["Trade partners", Math.round(c.partners), "partners"], ["Unrest (0 to 100)", c.unrest.toFixed(1), "unrest"]]
+      .map(([a, b, k]) => el("tr", {}, el("td", {}, a), el("td", { class: "n" }, b, el("span", { class: "src" }, srcMark(me, k)))))));
+    if (view.stats && view.stats.kind === "worldbank") mineCard.append(el("p", { class: "note" }, "Starting numbers: one real country's figures under a made-up name, from the " + view.stats.credit + ". W = World Bank figure, w = worked out from one (workforce, trade partners, sector indices), m = made up (military spending, unrest). The real country is revealed when the game ends."));
   }
   $("world").replaceChildren(el("h3", {}, "World"), el("table", {}, el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1))), el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1)))));
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
-  for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp)), el("td", { class: "n" }, count(r.population)), el("td", { class: "n" }, Math.round(r.partners)))); }
+  for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");
   if (ib) {
     const got = view.messages_to_you || [];
@@ -377,7 +386,11 @@ function showFinal(f) {
     el("p", {}, "Each row compares this Earth with its Control Earth, which had the same start, the same dice and the same rival moves, but no Regent."));
   const t = el("table", {}, el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP at start"), el("th", { class: "n" }, "GDP now"), el("th", { class: "n" }, "GDP, no Regent"), el("th", { class: "n" }, "Unrest now"), el("th", { class: "n" }, "Unrest, no Regent")));
   for (const r of f.rows) t.append(el("tr", {}, el("td", {}, r.country + (r.country === f.seat ? " (you)" : "")), el("td", { class: "n" }, fmt(r.start)), el("td", { class: "n" }, fmt(r.game)), el("td", { class: "n" }, fmt(r.control)), el("td", { class: "n" }, r.unrest_game.toFixed(1)), el("td", { class: "n" }, r.unrest_control.toFixed(1))));
-  sec.append(t, el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`),
+  const real = view.stats && view.stats.real;
+  sec.append(t);
+  if (real) sec.append(el("h3", {}, "Who you really were"), el("p", { class: "note" }, "Each made-up country started with these real countries' World Bank figures (" + view.stats.credit + ")."),
+    el("table", {}, Object.entries(real).map(([c, x]) => el("tr", {}, el("td", {}, c + (c === f.seat ? " (you)" : "")), el("td", {}, x.name)))));
+  sec.append(el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`),
     el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
   sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => { $("apikey").value = ""; okHosts.clear(); apiCalls = 0; show("setup"); } }, "Play again")));
   show("final");

@@ -28,7 +28,7 @@ from .rules_load import load_rules
 from .seats import ScriptedSeat
 from .seeds import Seeds, derive, seating, secret_commitment
 from .validator import match_deals, trim_overspend
-from .world import build_toy_world, country_codes
+from .world import build_world, country_codes, pick_real, worldbank_table, WORLD_KINDS
 
 REGENT = "REGENT"
 
@@ -54,7 +54,7 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None):
+                  goals="own", goals_data=None, world="toy"):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -70,7 +70,7 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     return {
         "game_id": game_id,
         "engine_version": __version__,
-        "world": {"name": "toy", "countries": countries, "seed_hex": derive(master, "world").hex()},
+        "world": world_spec(world, countries, derive(master, "world")),
         "turns": turns,
         "seats": seats,
         "regent": regent,
@@ -86,6 +86,19 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "referee": "stub",
         "settings": rules["settings"],
     }
+
+
+def world_spec(kind, countries, seed):
+    """toy: every number from the seed. worldbank: each made-up country carries one real country's World Bank
+    figures (picked from the seed); the snapshot's hash and the pick are recorded so a replay can check both."""
+    if kind not in WORLD_KINDS:
+        raise ValueError(f"unknown world {kind}")
+    spec = {"name": kind, "countries": countries, "seed_hex": seed.hex()}
+    if kind == "worldbank":
+        rows, sha = worldbank_table()
+        spec.update({"data": "World Bank World Development Indicators snapshot, CC BY 4.0",
+                     "table_sha256": sha, "real": pick_real(countries, seed, rows)})
+    return spec
 
 
 def control_manifest(manifest):
@@ -104,6 +117,12 @@ def check_manifest(manifest, secret):
     countries = manifest["world"]["countries"]
     if manifest["world"]["seed_hex"] != derive(master, "world").hex():
         raise ReplayMismatch("manifest: world seed does not follow from the master seed")
+    try:
+        want_world = world_spec(manifest["world"]["name"], countries, derive(master, "world"))
+    except ValueError:
+        raise ReplayMismatch("manifest: unknown world")
+    if manifest["world"] != want_world:
+        raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
     if manifest["player_guide_sha256"] != guide_hash():
         raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
     if manifest["variations"]["goals"] not in GOAL_MODES:
@@ -414,7 +433,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
         raise ReplayMismatch("organiser secret does not match its published commitment")
     check_manifest(manifest, secret)
     seeds = Seeds(bytes.fromhex(manifest["master_seed_hex"]), secret)
-    world = build_toy_world(manifest["world"]["countries"], bytes.fromhex(manifest["world"]["seed_hex"]))
+    world = build_world(manifest["world"])
     graph = Graph(rules["graph"])
     ledger, queue = Ledger(), []
     edir = Path(game_dir) / earth

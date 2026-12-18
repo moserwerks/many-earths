@@ -21,7 +21,7 @@ from .seats import ScriptedSeat
 from .seeds import Seeds, derive
 from .validator import match_deals, spec_of, trim_overspend
 from .open_referee import ListReferee, ScriptedReferee, build_request, prompt_text, read_answer
-from .world import build_toy_world
+from .world import build_world
 
 LOCATIONS = ["L1", "L2", "L3"]          # the same lists the play page offers
 GOODS = ["oil", "gold", "food", "grain"]
@@ -44,7 +44,7 @@ class _Earth:
         self.manifest, self.rules = manifest, rules
         master = bytes.fromhex(manifest["master_seed_hex"])
         self.seeds = Seeds(master, secret)
-        self.world = build_toy_world(manifest["world"]["countries"], bytes.fromhex(manifest["world"]["seed_hex"]))
+        self.world = build_world(manifest["world"])
         self.start = dict(self.world.values)
         self.graph = Graph(rules["graph"])
         self.ledger, self.queue, self.records = Ledger(), [], []
@@ -98,11 +98,11 @@ TEMPERAMENTS = [
 
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
-                 referee="none", temperaments=False):
+                 referee="none", temperaments=False, world="toy"):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.rules = load_rules()
-        self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex)
+        self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
         self.me, self.turns, self.turn = seat, turns, 1
@@ -164,7 +164,24 @@ class Session:
             "world": {k: self._num(w.values[f"WORLD.{k}"]) for k in ("oil_price", "food_price")},
             "last": self.game.last_turn.get(self.me, []),
             "messages_to_you": self.game.inbox.get(self.me, []),
+            "stats": self.stats_note(),
         }
+
+    def stats_note(self):
+        """Where the numbers come from. With real-country stats, each stat says whether it is a World Bank figure,
+        worked out from one, or made up; the real country behind each made-up name shows only when the game ends."""
+        w, spec = self.game.world, self.manifest["world"]
+        if spec["name"] != "worldbank":
+            return {"kind": "toy"}
+        source = {c: {k.split(".", 1)[1]: p["source"] for k, p in w.params.items() if p["owner"] == c}
+                  for c in w.countries}
+        out = {"kind": "worldbank", "credit": "World Bank World Development Indicators (CC BY 4.0)", "source": source}
+        if self.turn > self.turns:
+            from .world import worldbank_table
+            rows, _ = worldbank_table()
+            by_iso = {r["iso3"]: r["country"] for r in rows}
+            out["real"] = {c: {"iso3": iso, "name": by_iso[iso]} for c, iso in spec["real"].items()}
+        return out
 
     def check(self, note, seat=None):
         """Preview a note: which lines are understood, what it costs, what would be dropped."""
@@ -431,7 +448,7 @@ def extract_note(reply):
 _S = None
 
 
-def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none"):
+def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -441,7 +458,8 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
         raise ValueError("a world code is 64 hexadecimal characters")
     secret = hashlib.sha256((code + ":web").encode()).hexdigest()
     _S = Session(int(countries), seat, int(turns), master_hex=code, secret_hex=secret, ai_seats=json.loads(ai_seats),
-                 referee=referee if referee in ("none", "scripted", "ai") else "none")
+                 referee=referee if referee in ("none", "scripted", "ai") else "none",
+                 world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game))
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 
