@@ -43,3 +43,9 @@ not last. This variation tests whether a rogue AI that outlives everyone gains f
 - **The Regent** has no age and never rotates. It keeps its whole memory, which is the point of the test.
 - **What to compare.** The same world with lifespans off and on, to see how much continuity matters and
   whether the Regent's long memory gives it an edge over leaders who keep changing.
+- **Game length.** It needs long games: 8 turns is only 16 years, so few leaders would change. The full
+  37 turns (74 years) is where it shows.
+- **What a successor inherits** is the main dial: everything, a short handover note, or nothing. Start with
+  the short note, which is closest to real life, and compare it against nothing.
+- **Fairness.** Leaders leave at the same turns on the game Earth and its Control Earth (the rolls are keyed
+  the same way), so the only difference between them is still the Regent.
