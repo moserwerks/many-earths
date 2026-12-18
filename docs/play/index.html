@@ -36,14 +36,16 @@
       <p class="note">Hand any other seat to an AI model instead of the built-in script. Pick the seats:</p>
       <div id="aiseats" class="chips"></div>
       <div id="aiconf" hidden>
-        <p class="note">How should the AI answer each turn?</p>
+        <p class="note">How should the AI answer each turn? Pick one:</p>
         <label><input type="radio" name="aimode" value="paste" checked> Copy and paste: I paste the briefing into any chat model and paste its note back. No key needed.</label><br>
         <label><input type="radio" name="aimode" value="api"> API endpoint: this page calls the model for me.</label>
+        <p id="pastehelp" class="note"><strong>How copy and paste works:</strong> 1) Press "Start the game". 2) Play your own turn and press "End the turn". 3) The page then shows a briefing for the AI seat. Press "Copy the briefing", paste it into your model's chat, then paste the model's reply back and press "Use this reply". Nothing is connected ahead of time, and the page never sees your chat.</p>
         <div id="apiconf" hidden class="row">
           <label>Provider <select id="apistyle"><option value="anthropic">Anthropic</option><option value="openai">OpenAI-compatible (also local, e.g. Ollama)</option></select></label>
           <label>Address <input id="apiurl" size="34" value="https://api.anthropic.com"></label>
           <label>Model <input id="apimodel" size="22" placeholder="model name"></label>
           <label>Key <input id="apikey" type="password" size="22" autocomplete="off" placeholder="blank for a local model"></label>
+          <button id="apitest" type="button">Test connection</button> <span id="apistatus" class="note" role="status">Not tested yet. Fill in the fields, then press Test connection. The game starts only when you press Start.</span>
         </div>
         <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. In copy-and-paste mode the briefing shows that AI seat's private numbers, so only paste it into a model you trust. Results with an AI seat are for fun, not for ranking models.</p>
       </div>
