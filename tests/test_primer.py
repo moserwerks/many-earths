@@ -51,5 +51,13 @@ class ShowGameTests(unittest.TestCase):
         self.assertNotIn("Play that role", s.prompt("REGENT"))
 
 
+class ManyCountriesTests(unittest.TestCase):
+    def test_show_game_with_twelve_countries(self):          # Dredd F1: only 8 temperaments exist
+        from many_earths import session
+        s = session.Session(12, "X01", 2, "aa" * 32, "bb" * 32, temperaments=True)
+        self.assertEqual(len(s.temperaments), 12)
+        self.assertEqual(len(set(t[0] for t in s.temperaments.values())), len(session.TEMPERAMENTS))
+
+
 if __name__ == "__main__":
     unittest.main()
