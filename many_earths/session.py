@@ -174,7 +174,8 @@ class Session:
                                         "options": {k: [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in v]
                                                     for k, v in m["effects_by"]["options"].items()}}
                                        if "effects_by" in m else None),
-                        **({"own_country_only": True} if m.get("own_country_only") else {})})
+                        **({"own_country_only": True} if m.get("own_country_only") else {}),
+                        **({"with_regent": True} if m.get("with_regent") else {})})
         return out
 
     def view(self):
@@ -478,6 +479,9 @@ class Session:
                 out[p] = m["param_options"][p]
             elif m.get("own_country_only") and p == m["target_key"]:
                 out[p] = [seat]  # game 5 turn 1: listing the other countries here misled two seats
+            elif m.get("with_regent") and seat != REGENT and p == m["target_key"]:
+                hidden = (self.manifest.get("regent_rules") or {}).get("condition") == "hidden"
+                out[p] = ["UNSIGNED" if hidden else REGENT]  # game 5 turn 2: two seats used it with a country
             elif p in ("partner", "target", "opponent"):
                 out[p] = [c for c in countries if c != seat]
             elif p == "location":

@@ -172,6 +172,11 @@ class ReserveTests(unittest.TestCase):
         self.assertEqual(menu["mobilise"]["choices"]["target"], ["X01"])
         self.assertIn("X02", menu["mobilised_operation"]["choices"]["target"])
 
+    def test_regent_only_deals_list_only_the_regent(self):
+        s = session.Session(5, "X01", 2, M, S, regent_rules={"condition": "hidden", "abilities": ["influence"]})
+        menu = {m["action"]: m for m in brief(s.prompt("X01"))["your_menu"]}
+        self.assertEqual(menu["offer_service"]["choices"]["partner"], ["UNSIGNED"])
+
     def test_no_reserve_without_the_conflict_record(self):
         s = session.Session(5, "X01", 2, M, S)
         self.assertNotIn("X01.military_reserve", s.game.world.params)
