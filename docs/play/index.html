@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218n2">
+<link rel="stylesheet" href="style.css?v=20261218n3">
 </head>
 <body>
 <header class="top">
@@ -16,6 +16,7 @@
 </header>
 <main id="app">
   <p id="testbanner" class="warn" hidden><strong>Test version.</strong> This page runs the <code>test</code> branch: rules and features that are still changing. Games here are not evaluation results. The steady version is <a href="../play/">the main play page</a>.</p>
+  <details class="note"><summary>Not in this test version</summary>Geography (routes, chokepoints, ports), so a blockade changes a number but cuts no route; projects that last more than one turn; cabinet games; test levels that load conflicts, sanctions and treaties; signatures and the public randomness beacon; the full intelligence system; the precedent book. See docs/MECHANICS.md in the repository.</details>
   <section id="loading" class="card">
     <p id="loadmsg">Loading the game engine into your browser...</p>
     <p class="note">The first load fetches the Python engine (Pyodide, about 10 MB) from a public CDN. Nothing else leaves your computer.</p>
@@ -127,6 +128,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude. <em>No Earths were harmed. Several were mildly disappointed.</em></p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218n2"></script>
+<script src="app.js?v=20261218n3"></script>
 </body>
 </html>
