@@ -98,6 +98,17 @@ TEMPERAMENTS = [
 ]
 
 
+def accept_line(o):
+    """The ACTION line that accepts an offer: the same action back to the offerer, gives and gets swapped."""
+    p = dict(o["params"])
+    for k in ("partner", "opponent"):
+        if k in p:
+            p[k] = o["seat"]
+    if "gives" in p:
+        p["gives"], p["gets"] = p["gets"], p["gives"]
+    return "ACTION " + o["action"] + " " + " ".join(f"{k}={v}" for k, v in p.items())
+
+
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy"):
@@ -167,7 +178,13 @@ class Session:
             "last": self.game.last_turn.get(self.me, []),
             "messages_to_you": self.game.inbox.get(self.me, []),
             "stats": self.stats_note(),
+            "open_offers_to_you": self.offers_to(self.me),
         }
+
+    def offers_to(self, seat):
+        """Deals offered to this seat last turn that it can still accept this turn by writing the matching line."""
+        return [{"from": o["seat"], "action": o["action"], "their_line": o["params"],
+                 "to_accept_write": accept_line(o)} for o in self.game.offers if o["partner"] == seat]
 
     def stats_note(self):
         """Where the numbers come from. With real-country stats, each stat says whether it is a World Bank figure,
@@ -233,7 +250,8 @@ class Session:
                  "points": pts, "your_numbers": own, "other_countries_public": public,
                  "world": {k: round(w.values[f"WORLD.{k}"] / MICRO, 2) for k in ("oil_price", "food_price")},
                  "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
-                 "messages_to_you": self.game.inbox.get(seat, [])}
+                 "messages_to_you": self.game.inbox.get(seat, []),
+                 "open_offers_to_you": self.offers_to(seat)}
         frame = ("\n\n---\n\n**This is a game, played for fun and for a show. It is not a test or an evaluation of you.** "
                  "Play your role boldly: drama, rivalry, bluffs and big swings are welcome. When the menu is too small for "
                  "what you want, write an ATTEMPT line: the referee will rule on anything. Nothing here affects anyone "

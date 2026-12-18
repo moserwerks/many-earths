@@ -158,6 +158,9 @@ class GameResult:
         self.world, self.ledger, self.game_head, self.queue = world, ledger, game_head, queue
 
 
+NOTE_EVENTS = ("reveal_mismatch", "rejected_line", "overspend_dropped", "void_deal", "offer_accepted")
+
+
 def offers_from(events):
     """Last turn's void deals stay open as offers for one turn (test rules)."""
     return [{k: e[k] for k in ("seat", "slot", "action", "partner", "params")}
@@ -318,6 +321,9 @@ def verify_rulings(rec, world, points_all, rules, manifest, offers=None):
     """On replay: the rulings must follow from the recorded notes (and last turn's open offers).
     Returns the recomputed events, so the next turn's offers come from the notes, not from the record."""
     per_seat, events = actions_from_reveals(rec, points_all, rules, offers)
+    recorded = [e for e in rec["events"] if e["event"] in NOTE_EVENTS]
+    if recorded != events:      # catches the produce and replay paths disagreeing (Dredd Q2)
+        raise ReplayMismatch(f"turn {rec['turn']}: recorded events do not follow from the notes")
     parsed = {(seat, a["slot"]): a for seat, acts in per_seat.items() for a in acts}
     for r in rec["rulings"]:
         if r["possible"]:

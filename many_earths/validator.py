@@ -74,6 +74,7 @@ def match_deals(per_seat_actions, menu, offers=None):
     for e in accepted:                    # the offerer's side of each accepted offer
         o = next(x for x in offers if x["seat"] == e["partner"] and x["slot"] == e["offer_slot"])
         out.setdefault(o["seat"], []).append({"slot": OFFER_SLOT + o["slot"], "action": o["action"],
-                                              "params": dict(o["params"]), "target": o["partner"], "occ": 0,
+                                              "params": dict(o["params"]), "target": o["partner"],
+                                              "occ": OFFER_SLOT + o["slot"],   # own roll key (Dredd T1)
                                               "offer": True})
     return out, void, accepted

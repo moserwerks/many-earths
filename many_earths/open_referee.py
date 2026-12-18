@@ -12,7 +12,7 @@ What keeps it honest:
   The dice come from a seed that mixes in the organiser secret, so the referee cannot know the rolls.
 - Replay needs no model: the rulings are rebuilt from the recorded answers and must match.
 - A bad answer gets one retry with the problems listed. A move still without a valid ruling is void and
-  costs nothing; the player is told why.
+  does nothing (its points stay spent that turn); the player is told why.
 """
 import json
 import math

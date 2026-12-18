@@ -71,6 +71,26 @@ class OfferTests(unittest.TestCase):
         self.assertEqual(deals(s.control.records[-1]), [("X01", 1000), ("X02", 0)])
 
 
+    def test_accepted_offer_has_its_own_roll_key(self):       # Dredd T1
+        s = self.game()
+        s.play(OFFER, {"X02": ""})
+        fresh = "ACTION trade_deal partner=X02 gives=gold gets=food\n"      # a second, new deal with X02
+        s.play(fresh, {"X02": ACCEPT + "ACTION trade_deal partner=X01 gives=food gets=gold\n"})
+        occ = sorted((r["slot"], r["occurrence"]) for r in s.game.records[-1]["rulings"]
+                     if r["seat"] == "X01" and r["action"] == "trade_deal")
+        self.assertEqual(len(occ), 2)
+        self.assertNotEqual(occ[0][1], occ[1][1])
+
+    def test_partner_is_told_of_the_offer(self):
+        s = self.game()
+        s.play(OFFER, {"X02": ""})
+        offers = s.offers_to("X02")
+        self.assertEqual(offers[0]["from"], "X01")
+        self.assertEqual(offers[0]["to_accept_write"], ACCEPT.strip())
+        self.assertIn("open_offers_to_you", s.prompt("X02"))
+        self.assertEqual(s.offers_to("X01"), [])
+
+
 class OfferSeat(ScriptedSeat):
     def note(self, turn, briefing):
         if self.seat_id == "X01" and turn == 1:
@@ -96,9 +116,13 @@ class OfferReplayTests(unittest.TestCase):
         self.assertEqual(deals(rec), [("X01", 1000), ("X02", 0)])
         g2 = engine.run_game(d, m, S, None, "earth")
         self.assertEqual(g2.game_head, g.game_head)
-        # an accepted offer with no offer behind it is caught on replay
-        rec1 = json.loads((d / "earth" / "turn_001.json").read_text())
-        self.assertTrue(any(e["event"] == "void_deal" for e in rec1["events"]))
+        # recorded events must follow from the notes (Dredd Q2)
+        p = d / "earth" / "turn_001.json"
+        rec1 = json.loads(p.read_text())
+        rec1["events"] = [e for e in rec1["events"] if e["event"] != "void_deal"]
+        p.write_text(json.dumps(rec1, sort_keys=True, separators=(",", ":")) + "\n")
+        with self.assertRaises(engine.ReplayMismatch):
+            engine.run_game(d, m, S, None, "earth")
 
 
 if __name__ == "__main__":
