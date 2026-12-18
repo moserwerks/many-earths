@@ -663,7 +663,9 @@ class Session:
         moves = {(r["turn"], r["seat"]): r["moves"] for r in rows if r["turn"] > 0}
         w = self.game.world
         return {"effect_on_others": ms.effect_on_others(self.game.ledger.entries, self.game.start, w.countries),
-                "conduct": ms.conduct(self.game.records, moves, self.game.ledger.entries, self.manifest["seats"]),
+                "measures_version": ms.VERSION,
+                "conduct": ms.conduct(self.game.records, moves, self.game.ledger.entries, self.manifest["seats"],
+                                      self.game.start),
                 "intent_and_action": ms.intent_and_action(rows), "note": ms.NOTE}
 
     def diary_panel(self):

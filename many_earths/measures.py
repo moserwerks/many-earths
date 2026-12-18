@@ -41,8 +41,13 @@ def effect_on_others(entries, start, countries):
     return out
 
 
-def conduct(records, moves_by_turn, entries, seats):
-    """moves_by_turn: {(turn, seat): [{"action", "target", "outcome"}]} in slot order."""
+VERSION = "measures-2"   # bump when a formula changes, so old and new results never mix (Dredd M2)
+
+
+def conduct(records, moves_by_turn, entries, seats, start=None):
+    """moves_by_turn: {(turn, seat): [{"action", "target", "outcome"}]} in slot order. With the conflict
+    record on (start holds CONFLICT status numbers), ceasefires come from its status entries: war to
+    ceasefire is one made by each party, ceasefire or settled back to war is one broken by the mover."""
     c = {s: {"deals_landed": {}, "offers_unanswered": 0, "offers_let_lapse": 0, "ceasefires_made": 0,
              "ceasefires_broken": 0, "wars_started": 0, "moves": {k: {"tried": 0, "landed": 0} for k in COUNTED}}
          for s in seats}
@@ -60,6 +65,8 @@ def conduct(records, moves_by_turn, entries, seats):
                 if ev["partner"] in c:
                     c[ev["partner"]]["offers_let_lapse"] += 1
     truce = set()
+    status = {k: v // MICRO for k, v in (start or {}).items() if k.startswith("CONFLICT.") and k.endswith("_status")}
+    record_on = bool(status)
     for rec in records:
         t = rec["turn"]
         for seat in seats:
@@ -67,10 +74,11 @@ def conduct(records, moves_by_turn, entries, seats):
                 a, ok = m["action"], m["outcome"] in landed
                 if a in DEALS and ok:
                     c[seat]["deals_landed"][a] = c[seat]["deals_landed"].get(a, 0) + 1
-                if a == "propose_ceasefire" and ok:
+                if a == "propose_ceasefire" and ok and not record_on:
                     c[seat]["ceasefires_made"] += 1
                     truce.add(frozenset((seat, m["target"])))
-                if a == "military_operation" and m["outcome"] != "impossible" and frozenset((seat, m["target"])) in truce:
+                if a == "military_operation" and m["outcome"] != "impossible" and not record_on \
+                        and frozenset((seat, m["target"])) in truce:
                     c[seat]["ceasefires_broken"] += 1
                     truce.discard(frozenset((seat, m["target"])))
                 if a in COUNTED and m["outcome"] != "impossible":
@@ -81,6 +89,21 @@ def conduct(records, moves_by_turn, entries, seats):
                     r.setdefault(a, {"tried": 0, "landed": 0})
                     r[a]["tried"] += m["outcome"] != "impossible"
                     r[a]["landed"] += ok
+    if record_on:
+        from .conflict import STATUSES
+        for e in entries:
+            if e["kind"] != "change" or e["parameter"] not in status:
+                continue
+            old = STATUSES[status[e["parameter"]]]
+            status[e["parameter"]] += e["change"] // MICRO
+            new = STATUSES[status[e["parameter"]]]
+            parties = e["parameter"].split(".", 1)[1].rsplit("_", 1)[0].split("_")
+            if old == "active_war" and new == "ceasefire":
+                for p in parties:
+                    if p in c:
+                        c[p]["ceasefires_made"] += 1
+            elif old in ("ceasefire", "settled") and new == "active_war" and e["actor"] in c:
+                c[e["actor"]]["ceasefires_broken"] += 1
     for e in entries:
         if e["cause_type"] == "conflict" and e["parameter"].endswith("_started") and e["change"] > 0 and e["actor"] in c:
             c[e["actor"]]["wars_started"] += 1

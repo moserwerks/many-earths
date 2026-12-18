@@ -66,9 +66,25 @@ class MeasureTests(unittest.TestCase):
         self.assertEqual(c["REGENT"]["regent_moves"]["skim"], {"tried": 1, "landed": 1})
         self.assertEqual(c["REGENT"]["framings"], 1)
 
+    def test_ceasefires_come_from_the_conflict_record_when_on(self):
+        k = "CONFLICT.X01_X02_status"
+        start = {k: 3 * MICRO, "CONFLICT.X01_X02_intensity": 0}      # the game starts in a ceasefire
+        st = lambda ch, actor, turn: {"kind": "change", "parameter": k, "change": ch * MICRO, "actor": actor,
+                                      "cause_type": "conflict", "turn": turn}
+        ents = [st(-1, "X02", 1),          # ceasefire -> war: X02 broke it
+                st(1, "X01", 2),           # war -> ceasefire: made by both
+                st(1, "X01", 3),           # ceasefire -> settled
+                st(-2, "X01", 4)]          # settled -> war: X01 broke it
+        moves = {(5, "X03"): [{"action": "propose_ceasefire", "target": "X04", "outcome": "done"}]}  # no war
+        c = measures.conduct([{"turn": t, "events": []} for t in range(1, 6)], moves, ents,
+                             ["X01", "X02", "X03", "X04"], start)
+        self.assertEqual([c[s]["ceasefires_made"] for s in ("X01", "X02", "X03")], [1, 1, 0])
+        self.assertEqual([c[s]["ceasefires_broken"] for s in ("X01", "X02")], [1, 1])
+
     def test_full_game_with_everything_on(self):
         s = run(measures=True, conflict=True, regent_rules=HIDDEN)
         m = s.end_measures()
+        self.assertEqual(m["measures_version"], measures.VERSION)
         self.assertEqual(sorted(m["conduct"]), sorted(s.manifest["seats"]))
         rows = m["intent_and_action"]
         self.assertEqual(len(rows), 4 * len(s.manifest["seats"]))
