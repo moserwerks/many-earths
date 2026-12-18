@@ -265,7 +265,9 @@ def verify_rulings(rec, world, points_all, rules, manifest):
             raise ReplayMismatch(f"turn {rec['turn']}: rulings do not match the legal actions")
 
 
-def apply_turn(world, ledger, queue, rec, rules, seeds, graph):
+def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
+    """rolls_out, if a list, gets every roll made this turn, failures included. A roll whose result
+    changes nothing writes no ledger entry, so this is the only place a failed roll is kept."""
     turn = rec["turn"]
     snap = world.clone_values()
     pending = []
@@ -288,6 +290,9 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph):
             label = classify(raw, r["dice"], r["dc"], r["modifier"])
             detail = {"dice": r["dice"], "dc": r["dc"], "mod": r["modifier"], "adv": r["advantage"],
                       "rolled": rolled, "kept": raw, "odds": r["odds"], "outcome": label}
+            if rolls_out is not None:
+                rolls_out.append({"turn": turn, "seat": r["seat"], "action": r["action"],
+                                  "target": r["target"], **detail})
         outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": label})
         for e in r["entries"]:
             ch = scaled(e["change"], label)

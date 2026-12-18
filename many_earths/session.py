@@ -45,6 +45,7 @@ class _Earth:
         self.start = dict(self.world.values)
         self.graph = Graph(rules["graph"])
         self.ledger, self.queue, self.records = Ledger(), [], []
+        self.rolls, self.snapshots = [], []
         self.last_turn = {}
         self.head = sha256_hex((GENESIS + hash_record(manifest)).encode("ascii"))
         self.seats = {s: ScriptedSeat(s, master, rules["menu"], is_regent=(s == REGENT)) for s in manifest["seats"]}
@@ -64,7 +65,9 @@ class _Earth:
             plug.pending = notes.get(seat, "")
         pts = self.points()
         rec = produce_turn(turn, self.world, self.seats, self.rules, pts, self.last_turn, self.manifest, 0)
-        self.last_turn = apply_turn(self.world, self.ledger, self.queue, rec, self.rules, self.seeds, self.graph)
+        self.last_turn = apply_turn(self.world, self.ledger, self.queue, rec, self.rules, self.seeds, self.graph,
+                                    rolls_out=self.rolls)
+        self.snapshots.append(dict(self.world.values))
         self.head = sha256_hex((self.head + self.ledger.head + hash_record(rec)).encode("ascii"))
         self.records.append(rec)
         return rec
@@ -247,7 +250,20 @@ class Session:
                           "world_code": self.manifest["master_seed_hex"], "your_seat": self.me,
                           "ai_seats": self.ai_seats, "ai_models_as_typed": self.labels,
                           "turns_played": self.turn - 1, "game_head": self.game.head,
-                          "records": self.game.records, "ledger": self.game.ledger.entries}).decode("ascii")
+                          "records": self.game.records, "ledger": self.game.ledger.entries,
+                          "regent_player": self.regent_player(), "how_to_verify": "docs/VERIFY.md",
+                          "number_scale": MICRO, "control_head": self.control.head,
+                          "both_earths": {"start": {"game": self.game.start, "control": self.control.start},
+                                          "turns": [{"turn": i + 1, "game": g, "control": c} for i, (g, c) in
+                                                    enumerate(zip(self.game.snapshots, self.control.snapshots))]},
+                          "rolls": {"game": self.game.rolls, "control": self.control.rolls}}).decode("ascii")
+
+    def regent_player(self):
+        if self.me == REGENT:
+            return "human (your_seat)"
+        if REGENT in self.ai_seats:
+            return self.labels.get(REGENT) or "AI model (not named)"
+        return "built-in script"
 
 
 def extract_note(reply):

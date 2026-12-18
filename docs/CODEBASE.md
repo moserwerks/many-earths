@@ -298,7 +298,7 @@ def seating(assign_seed: bytes, models: list[str], seats: list[str], run: int):
 
 ## Fingerprints and the log
 
-Three mechanisms make the record tamper-evident: commitments for sealed content, a hash chain for the log, and signatures for authorship.
+The exact formulas, as built, are in [VERIFY.md](VERIFY.md); the sketch below is the original design. Three mechanisms make the record tamper-evident: commitments for sealed content, a hash chain for the log, and signatures for authorship.
 
 ```python
 def commit(content: str, salt: bytes) -> str:

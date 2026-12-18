@@ -1,0 +1,51 @@
+# How to check a game record
+
+Everything here can be checked with any SHA-256 library and a JSON parser. The reference code is
+`many_earths/canon.py`, `ledger.py`, `commits.py`, `seeds.py` and `engine.py`; the test
+`tests/test_verify_doc.py` re-implements this page with nothing but `hashlib` and `json` and checks it
+against a played game, so this page and the code cannot drift apart.
+
+## Numbers: read them as exact integers
+
+Stored values are whole numbers: the real value times 1,000,000 (`number_scale` in an export). A large
+economy is then bigger than 2^53, the largest whole number a JavaScript number (a double) holds exactly.
+**Parse with exact integers** (Python's `json`, or in JavaScript a BigInt-aware parser such as
+`JSON.parse` with a source-text reviver, or `json-bigint`). A file that went through plain JavaScript
+numbers has rounded values, and their hashes will not match. No floats appear in any hashed record.
+
+## Canonical JSON
+
+`canonical(x)` = JSON with keys sorted, separators `,` and `:` (no spaces), ASCII only (`\uXXXX`
+escapes), no NaN or floats. `hash(x)` = SHA-256 of those bytes, as 64 lowercase hex characters.
+
+## Ledger entries
+
+- `entry.hash` = `hash(entry without its "hash" field)`. The body includes `prev_hash`.
+- `prev_hash` of entry 1 is 64 zeros; of entry n it is the `hash` of entry n-1.
+- Entry ids run 1, 2, 3 with no gaps.
+
+## Game head (one per Earth)
+
+- Start: `head = sha256_hex(ascii(64 zeros + hash(manifest)))`
+- After each turn: `head = sha256_hex(ascii(head + ledger_head + hash(turn_record)))`, where
+  `ledger_head` is the hash of the last ledger entry after that turn and `turn_record` is that turn's
+  record (commitments, reveals, rulings, events).
+- So the last ledger hash is not the game head; the head also binds the manifest and every turn record.
+  The Control Earth has its own head (`control_head`) from its own manifest.
+
+## Sealed notes
+
+`commitment = sha256_hex(b"many-earths/note/v1|" + salt + utf8(text))`, where `salt` is the 32 raw
+bytes of the revealed salt hex (not the hex text).
+
+## Organiser secret
+
+`organiser_commitment = sha256_hex(b"many-earths/organiser-secret/v1|" + secret)`, with `secret` as 32
+raw bytes. The commitment is in the manifest before play; the secret is revealed in the export.
+
+## Dice
+
+Dice are named per action in `rules/action_menu.json` (1d20, 2d10, 1d100, 3d6 and so on). A single die of
+20 or more faces has natural criticals: on 1d20 a natural 20 always succeeds strongly and a natural 1
+always fails; on 1d100, 96 to 100 and 1 to 5. Several dice have no natural criticals. Every roll, failures
+included, is listed under `rolls` in an export (a failed roll changes nothing, so it writes no ledger entry).
