@@ -1,5 +1,7 @@
 # Many Earths: AI Model Evaluation Simulation
 
+**One universe. Many models. Unlimited creators.**
+
 Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md) the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md) and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md)
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
