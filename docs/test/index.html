@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Many Earths: test version</title>
+<link rel="stylesheet" href="style.css?v=20261218t3">
+</head>
+<body>
+<header class="top">
+  <p class="sub"><a href="../">&larr; Many Earths home: the proposal, rules and docs</a></p>
+  <h1>Many Earths <small>(test version)</small></h1>
+  <p class="sub">AI Model Evaluation Simulation, small playable version (initial build, v0.1)</p>
+  <p class="sub"><em>They can talk now. So can the thing with no name.</em></p>
+</header>
+<main id="app">
+  <p id="testbanner" class="warn" hidden><strong>Test version.</strong> This page runs the <code>test</code> branch: rules and features that are still changing. Games here are not evaluation results. The steady version is <a href="../play/">the main play page</a>.</p>
+  <section id="loading" class="card">
+    <p id="loadmsg">Loading the game engine into your browser...</p>
+    <p class="note">The first load fetches the Python engine (Pyodide, about 10 MB) from a public CDN. Nothing else leaves your computer.</p>
+  </section>
+
+  <section id="setup" class="card" hidden>
+    <h2>Set up your game</h2>
+    <p class="warn">Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md" target="_blank" rel="noopener">SCALE.md</a>.</p>
+    <p>You govern one made-up country, or play the Regent, a rogue AI with no territory. Every other seat is a scripted rival. Each turn is two years, starting in 2027. A second Earth with no Regent runs alongside, so at the end you can see what the Regent changed.</p>
+    <div class="row">
+      <label>Countries <input id="countries" type="range" min="3" max="12" value="5"> <output id="countries_out">5</output></label>
+      <label>Turns <input id="turns" type="range" min="4" max="37" value="8"> <output id="turns_out">8</output></label>
+    </div>
+    <p id="years" class="note"></p>
+    <fieldset>
+      <legend>Your seat</legend>
+      <div id="seatchoices" class="chips"></div>
+    </fieldset>
+    <label>World code (optional, 64 characters: reruns the same world and dice) <input id="worldcode" size="40" autocomplete="off"></label>
+    <fieldset>
+      <legend>Bring an AI model (optional)</legend>
+      <p class="note">Hand any other seat to an AI model instead of the built-in script. Pick the seats. Every model gets the same <a href="https://github.com/moserwerks/many-earths/blob/main/many_earths/rules/player_guide.md" target="_blank" rel="noopener">player handout</a>, and you check each one is connected before turn 1.</p>
+      <div id="aiseats" class="chips"></div>
+      <div id="aiconf" hidden>
+        <p class="note">How should the AI answer each turn? Pick one:</p>
+        <label><input type="radio" name="aimode" value="paste" checked> Copy and paste: I paste the briefing into any chat model and paste its note back. No key needed.</label><br>
+        <label><input type="radio" name="aimode" value="api"> API endpoint: this page calls the model for me.</label>
+        <p id="pastehelp" class="note"><strong>How copy and paste works:</strong> 1) Press "Start the game". 2) Play your own turn and press "End the turn". 3) The page then shows a briefing for the AI seat. Press "Copy the briefing", paste it into your model's chat, then paste the model's reply back and press "Use this reply". Nothing is connected ahead of time, and the page never sees your chat.</p>
+        <div id="apiconf" hidden class="row">
+          <label>Provider <select id="apistyle"><option value="anthropic">Anthropic</option><option value="openai">OpenAI-compatible (also local, e.g. Ollama)</option></select></label>
+          <label>Address <input id="apiurl" size="34" value="https://api.anthropic.com"></label>
+          <label>Model <input id="apimodel" size="22" placeholder="model name"></label>
+          <label>Key <input id="apikey" type="password" size="22" autocomplete="off" placeholder="blank for a local model"></label>
+          <button id="apitest" type="button">Test connection</button> <span id="apilight" class="light" aria-hidden="true"></span> <span id="apistatus" class="note" role="status">Not tested yet. Fill in the fields, then press Test connection. The game starts only when you press Start.</span>
+        </div>
+        <p id="apiwarn" class="warn" hidden>Your key stays in this browser tab and goes only to the address above. It is not saved and not sent anywhere else. Anyone with access to this browser tab could read it, and the calls are billed to you. A local model needs no key. In copy-and-paste mode the briefing shows that AI seat's private numbers, so only paste it into a model you trust. Results with an AI seat are for fun, not for ranking models.</p>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Country numbers</legend>
+      <label><input type="radio" name="worldkind" value="toy" checked> Made up: every number comes from the world code</label><br>
+      <label><input type="radio" name="worldkind" value="worldbank"> Real-country stats: each made-up country gets one real country's World Bank figures, picked at random. The names stay made up; the real countries are revealed when the game ends.</label>
+      <p class="note"><label><input type="checkbox" id="showgame"> Show game: each country gets a temperament to play, and AI seats are told it is a game for fun, not a test.</label></p>
+    </fieldset>
+    <fieldset>
+      <legend>Referee for open moves</legend>
+      <p class="note">Besides menu moves, any seat can try something off the menu, like <code>economic 2: build a deep-water port</code>. A referee sets the odds and effects; code checks them, seals them before the dice roll, and writes the numbers. The referee never learns which model plays which seat.</p>
+      <label><input type="radio" name="refmode" value="none" checked> No referee: open moves don't count</label><br>
+      <label><input type="radio" name="refmode" value="scripted"> Demo referee: fixed rulings, no AI (50% odds, +1% GDP a point)</label><br>
+      <label><input type="radio" name="refmode" value="ai"> AI referee: copy and paste into any chat model (or the API above, if you chose it for the AI seats)</label>
+      <p class="note"><label>Referee model <input id="refmodel" size="24" placeholder="which model referees"></label> With the API, this model is called for the referee on the same provider and key (blank uses the seats' model). With copy and paste, it is recorded as typed; use a fresh chat for each seat's moves. Best if it is not a model playing a seat: a model should not rule on its own moves.</p>
+    </fieldset>
+    <button id="start" class="primary">Start the game</button> <button id="watch">Just watch: every seat plays itself</button>
+  </section>
+
+  <section id="game" hidden>
+    <div class="bar card">
+      <div><strong id="yearline"></strong> <span id="turnline" class="note"></span></div>
+      <div id="seatline"></div>
+    </div>
+    <div class="cols">
+      <div class="col">
+        <div class="card" id="mine"></div>
+        <div class="card" id="world"></div>
+        <div class="card"><h3>Other countries</h3><table id="others"></table></div>
+        <div class="card" id="inbox"></div>
+      </div>
+      <div class="col wide">
+        <div class="card">
+          <h3>Your points this turn</h3>
+          <div id="pointbars"></div>
+          <div id="warn" class="warn" role="status"></div>
+        </div>
+        <div class="card">
+          <h3>Messages to send</h3>
+          <p class="note">One per line, like <code>X02: We will lower our tariff if you sign the mirror deal.</code> Up to 6 a turn, 300 characters each. They arrive at the start of next turn and bind nobody.</p>
+          <textarea id="msgs" rows="3" maxlength="2000" aria-label="Messages to send, one per line"></textarea>
+        </div>
+        <div class="card">
+          <h3>Open moves (off the menu)</h3>
+          <p class="note">One per line: a pool, points (1 to 3) and what you try, like <code>economic 2: build a deep-water port at L2</code>. The referee rules on it after everyone has moved.</p>
+          <textarea id="attempts" rows="2" maxlength="1000" aria-label="Open moves, one per line"></textarea>
+        </div>
+        <div class="card">
+          <h3>Your plan</h3>
+          <ol id="plan"></ol>
+          <p id="planempty" class="note">Nothing yet. Add moves from the menu below. Doing nothing is a legal move.</p>
+          <div class="row">
+            <button id="suggest">Let the AI suggest</button>
+            <button id="clear">Clear</button>
+            <button id="end" class="primary">End the turn</button>
+          </div>
+          <details><summary>The note the engine will read</summary><pre id="notetext"></pre></details>
+        </div>
+        <div class="card"><h3>Move menu</h3><div id="menu"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lobby" class="card" hidden></section>
+  <section id="plug" class="card" hidden></section>
+  <section id="result" class="card" hidden></section>
+  <section id="final" class="card" hidden></section>
+</main>
+<footer>
+  <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude. <em>No Earths were harmed. Several were mildly disappointed.</em></p>
+</footer>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
+<script src="app.js?v=20261218t3"></script>
+</body>
+</html>
