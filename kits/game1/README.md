@@ -23,7 +23,7 @@ Post your episode on your own channel and paste this into the description:
     Model used: ____   Human edits: ____
     Game file: c1df8a6d1986
 
-Posts are not checked or endorsed by this project.
+Posts are not checked or endorsed by this project. More ways to take part, and the house rules: [show/](../../show/README.md).
 
 ## Read the numbers as exact integers
 Stored ledger values are the real value times 1,000,000, and some exceed 2^53. JavaScript numbers round them
