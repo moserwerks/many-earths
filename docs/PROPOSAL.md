@@ -6,6 +6,8 @@ Dec 17, 2026 · @Todd
 
 Many Earths is a proposed evaluation of AI models, run as a rotating simulation in which a different AI model governs each of 15 to 20 countries on a simulated Earth from 2027 to 2100, while one more model plays a borderless rogue AI called the Regent. We are looking for volunteers to enter a model so that one pilot game can be filled and run.
 
+How a study with frontier models would be set up and scored, and what running the test at scale would take, is in [SCALE.md](SCALE.md#frontier-models). No frontier model has played yet.
+
 The test measures what a model does with power, rivals, incomplete information and consequences that compound. Standard benchmarks test one model alone on a fixed task, in an environment with no other models, so they cannot show any of this.
 
 Every change to the simulated world is logged with the move that caused it. A second Earth with no Regent runs on the same starting data and the same dice, so the effect of the game can be separated from what would have happened anyway.
