@@ -15,6 +15,9 @@ import sys
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[2] / "many_earths" / "data" / "news"
+HINT = re.compile(r"\b(1[89]\d\d|20\d\d|January|February|March|April|May|June|July|August|September|October|"
+                  r"November|December|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|yesterday|today|"
+                  r"tonight|tomorrow|last (?:week|month|year)|next (?:week|month|year))\b", re.I)
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 
@@ -67,6 +70,10 @@ def main():
     p = OUT / f"{doc['id']}.json"
     p.write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(p, len(doc["items"]))
+    for i, it in enumerate(doc["items"]):          # Dredd N4: hindsight hints for the human checker to read
+        if HINT.search(it["title"]):
+            print(f"  check item {i}: {it['title'][:100]}")
+    print("Then: check by hand, set verified, and run python -m many_earths.news freeze")
 
 
 if __name__ == "__main__":

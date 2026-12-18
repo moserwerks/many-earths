@@ -129,11 +129,11 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
     if "news" in manifest:
         try:
-            want_news = news_spec(derive(master, "news"))
+            want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))
         except ValueError:
-            raise ReplayMismatch("manifest: the news library is missing or out of shape")
+            raise ReplayMismatch("manifest: this news library version is missing")
         if manifest["news"] != want_news:
-            raise ReplayMismatch("manifest: the news day, its file or the news library differ from this engine's")
+            raise ReplayMismatch("manifest: the news day does not follow from the world code and library version")
     if manifest["player_guide_sha256"] != guide_hash():
         raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
     if manifest["variations"]["goals"] not in GOAL_MODES:

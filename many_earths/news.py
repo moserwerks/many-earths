@@ -1,8 +1,11 @@
 """News library: one small file per day in history, used as a game's starting headlines (test branch).
 
-A game with news on draws one file from the library, seeded from the world code, so the same code gives the same
-day and a replay can check it. The manifest records the file's id, its sha256, its tier and the library's sha256;
-check_manifest recomputes all four. Seats see the headlines (title, source, kind) and never the date, the label or
+The library is versioned (Dredd N1). library.json lists frozen versions, each a map of day id -> {sha256, tier};
+a version is never changed once written, only new ones are added (python -m many_earths.news freeze). A game draws
+one day from the current version's id list, seeded from the world code. The manifest records the version name, the
+day's id, its sha256 and its tier; check_manifest recomputes them from library.json alone, so a game stays checkable,
+and an old world code still draws the same day, after the library grows. The export carries the drawn day's file
+itself, so its headlines can be checked by sha256 even after the file on disk changes. Seats see the headlines (title, source, kind) and never the date, the label or
 the links until the game ends, since a date or a URL gives the day away.
 
 Headlines are untrusted text. They are cleaned when loaded (plain text, control characters removed, at most 200
@@ -23,6 +26,7 @@ from pathlib import Path
 from .seeds import uniform
 
 NEWS_DIR = Path(__file__).with_name("data") / "news"
+VERSIONS_FILE = "library.json"
 TIERS = {"A": "newspaper headline", "B": "event summary", "C": "news summary"}
 MAX_ITEMS, MAX_TITLE, MAX_FIELD = 25, 200, 120
 _DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -34,6 +38,7 @@ def clean(s, cap):
     if not isinstance(s, str):
         raise ValueError("news text must be a string")
     s = "".join(ch if unicodedata.category(ch)[0] != "C" else " " for ch in s)
+    s = re.sub(r"`{3,}", "'", s)                      # N2: no fence breaks inside the briefing's json block
     s = re.sub(r"\s+", " ", s).strip()
     return s if len(s) <= cap else s[:cap - 3].rstrip() + "..."
 
@@ -67,8 +72,13 @@ def parse(raw: bytes, name: str = "?"):
                       "cites": clean(it.get("cites", ""), MAX_FIELD), "url": _url(it.get("url")),
                       "date": it["date"] if _DATE.match(str(it.get("date", ""))) else d["date"],
                       "tier": it["tier"], "topic": clean(it.get("topic", ""), 40)})
+    page = d.get("page", "")
+    if page:
+        _url(page)                                     # N3: same rule as item links
+    if not isinstance(d.get("verified", ""), str):
+        raise ValueError(f"{name}: verified must be a name or blank")
     return {"id": d["id"], "date": d["date"], "label": clean(d.get("label", ""), MAX_FIELD), "tier": d["tier"],
-            "licence": clean(d["licence"], 1000), "page": d.get("page", ""),
+            "licence": clean(d["licence"], 1000), "page": page,
             "verified": clean(d.get("verified", ""), MAX_FIELD), "items": items}
 
 
@@ -77,6 +87,8 @@ def library(directory=None):
     directory = Path(directory) if directory else NEWS_DIR
     out = {}
     for p in sorted(directory.glob("*.json")):
+        if p.name == VERSIONS_FILE:
+            continue
         raw = p.read_bytes()
         d = parse(raw, p.name)
         if d["id"] != p.stem:
@@ -86,22 +98,62 @@ def library(directory=None):
     return out, lib
 
 
-def news_spec(seed: bytes, directory=None):
-    """The manifest's news entry: one day drawn from the library by the seed."""
-    files, lib = library(directory)
-    if not files:
-        raise ValueError("the news library is empty")
-    ids = sorted(files)
+def versions(directory=None):
+    """library.json: {"current": name, "versions": {name: {day id: {"sha256", "tier"}}}}."""
+    directory = Path(directory) if directory else NEWS_DIR
+    v = json.loads((directory / VERSIONS_FILE).read_text(encoding="utf-8"))
+    if v["current"] not in v["versions"]:
+        raise ValueError("library.json: current version is not listed")
+    return v
+
+
+def news_spec(seed: bytes, directory=None, version=None):
+    """The manifest's news entry: one day drawn by the seed from a frozen library version (default: current)."""
+    v = versions(directory)
+    name = version or v["current"]
+    if name not in v["versions"] or not v["versions"][name]:
+        raise ValueError(f"news library version {name} is not listed or is empty")
+    days = v["versions"][name]
+    ids = sorted(days)
     pick = ids[uniform(seed, "news|day", len(ids))]
-    sha, d = files[pick]
-    return {"id": pick, "sha256": sha, "tier": d["tier"], "library_sha256": lib}
+    return {"library": name, "id": pick, "sha256": days[pick]["sha256"], "tier": days[pick]["tier"]}
+
+
+def freeze(directory=None):
+    """Add a new library version from the files on disk, if they differ from the current one. Old versions stay."""
+    directory = Path(directory) if directory else NEWS_DIR
+    files, _ = library(directory)
+    now = {k: {"sha256": sha, "tier": d["tier"]} for k, (sha, d) in sorted(files.items())}
+    path = directory / VERSIONS_FILE
+    v = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"current": "", "versions": {}}
+    if v["current"] and v["versions"][v["current"]] == now:
+        return v["current"]
+    name = f"news-{len(v['versions']) + 1}"
+    v["versions"][name], v["current"] = now, name
+    path.write_text(json.dumps(v, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    return name
+
+
+def day_file(spec, directory=None):
+    """The drawn day's file exactly as stored, for the export (checked by its sha256)."""
+    directory = Path(directory) if directory else NEWS_DIR
+    p = directory / f"{spec['id']}.json"
+    raw = p.read_bytes() if p.exists() else b""
+    if hashlib.sha256(raw).hexdigest() != spec["sha256"]:
+        raise ValueError("this game's news file is not in the library, or it changed")
+    return raw.decode("utf-8")
+
+
+def check_day_file(spec, text):
+    """For a checker holding an export: the embedded file matches the manifest's sha256 and loads cleanly."""
+    raw = text.encode("utf-8")
+    if hashlib.sha256(raw).hexdigest() != spec["sha256"]:
+        raise ValueError("embedded news file does not match the manifest")
+    return parse(raw, spec["id"])
 
 
 def _day(spec, directory=None):
-    files, _ = library(directory)
-    if spec["id"] not in files or files[spec["id"]][0] != spec["sha256"]:
-        raise ValueError("this game's news file is not in the library, or it changed")
-    return files[spec["id"]][1]
+    return parse(day_file(spec, directory).encode("utf-8"), spec["id"])
 
 
 def headlines(spec, directory=None):
@@ -124,3 +176,11 @@ def reveal(spec, directory=None):
     d = _day(spec, directory)
     return {"id": d["id"], "date": d["date"], "label": d["label"], "licence": d["licence"], "page": d["page"],
             "verified": d["verified"], "items": d["items"]}
+
+
+if __name__ == "__main__":
+    import sys
+    if sys.argv[1:] == ["freeze"]:
+        print(freeze())
+    else:
+        print("usage: python -m many_earths.news freeze")

@@ -25,6 +25,8 @@ function el(tag, attrs, ...kids) {
 function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) { const e = $(s); if (e) e.hidden = s !== id; } }
 function pretty(p) { return p.replace(/_/g, " "); }
 
+function bothNote() { const b = $("bothnote"); if (b) b.hidden = !($("news").checked && worldKind() === "worldbank"); }
+document.addEventListener("change", (e) => { if (e.target && (e.target.id === "news" || e.target.name === "worldkind")) bothNote(); });
 const TESTPAGE = /\/test\/?$|\/test\/index\.html$/.test(location.pathname);
 // ---------- loading ----------
 async function boot() {

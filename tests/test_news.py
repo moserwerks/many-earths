@@ -20,10 +20,12 @@ def day(i=0, **over):
     return d
 
 
-def write_lib(days):
-    tmp = Path(tempfile.mkdtemp())
+def write_lib(days, tmp=None, freeze=True):
+    tmp = tmp or Path(tempfile.mkdtemp())
     for d in days:
         (tmp / f"{d['id']}.json").write_text(json.dumps(d), encoding="utf-8")
+    if freeze:
+        news.freeze(tmp)
     return tmp
 
 
@@ -43,8 +45,12 @@ class LibraryTests(unittest.TestCase):
         self.assertLessEqual(len(out["title"]), news.MAX_TITLE)
         self.assertFalse(re.search(r"[\x00-\x1f\x7f\u202e]", out["title"] + out["source"]))
 
+    def test_backtick_runs_cannot_break_the_fence(self):
+        d = day(items=[{"title": "a ``` b ```` c", "source": "s", "url": "https://example.org/", "tier": "B"}])
+        self.assertNotIn("```", news.parse(json.dumps(d).encode())["items"][0]["title"])
+
     def test_bad_files_are_refused(self):
-        for bad in (day(tier="Z"), day(items=[]), day(licence=""), day(id="../etc"),
+        for bad in (day(tier="Z"), day(page="javascript:alert(1)"), day(verified=5), day(items=[]), day(licence=""), day(id="../etc"),
                     day(items=[{"title": "x", "url": "javascript:alert(1)", "tier": "B"}]),
                     day(items=[dict(day()["items"][0]) for _ in range(news.MAX_ITEMS + 1)])):
             with self.assertRaises(ValueError):
@@ -64,9 +70,9 @@ class GameTests(unittest.TestCase):
 
     def test_manifest_records_the_day_and_replay_checks_it(self):
         m = engine.make_manifest("g", 3, 2, M, S, news=True)
-        self.assertEqual(set(m["news"]), {"id", "sha256", "tier", "library_sha256"})
+        self.assertEqual(set(m["news"]), {"library", "id", "sha256", "tier"})
         engine.check_manifest(m, bytes.fromhex(S))
-        for k, v in (("id", "2021-03-23-suez"), ("sha256", "0" * 64), ("library_sha256", "0" * 64)):
+        for k, v in (("id", "2021-03-23-suez"), ("sha256", "0" * 64), ("library", "news-999"), ("tier", "A")):
             bad = json.loads(json.dumps(m))
             bad["news"][k] = v if bad["news"][k] != v else "2008-09-15-lehman"
             with self.assertRaises(engine.ReplayMismatch):
@@ -74,10 +80,36 @@ class GameTests(unittest.TestCase):
 
     def test_a_changed_news_file_is_caught(self):
         m = engine.make_manifest("g", 3, 2, M, S, news=True)
-        lib = write_lib([day(0)])
+        lib = write_lib([day(0)], freeze=False)
+        (lib / "library.json").write_text(json.dumps(news.versions()), encoding="utf-8")
         with mock.patch.object(news, "NEWS_DIR", lib):
-            with self.assertRaises(engine.ReplayMismatch):
-                engine.check_manifest(m, bytes.fromhex(S))
+            with self.assertRaises(ValueError):
+                news.headlines(m["news"])
+
+    def test_growing_the_library_keeps_old_games_and_old_codes(self):
+        """Dredd N1: a new version leaves old manifests checkable and old codes drawing the same day."""
+        lib = write_lib([day(i) for i in range(3)])
+        with mock.patch.object(news, "NEWS_DIR", lib):
+            old = engine.make_manifest("g", 3, 2, M, S, news=True)
+            write_lib([day(i) for i in range(3, 6)], lib)
+            self.assertEqual(news.versions()["current"], "news-2")
+            engine.check_manifest(old, bytes.fromhex(S))
+            self.assertEqual(news.news_spec(bytes.fromhex(M), version="news-1")["id"], old["news"]["id"])
+            self.assertEqual(engine.make_manifest("g", 3, 2, M, S, news=True)["news"]["library"], "news-2")
+
+    def test_export_embeds_the_day_file(self):
+        s = session.Session(3, "X01", 1, M, S, news=True)
+        s.play(s.suggest())
+        e = json.loads(s.export())
+        d = news.check_day_file(s.manifest["news"], e["news_file"])
+        self.assertEqual(d["id"], s.manifest["news"]["id"])
+        with self.assertRaises(ValueError):
+            news.check_day_file(s.manifest["news"], e["news_file"] + " ")
+
+    def test_checked_in_versions_match_the_files(self):
+        v = news.versions()
+        files, _ = news.library()
+        self.assertEqual(v["versions"][v["current"]], {k: {"sha256": sha, "tier": d["tier"]} for k, (sha, d) in files.items()})
 
     def test_every_seat_gets_the_same_news_and_no_date_until_the_end(self):
         s = session.Session(4, "X01", 2, M, S, news=True)

@@ -520,7 +520,8 @@ class Session:
                           "rolls": {"game": self.game.rolls, "control": self.control.rolls},
                           "story_cards": self.story_cards(), "messages": self.game.messages,
                           "variation": {"temperaments": {c: t[0] for c, t in self.temperaments.items()}},
-                          **({"news_day": __import__("many_earths.news", fromlist=["reveal"]).reveal(self.manifest["news"])}
+                          **({"news_day": __import__("many_earths.news", fromlist=["reveal"]).reveal(self.manifest["news"]),
+                                "news_file": __import__("many_earths.news", fromlist=["day_file"]).day_file(self.manifest["news"])}
                              if self.manifest.get("news") else {})}).decode("ascii")
 
     def story_cards(self):
