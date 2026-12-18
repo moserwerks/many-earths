@@ -317,7 +317,10 @@ function showResult(out, problems, watching) {
   }
   for (const [seat, x] of Object.entries(r.ai || {})) sec.append(el("p", { class: "note" }, `${seat}${x.model ? " (" + x.model + ")" : ""} reply read: ${x.accepted} action${x.accepted === 1 ? "" : "s"} accepted, ${x.ignored} line${x.ignored === 1 ? "" : "s"} ignored${x.dropped ? ", " + x.dropped + " dropped for cost" : ""}.`));
   for (const p of problems) sec.append(el("p", { class: "note" }, p));
-  for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "")));
+  const eventText = (e) => e.event === "void_deal"
+    ? `Your ${pretty(e.action)} with ${e.partner} did not count: they did not write the matching line (for trade, their gives must equal your gets, word for word).`
+    : pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "");
+  for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + eventText(e)));
   sec.append(el("h3", {}, "What changed (that you can see)"));
   sec.append(el("table", {}, r.changes.map((c) => el("tr", {}, el("td", {}, c.parameter.replace(".", " ").replace(/_/g, " ")), el("td", { class: "n " + (c.rel >= 0 ? "up" : "down") }, pct(c.rel))))));
   if (watching) { sec.append(el("p", {}, el("button", { class: "primary", onclick: () => watchTurn(false) }, "Next turn"), " ", el("button", { onclick: () => watchTurn(true) }, "Run to the end"))); show("result"); return; }

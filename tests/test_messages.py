@@ -75,3 +75,29 @@ class DeliveryTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FeedbackTests(unittest.TestCase):
+    """Players are told about lines that did not count, and are shown the allowed values."""
+
+    def test_void_deal_is_reported_back_next_turn(self):
+        s = session.Session(4, "X01", 2, M, S)
+        s.play("ACTION trade_deal partner=X02 gives=oil gets=food\nACTION fund_programme sector=farming amount=5\n")
+        last = s.game.last_turn["X01"]
+        void = [o for o in last if o["outcome"] == "void"]
+        self.assertEqual(len(void), 1)
+        self.assertEqual(void[0]["partner"], "X02")
+        self.assertIn("void", json.dumps(json.loads(s.prompt("X01").split("```json\n")[1].split("\n```")[0])
+                                      ["your_moves_last_turn"]))
+
+    def test_prompt_lists_choices_for_every_parameter(self):
+        s = session.Session(4, "X01", 2, M, S)
+        brief = json.loads(s.prompt("X01").split("```json\n")[1].split("\n```")[0])
+        for m in brief["your_menu"]:
+            for p in m["params"]:
+                self.assertIn(p, m["choices"], (m["action"], p))
+        fund = next(m for m in brief["your_menu"] if m["action"] == "fund_programme")
+        self.assertIn("food", fund["choices"]["sector"])
+        self.assertNotIn("agriculture", fund["choices"]["sector"])
+        trade = next(m for m in brief["your_menu"] if m["action"] == "trade_deal")
+        self.assertIn("word for word", trade["choices"]["note"])

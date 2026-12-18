@@ -337,7 +337,29 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         if e["kind"] == "change":
             e["change"] = world.apply(e["parameter"], e["change"])
         ledger.append(e)
+    for seat, notes in notices(rec).items():           # after the moves, so move outcomes keep their order
+        outcomes.setdefault(seat, []).extend(notes)
     return outcomes
+
+
+VOID_WHY = "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets)"
+
+
+def notices(rec):
+    """What each seat is told about lines that never became moves: deals that did not mirror, lines
+    the parser could not read, moves dropped for overspending. Told back next turn in last_turn."""
+    out = {}
+    for e in rec["events"]:
+        seat = e.get("seat")
+        if e["event"] == "void_deal":
+            out.setdefault(seat, []).append({"action": e["action"], "partner": e["partner"],
+                                             "outcome": "void", "why": VOID_WHY})
+        elif e["event"] == "rejected_line":
+            out.setdefault(seat, []).append({"line": e["line"], "outcome": "not understood", "why": e["reason"]})
+        elif e["event"] == "overspend_dropped":
+            out.setdefault(seat, []).append({"action": e["action"], "outcome": "dropped",
+                                             "why": "not enough points left in that pool"})
+    return out
 
 
 def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", max_parallel=16, deadline_s=300.0):
