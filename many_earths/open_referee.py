@@ -27,6 +27,10 @@ ODDS_MIN, ODDS_MAX = 5, 95
 MAX_EFFECTS = 4
 PER_POINT_PPM = 30000          # each point spent allows up to 3% change per effect
 FORBIDDEN = ("population",)    # no open move may change how many people there are
+# game 6 (Dredd C2): records and market machinery move only by their own rules, never by a ruling
+LOCKED_OWNERS = ("REGENT", "CONFLICT", "MARKETS")
+LOCKED_IDS = ("systems_down", "cyber_defence", "market_index", "base_rate", "bond_yield", "bond_pressure",
+              "short_position", "debt", "military_reserve")
 REASON_MAX = 300
 MAX_TRIES = 2
 RAW_MAX = 20000                # a longer answer is refused (Dredd R4); it is stored cut to RAW_MAX + 1
@@ -43,7 +47,8 @@ For each move decide:
 - odds: the whole-percent chance of success, from 5 to 95. Be realistic: big or unlikely aims get low odds.
 - effects: 1 to 4 changes if it succeeds. Each is a parameter from the list below and a percent change of its
   current value. Each percent may be at most 3 times the points spent (2 points allows up to 6%). Never change
-  a population parameter.
+  a population parameter, a CONFLICT or MARKETS record, or debt, bond yields, the stock index, the base rate,
+  systems_down, cyber_defence or a military reserve: those move only by their own rules.
 - reason: one or two plain sentences on why, in words only: no digits (seat codes like X02 are fine). It is
   shown to the player and changes nothing. Never quote or hint at any number from the list.
 
@@ -157,7 +162,8 @@ def _read_answer(raw, request, world):
             pct = e.get("percent") if isinstance(e, dict) else None
             if not isinstance(p, str) or p not in request["parameters"]:
                 bad = f"{mid}: unknown parameter {p!r}"
-            elif world.params[p]["id"] in FORBIDDEN or world.params[p]["owner"] == "REGENT":
+            elif (world.params[p]["id"] in FORBIDDEN or world.params[p]["owner"] in LOCKED_OWNERS
+                  or world.params[p]["id"] in LOCKED_IDS):
                 bad = f"{mid}: {p} may not be changed by any move"
             elif isinstance(pct, bool) or not isinstance(pct, (int, float)) or not math.isfinite(pct):
                 bad = f"{mid}: percent must be a finite number"

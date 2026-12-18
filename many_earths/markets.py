@@ -13,7 +13,7 @@ Game 5's economy was too generous: a renewed trade deal paid both sides in full 
   <C>.short_position          private: a bet on a fall, paid on the next turn's index move.
   MARKETS.<A>_holds_<B>       percent of B's debt held by A (public, like real bond-holding data).
   MARKETS.<A>_<B>_trade_last  the turn the pair last landed a trade deal.
-Interest is a drag on GDP. Trade is shrewder: the first deal with a partner pays in full, a renewal a quarter,
+Interest is a drag on GDP. Trade is shrewder: the first deal with a partner pays in full, a renewal about three quarters,
 and each extra deal in a turn less; a seller of food or oil at a high price gains and the buyer pays. High food
 and oil prices help exporters and hurt importers. GDP drift drops to the rules file's value. Every number is in
 the ledger (cause_type "market", no actor), so the game replays exactly. All numbers are draft values.
@@ -183,20 +183,20 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
         after[f"{c}.debt"] = debt + change
         put(f"{c}.bond_yield", target_yield(after, c, wars, f, pressure + decay) - yld)
 
-    # 3. bond holders earn interest, capped at 2 percent of their own GDP a turn
+    # 3. bond holders earn interest, paid by the borrower (a transfer), capped at 2 percent of the holder's GDP
     h = f["holdings"]
     for a in cs:
-        earned = 0
+        room = round_div(snap[f"{a}.gdp"] * 20000, MICRO)
         for b in cs:
-            if a == b or holds(a, b) not in snap:
+            if a == b or holds(a, b) not in snap or not snap[holds(a, b)] or room <= 0:
                 continue
-            share = snap[holds(a, b)]
-            if share:
-                owed = round_div(round_div(snap[f"{b}.gdp"] * snap[f"{b}.debt"], 100 * MICRO) * share, 100 * MICRO)
-                earned += round_div(round_div(owed * snap[f"{b}.bond_yield"] * 2, 100 * MICRO) * h["income_ppm"], MICRO)
-        put(f"{a}.gdp", min(earned, round_div(snap[f"{a}.gdp"] * 20000, MICRO)))
+            owed = round_div(round_div(snap[f"{b}.gdp"] * snap[f"{b}.debt"], 100 * MICRO) * snap[holds(a, b)], 100 * MICRO)
+            pay = min(room, round_div(round_div(owed * snap[f"{b}.bond_yield"] * 2, 100 * MICRO) * h["income_ppm"], MICRO))
+            room -= pay
+            put(f"{a}.gdp", pay)
+            put(f"{b}.gdp", -pay)
 
-    # 4. shrewd trade: correct this turn's trade gains to first deal in full, renewals a quarter, fewer per turn
+    # 4. shrewd trade: correct this turn's trade gains to first deal in full, renewals about three quarters, fewer per turn
     t = f["trade"]
     gains = {}                      # (receiver, partner) -> what the trade rulings paid the receiver
     gives = {}                      # (giver, partner) -> the good given
@@ -265,8 +265,8 @@ def block(world, seat):
             "and war add debt; so does a small deficit each turn.",
             "Yields rise with debt over 60 percent of GDP, unrest, wars and government systems down; bond sales push "
             "them up and purchases pull them down. A higher yield makes all of that debt cost more.",
-            "Trade is shrewd: the first deal with a partner pays in full, renewing a standing deal pays a quarter, and "
-            "each extra deal in one turn pays less. Selling food, grain or oil at a high world price pays more; the "
+            "Trade is shrewd: the first deal with a partner pays in full, renewing a standing deal pays about three "
+            "quarters, and each extra deal in one turn pays less. Selling food, grain or oil at a high world price pays more; the "
             "buyer pays for it.",
             "High food and oil prices help countries strong in farming or energy and hurt the rest.",
             "buy_bonds lends to a country (its yield falls, you earn interest); sell_bonds dumps them (its yield jumps, "

@@ -197,3 +197,24 @@ class TakeoverTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LockedNumberTests(unittest.TestCase):
+    def test_open_moves_cannot_touch_records_or_market_machinery(self):
+        from many_earths import open_referee
+        s = game(markets=True, regent_rules=TAKE, conflict=True)
+        w = s.game.world
+        per_seat = {"X02": [{"slot": 0, "action": "attempt", "target": "open", "occ": 0,
+                             "params": {"pool": "economic", "points": "3", "text": "rig everything"}}]}
+        req = open_referee.build_requests(per_seat, w, 1)["X02"]
+        for p in ("CONFLICT.X01_X02_status", "WORLD.market_index", "X03.debt", "X03.systems_down", "X03.bond_yield",
+                  "X02.cyber_defence", markets.holds("X01", "X03"), "WORLD.base_rate"):
+            raw = json.dumps({"rulings": [{"id": "X02.0", "possible": True, "desk": "trade", "dice": "1d20", "odds": 50,
+                                           "effects": [{"parameter": p, "percent": -5}], "reason": "no"}]})
+            good, errors = open_referee.read_answer(raw, req, w)
+            self.assertFalse(good, p)
+            self.assertTrue(errors, p)
+        raw = json.dumps({"rulings": [{"id": "X02.0", "possible": True, "desk": "trade", "dice": "1d20", "odds": 50,
+                                       "effects": [{"parameter": "X02.gdp", "percent": 5}], "reason": "fine"}]})
+        good, errors = open_referee.read_answer(raw, req, w)
+        self.assertTrue(good, errors)

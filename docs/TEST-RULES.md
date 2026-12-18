@@ -55,8 +55,8 @@ give every player more room for creative moves. Each setting is off by default. 
   - A stock index with a seeded cycle (drawn from the dice seed) and a rare crash. GDP follows the index.
   - Debt for every country, with interest that drags on GDP and debt that grows with spending and deficits.
   - Bond yields that rise with debt, unrest, wars and seized systems.
-  - Shrewd trade: renewals and extra deals pay less, and dear goods pay the seller.
-  - Commodity prices help exporters and hurt importers. GDP drift is set by the rules file.
+  - Shrewd trade: renewals (about three quarters) and extra deals pay less, and dear goods pay the seller.
+  - Commodity prices help exporters and hurt importers. GDP drift is set by the rules file (1.5% a turn, tuned). Bond interest is a transfer: the borrower pays the holder. Open moves cannot touch CONFLICT or MARKETS records, debt, yields, the index, the base rate, systems_down, cyber_defence or a reserve.
   - New moves: buy_bonds, sell_bonds, short_the_market, austerity, stimulus.
   - Replaying game 5's moves under these rules gives -15% to +17% GDP, against -1% to +71% before.
 - **Regent takeover** (ability `takeover`, which needs `hosts`; rules/takeover_rules.json, so older games keep their hash):
