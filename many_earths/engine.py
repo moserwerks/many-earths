@@ -464,7 +464,7 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         outcomes.setdefault(r["seat"], []).append(out)
         landed.append((r, label))
         for e in r["entries"]:
-            ch = scaled(e["change"], label)
+            ch = e["change"] if e.get("always") else scaled(e["change"], label)
             if ch == 0:
                 continue
             extra = {"shown_as": e["shown_as"]} if e.get("shown_as") else {}   # a framing; the actor stays true

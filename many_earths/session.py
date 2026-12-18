@@ -210,7 +210,10 @@ class Session:
         """Test branch, conflict record on: every pair not at peace (all public), and how the record moves."""
         from .conflict import records
         return {"records": records(self.game.world),
-                "how_it_works": "A landed military_operation makes an active war and raises intensity (0 to 5). "
+                "how_it_works": "A landed military_operation (or mobilised_operation) makes an active war and raises intensity (0 to 5). "
+                                "mobilise (1 military point, your own country) adds 1 to your private military_reserve; "
+                                "mobilised_operation spends 4 reserve and mobilised_seizure 5 (each also costs 1 point). "
+                                "Seizing land needs an active war at intensity 3 or more. "
                                 "Landed sanctions or a blockade start a dispute. A ceasefire both sides list sets "
                                 "intensity to 0; a treaty between them during the ceasefire settles it. Each turn "
                                 "of active war lowers both sides' population and GDP and raises military spending, "
@@ -281,7 +284,7 @@ class Session:
                 r["active_wars"] = sum(1 for x in wars if x["status"] == "active_war" and r["country"] in x["parties"])
         seized = {}
         for y in self.game.rolls:
-            if y["action"] == "seize_territory" and y["outcome"] in ("success", "strong"):
+            if y["action"] in ("seize_territory", "mobilised_seizure") and y["outcome"] in ("success", "strong"):
                 seized[y["seat"]] = seized.get(y["seat"], 0) + 1
         for r in rows:
             r["land_seized_times"] = seized.get(r["country"], 0)

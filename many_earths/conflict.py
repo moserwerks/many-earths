@@ -71,6 +71,12 @@ def add_params(world, spec):
                                    "baseline": 0, "min": 0, "max": hi * MICRO, "visibility": "public",
                                    "source": "generated"}
                 world.values[k] = 0
+    for c in cs:                                   # forces held back for a strike, private (massing)
+        k = f"{c}.military_reserve"
+        world.params[k] = {"owner": c, "id": "military_reserve", "group": "conflict", "unit": "reserve points",
+                           "baseline": 0, "min": 0, "max": rules_file()["reserve_max"] * MICRO,
+                           "visibility": "private", "source": "generated"}
+        world.values[k] = 0
     st = spec.get("start")
     if st:
         a, b = st["parties"]

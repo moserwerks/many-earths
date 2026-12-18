@@ -12,6 +12,10 @@
   "military_operation": {
    "success": 1,
    "strong": 2
+  },
+  "mobilised_operation": {
+   "success": 1,
+   "strong": 2
   }
  },
  "dispute_from": [
@@ -55,6 +59,102 @@
      "mirror_of": 2
     }
    ]
+  },
+  "mobilise": {
+   "pool": "military",
+   "cost": 1,
+   "desk": "security",
+   "automatic": true,
+   "target_key": "target",
+   "params": [
+    "target"
+   ],
+   "own_country_only": true,
+   "effects": [
+    {
+     "parameter": "{seat}.military_reserve",
+     "add_units": 1
+    }
+   ]
+  },
+  "mobilised_operation": {
+   "pool": "military",
+   "cost": 1,
+   "desk": "security",
+   "automatic": false,
+   "target_key": "target",
+   "params": [
+    "target"
+   ],
+   "base_odds": 45,
+   "effects": [
+    {
+     "parameter": "{target}.gdp",
+     "ratio_ppm": -50000
+    },
+    {
+     "parameter": "{target}.unrest",
+     "ratio_ppm": 100000
+    },
+    {
+     "parameter": "{seat}.military_spending",
+     "ratio_ppm": 50000
+    },
+    {
+     "parameter": "{seat}.military_reserve",
+     "add_units": -4,
+     "always": true
+    }
+   ],
+   "dice": "1d20",
+   "requires": [
+    {
+     "parameter": "{seat}.military_reserve",
+     "min": 4
+    }
+   ]
+  },
+  "mobilised_seizure": {
+   "pool": "military",
+   "cost": 1,
+   "desk": "security",
+   "automatic": false,
+   "target_key": "target",
+   "params": [
+    "target"
+   ],
+   "base_odds": 40,
+   "requires_war_intensity": 3,
+   "effects": [
+    {
+     "parameter": "{target}.population",
+     "ratio_ppm": -30000
+    },
+    {
+     "parameter": "{seat}.population",
+     "mirror_of": 0
+    },
+    {
+     "parameter": "{target}.gdp",
+     "ratio_ppm": -40000
+    },
+    {
+     "parameter": "{seat}.gdp",
+     "mirror_of": 2
+    },
+    {
+     "parameter": "{seat}.military_reserve",
+     "add_units": -5,
+     "always": true
+    }
+   ],
+   "requires": [
+    {
+     "parameter": "{seat}.military_reserve",
+     "min": 5
+    }
+   ]
   }
- }
+ },
+ "reserve_max": 20
 }

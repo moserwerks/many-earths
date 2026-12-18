@@ -147,3 +147,26 @@ class MoveTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ReserveTests(unittest.TestCase):
+    def test_mobilise_masses_in_private_then_strikes(self):
+        s = session.Session(5, "X01", 8, M, S, conflict=True)
+        k = "X01.military_reserve"
+        self.assertEqual(s.game.world.params[k]["visibility"], "private")
+        for _ in range(2):
+            s.play("ACTION mobilise target=X01\nACTION mobilise target=X01\n")
+        self.assertEqual(s.game.world.values[k], 4 * MICRO)
+        self.assertNotIn("military_reserve", json.dumps(brief(s.prompt("X02"))["other_countries_public"]))
+        self.assertEqual(brief(s.prompt("X01"))["your_numbers"]["military_reserve"], 4.0)
+        r = s.play("ACTION mobilised_operation target=X02\n")
+        self.assertTrue(r["mine"][0]["possible"])
+        self.assertEqual(s.game.world.values[k], 0)                     # spent whatever the roll
+        r = s.play("ACTION mobilised_operation target=X02\n")
+        self.assertFalse(r["mine"][0]["possible"])
+        self.assertFalse(s.play("ACTION mobilise target=X02\n")["mine"][0]["possible"])   # own country only
+
+    def test_no_reserve_without_the_conflict_record(self):
+        s = session.Session(5, "X01", 2, M, S)
+        self.assertNotIn("X01.military_reserve", s.game.world.params)
+        self.assertNotIn("mobilise", s.rules["menu"])

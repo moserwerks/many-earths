@@ -40,7 +40,7 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
     for e in r["entries"]:
         if e["parameter"] not in world.params:
             raise RulingError(f"unknown parameter {e['parameter']}")
-        if (e["parameter"].startswith("REGENT.") or e.get("mirror")) and action is not None \
+        if (e["parameter"].startswith("REGENT.") or e.get("mirror") or e.get("units")) and action is not None \
                 and action["action"] != "attempt":
             continue                          # Regent counters move by whole steps from the rules file
         cur = world.values[e["parameter"]]
@@ -100,6 +100,10 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 e = {"parameter": param, "change": change}
                 if t.get("land_in"):
                     e["land_in"] = t["land_in"]
+                if t.get("always"):
+                    e["always"] = True        # paid whatever the roll (a reserve spent on a strike)
+                if "add_units" in t and not param.startswith("REGENT."):
+                    e["units"] = True         # a counter moved by whole steps (military reserve): not capped
                 if "mirror_of" in t and not param.startswith("REGENT."):
                     e["mirror"] = True        # a transfer (land seized): the receiver's side is not capped
                 if t.get("shown_as"):
