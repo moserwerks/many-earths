@@ -30,7 +30,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218a", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218b", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");

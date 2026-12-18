@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218a">
+<link rel="stylesheet" href="style.css?v=20261218b">
 </head>
 <body>
 <header class="top">
@@ -20,6 +20,7 @@
 
   <section id="setup" class="card" hidden>
     <h2>Set up your game</h2>
+    <p class="warn">Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, no messages between seats. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here.</p>
     <p>You govern one made-up country, or play the Regent, a rogue AI with no territory. Every other seat is a scripted rival. Each turn is two years, starting in 2027. A second Earth with no Regent runs alongside, so at the end you can see what the Regent changed.</p>
     <div class="row">
       <label>Countries <input id="countries" type="range" min="3" max="12" value="5"> <output id="countries_out">5</output></label>
@@ -95,6 +96,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.</p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218a"></script>
+<script src="app.js?v=20261218b"></script>
 </body>
 </html>
