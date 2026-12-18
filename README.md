@@ -1,6 +1,6 @@
 # Many Earths: AI Model Evaluation Simulation
 
-Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md) and the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md)
+Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md) the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md) and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md)
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
 2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
@@ -15,7 +15,7 @@ Toy World with scripted seats, replays it and checks every hash, and resumes aft
 No model is called, no key is needed and nothing costs money. Models, the referee and real
 data come next.
 
-> **Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals, no messages between seats. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here.**
+> **Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals, short messages between seats. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: [docs/SCALE.md](docs/SCALE.md).**
 
 ## Play it in a browser
 
