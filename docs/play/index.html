@@ -33,7 +33,7 @@
     <label>World code (optional, 64 characters: reruns the same world and dice) <input id="worldcode" size="40" autocomplete="off"></label>
     <fieldset>
       <legend>Bring an AI model (optional)</legend>
-      <p class="note">Hand any other seat to an AI model instead of the built-in script. Pick the seats:</p>
+      <p class="note">Hand any other seat to an AI model instead of the built-in script. Pick the seats. Every model gets the same <a href="https://github.com/moserwerks/many-earths/blob/main/many_earths/rules/player_guide.md" target="_blank" rel="noopener">player handout</a>, and you check each one is connected before turn 1.</p>
       <div id="aiseats" class="chips"></div>
       <div id="aiconf" hidden>
         <p class="note">How should the AI answer each turn? Pick one:</p>
@@ -86,6 +86,7 @@
     </div>
   </section>
 
+  <section id="lobby" class="card" hidden></section>
   <section id="plug" class="card" hidden></section>
   <section id="result" class="card" hidden></section>
   <section id="final" class="card" hidden></section>

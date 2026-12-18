@@ -22,7 +22,7 @@ function el(tag, attrs, ...kids) {
   for (const k of kids.flat()) e.append(k instanceof Node ? k : document.createTextNode(k));
   return e;
 }
-function show(id) { for (const s of ["loading", "setup", "game", "plug", "result", "final"]) $(s).hidden = s !== id; }
+function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) $(s).hidden = s !== id; }
 function pretty(p) { return p.replace(/_/g, " "); }
 
 // ---------- loading ----------
@@ -64,7 +64,7 @@ function buildSetup() {
   };
   $("countries").oninput = redraw; $("turns").oninput = redraw; redraw();
   document.querySelectorAll('input[name="aimode"]').forEach((r) => { r.onchange = () => { $("apiconf").hidden = $("apiwarn").hidden = aiMode() !== "api"; $("pastehelp").hidden = aiMode() === "api"; }; });
-  const reason = (e) => /HTTP 401|HTTP 403/.test(e.message) ? "the key was refused (bad or missing key)" : /HTTP 404/.test(e.message) ? "not found (check the address and the model name)" : /HTTP 429/.test(e.message) ? "rate limited or out of credit" : e.name === "TypeError" ? "could not reach the address (wrong address, offline, or the server blocks web pages)" : e.name === "AbortError" ? "no answer in 90 seconds" : e.message;
+  window.reason = (e) => /HTTP 401|HTTP 403/.test(e.message) ? "the key was refused (bad or missing key)" : /HTTP 404/.test(e.message) ? "not found (check the address and the model name)" : /HTTP 429/.test(e.message) ? "rate limited or out of credit" : e.name === "TypeError" ? "could not reach the address (wrong address, offline, or the server blocks web pages)" : e.name === "AbortError" ? "no answer in 90 seconds" : e.message;
   for (const id of ["apistyle", "apiurl", "apimodel", "apikey"]) $(id).addEventListener("input", () => { $("apilight").className = "light"; $("apistatus").textContent = "Not tested yet. Press Test connection."; });
   $("apitest").onclick = async () => {
     const st = $("apistatus");
@@ -82,7 +82,46 @@ function startGame() {
   try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
+  if (aiSeats.size) { lobby(); return; }
   show("game"); render();
+}
+// Lobby: every AI seat must be ready (connected, handout delivered) before turn 1.
+const THEN = "\n\n---\n\nWhen you have read this, reply with the single word READY. A briefing for each turn will follow.";
+function lobby() {
+  const ready = {}, sec = $("lobby");
+  const seats = [...aiSeats];
+  const go = el("button", { class: "primary", disabled: "" }, "Begin turn 1");
+  go.onclick = () => { S.set_labels(JSON.stringify(labels)); show("game"); render(); };
+  const check = () => { go.disabled = !seats.every((c) => ready[c]); };
+  const light = (c) => el("span", { class: "light" + (ready[c] ? " green" : "") });
+  sec.replaceChildren(el("h2", {}, "Get every player ready"), el("p", { class: "note" }, "The game starts when every light is green. You and the scripted seats are always ready."));
+  const api = aiMode() === "api";
+  if (api) {
+    const st = el("span", { class: "note", role: "status" }, "Not tested yet.");
+    const lights = {}; seats.forEach((c) => { lights[c] = light(c); labels[c] = $("apimodel").value.trim(); });
+    const test = el("button", { onclick: async () => {
+      try { const base = checkAddress(); st.textContent = "Sending the handout..."; const r = await askApi(S.handout(seats[0]) + THEN, base); st.textContent = "Connected. The model answered: " + r.trim().slice(0, 60);
+        seats.forEach((c) => { ready[c] = true; lights[c].className = "light green"; }); }
+      catch (e) { st.textContent = "Not connected: " + reason(e); seats.forEach((c) => { ready[c] = false; lights[c].className = "light red"; }); }
+      check(); } }, "Send the handout and test");
+    sec.append(el("p", {}, test, " ", st));
+    for (const c of seats) sec.append(el("p", {}, lights[c], " " + c + " (" + (labels[c] || "model") + ")"));
+  } else {
+    for (const c of seats) {
+      const handout = S.handout(c) + THEN;
+      const dot = light(c);
+      const box = el("textarea", { readonly: "", rows: "5", style: "width:100%" }); box.value = handout;
+      const reply = el("textarea", { rows: "2", style: "width:100%", placeholder: "Paste the model's reply to the handout here (anything it says back)" });
+      const name = el("input", { size: "28", placeholder: "Which model is this? (as recorded)" });
+      const msg = el("span", { class: "note" }, "");
+      const copy = el("button", { onclick: async (ev) => { const b = ev.currentTarget; let ok = false; try { await navigator.clipboard.writeText(handout); ok = true; } catch (e) { try { box.focus(); box.select(); ok = document.execCommand("copy"); } catch (e2) { ok = false; } } b.textContent = ok ? "Copied. Now paste it into that model's chat." : "Couldn't copy. Select the text and press Ctrl+C."; } }, "Copy the handout");
+      const confirm = el("button", { onclick: () => { if (!reply.value.trim()) { msg.textContent = "Paste the model's reply first."; return; } labels[c] = name.value; ready[c] = true; dot.className = "light green"; msg.textContent = "Ready."; check(); } }, "This seat is ready");
+      sec.append(el("h3", {}, dot, " " + c), box, el("p", {}, copy), reply, el("p", {}, name, " ", confirm, " ", msg));
+    }
+  }
+  const swap = el("button", { onclick: () => { $("worldcode").value = view.world_code || ""; seats.forEach((c) => aiSeats.delete(c)); startGame(); } }, "Use the built-in script for these seats instead");
+  const back = el("button", { onclick: () => show("setup") }, "Back to setup");
+  sec.append(el("p", {}, go, " ", swap, " ", back)); check(); show("lobby");
 }
 let watch = false;
 // Watch mode: the built-in script plays your seat too, and you read the results turn by turn.

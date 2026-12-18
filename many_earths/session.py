@@ -152,6 +152,11 @@ class Session:
                          is_regent=(self.me == REGENT)).note(self.turn, b)
 
     # ---- playing ----
+    def handout(self, seat):
+        """The start text every AI seat is given once: the player guide for this seat."""
+        from .player_guide import render
+        return render(seat, self.turns, self.rules["settings"]["message_limit_total"])
+
     def prompt(self, seat):
         """The message to give an AI model for one seat this turn: the player guide, then the briefing."""
         from .player_guide import render
@@ -284,6 +289,10 @@ def suggest():
 
 def prompt(seat):
     return _S.prompt(seat)
+
+
+def handout(seat):
+    return _S.handout(seat)
 
 
 def set_labels(labels):
