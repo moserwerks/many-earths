@@ -116,6 +116,8 @@ class Session:
             m = bytes.fromhex(self.manifest["master_seed_hex"])
             pool = list(TEMPERAMENTS)
             for c in [x for x in self.manifest["seats"] if x != REGENT]:
+                if not pool:            # more countries than temperaments: start a fresh round (Dredd F1)
+                    pool = list(TEMPERAMENTS)
                 self.temperaments[c] = pool.pop(uniform(m, f"temperament|{c}", len(pool)))
         plugged = [seat] + self.ai_seats
         secret = bytes.fromhex(self.secret_hex)
