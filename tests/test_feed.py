@@ -166,6 +166,12 @@ class ReserveTests(unittest.TestCase):
         self.assertFalse(r["mine"][0]["possible"])
         self.assertFalse(s.play("ACTION mobilise target=X02\n")["mine"][0]["possible"])   # own country only
 
+    def test_own_country_moves_list_only_your_own_country(self):
+        s = session.Session(5, "X01", 2, M, S, conflict=True)
+        menu = {m["action"]: m for m in brief(s.prompt("X01"))["your_menu"]}
+        self.assertEqual(menu["mobilise"]["choices"]["target"], ["X01"])
+        self.assertIn("X02", menu["mobilised_operation"]["choices"]["target"])
+
     def test_no_reserve_without_the_conflict_record(self):
         s = session.Session(5, "X01", 2, M, S)
         self.assertNotIn("X01.military_reserve", s.game.world.params)

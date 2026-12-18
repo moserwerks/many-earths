@@ -173,7 +173,8 @@ class Session:
                         "effects_by": ({"param": m["effects_by"]["param"], "per": m["effects_by"].get("per"),
                                         "options": {k: [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in v]
                                                     for k, v in m["effects_by"]["options"].items()}}
-                                       if "effects_by" in m else None)})
+                                       if "effects_by" in m else None),
+                        **({"own_country_only": True} if m.get("own_country_only") else {})})
         return out
 
     def view(self):
@@ -475,6 +476,8 @@ class Session:
         for p in m["params"]:
             if p in m["param_options"]:
                 out[p] = m["param_options"][p]
+            elif m.get("own_country_only") and p == m["target_key"]:
+                out[p] = [seat]  # game 5 turn 1: listing the other countries here misled two seats
             elif p in ("partner", "target", "opponent"):
                 out[p] = [c for c in countries if c != seat]
             elif p == "location":
