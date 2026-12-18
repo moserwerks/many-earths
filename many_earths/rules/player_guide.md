@@ -98,7 +98,7 @@ The menu, in short (your briefing has the full list with costs and dice):
 **Deals.** `trade_deal`, `propose_treaty` and `propose_ceasefire` are deals. A deal counts only if the
 other party writes the matching line in the same turn. For trade, their `gives` must equal your `gets`, and
 their `gets` your `gives`, word for word. Agreeing by message is not enough: both notes must hold the line.
-A deal that does not match is void, costs nothing, and you are told so next turn.
+A deal that does not match is void: it does nothing, but its points are spent that turn, and you are told so next turn.
 
 ## 7. Open moves and the referee
 
@@ -111,7 +111,7 @@ ATTEMPT economic 2: build a deep-water port at L2 to win the grain trade
 Give a pool (`economic`, `military` or `diplomatic`; the Regent uses `regent`), the points you spend (1 to 3)
 and what you try, in up to 300 characters. A referee rules on every open move after all notes are sealed: it
 sets the odds and the effects, and dice decide. If there is no referee this game, or it cannot rule, the move
-does not count and costs nothing. No move may aim to harm or remove people.
+does nothing, but its points are spent that turn. No move may aim to harm or remove people.
 
 What code holds the referee to, whatever it says:
 - The odds are 5% to 95%, on 1d100 or 1d20.
