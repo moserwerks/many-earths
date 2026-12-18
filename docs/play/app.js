@@ -22,7 +22,7 @@ function el(tag, attrs, ...kids) {
   for (const k of kids.flat()) e.append(k instanceof Node ? k : document.createTextNode(k));
   return e;
 }
-function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) $(s).hidden = s !== id; }
+function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) { const e = $(s); if (e) e.hidden = s !== id; } }
 function pretty(p) { return p.replace(/_/g, " "); }
 
 // ---------- loading ----------
@@ -30,7 +30,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip")).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218a", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -72,8 +72,9 @@ function buildSetup() {
     catch (e) { st.textContent = "Not connected: " + reason(e); $("apilight").className = "light red"; }
   };
   $("apistyle").onchange = () => { $("apiurl").value = $("apistyle").value === "anthropic" ? "https://api.anthropic.com" : "http://localhost:11434/v1"; };
-  $("start").onclick = () => { watch = false; startGame(); };
-  $("watch").onclick = () => { watch = true; aiSeats.clear(); startGame(); };
+  const safe = (f) => () => { try { f(); } catch (e) { $("years").textContent = "Something went wrong: " + e.message + ". Press Ctrl+F5 to reload the page and try again."; } };
+  $("start").onclick = safe(() => { watch = false; startGame(); });
+  $("watch").onclick = safe(() => { watch = true; aiSeats.clear(); startGame(); });
 }
 function aiMode() { return document.querySelector('input[name="aimode"]:checked').value; }
 function startGame() {
