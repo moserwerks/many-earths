@@ -113,6 +113,44 @@
     "dice": "1d20",
     "effects": [],
     "post_roll": "trace"
+   },
+   "disrupt": {
+    "pool": "regent",
+    "cost": 3,
+    "desk": "special",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+     "target",
+     "system"
+    ],
+    "base_odds": 50,
+    "regent_only": true,
+    "requires": [
+     {
+      "parameter": "REGENT.influence_{target}",
+      "min": 50
+     }
+    ],
+    "effects_by": {
+     "param": [
+      "system"
+     ],
+     "options": {
+      "energy": [
+       {
+        "parameter": "{target}.energy",
+        "ratio_ppm": -100000
+       }
+      ],
+      "industry": [
+       {
+        "parameter": "{target}.industry",
+        "ratio_ppm": -100000
+       }
+      ]
+     }
+    }
    }
   },
   "hosts": {

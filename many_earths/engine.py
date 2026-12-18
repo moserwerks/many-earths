@@ -17,6 +17,7 @@ from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .news import news_spec
 from .regent import add_params, merged_rules, post_roll, regent_spec, shown_actor
+from . import conflict as conflict_mod
 from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
@@ -57,7 +58,8 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None):
+                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
+                  conflict=None):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -91,6 +93,9 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     }
     if regent_rules and regent:   # test branch: the Regent as a rogue AI (absent key = the base Regent)
         m["regent_rules"] = regent_spec(regent_rules.get("abilities", []), regent_rules.get("condition", "open"))
+    if conflict:   # test branch: the conflict record (True, or {"start": {...}}); absent key = off
+        m["conflict"] = conflict_mod.conflict_spec((conflict if isinstance(conflict, dict) else {}).get("start"),
+                                                   [s for s in m["seats"] if s != REGENT])
     if diary_memory not in DIARY_MEMORY:
         raise ValueError(f"unknown diary_memory {diary_memory}")
     if diary_memory != "off":   # test branch: a seat's own goals and diary shown back to it (absent key = off)
@@ -115,7 +120,10 @@ def world_spec(kind, countries, seed):
 
 def game_rules(manifest):
     """The rules a game plays by: the rules files, plus the Regent's menu when its rules are on."""
-    return merged_rules(load_rules(), manifest.get("regent_rules"))
+    rules = merged_rules(load_rules(), manifest.get("regent_rules"))
+    if manifest.get("conflict"):
+        rules = dict(rules, conflict=manifest["conflict"])
+    return rules
 
 
 def game_world(manifest):
@@ -123,6 +131,8 @@ def game_world(manifest):
     w = build_world(manifest["world"])
     if manifest.get("regent") and manifest.get("regent_rules"):
         add_params(w, manifest["regent_rules"], bytes.fromhex(manifest["master_seed_hex"]))
+    if manifest.get("conflict"):
+        conflict_mod.add_params(w, manifest["conflict"])
     return w
 
 
@@ -158,6 +168,15 @@ def check_manifest(manifest, secret):
             raise ReplayMismatch("manifest: unknown Regent rules")
         if rr != want_rr:
             raise ReplayMismatch("manifest: the Regent rules differ from this engine's rules file")
+    if "conflict" in manifest:
+        cf = manifest["conflict"]
+        try:
+            want_cf = conflict_mod.conflict_spec(cf.get("start") if isinstance(cf, dict) else None,
+                                                 [s for s in manifest["seats"] if s != REGENT])
+        except (ValueError, AttributeError, TypeError):
+            raise ReplayMismatch("manifest: unknown conflict setting")
+        if cf != want_cf:
+            raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
     if "news" in manifest:
         try:
             want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))
@@ -401,7 +420,7 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         pending.append(e)
         return e
 
-    seeds_list, outcomes = [], {}
+    seeds_list, outcomes, landed = [], {}, []
     for r in sorted(rec["rulings"], key=lambda r: (r["seat"], r["slot"])):
         if not r["possible"]:
             outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible",
@@ -420,6 +439,7 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
                                   "target": r["target"], **detail})
         out = {"action": r["action"], "outcome": label}
         outcomes.setdefault(r["seat"], []).append(out)
+        landed.append((r, label))
         for e in r["entries"]:
             ch = scaled(e["change"], label)
             if ch == 0:
@@ -439,6 +459,8 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
                                      cause_type="delayed", caused_by=q["scheduled"], actor=q["actor"],
                                      roll=None, land_turn=None), q["depth"]))
     propagate(seeds_list, snap, world, graph, turn, new_entry, queue, rules["settings"])
+    if rules.get("conflict"):
+        conflict_mod.step(landed, snap, world, new_entry, turn)
     for d in rules["drift"]:
         for c in world.countries:
             param = f"{c}.{d['id']}"

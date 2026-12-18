@@ -133,6 +133,13 @@ class PlayTests(unittest.TestCase):
         exp = json.loads(json.dumps(s.export())) if not isinstance(s.export(), str) else json.loads(s.export())
         self.assertIn("shown_as", json.dumps(exp))                        # the final record marks the framing
 
+    def test_disrupt_needs_influence_50(self):
+        s = session.Session(5, "REGENT", 2, M, S, regent_rules=ALL_OPEN)
+        r = s.play("ACTION disrupt target=X02 system=energy\n")
+        self.assertEqual((r["mine"][0]["possible"], s.game.records[-1]["rulings"][0]["reason"]),
+                         (False, "needs influence 50 or more"))
+        self.assertIn("disrupt", [m["name"] for m in s.menu()])
+
     def test_hidden_offer_from_the_regent_is_unsigned(self):
         s = session.Session(5, "X01", 3, M, S, regent_rules=ALL_HIDDEN)
         s.game.offers = [{"seat": "REGENT", "slot": 0, "action": "offer_service", "partner": "X01",

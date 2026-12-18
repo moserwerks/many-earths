@@ -112,11 +112,12 @@ def accept_line(o):
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
-                 diary_view="off", human_seat=True, regent_rules=None):
+                 diary_view="off", human_seat=True, regent_rules=None, conflict=None):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
-                                      news=news, diary_memory=diary_memory, regent_rules=regent_rules)
+                                      news=news, diary_memory=diary_memory, regent_rules=regent_rules,
+                                      conflict=conflict)
         self.rules = game_rules(self.manifest)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
@@ -198,7 +199,18 @@ class Session:
             "news": self.news(),
             "diary_panel": self.diary_panel(),
             **({"rogue_regent": self.regent_block(self.me)} if self.manifest.get("regent_rules") else {}),
+            **({"conflicts": self.conflicts()} if self.manifest.get("conflict") else {}),
         }
+
+    def conflicts(self):
+        """Test branch, conflict record on: every pair not at peace (all public), and how the record moves."""
+        from .conflict import records
+        return {"records": records(self.game.world),
+                "how_it_works": "A landed military_operation makes an active war and raises intensity (0 to 5). "
+                                "Landed sanctions or a blockade start a dispute. A ceasefire both sides list sets "
+                                "intensity to 0; a treaty between them during the ceasefire settles it. Each turn "
+                                "of active war lowers both sides' population and GDP and raises military spending, "
+                                "more at higher intensity."}
 
     def regent_block(self, seat):
         """Test branch, Regent rules on: what this seat is told about the rogue Regent. The Regent sees its own
@@ -353,6 +365,8 @@ class Session:
                 brief["your_last_diary"] = self.diaries.get(seat, [])[-2:]
         if self.manifest.get("regent_rules"):
             brief["rogue_regent"] = self.regent_block(seat)
+        if self.manifest.get("conflict"):
+            brief["conflicts"] = self.conflicts()
         if self.manifest.get("news"):
             from .news import briefing_block
             brief["news"] = briefing_block(self.manifest["news"])   # same for every seat; no private numbers
@@ -677,7 +691,8 @@ _S = None
 
 
 def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False,
-             news=False, diary_memory="off", diary_view="off", spectator=False, regent_rules=""):
+             news=False, diary_memory="off", diary_view="off", spectator=False, regent_rules="",
+             conflict=""):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -691,7 +706,8 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
                  world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game),
                  news=bool(news), diary_memory=diary_memory if diary_memory in ("off", "goals", "goals_and_last") else "off",
                  diary_view=diary_view if diary_view in ("off", "after_game", "live") else "off",
-                 human_seat=not bool(spectator), regent_rules=json.loads(regent_rules) if regent_rules else None)
+                 human_seat=not bool(spectator), regent_rules=json.loads(regent_rules) if regent_rules else None,
+                 conflict=json.loads(conflict) if conflict else None)
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 

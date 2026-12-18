@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t10", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t11", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -84,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules(), conflictSetting())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -187,6 +187,20 @@ function regentRules() {
   return JSON.stringify({ abilities: ab, condition: m });
 }
 
+function conflictSetting() {
+  if (!$("conflict") || !$("conflict").checked) return "";
+  const st = $("conflictstart").value;
+  return JSON.stringify(st ? { start: { parties: ["X01", "X02"], status: st, intensity: st === "active_war" ? 2 : 0 } } : {});
+}
+
+function conflictCard(cf) {
+  const c = $("conflictcard"); if (!c) return;
+  c.hidden = !cf;
+  if (!cf) return;
+  const rows = cf.records.map((r) => el("li", {}, r.parties.join(" and ") + ": " + r.status.replace("_", " ") + (r.status === "active_war" ? ", intensity " + r.intensity + (r.started_turn ? ", since turn " + r.started_turn : ", since before the game") : "")));
+  c.replaceChildren(el("h3", {}, "Conflicts"), rows.length ? el("ul", {}, rows) : el("p", { class: "note" }, "None. Every country is at peace."), el("p", { class: "note" }, cf.how_it_works));
+}
+
 function regentCard(rr) {
   const c = $("regentcard"); if (!c) return;
   c.hidden = !rr;
@@ -237,6 +251,7 @@ function render() {
   if (nw) nc.replaceChildren(el("h3", {}, "News"), el("p", { class: "note" }, nw.note + (nw.sample ? " (Sample file, not yet checked by hand.)" : "")),
     el("ul", {}, nw.items.map((it) => el("li", {}, it.title, el("span", { class: "src" }, " " + it.source + ", " + it.kind)))));
   regentCard(view.rogue_regent);
+  conflictCard(view.conflicts);
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");

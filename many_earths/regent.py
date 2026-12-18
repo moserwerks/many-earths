@@ -201,6 +201,8 @@ def how_it_works(spec, regent):
                  "Points: 2, plus 1 per 100 influence summed over all countries" +
                  (", plus up to 5 for hosts" if "hosts" in ab else "") + (", plus a bonus for funds" if "skim" in ab else "") +
                  "; at most 15."]
+        lines.append("disrupt needs 50 influence: it cuts that country's energy or industry index by 10 percent. "
+                     "To push several countries at once, write several nudge lines (one point each).")
         if "hosts" in ab:
             lines.append("You run on hosts. spread adds one, relocate moves one, hide clears a found mark. Countries can "
                          "find and remove hosts; with none left you are cornered and get 1 point a turn.")

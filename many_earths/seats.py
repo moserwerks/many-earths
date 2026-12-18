@@ -17,7 +17,7 @@ class ScriptedSeat:
         if key in ("partner", "target", "opponent", "from", "to", "blame"):
             return others[u("who", len(others))]
         return {"rate": "10", "sector": "health", "amount": "5", "location": "L1",
-                "gives": "oil", "gets": "gold", "good": "food", "direction": "up", "type": "power"}[key]
+                "gives": "oil", "gets": "gold", "good": "food", "direction": "up", "type": "power", "system": "energy"}[key]
 
     def note(self, turn: int, briefing: dict) -> str:
         n = 1 + uniform(self.seed, f"{turn}|count", self.max_actions)
