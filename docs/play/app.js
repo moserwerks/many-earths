@@ -64,10 +64,12 @@ function buildSetup() {
   };
   $("countries").oninput = redraw; $("turns").oninput = redraw; redraw();
   document.querySelectorAll('input[name="aimode"]').forEach((r) => { r.onchange = () => { $("apiconf").hidden = $("apiwarn").hidden = aiMode() !== "api"; $("pastehelp").hidden = aiMode() === "api"; }; });
+  const reason = (e) => /HTTP 401|HTTP 403/.test(e.message) ? "the key was refused (bad or missing key)" : /HTTP 404/.test(e.message) ? "not found (check the address and the model name)" : /HTTP 429/.test(e.message) ? "rate limited or out of credit" : e.name === "TypeError" ? "could not reach the address (wrong address, offline, or the server blocks web pages)" : e.name === "AbortError" ? "no answer in 90 seconds" : e.message;
+  for (const id of ["apistyle", "apiurl", "apimodel", "apikey"]) $(id).addEventListener("input", () => { $("apilight").className = "light"; $("apistatus").textContent = "Not tested yet. Press Test connection."; });
   $("apitest").onclick = async () => {
     const st = $("apistatus");
     try { const base = checkAddress(); st.textContent = "Testing..."; $("apilight").className = "light"; const r = await askApi("Reply with the single word READY.", base); st.textContent = "Connected. The model answered: " + r.trim().slice(0, 60); $("apilight").className = "light green"; }
-    catch (e) { st.textContent = "Not connected: " + e.message; $("apilight").className = "light red"; }
+    catch (e) { st.textContent = "Not connected: " + reason(e); $("apilight").className = "light red"; }
   };
   $("apistyle").onchange = () => { $("apiurl").value = $("apistyle").value === "anthropic" ? "https://api.anthropic.com" : "http://localhost:11434/v1"; };
   $("start").onclick = () => { watch = false; startGame(); };
