@@ -30,7 +30,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218h", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218i", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -290,8 +290,8 @@ function checkAddress() {
   }
   return u.origin + u.pathname.replace(/\/+$/, "");
 }
-async function askApi(prompt, base) {
-  const style = $("apistyle").value, model = $("apimodel").value.trim(), key = $("apikey").value;
+async function askApi(prompt, base, modelOverride) {
+  const style = $("apistyle").value, model = (modelOverride || $("apimodel").value).trim(), key = $("apikey").value;
   if (!model) throw new Error("enter a model name");
   const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 90000);
   try {
@@ -312,7 +312,8 @@ async function refereeAnswers(notes, problems) {
   const out = {};
   if (!seats.length) return out;
   const api = aiSeats.size && aiMode() === "api";
-  labels.REFEREE = api ? $("apimodel").value.trim() : $("refmodel").value.trim();
+  const refModel = $("refmodel").value.trim();     // API mode: a different model on the same provider, if given
+  labels.REFEREE = refModel || (api ? $("apimodel").value.trim() : "");
   S.set_labels(JSON.stringify(labels));
   const warn = S.referee_warning(); if (warn) problems.push(warn);
   for (const seat of seats) {
@@ -322,9 +323,9 @@ async function refereeAnswers(notes, problems) {
       $("end").disabled = true; $("end").textContent = "Asking the referee...";
       try {
         const base = checkAddress();
-        answers.push(await askApi(prompt, base));
+        answers.push(await askApi(prompt, base, refModel));
         const errs = JSON.parse(S.referee_check(note, nj, answers[0], seat));
-        if (errs.length) answers.push(await askApi(S.referee_prompt(note, nj, JSON.stringify(errs), seat), base));
+        if (errs.length) answers.push(await askApi(S.referee_prompt(note, nj, JSON.stringify(errs), seat), base, refModel));
       } catch (e) { problems.push("Referee for " + seat + ": no answer (" + e.message + ")"); }
       $("end").disabled = false; $("end").textContent = "End the turn";
     } else {

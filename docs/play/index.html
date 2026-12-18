@@ -59,7 +59,7 @@
       <label><input type="radio" name="refmode" value="none" checked> No referee: open moves don't count</label><br>
       <label><input type="radio" name="refmode" value="scripted"> Demo referee: fixed rulings, no AI (50% odds, +1% GDP a point)</label><br>
       <label><input type="radio" name="refmode" value="ai"> AI referee: copy and paste into any chat model (or the API above, if you chose it for the AI seats)</label>
-      <p class="note"><label>Referee model, for the record (copy and paste only) <input id="refmodel" size="24" placeholder="which model referees"></label> Best if it is not a model playing a seat: a model should not rule on its own moves.</p>
+      <p class="note"><label>Referee model <input id="refmodel" size="24" placeholder="which model referees"></label> With the API, this model is called for the referee on the same provider and key (blank uses the seats' model). With copy and paste, it is recorded as typed; use a fresh chat for each seat's moves. Best if it is not a model playing a seat: a model should not rule on its own moves.</p>
     </fieldset>
     <button id="start" class="primary">Start the game</button> <button id="watch">Just watch: every seat plays itself</button>
   </section>

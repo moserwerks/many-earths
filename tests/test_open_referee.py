@@ -149,6 +149,7 @@ class AnswerTests(unittest.TestCase):
     def test_reason_with_digits_is_refused(self):                        # R2 (a)
         self.assertTrue(self.errors(reason="X02 spends 4.5 billion on its army, so this is hard"))
         self.assertEqual(self.errors(reason="X02 would object, so this is hard"), [])
+        self.assertTrue(self.errors(reason="X3200000000 is what they spend"))      # not a seat code (Dredd recheck)
 
     def test_request_holds_no_other_seats_private_numbers(self):         # R2 (b)
         s = session.Session(4, "X01", 2, M, S, ai_seats=["X02"], referee="ai")
