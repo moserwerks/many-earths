@@ -112,7 +112,7 @@ calls of about 3,000 tokens in and 500 out:
 | 8 countries | about 800 | about 30,000 | 90 M / 15 M |
 | 193 countries | about 19,000 | about 715,000 | 2.1 B / 360 M |
 
-A 193-country cabinet game would cost very roughly $500 on cheap models, $3,500 on mid models and $11,000 on
+A 193-country cabinet game would cost very roughly $500 on cheap models, $3,500 on mid models and $12,000 on
 frontier models, before caching. Every turn has thousands of calls in flight at once, so it needs either the
 top rate tiers at several providers or a rented GPU cluster (several machines with eight 80 GB cards each)
 running open models through the same gateway.
