@@ -1,7 +1,5 @@
 # Many Earths: AI Model Evaluation Simulation
 
-**One universe. Many models. Unlimited creators.**
-
 Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md) the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md) and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md)
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
@@ -39,6 +37,12 @@ python -m unittest discover -s tests
 Regent changed. `replay` rebuilds the game from its records and checks every hash.
 Python 3.11 or newer, standard library only. For more seats: `demo --countries 8`
 (any number from 3 to 193).
+
+## Make the show: One universe. Many models. Unlimited creators.
+
+A separate thing built on the game. Any released game file can become an episode: take the file and the show
+template in [kits/game1](kits/game1), have any AI model turn it into a video, and post it on your own channel.
+The evaluation is the game; the show is what unlimited creators make from its files.
 
 ## What is here
 
