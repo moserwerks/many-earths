@@ -14,7 +14,7 @@ function fmt(n) {
   if (a >= 1e6) return "$" + (n / 1e6).toFixed(1) + " M";
   return Math.round(n).toLocaleString();
 }
-function count(n) { return n >= 1e6 ? (n / 1e6).toFixed(1) + " M" : Math.round(n).toLocaleString(); }
+function count(n) { return n >= 1e9 ? (n / 1e9).toFixed(2) + " B" : n >= 1e6 ? (n / 1e6).toFixed(1) + " M" : Math.round(n).toLocaleString(); }
 function pct(r) { return (r >= 0 ? "+" : "") + (r * 100).toFixed(1) + "%"; }
 function el(tag, attrs, ...kids) {
   const e = document.createElement(tag);
@@ -31,7 +31,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t6", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t7", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -190,14 +190,14 @@ function render() {
       .map(([a, b, k]) => el("tr", {}, el("td", {}, a), el("td", { class: "n" }, b, el("span", { class: "src" }, srcMark(me, k)))))));
     if (view.stats && view.stats.kind === "worldbank") mineCard.append(el("p", { class: "note" }, "Starting numbers: one real country's figures under a made-up name, from the " + view.stats.credit + ". W = World Bank figure, w = worked out from one (workforce, trade partners, sector indices), m = made up (military spending, unrest). The real country is revealed when the game ends."));
   }
-  const tw = view.this_world, ref = view.reference, made = ref ? el("span", { class: "src" }, " m") : "";
+  const tw = view.this_world, ref = view.reference, made = () => ref ? el("span", { class: "src" }, " m") : "";
   $("world").replaceChildren(el("h3", {}, "This world"), el("table", {},
     el("tr", {}, el("td", {}, "Countries"), el("td", { class: "n" }, String(tw.countries))),
     el("tr", {}, el("td", {}, "Total GDP"), el("td", { class: "n" }, fmt(tw.gdp))),
     el("tr", {}, el("td", {}, "Total population"), el("td", { class: "n" }, count(tw.population))),
     el("tr", {}, el("td", {}, "GDP per person"), el("td", { class: "n" }, "$" + Math.round(tw.gdp_per_person).toLocaleString())),
-    el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1), made)),
-    el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1), made))));
+    el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1), made())),
+    el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1), made()))));
   if (ref) {
     const LBL = { agriculture_pct_gdp: "Agriculture, % of GDP", industry_pct_gdp: "Industry, % of GDP", manufacturing_pct_gdp: "Manufacturing, % of GDP", services_pct_gdp: "Services, % of GDP", health_pct_gdp: "Health spending, % of GDP", education_pct_gdp: "Education spending, % of GDP", exports_pct_gdp: "Exports, % of GDP", fuel_exports_pct_merch_exports: "Fuel, % of goods exports", food_imports_pct_merch_imports: "Food, % of goods imports" };
     const you = ref.you || null, p1 = (x) => x == null ? "n/a" : x.toFixed(1);
