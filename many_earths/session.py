@@ -178,8 +178,53 @@ class Session:
             "last": self.game.last_turn.get(self.me, []),
             "messages_to_you": self.game.inbox.get(self.me, []),
             "stats": self.stats_note(),
+            "this_world": self.world_totals(),
+            "reference": self.reference(self.me),
             "open_offers_to_you": self.offers_to(self.me),
         }
+
+    def world_data(self, seat):
+        """The game's world data in one block, built from the same functions as the page's left column:
+        where each number comes from, its unit, this world's totals, and (real-country games) the real-world
+        reference with this seat's own starting figures beside the medians. Never a real name or code."""
+        w = self.game.world
+        regent = seat == REGENT
+        visible = lambda pid, p: p["owner"] == "WORLD" or p["visibility"] == "public" or (not regent and p["owner"] == seat)
+        units = {}
+        source = {}
+        for pid, p in sorted(w.params.items()):
+            if visible(pid, p):
+                units.setdefault(p["id"], p["unit"])
+                source.setdefault(p["owner"], {})[p["id"]] = {"worldbank": "real", "derived": "worked out from real",
+                                                               "generated": "made up"}[p["source"]]
+        out = {"kind": "real-country stats" if self.manifest["world"]["name"] == "worldbank" else "made up",
+               "units": units, "source_of_each_number": source,
+               "this_world": {k: round(v, 2) for k, v in self.world_totals().items()}}
+        ref = self.reference(seat)
+        if ref:
+            ref = {k: v for k, v in ref.items() if k != "snapshot_sha256"}
+            out["real_world_reference"] = ref
+        return out
+
+    def world_totals(self):
+        """Totals for the countries in this game, from their current numbers (all public)."""
+        w = self.game.world
+        gdp = sum(w.values[f"{c}.gdp"] for c in w.countries) / MICRO
+        pop = sum(w.values[f"{c}.population"] for c in w.countries) / MICRO
+        return {"countries": len(w.countries), "gdp": gdp, "population": pop, "gdp_per_person": gdp / max(pop, 1)}
+
+    def reference(self, seat):
+        """Real-world reference (real-country games only): the whole World Bank snapshot, and where this seat's
+        real country sat against the median at the start. Same figures for every seat; no names."""
+        spec = self.manifest["world"]
+        if spec["name"] != "worldbank":
+            return None
+        from .world import worldbank_reference
+        ref = worldbank_reference()
+        iso = spec["real"].get(seat)
+        if iso:
+            ref["you"] = worldbank_reference(iso)["you"]
+        return ref
 
     def offers_to(self, seat):
         """Deals offered to this seat last turn that it can still accept this turn by writing the matching line."""
@@ -240,15 +285,16 @@ class Session:
         regent = seat == REGENT
         own = {k.split(".", 1)[1]: round(v / MICRO, 2) for k, v in w.values.items()
                if k.startswith(seat + ".")} if not regent else {}
-        public = {c: {k: round(w.values[f"{c}.{k}"] / MICRO, 2) for k in SHOWN
-                      if f"{c}.{k}" in w.params and w.params[f"{c}.{k}"]["visibility"] == "public"}
-                  for c in w.countries if c != seat}
+        public = {c: {pid.split(".", 1)[1]: round(w.values[pid] / MICRO, 2) for pid, p in sorted(w.params.items())
+                      if p["owner"] == c and p["visibility"] == "public"}
+                  for c in w.countries if c != seat}      # every public number, sector indices included
         menu = [{"action": m["name"], "cost": f'{m["cost"]} {m["pool"]}', "params": m["params"],
                  "choices": self.choices(m, seat), "dice": m["dice"] or "none"} for m in self._menu_for(seat)]
         brief = {"turn": self.turn, "of": self.turns, "year": 2027 + 2 * (self.turn - 1), "your_seat": seat,
                  "your_position": self.primer(seat),
                  "points": pts, "your_numbers": own, "other_countries_public": public,
                  "world": {k: round(w.values[f"WORLD.{k}"] / MICRO, 2) for k in ("oil_price", "food_price")},
+                 "world_data": self.world_data(seat),
                  "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
                  "messages_to_you": self.game.inbox.get(seat, []),
                  "open_offers_to_you": self.offers_to(seat)}

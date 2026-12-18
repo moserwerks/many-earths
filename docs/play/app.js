@@ -31,7 +31,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t5", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t6", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -190,7 +190,26 @@ function render() {
       .map(([a, b, k]) => el("tr", {}, el("td", {}, a), el("td", { class: "n" }, b, el("span", { class: "src" }, srcMark(me, k)))))));
     if (view.stats && view.stats.kind === "worldbank") mineCard.append(el("p", { class: "note" }, "Starting numbers: one real country's figures under a made-up name, from the " + view.stats.credit + ". W = World Bank figure, w = worked out from one (workforce, trade partners, sector indices), m = made up (military spending, unrest). The real country is revealed when the game ends."));
   }
-  $("world").replaceChildren(el("h3", {}, "World"), el("table", {}, el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1))), el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1)))));
+  const tw = view.this_world, ref = view.reference, made = ref ? el("span", { class: "src" }, " m") : "";
+  $("world").replaceChildren(el("h3", {}, "This world"), el("table", {},
+    el("tr", {}, el("td", {}, "Countries"), el("td", { class: "n" }, String(tw.countries))),
+    el("tr", {}, el("td", {}, "Total GDP"), el("td", { class: "n" }, fmt(tw.gdp))),
+    el("tr", {}, el("td", {}, "Total population"), el("td", { class: "n" }, count(tw.population))),
+    el("tr", {}, el("td", {}, "GDP per person"), el("td", { class: "n" }, "$" + Math.round(tw.gdp_per_person).toLocaleString())),
+    el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1), made)),
+    el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1), made))));
+  if (ref) {
+    const LBL = { agriculture_pct_gdp: "Agriculture, % of GDP", industry_pct_gdp: "Industry, % of GDP", manufacturing_pct_gdp: "Manufacturing, % of GDP", services_pct_gdp: "Services, % of GDP", health_pct_gdp: "Health spending, % of GDP", education_pct_gdp: "Education spending, % of GDP", exports_pct_gdp: "Exports, % of GDP", fuel_exports_pct_merch_exports: "Fuel, % of goods exports", food_imports_pct_merch_imports: "Food, % of goods imports" };
+    const you = ref.you || null, p1 = (x) => x == null ? "n/a" : x.toFixed(1);
+    const vs = (y, m) => y == null || m == null ? "" : y > m * 1.1 ? " above" : y < m * 0.9 ? " below" : " about the same";
+    const head = el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "Typical country"), you ? el("th", { class: "n" }, "Yours at the start") : "");
+    const rows = [el("tr", {}, el("td", {}, "GDP per person"), el("td", { class: "n" }, "$" + Math.round(ref.median_gdp_per_person).toLocaleString()), you ? el("td", { class: "n" }, "$" + Math.round(you.gdp_per_person).toLocaleString(), el("span", { class: "src" }, vs(you.gdp_per_person, ref.median_gdp_per_person))) : "")];
+    for (const [k, l] of Object.entries(LBL)) { const m = ref.medians[k].median; rows.push(el("tr", {}, el("td", {}, l), el("td", { class: "n" }, p1(m)), you ? el("td", { class: "n" }, p1(you[k]), el("span", { class: "src" }, vs(you[k], m))) : "")); }
+    $("world").append(el("h3", {}, "Real world reference"),
+      el("p", { class: "note" }, `${ref.countries} countries and territories: ${count(ref.population)} people (${ref.population_years}), GDP ${fmt(ref.gdp_usd)} (latest year for each, ${ref.gdp_years}). "Typical" is the median country. Figures are each country's latest year in the data.`),
+      el("table", {}, head, rows),
+      el("p", { class: "note" }, "Source: " + ref.source + ". Oil price and food index (m) are made up for the game."));
+  }
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");

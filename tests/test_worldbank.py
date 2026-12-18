@@ -67,6 +67,26 @@ class WorldBankTests(unittest.TestCase):
         self.assertEqual(g2.game_head, game.game_head)
         self.assertEqual(c2.game_head, control.game_head)
 
+    def test_ai_briefing_has_world_data_and_no_real_names(self):
+        s = session.Session(5, "X01", 3, MASTER, SECRET, world="worldbank")
+        rows = {r["iso3"]: r["country"] for r in worldbank_table()[0]}
+        real = s.manifest["world"]["real"]
+        for seat in s.manifest["seats"]:
+            p = s.prompt(seat)
+            brief = json.loads(p.split("```json\n")[1].split("```")[0])
+            wd = brief["world_data"]
+            self.assertEqual(wd["kind"], "real-country stats")
+            self.assertIn("real_world_reference", wd)
+            self.assertEqual("you" in wd["real_world_reference"], seat != "REGENT")
+            self.assertEqual(wd["source_of_each_number"]["X01"]["gdp"], "real")
+            if seat != "X01":
+                self.assertNotIn("unrest", wd["source_of_each_number"]["X01"])   # private, not theirs
+            for iso in real.values():
+                self.assertNotIn(f'"{iso}"', p)
+                self.assertNotIn(rows[iso], p, (seat, iso))
+        self.assertEqual(json.loads(session.Session(4, "X01", 2, MASTER, SECRET).prompt("X01").split("```json\n")[1]
+                                    .split("```")[0])["world_data"]["kind"], "made up")
+
     def test_toy_world_unchanged(self):
         m = engine.make_manifest("t", 3, 2, MASTER, SECRET)
         self.assertEqual(set(m["world"]), {"name", "countries", "seed_hex"})

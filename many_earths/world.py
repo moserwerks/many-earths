@@ -169,3 +169,37 @@ def build_world(spec: dict) -> World:
     if spec["name"] == "toy":
         return build_toy_world(spec["countries"], seed)
     raise ValueError(f"unknown world {spec['name']}")
+
+
+REF_COLUMNS = ("agriculture_pct_gdp", "industry_pct_gdp", "manufacturing_pct_gdp", "services_pct_gdp",
+               "health_pct_gdp", "education_pct_gdp", "exports_pct_gdp", "fuel_exports_pct_merch_exports",
+               "food_imports_pct_merch_imports")
+
+
+def _median(xs):
+    xs = sorted(xs)
+    n = len(xs)
+    return None if not n else (xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2)
+
+
+def worldbank_reference(iso=None):
+    """Summary of the whole snapshot (every country and territory in it), and, given an ISO3 code, that
+    country's own figures beside each median. The real name is never included."""
+    rows, sha = worldbank_table()
+    years = lambda col: sorted({int(r[col + "_year"]) for r in rows if r[col] and r.get(col + "_year")})
+    span = lambda col: (lambda y: f"{y[0]}" if y and y[0] == y[-1] else (f"{y[0]} to {y[-1]}" if y else ""))(years(col))
+    per_person = [float(r["gdp_usd"]) / float(r["population"]) for r in rows]
+    out = {"source": "World Bank World Development Indicators (CC BY 4.0)", "snapshot_sha256": sha,
+           "countries": len(rows),
+           "population": sum(float(r["population"]) for r in rows), "population_years": span("population"),
+           "gdp_usd": sum(float(r["gdp_usd"]) for r in rows), "gdp_years": span("gdp_usd"),
+           "median_gdp_per_person": _median(per_person),
+           "medians": {c: {"median": _median([float(r[c]) for r in rows if r[c]]), "years": span(c)}
+                       for c in REF_COLUMNS}}
+    if iso:
+        r = next(x for x in rows if x["iso3"] == iso)
+        you = {"gdp_per_person": float(r["gdp_usd"]) / float(r["population"])}
+        for c in REF_COLUMNS:
+            you[c] = float(r[c]) if r[c] else None
+        out["you"] = you
+    return out

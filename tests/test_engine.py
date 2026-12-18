@@ -315,7 +315,7 @@ class EngineTests(unittest.TestCase):
 
 
 # test branch: offers and the test guide change the head
-GOLDEN_HEAD = "88272ef9facbd2be24fc49a2d90ae63f5e452a3fde26adbb1e75bef9a39d8e18"
+GOLDEN_HEAD = "a4c0f552845d5df9b3f6607ad2226e0bc490090db9b90b2a36db163f7a977e71"
 
 if __name__ == "__main__":
     unittest.main()
