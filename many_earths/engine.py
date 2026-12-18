@@ -100,7 +100,8 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     if personas:   # test branch: a persona per seat, shown only to that seat; only its hash is published
         if set(personas) - set(m["seats"]) or REGENT in personas:
             raise ValueError("personas are for country seats")
-        m["personas_sha256"] = hash_record(personas)
+        m["personas_sha256"] = hash_record({"salt": derive(bytes.fromhex(secret_hex), "personas").hex(),
+                                            "personas": personas})   # salted: short texts can't be guessed
     if standings:  # test branch: a public standings table in every briefing
         m["standings"] = True
     if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
@@ -444,6 +445,9 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         return e
 
     seeds_list, outcomes, landed = [], {}, []
+    if rec.get("feed") is not None:   # the feed, text included, is in the ledger before any move (Dredd C3)
+        new_entry(kind="feed", parameter="FEED", change=0, cause_type="feed", caused_by=None, actor="REFEREE",
+                  roll=None, land_turn=None, sha256=hash_record(rec["feed"]))
     for r in sorted(rec["rulings"], key=lambda r: (r["seat"], r["slot"])):
         if not r["possible"]:
             outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible",

@@ -170,3 +170,51 @@ class ReserveTests(unittest.TestCase):
         s = session.Session(5, "X01", 2, M, S)
         self.assertNotIn("X01.military_reserve", s.game.world.params)
         self.assertNotIn("mobilise", s.rules["menu"])
+
+
+class ReviewFixTests(unittest.TestCase):
+    def test_c1_a_seizure_is_capped_by_the_attackers_size(self):
+        war = {"start": {"parties": ["X02", "X03"], "status": "active_war", "intensity": 5}}
+        s = session.Session(5, "X02", 2, M, S, conflict=war)
+        w = s.game.world
+        w.values["X02.population"] = w.values["X03.population"] // 100      # a tiny attacker
+        w.values["X02.gdp"] = w.values["X03.gdp"] // 100
+        from many_earths.referee import resolve
+        acts = {"X02": [{"slot": 0, "action": "seize_territory", "params": {"target": "X03"}, "target": "X03", "occ": 0}]}
+        r = resolve(acts, w, s.rules["menu"], s.rules["settings"], 1)[0]
+        ch = {e["parameter"]: e["change"] for e in r["entries"]}
+        self.assertLessEqual(ch["X02.population"], w.values["X02.population"] // 4 + 1)
+        self.assertLessEqual(ch["X02.gdp"], w.values["X02.gdp"] // 4 + 1)
+        self.assertEqual(ch["X02.population"], -ch["X03.population"])
+
+    def test_c2_one_reserve_pays_for_one_strike(self):
+        s = session.Session(5, "X02", 2, M, S, conflict=True)
+        w = s.game.world
+        w.values["X02.military_reserve"] = 4 * MICRO
+        from many_earths.referee import resolve
+        acts = {"X02": [{"slot": i, "action": "mobilised_operation", "params": {"target": t}, "target": t, "occ": 0}
+                        for i, t in enumerate(("X03", "X04"))]}
+        r = resolve(acts, w, s.rules["menu"], s.rules["settings"], 1)
+        self.assertEqual([x["possible"] for x in r], [True, False])
+
+    def test_c3_the_feed_text_is_in_the_ledger(self):
+        heads = []
+        for text in ("Trade talks stall", "Trade talks collapse"):
+            s = game()
+            s.set_feed(dict(FEED, headlines=[{"text": text, "source": "Wire"}]))
+            s.play("")
+            heads.append(s.game.ledger.head)
+            self.assertEqual(s.game.ledger.entries[0]["kind"], "feed")
+        self.assertNotEqual(heads[0], heads[1])
+
+    def test_event_caps_hold_across_events(self):
+        two = {"events": [{"headline": "a", "effects": [{"parameter": "X03.gdp", "percent": -15}]},
+                          {"headline": "b", "effects": [{"parameter": "X03.gdp", "percent": -15}]}]}
+        with self.assertRaises(ValueError):
+            feed.check_feed(two, game().game.world, ["X03"])
+
+    def test_planted_items_stay_out_of_a_mid_game_export(self):
+        s = game()
+        s.set_feed(FEED)
+        s.play("")
+        self.assertNotIn("massing", s.export())

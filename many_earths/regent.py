@@ -107,7 +107,7 @@ def regent_points(values, cfg):
     return min(cfg["cap"], pts)
 
 
-def requirement_failed(spec, seat, params, world):
+def requirement_failed(spec, seat, params, world, spent=None):
     """A move's requirement (for example influence 20 or more in that country) that is not met, or None."""
     if spec.get("own_country_only") and params.get(spec["target_key"]) != seat:
         return "only in your own country"
@@ -122,7 +122,7 @@ def requirement_failed(spec, seat, params, world):
             return f"needs an active war with intensity {spec['requires_war_intensity']} or more"
     for req in spec.get("requires", []):
         p = req["parameter"].format(seat=seat, **params)
-        if p not in world.params or world.values[p] < req["min"] * MICRO:
+        if p not in world.params or world.values[p] + (spent or {}).get(p, 0) < req["min"] * MICRO:
             return "needs " + req["parameter"].split(".", 1)[1].split("_{")[0].replace("_", " ") + f" {req['min']} or more"
     return None
 

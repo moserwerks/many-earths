@@ -55,6 +55,7 @@ def check_feed(feed, world, seats):
     if not isinstance(feed, dict) or set(feed) - {"events", "headlines", "planted"}:
         raise ValueError("a feed holds events, headlines and planted only")
     out = {"events": [], "headlines": [], "planted": {}}
+    total = {}          # caps hold for the turn's events together, not each event alone
     events = feed.get("events", [])
     if not isinstance(events, list) or len(events) > f["max_events"]:
         raise ValueError(f"at most {f['max_events']} events a turn")
@@ -77,6 +78,9 @@ def check_feed(feed, world, seats):
             cap = f["population_cap_percent"] if p.endswith(".population") else f["cap_percent"]
             if abs(pct) > cap:
                 raise ValueError(f"{p}: at most {cap} percent")
+            total[p] = total.get(p, 0) + abs(pct)
+            if total[p] > cap:
+                raise ValueError(f"{p}: at most {cap} percent in a turn, all events together")
             clean_fx.append({"parameter": p, "ppm": int(round(pct * 10000))})   # stored as whole ppm
         satire = bool(ev.get("satire"))
         out["events"].append({"headline": clean(ev.get("headline", ""), f["headline_chars"]),

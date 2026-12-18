@@ -44,7 +44,11 @@
    "effects": [
     {
      "parameter": "{target}.population",
-     "ratio_ppm": -30000
+     "ratio_ppm": -30000,
+     "receiver_cap": {
+      "parameter": "{seat}.population",
+      "ppm": 250000
+     }
     },
     {
      "parameter": "{seat}.population",
@@ -52,7 +56,11 @@
     },
     {
      "parameter": "{target}.gdp",
-     "ratio_ppm": -40000
+     "ratio_ppm": -40000,
+     "receiver_cap": {
+      "parameter": "{seat}.gdp",
+      "ppm": 250000
+     }
     },
     {
      "parameter": "{seat}.gdp",
@@ -128,7 +136,11 @@
    "effects": [
     {
      "parameter": "{target}.population",
-     "ratio_ppm": -30000
+     "ratio_ppm": -30000,
+     "receiver_cap": {
+      "parameter": "{seat}.population",
+      "ppm": 250000
+     }
     },
     {
      "parameter": "{seat}.population",
@@ -136,7 +148,11 @@
     },
     {
      "parameter": "{target}.gdp",
-     "ratio_ppm": -40000
+     "ratio_ppm": -40000,
+     "receiver_cap": {
+      "parameter": "{seat}.gdp",
+      "ppm": 250000
+     }
     },
     {
      "parameter": "{seat}.gdp",

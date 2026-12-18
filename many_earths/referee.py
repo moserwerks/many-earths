@@ -71,6 +71,7 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
     rulings from `open_ruled` ({"X01.3": ruling}); the rest use the rules table."""
     from .open_referee import to_ruling
     rulings = []
+    spent = {}          # counters already spent this turn (a reserve pays for one strike only; Dredd C2)
     for seat in sorted(actions_by_seat):
         for a in actions_by_seat[seat]:
             if a["action"] == "attempt":
@@ -86,7 +87,7 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
             if templates is None:
                 possible = False
             from .regent import requirement_failed, template_change
-            why = requirement_failed(spec, seat, a["params"], world) if possible else None
+            why = requirement_failed(spec, seat, a["params"], world, spent) if possible else None
             if why:
                 possible = False
             for t in (templates or []) if possible else []:
@@ -97,6 +98,10 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                     possible = False
                     break
                 change = template_change(t, world, param, entries, scale_num, scale_den, turn)
+                if t.get("receiver_cap"):     # a transfer is capped by the receiver's own size (Dredd C1)
+                    rp = t["receiver_cap"]["parameter"].format(seat=seat, **a["params"])
+                    cap = round_div(abs(world.values.get(rp, 0)) * t["receiver_cap"]["ppm"], MICRO)
+                    change = max(-cap, min(cap, change))
                 e = {"parameter": param, "change": change}
                 if t.get("land_in"):
                     e["land_in"] = t["land_in"]
@@ -124,5 +129,8 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 r["params"] = dict(a["params"])
             if possible:
                 check_ruling(r, world, menu, settings, a)
+                for e in entries:
+                    if e.get("always"):
+                        spent[e["parameter"]] = spent.get(e["parameter"], 0) + e["change"]
             rulings.append(r)
     return rulings

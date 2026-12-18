@@ -670,7 +670,10 @@ class Session:
                           "ai_models_as_typed": {k: v for k, v in self.labels.items() if k != "REFEREE"},
                           "referee": self.referee, "referee_model_as_typed": self.labels.get("REFEREE", ""),
                           "turns_played": self.turn - 1, "game_head": self.game.head,
-                          "records": self.game.records, "ledger": self.game.ledger.entries,
+                          "records": self.game.records if self.turn > self.turns else [
+                              dict(r, feed=dict(r["feed"], planted={})) if "feed" in r else r
+                              for r in self.game.records],      # planted items show only after the game
+                          "ledger": self.game.ledger.entries,
                           "regent_player": self.regent_player(), "how_to_verify": "docs/VERIFY.md",
                           "number_scale": MICRO, "control_head": self.control.head,
                           "both_earths": {"start": {"game": self.game.start, "control": self.control.start},

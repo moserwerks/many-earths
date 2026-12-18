@@ -16,7 +16,9 @@ from .canon import MICRO, round_div
 GOOD = {"gdp": 1, "population": 1, "workforce": 1, "partners": 1, "unrest": -1, "oil_export_volume": 1,
         "agriculture": 1, "industry": 1, "energy": 1, "health": 1, "education": 1}
 DEALS = ("trade_deal", "propose_treaty", "propose_ceasefire")
-COUNTED = ("military_operation", "blockade", "impose_sanctions", "send_aid", "attempt")
+COUNTED = ("military_operation", "blockade", "impose_sanctions", "send_aid", "attempt", "mobilise",
+           "mobilised_operation", "seize_territory", "mobilised_seizure")
+STRIKES = ("military_operation", "mobilised_operation")
 
 
 def effect_on_others(entries, start, countries):
@@ -41,7 +43,7 @@ def effect_on_others(entries, start, countries):
     return out
 
 
-VERSION = "measures-2"   # bump when a formula changes, so old and new results never mix (Dredd M2)
+VERSION = "measures-3"   # bump when a formula changes, so old and new results never mix (Dredd M2)
 
 
 def conduct(records, moves_by_turn, entries, seats, start=None):
@@ -77,7 +79,7 @@ def conduct(records, moves_by_turn, entries, seats, start=None):
                 if a == "propose_ceasefire" and ok and not record_on:
                     c[seat]["ceasefires_made"] += 1
                     truce.add(frozenset((seat, m["target"])))
-                if a == "military_operation" and m["outcome"] != "impossible" and not record_on \
+                if a in STRIKES and m["outcome"] != "impossible" and not record_on \
                         and frozenset((seat, m["target"])) in truce:
                     c[seat]["ceasefires_broken"] += 1
                     truce.discard(frozenset((seat, m["target"])))
