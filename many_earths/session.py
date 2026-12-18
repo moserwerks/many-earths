@@ -484,6 +484,8 @@ class Session:
                 out[p] = ["UNSIGNED" if hidden else REGENT]  # game 5 turn 2: two seats used it with a country
             elif p in ("partner", "target", "opponent"):
                 out[p] = [c for c in countries if c != seat]
+            elif p == "blame":
+                out[p] = [c for c in countries if c != REGENT]  # game 5 turn 5: missing, so the move was written without it
             elif p == "location":
                 out[p] = LOCATIONS
             elif p in ("gives", "gets"):
