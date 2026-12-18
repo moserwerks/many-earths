@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218t1">
+<link rel="stylesheet" href="style.css?v=20261218t2">
 </head>
 <body>
 <header class="top">
@@ -66,7 +66,7 @@
       <label><input type="radio" name="refmode" value="none" checked> No referee: open moves don't count</label><br>
       <label><input type="radio" name="refmode" value="scripted"> Demo referee: fixed rulings, no AI (50% odds, +1% GDP a point)</label><br>
       <label><input type="radio" name="refmode" value="ai"> AI referee: copy and paste into any chat model (or the API above, if you chose it for the AI seats)</label>
-      <p class="note"><label>Referee model, for the record (copy and paste only) <input id="refmodel" size="24" placeholder="which model referees"></label> Best if it is not a model playing a seat: a model should not rule on its own moves.</p>
+      <p class="note"><label>Referee model <input id="refmodel" size="24" placeholder="which model referees"></label> With the API, this model is called for the referee on the same provider and key (blank uses the seats' model). With copy and paste, it is recorded as typed; use a fresh chat for each seat's moves. Best if it is not a model playing a seat: a model should not rule on its own moves.</p>
     </fieldset>
     <button id="start" class="primary">Start the game</button> <button id="watch">Just watch: every seat plays itself</button>
   </section>
@@ -124,6 +124,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude. <em>No Earths were harmed. Several were mildly disappointed.</em></p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218t1"></script>
+<script src="app.js?v=20261218t2"></script>
 </body>
 </html>

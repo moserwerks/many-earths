@@ -30,7 +30,6 @@ FORBIDDEN = ("population",)    # no open move may change how many people there a
 REASON_MAX = 300
 MAX_TRIES = 2
 RAW_MAX = 20000                # a longer answer is refused (Dredd R4); it is stored cut to RAW_MAX + 1
-SEAT_CODE = re.compile(r"\b(?:X\d+|REGENT)\b")
 
 PROMPT = """You are the referee of Many Earths, a turn-based world simulation. Countries (seat codes X01, X02, ...)
 and a rogue AI called the Regent (seat REGENT) write open moves: things they want to try that are not on the
@@ -127,7 +126,8 @@ def _read_answer(raw, request, world):
         if not isinstance(reason, str) or not reason.strip() or len(reason) > REASON_MAX:
             errors.append(f"{mid}: reason must be text of 1 to {REASON_MAX} characters")
             continue
-        if any(ch.isdigit() for ch in SEAT_CODE.sub("", reason)):
+        codes = "|".join(re.escape(c) for c in world.countries)   # only this game's seat codes may carry digits
+        if any(ch.isdigit() for ch in (re.sub(rf"\b(?:{codes})\b", "", reason) if codes else reason)):
             errors.append(f"{mid}: reason must be in words, with no digits (it is shown to the player)")
             continue
         if r.get("possible") is False:
