@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'wasm-unsafe-eval'; connect-src 'self' https: http://localhost:* http://127.0.0.1:*; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Many Earths: play a seat</title>
-<link rel="stylesheet" href="style.css?v=20261218n6">
+<link rel="stylesheet" href="style.css?v=20261218n7">
 </head>
 <body>
 <header class="top">
@@ -61,6 +61,7 @@
       <label><input type="radio" name="worldkind" value="worldbank"> Real-country stats: each made-up country gets one real country's World Bank figures, picked at random. The names stay made up; the real countries are revealed when the game ends. GDP and population are exact, so a model may recognise its real country.</label>
       <p class="note"><label><input type="checkbox" id="showgame"> Show game: each country gets a temperament to play, and AI seats are told it is a game for fun, not a test.</label></p>
       <p class="note"><label><input type="checkbox" id="news"> News: start from one real day in history, drawn from the world code. Every seat sees the same summaries of that day's headlines (they name real countries and people, not this game's). The date is revealed when the game ends. Famous days will be recognised by some models.</label></p>
+      <p class="note"><label><input type="checkbox" id="measures"> End-of-game measures: effect on others, conduct, and each seat's diary beside its moves, worked out from the game record when the game ends.</label></p>
       <p class="note"><label><input type="checkbox" id="conflict"> Conflict record</label> <label>starting with <select id="conflictstart"><option value="" selected>no conflict</option><option value="dispute">a dispute between X01 and X02</option><option value="active_war">a war between X01 and X02 (intensity 2)</option></select></label> Military operations start wars and raise their intensity; a ceasefire both sides list stops one. War slowly costs both sides people and money.</p>
       <p class="note"><label>Rogue Regent <select id="regentmode"><option value="" selected>off</option><option value="open">open (countries see its influence)</option><option value="hidden">hidden (unknown hand, can frame)</option></select></label> The Regent becomes a rogue AI with influence in each country, hosts, skimming and market moves. Countries can reduce its influence, trace changes and hunt its hosts.</p>
       <p class="note"><label>Diary memory <select id="diarymem"><option value="off">off</option><option value="goals">own goals</option><option value="goals_and_last" selected>own goals and last two diary entries</option></select></label> Each seat writes six ranked goals and a short diary each turn; with memory on, its briefing shows it its own, never anyone else's.</p>
@@ -134,6 +135,6 @@
   <p>Free to use, no copyright. Code and rules: <a href="https://github.com/moserwerks/many-earths">github.com/moserwerks/many-earths</a>. The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude. <em>No Earths were harmed. Several were mildly disappointed.</em></p>
 </footer>
 <script src="https://cdn.jsdelivr.net/pyodide/v0.27.8/full/pyodide.js" integrity="sha384-2k1KZNwTxSiRBsSIfsgk9Gw54d5N3WC+Kd9Rw0GrUWtfJb6cJMylHjWpECnK77FP" crossorigin="anonymous"></script>
-<script src="app.js?v=20261218n6"></script>
+<script src="app.js?v=20261218n7"></script>
 </body>
 </html>

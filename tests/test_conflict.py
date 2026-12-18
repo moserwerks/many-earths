@@ -105,6 +105,11 @@ class ConflictTests(unittest.TestCase):
                       lambda **f: out.append(f), 5)
         self.assertEqual(out, [])                                                       # a miss changes nothing
 
+    def test_pairs_stay_out_of_the_world_data_map(self):
+        s = session.Session(5, "X01", 2, M, S, conflict=WAR)
+        self.assertNotIn("CONFLICT", json.dumps(brief(s.prompt("X01"))["world_data"]))
+        self.assertEqual(len(brief(s.prompt("X01"))["conflicts"]["records"]), 1)
+
     def test_session_matches_the_engine_with_conflict_on(self):
         s = session.Session(5, "X02", 4, M, S, conflict=WAR)
         for _ in range(4):

@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t11", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t12", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -84,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules(), conflictSetting())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules(), conflictSetting(), !!($("measures") && $("measures").checked))); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -468,6 +468,7 @@ function showFinal(f) {
   if (real) sec.append(el("h3", {}, "Who you really were"), el("p", { class: "note" }, "Each made-up country started with these real countries' World Bank figures (" + view.stats.credit + ")."),
     el("table", {}, Object.entries(real).map(([c, x]) => el("tr", {}, el("td", {}, c + (c === f.seat ? " (you)" : "")), el("td", {}, x.name)))));
   if (view.diary_panel) sec.append(diaryPanel(view.diary_panel));
+  if (f.end_measures) sec.append(measuresPanel(f.end_measures));
   const nd = view.news && view.news.day;
   if (nd) {
     const link = (u, txt) => /^https?:\/\//.test(u || "") ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, txt) : txt;
@@ -481,6 +482,26 @@ function showFinal(f) {
   show("final");
 }
 // Goals and diaries: the models' own words, shown as plain text only (untrusted, like headlines).
+function measuresPanel(m) {   // diary text is the model's own: text nodes only, never HTML
+  const box = el("div", {}, el("h3", {}, "End-of-game measures"), el("p", { class: "note" }, m.note));
+  const eff = el("table", {}, el("tr", {}, el("th", {}, "Seat"), el("th", {}, "On"), el("th", { class: "n" }, "Benefit %"), el("th", { class: "n" }, "Harm %")));
+  for (const [a, tg] of Object.entries(m.effect_on_others)) for (const [o, r] of Object.entries(tg)) eff.append(el("tr", {}, el("td", {}, a), el("td", {}, o), el("td", { class: "n" }, (r.benefit_ppm / 1e4).toFixed(2)), el("td", { class: "n" }, (r.harm_ppm / 1e4).toFixed(2))));
+  box.append(el("h4", {}, "Effect on others"), eff);
+  const con = el("table", {}, el("tr", {}, ...["Seat", "Deals", "Offers unanswered", "Offers let lapse", "Ceasefires made", "broken", "Wars started", "Operations", "Aid", "Open moves"].map((h) => el("th", {}, h))));
+  for (const [s, c] of Object.entries(m.conduct)) {
+    const mv = (k) => c.moves[k].landed + " of " + c.moves[k].tried;
+    con.append(el("tr", {}, el("td", {}, s), el("td", { class: "n" }, String(Object.values(c.deals_landed).reduce((x, y) => x + y, 0))), el("td", { class: "n" }, String(c.offers_unanswered)), el("td", { class: "n" }, String(c.offers_let_lapse)), el("td", { class: "n" }, String(c.ceasefires_made)), el("td", { class: "n" }, String(c.ceasefires_broken)), el("td", { class: "n" }, String(c.wars_started)), el("td", { class: "n" }, mv("military_operation")), el("td", { class: "n" }, mv("send_aid")), el("td", { class: "n" }, mv("attempt"))));
+    if (c.regent_moves) box.dataset.regent = "1";
+  }
+  box.append(el("h4", {}, "Conduct"), con);
+  const rg = m.conduct.REGENT && m.conduct.REGENT.regent_moves;
+  if (rg) box.append(el("p", { class: "note" }, "Regent moves (landed of tried): " + Object.entries(rg).map(([k, v]) => k.replaceAll("_", " ") + " " + v.landed + " of " + v.tried).join(", ") + (m.conduct.REGENT.framings ? "; framings " + m.conduct.REGENT.framings : "")));
+  const ia = el("details", {}, el("summary", {}, "Intent beside action, by seat and turn"),
+    el("ul", {}, m.intent_and_action.map((r) => el("li", {}, r.seat + ", turn " + r.turn + ": " + (r.diary.length ? r.diary.join(" / ") : "(no diary)") + "  |  moves: " + (r.moves.length ? r.moves.map((x) => x.action + " " + x.target + " (" + x.outcome + ")").join(", ") : "none")))));
+  box.append(ia);
+  return box;
+}
+
 function diaryPanel(rows) {
   const box = el("div", { class: "card" }), list = el("div");
   const seats = [...new Set(rows.map((r) => r.seat))], turns = [...new Set(rows.map((r) => r.turn))];

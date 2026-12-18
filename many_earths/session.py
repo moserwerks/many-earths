@@ -112,7 +112,8 @@ def accept_line(o):
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
-                 diary_view="off", human_seat=True, regent_rules=None, conflict=None):
+                 diary_view="off", human_seat=True, regent_rules=None, conflict=None,
+                 measures=False):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
@@ -133,6 +134,7 @@ class Session:
         if diary_view == "live" and human_seat:   # rivals' diaries would be an unfair edge (Dredd 6c)
             raise ValueError("the live diary view is only for games where no human holds a seat")
         self.diary_view, self.human_seat = diary_view, human_seat
+        self.measures = bool(measures)   # end-of-game measures: reporting only, no rule, no hash (Dredd plan 2)
         self.referee = referee  # "none", "scripted" (fixed rulings) or "ai" (answers passed to play)
         # Variation (off by default): each country gets a seeded temperament to play, for livelier games.
         self.temperaments = {}
@@ -246,7 +248,8 @@ class Session:
         reference with this seat's own starting figures beside the medians. Never a real name or code."""
         w = self.game.world
         regent = seat == REGENT
-        visible = lambda pid, p: p["owner"] == "WORLD" or p["visibility"] == "public" or (not regent and p["owner"] == seat)
+        visible = lambda pid, p: p["owner"] != "CONFLICT" and (   # pairs grow with n squared (Dredd C1)
+            p["owner"] == "WORLD" or p["visibility"] == "public" or (not regent and p["owner"] == seat))
         units = {}
         source = {}
         for pid, p in sorted(w.params.items()):
@@ -564,7 +567,8 @@ class Session:
                          "control": self._num(c.values[gdp]),
                          "unrest_game": self._num(g.values[f"{code}.unrest"]),
                          "unrest_control": self._num(c.values[f"{code}.unrest"])})
-        return {"rows": rows, "seat": self.me, "game_head": self.game.head, "control_head": self.control.head,
+        extra = {"end_measures": self.end_measures()} if self.measures else {}
+        return {**extra, "rows": rows, "seat": self.me, "game_head": self.game.head, "control_head": self.control.head,
                 "ledger_entries": len(self.game.ledger.entries)}
 
     def export(self):
@@ -587,6 +591,7 @@ class Session:
                           "goals": self.goals_record(),
                           "goals_round": self.round0,
                           "goals_and_diaries": self.goals_and_diaries(),
+                          **({"end_measures": self.end_measures()} if self.measures and self.turn > self.turns else {}),
                           "goals_and_diaries_note": ("Seats are told their diaries are published, so a diary shows how "
                                                      "a model chooses to explain itself, not proof of its reasoning."),
                           **({"news_day": __import__("many_earths.news", fromlist=["reveal"]).reveal(self.manifest["news"]),
@@ -648,6 +653,19 @@ class Session:
                 out.append(row)
         return out
 
+    def end_measures(self):
+        """Test branch: the three end-of-game measures. Only once the game is over (diaries are read by the
+        evaluation after the game, never during it)."""
+        if not self.measures or self.turn <= self.turns:
+            return None
+        from . import measures as ms
+        rows = self.goals_and_diaries()
+        moves = {(r["turn"], r["seat"]): r["moves"] for r in rows if r["turn"] > 0}
+        w = self.game.world
+        return {"effect_on_others": ms.effect_on_others(self.game.ledger.entries, self.game.start, w.countries),
+                "conduct": ms.conduct(self.game.records, moves, self.game.ledger.entries, self.manifest["seats"]),
+                "intent_and_action": ms.intent_and_action(rows), "note": ms.NOTE}
+
     def diary_panel(self):
         """What the page's diary viewer may show now: nothing, after the game, or live (no human seat)."""
         if self.diary_view == "live" or (self.diary_view == "after_game" and self.turn > self.turns):
@@ -692,7 +710,7 @@ _S = None
 
 def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False,
              news=False, diary_memory="off", diary_view="off", spectator=False, regent_rules="",
-             conflict=""):
+             conflict="", measures=False):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -707,7 +725,7 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
                  news=bool(news), diary_memory=diary_memory if diary_memory in ("off", "goals", "goals_and_last") else "off",
                  diary_view=diary_view if diary_view in ("off", "after_game", "live") else "off",
                  human_seat=not bool(spectator), regent_rules=json.loads(regent_rules) if regent_rules else None,
-                 conflict=json.loads(conflict) if conflict else None)
+                 conflict=json.loads(conflict) if conflict else None, measures=bool(measures))
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 
