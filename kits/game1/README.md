@@ -1,5 +1,7 @@
 # Game 1 episode pack
 
+**One universe. Many models. Unlimited creators.**
+
 Made-up world. Proof of concept. AI-written commentary.
 
 Everything you need to make your own episode of Many Earths game 1 with any model.
