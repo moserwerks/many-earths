@@ -25,6 +25,8 @@ function el(tag, attrs, ...kids) {
 function show(id) { for (const s of ["loading", "setup", "game", "lobby", "plug", "result", "final"]) { const e = $(s); if (e) e.hidden = s !== id; } }
 function pretty(p) { return p.replace(/_/g, " "); }
 
+function bothNote() { const b = $("bothnote"); if (b) b.hidden = !($("news").checked && worldKind() === "worldbank"); }
+document.addEventListener("change", (e) => { if (e.target && (e.target.id === "news" || e.target.name === "worldkind")) bothNote(); });
 const TESTPAGE = /\/test\/?$|\/test\/index\.html$/.test(location.pathname);
 // ---------- loading ----------
 async function boot() {
@@ -82,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -210,6 +212,10 @@ function render() {
       el("table", {}, head, rows),
       el("p", { class: "note" }, "Source: " + ref.source + ". Oil price and food index are made up for the game."));
   }
+  const nc = $("newscard"), nw = view.news;   // headlines are untrusted: text nodes only, never HTML
+  nc.hidden = !nw;
+  if (nw) nc.replaceChildren(el("h3", {}, "News"), el("p", { class: "note" }, nw.note + (nw.sample ? " (Sample file, not yet checked by hand.)" : "")),
+    el("ul", {}, nw.items.map((it) => el("li", {}, it.title, el("span", { class: "src" }, " " + it.source + ", " + it.kind)))));
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");
@@ -425,6 +431,13 @@ function showFinal(f) {
   sec.append(t);
   if (real) sec.append(el("h3", {}, "Who you really were"), el("p", { class: "note" }, "Each made-up country started with these real countries' World Bank figures (" + view.stats.credit + ")."),
     el("table", {}, Object.entries(real).map(([c, x]) => el("tr", {}, el("td", {}, c + (c === f.seat ? " (you)" : "")), el("td", {}, x.name)))));
+  const nd = view.news && view.news.day;
+  if (nd) {
+    const link = (u, txt) => /^https?:\/\//.test(u || "") ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, txt) : txt;
+    sec.append(el("h3", {}, "The news day"), el("p", {}, nd.date + ": " + nd.label + ". ", link(nd.page, "Day page")),
+      el("ul", {}, nd.items.map((it) => el("li", {}, it.title, " ", link(it.url, "(" + (it.cites || it.source) + ")")))),
+      el("p", { class: "note" }, nd.licence));
+  }
   sec.append(el("p", { class: "note" }, `${f.ledger_entries} ledger entries. Game fingerprint ${f.game_head.slice(0, 16)}.`),
     el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
   sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => { $("apikey").value = ""; okHosts.clear(); apiCalls = 0; show("setup"); } }, "Play again")));
