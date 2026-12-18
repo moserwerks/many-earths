@@ -22,7 +22,7 @@ from .canon import MICRO, round_div
 from .seeds import derive, uniform
 
 FILE = Path(__file__).parent / "rules" / "regent_rules.json"
-ABILITIES = ("influence", "hosts", "skim", "markets", "frame")
+ABILITIES = ("influence", "hosts", "skim", "markets", "frame", "quiet", "break_in", "rumour", "secret_deals")
 CONDITIONS = ("open", "hidden")
 REGENT = "REGENT"
 
@@ -85,6 +85,8 @@ def add_params(world, spec, master: bytes):
             add(f"host_known_{c}", 0, 1 * MICRO, "public", "yes or no")
     if "skim" in spec["abilities"]:
         add("funds", 0, 10 ** 15 * MICRO, "private", "USD")
+    if "quiet" in spec["abilities"]:
+        add("quiet_turn", 0, 10 ** 6 * MICRO, "private", "turn")
     return world
 
 
@@ -108,6 +110,8 @@ def requirement_failed(spec, seat, params, world):
     """A move's requirement (for example influence 20 or more in that country) that is not met, or None."""
     if spec.get("own_country_only") and params.get(spec["target_key"]) != seat:
         return "only in your own country"
+    if spec.get("with_regent") and seat != REGENT and params.get(spec["target_key"]) != REGENT:
+        return "only with the Regent"
     for req in spec.get("requires", []):
         p = req["parameter"].format(seat=seat, **params)
         if p not in world.params or world.values[p] < req["min"] * MICRO:
@@ -115,8 +119,11 @@ def requirement_failed(spec, seat, params, world):
     return None
 
 
-def template_change(t, world, param, entries, scale_num=1, scale_den=1):
-    """Absolute effects (add_units) and mirrored ones (the opposite of an earlier effect of the same move)."""
+def template_change(t, world, param, entries, scale_num=1, scale_den=1, turn=0):
+    """Absolute effects (add_units), mirrored ones (the opposite of an earlier effect of the same move) and
+    set_to_turn (the parameter becomes this turn's number)."""
+    if t.get("set_to_turn"):
+        return turn * MICRO - world.values[param]
     if "add_units" in t:
         return t["add_units"] * MICRO
     if "mirror_of" in t:
@@ -141,6 +148,11 @@ def post_roll(r, label, world, ledger, new_entry, condition):
     seat, turn = r["seat"], r["turn"]
     if label not in ("success", "strong"):
         return {"report": "nothing found"}
+    if kind == "break_in":     # one private number of one country, told to the Regent only (its last_turn)
+        p = f"{r['target']}.{r['params']['number']}"
+        if p not in world.params:
+            return {"report": "nothing found"}
+        return {"report": "read", "parameter": p, "value": round(world.values[p] / MICRO, 2)}
     if kind == "find_host":
         target = r["target"]
         hosts, known = f"{REGENT}.hosts_{target}", f"{REGENT}.host_known_{target}"
@@ -153,6 +165,9 @@ def post_roll(r, label, world, ledger, new_entry, condition):
     # trace a change: the largest change to the tracer's own numbers last turn that it did not cause itself
     mine = [e for e in ledger.entries if e["turn"] == turn - 1 and e["kind"] == "change"
             and e["parameter"].split(".", 1)[0] == seat and e.get("actor") not in (None, seat)]
+    quiet = world.values.get(f"{REGENT}.quiet_turn", 0)
+    if quiet and quiet == (turn - 1) * MICRO and label != "strong":   # gone quiet: only a strong trace sees it
+        mine = [e for e in mine if e.get("actor") != REGENT]
     if r["target"] != seat:   # a suspect is matched against who the tracer is shown, never the true actor (Dredd R1)
         mine = [e for e in mine if shown_actor(e, condition) == r["target"]] or mine
     if not mine:
@@ -210,6 +225,16 @@ def how_it_works(spec, regent):
             lines.append("skim needs 30 influence: it takes 2 percent of that country's GDP into your funds.")
         if "markets" in ab:
             lines.append("move_the_markets pushes the oil or food price up or down by 5 percent.")
+        if "quiet" in ab:
+            lines.append("go_quiet: this turn's moves can be traced only by a strong roll (next turn's traces).")
+        if "break_in" in ab:
+            lines.append("break_in needs 50 influence: on a success you read one of that country's private numbers "
+                         "(unrest, military_spending or workforce). Only you are told.")
+        if "rumour" in ab:
+            lines.append("plant_a_rumour raises a country's unrest by 3 percent or cuts its partners by 2 percent.")
+        if "secret_deals" in ab:
+            lines.append("secret_deal is a deal only you and that country see: it gets 2 percent GDP now, you get 5 "
+                         "influence there now and 10 more two turns later.")
         if "frame" in ab:
             lines.append("frame_a_country cuts a country's partners by 2 percent and it is told another country did it. "
                          "A strong trace exposes the framing and costs you 1 influence there.")
@@ -221,6 +246,8 @@ def how_it_works(spec, regent):
     lines.append("reduce_regent_influence (in your own country only) cuts that influence by 10 and costs 1 percent of GDP. "
                  "trace_a_change looks into the largest change another hand made to your numbers last turn; a strong "
                  "result names who started it.")
+    if "secret_deals" in ab:
+        lines.append("secret_deal partner=REGENT accepts a secret deal the Regent offered you: 2 percent GDP for you now.")
     if "hosts" in ab:
         lines.append("find_a_host looks for a host in a country; remove_host removes one once found there.")
     return lines

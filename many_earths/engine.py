@@ -445,6 +445,12 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
             if ch == 0:
                 continue
             extra = {"shown_as": e["shown_as"]} if e.get("shown_as") else {}   # a framing; the actor stays true
+            if e.get("land_in"):            # a later hook (secret deal): scheduled now, lands as a delayed change
+                sched = new_entry(kind="scheduled", parameter=e["parameter"], change=ch, cause_type="move",
+                                  caused_by=None, actor=r["seat"], roll=detail, land_turn=turn + e["land_in"])
+                queue.append({"land_turn": turn + e["land_in"], "scheduled": sched["entry"],
+                              "parameter": e["parameter"], "change": ch, "actor": r["seat"], "depth": 0})
+                continue
             seeds_list.append((new_entry(kind="change", parameter=e["parameter"], change=ch, cause_type="move",
                                          caused_by=None, actor=r["seat"],
                                          roll=detail, land_turn=None, **extra), 0))

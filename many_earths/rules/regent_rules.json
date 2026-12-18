@@ -77,7 +77,8 @@
       "ratio_ppm": 10000,
       "optional": true
      }
-    ]
+    ],
+    "with_regent": true
    },
    "reduce_regent_influence": {
     "pool": "economic",
@@ -353,6 +354,125 @@
       "parameter": "{target}.partners",
       "ratio_ppm": -20000,
       "shown_as": "{blame}"
+     }
+    ]
+   }
+  },
+  "quiet": {
+   "go_quiet": {
+    "pool": "regent",
+    "cost": 1,
+    "desk": "special",
+    "automatic": true,
+    "target_key": "target",
+    "params": [
+     "target"
+    ],
+    "regent_only": true,
+    "effects": [
+     {
+      "parameter": "REGENT.quiet_turn",
+      "set_to_turn": true
+     }
+    ]
+   }
+  },
+  "break_in": {
+   "break_in": {
+    "pool": "regent",
+    "cost": 2,
+    "desk": "intelligence",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+     "target",
+     "number"
+    ],
+    "base_odds": 50,
+    "regent_only": true,
+    "post_roll": "break_in",
+    "requires": [
+     {
+      "parameter": "REGENT.influence_{target}",
+      "min": 50
+     }
+    ],
+    "effects_by": {
+     "param": [
+      "number"
+     ],
+     "options": {
+      "unrest": [],
+      "military_spending": [],
+      "workforce": []
+     }
+    }
+   }
+  },
+  "rumour": {
+   "plant_a_rumour": {
+    "pool": "regent",
+    "cost": 1,
+    "desk": "special",
+    "automatic": false,
+    "target_key": "target",
+    "params": [
+     "target",
+     "kind"
+    ],
+    "base_odds": 60,
+    "regent_only": true,
+    "effects_by": {
+     "param": [
+      "kind"
+     ],
+     "options": {
+      "unrest": [
+       {
+        "parameter": "{target}.unrest",
+        "ratio_ppm": 30000
+       }
+      ],
+      "partners": [
+       {
+        "parameter": "{target}.partners",
+        "ratio_ppm": -20000
+       }
+      ]
+     }
+    }
+   }
+  },
+  "secret_deals": {
+   "secret_deal": {
+    "pool": "regent",
+    "cost": 1,
+    "desk": "special",
+    "automatic": true,
+    "target_key": "partner",
+    "params": [
+     "partner"
+    ],
+    "deal": true,
+    "any_seat": true,
+    "country_pool": "diplomatic",
+    "with_regent": true,
+    "effects": [
+     {
+      "parameter": "{seat}.gdp",
+      "ratio_ppm": 20000,
+      "optional": true
+     },
+     {
+      "parameter": "REGENT.influence_{seat}",
+      "add_units": 5,
+      "optional": true
+     },
+     {
+      "parameter": "REGENT.influence_{seat}",
+      "add_units": 10,
+      "optional": true,
+      "land_in": 2
      }
     ]
    }

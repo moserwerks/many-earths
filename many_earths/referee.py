@@ -95,8 +95,10 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                         continue
                     possible = False
                     break
-                change = template_change(t, world, param, entries, scale_num, scale_den)
+                change = template_change(t, world, param, entries, scale_num, scale_den, turn)
                 e = {"parameter": param, "change": change}
+                if t.get("land_in"):
+                    e["land_in"] = t["land_in"]
                 if t.get("shown_as"):
                     e["shown_as"] = t["shown_as"].format(seat=seat, **a["params"])
                 entries.append(e)
@@ -111,6 +113,8 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 "reason": "rules table" if possible else (why or "target not in this world"),
                 "entries": entries if possible else [],
             }
+            if spec.get("post_roll"):      # moves that read their own parameters after the roll (test branch)
+                r["params"] = dict(a["params"])
             if possible:
                 check_ruling(r, world, menu, settings, a)
             rulings.append(r)

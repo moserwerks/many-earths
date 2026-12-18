@@ -239,3 +239,70 @@ class PointsTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+WAVE2 = {"abilities": ["influence", "quiet", "break_in", "rumour", "secret_deals", "frame"], "condition": "hidden"}
+
+
+class WaveTwoTests(unittest.TestCase):
+    def test_base_and_wave_one_menus_have_no_wave_two_moves(self):
+        names = {m["name"] for m in session.Session(5, "REGENT", 1, M, S, regent_rules=ALL_HIDDEN).menu()}
+        self.assertFalse(names & {"go_quiet", "break_in", "plant_a_rumour", "secret_deal"})
+
+    def test_break_in_tells_only_the_regent(self):
+        def note(s):
+            s.game.world.values["REGENT.influence_X02"] = 60 * MICRO   # unit check: give it the influence
+            return "ACTION break_in target=X02 number=unrest\n"
+        s = first_success(WAVE2, note, "break_in")
+        rep = next(o for o in s.game.last_turn["REGENT"] if o["action"] == "break_in")
+        self.assertEqual((rep["report"], rep["parameter"]), ("read", "X02.unrest"))
+        for c in s.game.world.countries:
+            self.assertNotIn("break_in", json.dumps(s.game.last_turn.get(c, [])))
+        self.assertFalse(any(e["actor"] == "REGENT" for e in s.game.ledger.entries))   # a read writes nothing
+
+    def test_secret_deal_now_and_later_and_only_with_the_regent(self):
+        s = session.Session(5, "X01", 4, M, S, regent_rules=WAVE2)
+        spec = s.rules["menu"]["secret_deal"]
+        self.assertEqual(regent.requirement_failed(spec, "X01", {"partner": "X02"}, s.game.world), "only with the Regent")
+        self.assertIsNone(regent.requirement_failed(spec, "X01", {"partner": "REGENT"}, s.game.world))
+        s = session.Session(5, "REGENT", 4, M, S, regent_rules=WAVE2)
+        s.game.seats["X02"].note = lambda turn, b: "ACTION secret_deal partner=REGENT\n" if turn == 1 else ""
+        before = s.game.world.values["REGENT.influence_X02"]
+        s.play("ACTION secret_deal partner=X02\n")
+        now = s.game.world.values["REGENT.influence_X02"]
+        self.assertEqual(now, min(100 * MICRO, before + 5 * MICRO))
+        sched = [e for e in s.game.ledger.entries if e["kind"] == "scheduled" and e["parameter"].startswith("REGENT.")]
+        self.assertEqual([(e["parameter"], e["land_turn"], e["actor"]) for e in sched], [("REGENT.influence_X02", 3, "X02")])
+        s.play("")
+        s.play("")
+        late = [e for e in s.game.ledger.entries if e["cause_type"] == "delayed" and e["turn"] == 3 and e["parameter"].startswith("REGENT.")]
+        self.assertEqual([e["parameter"] for e in late], ["REGENT.influence_X02"])
+
+    def test_go_quiet_hides_regent_changes_from_a_plain_trace(self):
+        regent_move = {"entry": 8, "turn": 2, "kind": "change", "parameter": "X02.unrest", "change": 5 * MICRO,
+                       "cause_type": "move", "caused_by": None, "actor": "REGENT"}
+        other = dict(regent_move, entry=9, parameter="X02.gdp", change=MICRO, actor="X03")
+        t = PostRollTests()
+        vals = {"REGENT.influence_X02": 15 * MICRO, "REGENT.quiet_turn": 2 * MICRO}
+        self.assertEqual(t._run([regent_move, other], "success", values=vals)[0]["parameter"], "X02.gdp")
+        self.assertEqual(t._run([regent_move, other], "strong", values=vals)[0]["parameter"], "X02.unrest")
+        vals["REGENT.quiet_turn"] = 1 * MICRO                                   # quiet was for another turn
+        self.assertEqual(t._run([regent_move, other], "success", values=vals)[0]["parameter"], "X02.unrest")
+
+    def test_go_quiet_sets_this_turn(self):
+        s = session.Session(5, "REGENT", 3, M, S, regent_rules=WAVE2)
+        s.play("")
+        s.play("ACTION go_quiet target=X01\n")
+        self.assertEqual(s.game.world.values["REGENT.quiet_turn"], 2 * MICRO)
+
+    def test_rumour_options(self):
+        m = next(m for m in session.Session(5, "REGENT", 1, M, S, regent_rules=WAVE2).menu() if m["name"] == "plant_a_rumour")
+        self.assertEqual(m["param_options"]["kind"], ["partners", "unrest"])
+
+    def test_engine_matches_session_with_wave_two(self):
+        s = session.Session(5, "X02", 4, M, S, regent_rules=WAVE2)
+        for _ in range(4):
+            s.play(s.suggest())
+        m = engine.make_manifest("web", 5, 4, M, S, regent_rules=WAVE2)
+        g = engine.run_game(Path(tempfile.mkdtemp()) / "a", m, S, engine.default_seat_factory, "earth", 0)
+        self.assertEqual(s.game.ledger.head, g.ledger.head)

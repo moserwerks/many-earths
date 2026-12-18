@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t13", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t14", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -183,8 +183,9 @@ function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p
 function regentRules() {
   const m = $("regentmode") ? $("regentmode").value : "";
   if (!m) return "";
-  const ab = ["influence", "hosts", "skim", "markets"].concat(m === "hidden" ? ["frame"] : []);
-  return JSON.stringify({ abilities: ab, condition: m });
+  const hidden = m !== "open";
+  const ab = ["influence", "hosts", "skim", "markets"].concat(hidden ? ["frame"] : [], m === "hidden+" ? ["quiet", "break_in", "rumour", "secret_deals"] : []);
+  return JSON.stringify({ abilities: ab, condition: hidden ? "hidden" : "open" });
 }
 
 function conflictSetting() {
