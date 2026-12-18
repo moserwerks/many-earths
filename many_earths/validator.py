@@ -5,6 +5,8 @@ def spec_of(a, menu):
     """The menu entry for an action. An open move (ATTEMPT) is not on the menu: its pool and cost come from
     the line itself, and the referee decides everything else."""
     if a["action"] != "attempt":
+        if a.get("pool"):                        # a move both kinds of seat can write (offer_service)
+            return dict(menu[a["action"]], pool=a["pool"])
         return menu[a["action"]]
     return {"pool": a["params"]["pool"], "cost": int(a["params"]["points"]), "desk": "special",
             "automatic": False, "dice": "1d100", "target_key": None, "params": ["pool", "points", "text"]}

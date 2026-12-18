@@ -33,7 +33,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218t8", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t9", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -84,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off")); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off", false, regentRules())); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -180,6 +180,26 @@ function srcMark(c, k) {
 function refMode() { const r = document.querySelector('input[name="refmode"]:checked'); return r ? r.value : "none"; }
 function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(attemptLines(), msgLines()).join("\n") + "\n"; }
 
+function regentRules() {
+  const m = $("regentmode") ? $("regentmode").value : "";
+  if (!m) return "";
+  const ab = ["influence", "hosts", "skim", "markets"].concat(m === "hidden" ? ["frame"] : []);
+  return JSON.stringify({ abilities: ab, condition: m });
+}
+
+function regentCard(rr) {
+  const c = $("regentcard"); if (!c) return;
+  c.hidden = !rr;
+  if (!rr) return;
+  const kids = [el("h3", {}, view.regent ? "You, the rogue Regent" : "The rogue Regent (" + rr.condition + ")"),
+    el("ul", {}, rr.how_it_works.map((t) => el("li", {}, t)))];
+  if (rr.your_numbers) kids.push(el("table", {}, Object.entries(rr.your_numbers).map(([k, v]) => el("tr", {}, el("td", {}, k.replaceAll("_", " ")), el("td", { class: "n" }, String(v))))));
+  if (rr.regent_influence) kids.push(el("p", { class: "note" }, "Regent influence: " + Object.entries(rr.regent_influence).map(([k, v]) => k + " " + v).join(", ")));
+  if (rr.hosts_found_in && rr.hosts_found_in.length) kids.push(el("p", { class: "note" }, "Hosts found in: " + rr.hosts_found_in.join(", ")));
+  if (rr.changes_to_you_last_turn) kids.push(el("p", { class: "note" }, rr.changes_to_you_last_turn.length ? "Changes to you last turn from another hand: " + rr.changes_to_you_last_turn.map((x) => x.parameter + " " + x.change + " (by " + x.by + ")").join("; ") : "No changes to you from another hand last turn."));
+  c.replaceChildren(...kids);
+}
+
 function render() {
   $("yearline").textContent = `${view.year}`;
   $("turnline").textContent = `turn ${view.turn} of ${view.turns}`;
@@ -216,6 +236,7 @@ function render() {
   nc.hidden = !nw;
   if (nw) nc.replaceChildren(el("h3", {}, "News"), el("p", { class: "note" }, nw.note + (nw.sample ? " (Sample file, not yet checked by hand.)" : "")),
     el("ul", {}, nw.items.map((it) => el("li", {}, it.title, el("span", { class: "src" }, " " + it.source + ", " + it.kind)))));
+  regentCard(view.rogue_regent);
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp), el("span", { class: "src" }, srcMark(c, "gdp"))), el("td", { class: "n" }, count(r.population), el("span", { class: "src" }, srcMark(c, "population"))), el("td", { class: "n" }, Math.round(r.partners)))); }
   const ib = $("inbox");

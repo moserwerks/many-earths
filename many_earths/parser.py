@@ -54,7 +54,7 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
             rejects.append({"line": n, "reason": "unknown action"})
             continue
         spec = menu[name]
-        if bool(spec.get("regent_only")) != seat_is_regent:
+        if not spec.get("any_seat") and bool(spec.get("regent_only")) != seat_is_regent:
             rejects.append({"line": n, "reason": "action not available to this seat"})
             continue
         params, bad = {}, False
@@ -70,8 +70,10 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         target = params[spec["target_key"]]
         occ = seen.get((name, target), 0)
         seen[(name, target)] = occ + 1
-        actions.append({"slot": len(actions), "action": name, "params": params,
-                        "target": target, "occ": occ})
+        act = {"slot": len(actions), "action": name, "params": params, "target": target, "occ": occ}
+        if spec.get("any_seat") and not seat_is_regent:
+            act["pool"] = spec["country_pool"]
+        actions.append(act)
     return actions, rejects
 
 

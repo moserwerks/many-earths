@@ -16,6 +16,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .news import news_spec
+from .regent import add_params, merged_rules, post_roll, regent_spec, shown_actor
 from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
@@ -56,7 +57,7 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off"):
+                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -88,6 +89,8 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "referee": "stub",
         "settings": rules["settings"],
     }
+    if regent_rules and regent:   # test branch: the Regent as a rogue AI (absent key = the base Regent)
+        m["regent_rules"] = regent_spec(regent_rules.get("abilities", []), regent_rules.get("condition", "open"))
     if diary_memory not in DIARY_MEMORY:
         raise ValueError(f"unknown diary_memory {diary_memory}")
     if diary_memory != "off":   # test branch: a seat's own goals and diary shown back to it (absent key = off)
@@ -108,6 +111,19 @@ def world_spec(kind, countries, seed):
         spec.update({"data": "World Bank World Development Indicators snapshot, CC BY 4.0",
                      "table_sha256": sha, "real": pick_real(countries, seed, rows)})
     return spec
+
+
+def game_rules(manifest):
+    """The rules a game plays by: the rules files, plus the Regent's menu when its rules are on."""
+    return merged_rules(load_rules(), manifest.get("regent_rules"))
+
+
+def game_world(manifest):
+    """The starting world, with the Regent's parameters when it is in the game and its rules are on."""
+    w = build_world(manifest["world"])
+    if manifest.get("regent") and manifest.get("regent_rules"):
+        add_params(w, manifest["regent_rules"], bytes.fromhex(manifest["master_seed_hex"]))
+    return w
 
 
 def control_manifest(manifest):
@@ -134,6 +150,14 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
     if "diary_memory" in manifest and manifest["diary_memory"] not in DIARY_MEMORY[1:]:   # absent means off
         raise ReplayMismatch("manifest: unknown diary_memory setting")
+    if "regent_rules" in manifest:
+        rr = manifest["regent_rules"]
+        try:
+            want_rr = regent_spec(rr.get("abilities", []), rr.get("condition", "open"))
+        except ValueError:
+            raise ReplayMismatch("manifest: unknown Regent rules")
+        if rr != want_rr:
+            raise ReplayMismatch("manifest: the Regent rules differ from this engine's rules file")
     if "news" in manifest:
         try:
             want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))
@@ -394,14 +418,20 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
             if rolls_out is not None:
                 rolls_out.append({"turn": turn, "seat": r["seat"], "action": r["action"],
                                   "target": r["target"], **detail})
-        outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": label})
+        out = {"action": r["action"], "outcome": label}
+        outcomes.setdefault(r["seat"], []).append(out)
         for e in r["entries"]:
             ch = scaled(e["change"], label)
             if ch == 0:
                 continue
+            extra = {"shown_as": e["shown_as"]} if e.get("shown_as") else {}   # a framing; the actor stays true
             seeds_list.append((new_entry(kind="change", parameter=e["parameter"], change=ch, cause_type="move",
                                          caused_by=None, actor=r["seat"],
-                                         roll=detail, land_turn=None), 0))
+                                         roll=detail, land_turn=None, **extra), 0))
+        spec = rules["menu"].get(r["action"], {})
+        if spec.get("post_roll"):
+            cond = rules.get("regent_rules", {}).get("condition", "open")
+            out.update(post_roll(dict(r, post_roll=spec["post_roll"]), label, world, ledger, new_entry, cond))
     due = sorted((q for q in queue if q["land_turn"] == turn), key=lambda q: q["scheduled"])
     for q in due:
         queue.remove(q)
@@ -469,7 +499,7 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
 
 
 def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s, referee=None):
-    rules = load_rules()
+    rules = game_rules(manifest)
     if rules["digest"] != manifest["rules_digest"]:
         raise ReplayMismatch("rules files differ from the ones this game was played with")
     secret = bytes.fromhex(secret_hex)
@@ -477,7 +507,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
         raise ReplayMismatch("organiser secret does not match its published commitment")
     check_manifest(manifest, secret)
     seeds = Seeds(bytes.fromhex(manifest["master_seed_hex"]), secret)
-    world = build_world(manifest["world"])
+    world = game_world(manifest)
     graph = Graph(rules["graph"])
     ledger, queue = Ledger(), []
     edir = Path(game_dir) / earth

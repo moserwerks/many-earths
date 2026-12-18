@@ -40,6 +40,8 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
     for e in r["entries"]:
         if e["parameter"] not in world.params:
             raise RulingError(f"unknown parameter {e['parameter']}")
+        if e["parameter"].startswith("REGENT.") and action is not None and action["action"] != "attempt":
+            continue                          # Regent counters move by whole steps from the rules file
         cur = world.values[e["parameter"]]
         cap = round_div(abs(cur) * settings["max_effect_ppm"], MICRO)
         if abs(e["change"]) > cap:
@@ -82,24 +84,31 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
             templates, scale_num, scale_den = effect_templates(spec, a["params"])
             if templates is None:
                 possible = False
-            for t in templates or []:
+            from .regent import requirement_failed, template_change
+            why = requirement_failed(spec, seat, a["params"], world) if possible else None
+            if why:
+                possible = False
+            for t in (templates or []) if possible else []:
                 param = t["parameter"].format(seat=seat, **a["params"])
                 if param not in world.params:
                     if t.get("optional"):
                         continue
                     possible = False
                     break
-                change = round_div(world.values[param] * t["ratio_ppm"] * scale_num, MICRO * scale_den)
-                entries.append({"parameter": param, "change": change})
+                change = template_change(t, world, param, entries, scale_num, scale_den)
+                e = {"parameter": param, "change": change}
+                if t.get("shown_as"):
+                    e["shown_as"] = t["shown_as"].format(seat=seat, **a["params"])
+                entries.append(e)
             dice = spec.get("dice", "1d100")
             dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")
             r = {
                 "seat": seat, "turn": turn, "slot": a["slot"], "action": a["action"],
                 "target": a["target"], "occurrence": a["occ"], "desk": spec["desk"], "possible": possible,
-                "cost": spec["cost"], "automatic": spec["automatic"],
+                "cost": spec_of(a, menu)["cost"], "automatic": spec["automatic"],
                 "dice": dice, "dc": dc, "modifier": 0, "advantage": "none",
                 "odds": odds_percent(dice, dc, 0, "none"),
-                "reason": "rules table" if possible else "target not in this world",
+                "reason": "rules table" if possible else (why or "target not in this world"),
                 "entries": entries if possible else [],
             }
             if possible:

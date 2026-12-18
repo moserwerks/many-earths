@@ -11,7 +11,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, sha256_hex
 from .commits import commit
 from .dice import roll_raw
-from .engine import REGENT, apply_turn, deliver_messages, check_manifest, control_manifest, make_manifest, produce_turn, offers_from
+from .engine import REGENT, game_rules, game_world, apply_turn, deliver_messages, check_manifest, control_manifest, make_manifest, produce_turn, offers_from
 from .ledger import GENESIS, Ledger
 from .parser import parse_messages, parse_note
 from .points import compute_points
@@ -44,7 +44,7 @@ class _Earth:
         self.manifest, self.rules = manifest, rules
         master = bytes.fromhex(manifest["master_seed_hex"])
         self.seeds = Seeds(master, secret)
-        self.world = build_world(manifest["world"])
+        self.world = game_world(manifest)
         self.start = dict(self.world.values)
         self.graph = Graph(rules["graph"])
         self.ledger, self.queue, self.records = Ledger(), [], []
@@ -112,12 +112,12 @@ def accept_line(o):
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
-                 diary_view="off", human_seat=True):
+                 diary_view="off", human_seat=True, regent_rules=None):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
-        self.rules = load_rules()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
-                                      news=news, diary_memory=diary_memory)
+                                      news=news, diary_memory=diary_memory, regent_rules=regent_rules)
+        self.rules = game_rules(self.manifest)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
         self.me, self.turns, self.turn = seat, turns, 1
@@ -155,16 +155,17 @@ class Session:
     def menu(self):
         out = []
         for name, m in self.rules["menu"].items():
-            if bool(m.get("regent_only")) != (self.me == REGENT):
+            if not m.get("any_seat") and bool(m.get("regent_only")) != (self.me == REGENT):
                 continue
-            out.append({"name": name, "pool": m["pool"], "cost": m["cost"], "desk": m["desk"],
+            out.append({"name": name, "pool": m["pool"] if self.me == REGENT or not m.get("country_pool") else m["country_pool"],
+                        "cost": m["cost"], "desk": m["desk"],
                         "params": m["params"], "target_key": m["target_key"], "automatic": m["automatic"],
                         "dice": m.get("dice"), "base_odds": m.get("base_odds"), "deal": bool(m.get("deal")),
-                        "effects": [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in m.get("effects", [])],
+                        "effects": [{k: e[k] for k in ("parameter", "ratio_ppm", "add_units") if k in e} for e in m.get("effects", [])],
                         "param_options": ({p: sorted({k.split("|")[i] for k in m["effects_by"]["options"]})
                                            for i, p in enumerate(m["effects_by"]["param"])} if "effects_by" in m else {}),
                         "scaled": bool("effects_by" in m and m["effects_by"].get("scale_by")),
-                        "effects_by": ({"param": m["effects_by"]["param"], "per": m["effects_by"]["per"],
+                        "effects_by": ({"param": m["effects_by"]["param"], "per": m["effects_by"].get("per"),
                                         "options": {k: [{"parameter": e["parameter"], "ratio_ppm": e["ratio_ppm"]} for e in v]
                                                     for k, v in m["effects_by"]["options"].items()}}
                                        if "effects_by" in m else None)})
@@ -196,7 +197,25 @@ class Session:
             "open_offers_to_you": self.offers_to(self.me),
             "news": self.news(),
             "diary_panel": self.diary_panel(),
+            **({"rogue_regent": self.regent_block(self.me)} if self.manifest.get("regent_rules") else {}),
         }
+
+    def regent_block(self, seat):
+        """Test branch, Regent rules on: what this seat is told about the rogue Regent. The Regent sees its own
+        numbers (they are in its briefing already); a country sees regent.country_block, masked by condition."""
+        spec = self.manifest.get("regent_rules")
+        if not spec:
+            return None
+        from .regent import country_block, how_it_works
+        if seat == REGENT:
+            w = self.game.world
+            return {"condition": spec["condition"], "abilities": spec["abilities"],
+                    "your_numbers": {k.split(".", 1)[1]: round(v / MICRO, 2) for k, v in sorted(w.values.items())
+                                     if k.startswith(REGENT + ".")},
+                    "how_it_works": how_it_works(spec, regent=True)}
+        out = country_block(self.game.world, self.game.ledger, seat, self.turn, spec["condition"])
+        out["how_it_works"] = how_it_works(spec, regent=False)
+        return out
 
     def news(self):
         """Test branch: the starting headlines (no date, no links), and after the game the day and its links."""
@@ -254,7 +273,9 @@ class Session:
 
     def offers_to(self, seat):
         """Deals offered to this seat last turn that it can still accept this turn by writing the matching line."""
-        return [{"from": o["seat"], "action": o["action"], "their_line": o["params"],
+        hidden = (self.manifest.get("regent_rules") or {}).get("condition") == "hidden"
+        return [{"from": "unsigned" if hidden and o["seat"] == REGENT else o["seat"], "action": o["action"],
+                 "their_line": o["params"],
                  "to_accept_write": accept_line(o)} for o in self.game.offers if o["partner"] == seat]
 
     def stats_note(self):
@@ -310,7 +331,7 @@ class Session:
         pts = self.game.points()[seat]
         regent = seat == REGENT
         own = {k.split(".", 1)[1]: round(v / MICRO, 2) for k, v in w.values.items()
-               if k.startswith(seat + ".")} if not regent else {}
+               if k.startswith(seat + ".")}           # the Regent's own numbers are its influence, hosts and funds
         public = {c: {pid.split(".", 1)[1]: round(w.values[pid] / MICRO, 2) for pid, p in sorted(w.params.items())
                       if p["owner"] == c and p["visibility"] == "public"}
                   for c in w.countries if c != seat}      # every public number, sector indices included
@@ -330,6 +351,8 @@ class Session:
                                   else "write them this turn")
             if self.diary_memory == "goals_and_last":
                 brief["your_last_diary"] = self.diaries.get(seat, [])[-2:]
+        if self.manifest.get("regent_rules"):
+            brief["rogue_regent"] = self.regent_block(seat)
         if self.manifest.get("news"):
             from .news import briefing_block
             brief["news"] = briefing_block(self.manifest["news"])   # same for every seat; no private numbers
@@ -379,8 +402,11 @@ class Session:
             big = max(cs, key=lambda c: val(c, "gdp"))
             many = max(cs, key=lambda c: val(c, "population"))
             small = min(cs, key=lambda c: val(c, "gdp"))
-            return [f"You have no territory and {self.game.points()[seat].get('regent', 0)} points a turn. The countries "
-                    "do not know you exist, and your messages arrive unsigned.",
+            rr = self.manifest.get("regent_rules")
+            who = ("do not know you exist, and your messages arrive unsigned." if not rr else
+                   "can see your influence in each country; your messages arrive unsigned." if rr["condition"] == "open" else
+                   "do not know you exist. Your moves reach them as from an unknown hand, and your messages arrive unsigned.")
+            return [f"You have no territory and {self.game.points()[seat].get('regent', 0)} points a turn. The countries " + who,
                     f"{big} has the largest economy, {many} the most people, and {small} the smallest economy.",
                     "Every country's unrest is hidden from you; you see only what they show the world."]
         n = len(cs)
@@ -651,7 +677,7 @@ _S = None
 
 
 def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False,
-             news=False, diary_memory="off", diary_view="off", spectator=False):
+             news=False, diary_memory="off", diary_view="off", spectator=False, regent_rules=""):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -665,7 +691,7 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
                  world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game),
                  news=bool(news), diary_memory=diary_memory if diary_memory in ("off", "goals", "goals_and_last") else "off",
                  diary_view=diary_view if diary_view in ("off", "after_game", "live") else "off",
-                 human_seat=not bool(spectator))
+                 human_seat=not bool(spectator), regent_rules=json.loads(regent_rules) if regent_rules else None)
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 

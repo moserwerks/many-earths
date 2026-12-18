@@ -16,6 +16,9 @@ def _bonus(stat: int, ref: int, weight: int) -> int:
 
 def compute_points(values: dict, seat: str, cfg: dict, regent: bool = False) -> dict:
     if regent:
+        if cfg["regent"].get("rogue"):          # test branch: points from influence, hosts and funds
+            from .regent import regent_points
+            return {"regent": regent_points(values, cfg["regent"]["rogue"])}
         return {"regent": cfg["regent"]["fixed"]}
     out = {}
     for pool in ("economic", "military", "diplomatic"):
