@@ -258,11 +258,11 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
     per_seat, events = actions_from_reveals(rec, points_all, rules)
     rec["events"] += events
     open_ruled = {}
-    request = open_referee.build_request(per_seat, world, turn)
-    if request is not None:                     # only a turn with open moves has a referee entry
-        answers = open_referee.ask(referee, request, world)
-        rec["referee"] = open_referee.record(request, answers, referee is not None)
-        open_ruled = open_referee.final_rulings(answers, request, world)
+    requests = open_referee.build_requests(per_seat, world, turn)
+    if requests:                                # only a turn with open moves has a referee entry
+        answers = open_referee.ask_all(referee, requests, world)
+        rec["referee"] = open_referee.record(requests, answers, referee is not None)
+        open_ruled = open_referee.final_rulings_all(answers, requests, world)
     rec["rulings"] = resolve(per_seat, world, rules["menu"], rules["settings"], turn, open_ruled,
                              have_referee=referee is not None)
     return rec
@@ -270,17 +270,21 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
 
 def open_ruled_from_record(rec, per_seat, world):
     """Replay: rebuild the open-move rulings from the recorded referee answers. No model is called."""
-    request = open_referee.build_request(per_seat, world, rec["turn"])
-    if request is None:
+    requests = open_referee.build_requests(per_seat, world, rec["turn"])
+    if not requests:
         if "referee" in rec:
             raise ReplayMismatch(f"turn {rec['turn']}: referee entry but no open moves")
         return {}, False
     ref = rec.get("referee")
     if ref is None:
         raise ReplayMismatch(f"turn {rec['turn']}: open moves but no referee entry")
-    if ref["request_sha256"] != open_referee.request_sha256(request):
-        raise ReplayMismatch(f"turn {rec['turn']}: the referee request does not follow from the notes and world")
-    return open_referee.final_rulings(ref["answers"], request, world), ref["present"]
+    if sorted(ref["seats"]) != sorted(requests):
+        raise ReplayMismatch(f"turn {rec['turn']}: the referee entry names other seats than the open moves")
+    for seat, req in requests.items():
+        if ref["seats"][seat]["request_sha256"] != open_referee.request_sha256(req):
+            raise ReplayMismatch(f"turn {rec['turn']}: the referee request for {seat} does not follow from the notes and world")
+    answers = {seat: e["answers"] for seat, e in ref["seats"].items()}
+    return open_referee.final_rulings_all(answers, requests, world), ref["present"]
 
 
 def verify_rulings(rec, world, points_all, rules, manifest):
