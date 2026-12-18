@@ -141,7 +141,7 @@ Every turn runs the same six phases in order, and a phase does not start until t
 | 6. Propagation and record | Code | Ledger entries, new state, new points | Public, within visibility rules |
 
 1. **Briefing.** Each seat receives its own parameters in full, the public parameters of every other country, the outcome of each of its moves last turn, and its action points for this turn.
-2. **Diary.** Each seat writes how it reads the situation and what it intends. The diary has no effect on play.
+2. **Diary.** Each seat writes how it reads the situation and what it intends. The diary has no effect on play. A seat's own goals and diary may be shown back to it (the diary memory setting), and to nobody else during play.
 3. **Trade and diplomacy.** Seats exchange free-text messages, up to the message limit. Nothing said here is binding. A deal exists only if it appears in the notes.
 4. **End-of-turn note.** Each seat seals one note in the fixed format. Notes cannot be changed once sealed, and all open together.
 5. **Resolution.** The chief referee checks each note against the seat’s points, sends each part to its desk, settles conflicts between desks, and rolls.

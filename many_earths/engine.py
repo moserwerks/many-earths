@@ -16,6 +16,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .news import news_spec
+from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
 from .player_guide import GOAL_MODES, goals_text, guide_hash
@@ -55,7 +56,7 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None, world="toy", news=False):
+                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off"):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -87,6 +88,10 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "referee": "stub",
         "settings": rules["settings"],
     }
+    if diary_memory not in DIARY_MEMORY:
+        raise ValueError(f"unknown diary_memory {diary_memory}")
+    if diary_memory != "off":   # test branch: a seat's own goals and diary shown back to it (absent key = off)
+        m["diary_memory"] = diary_memory
     if news:   # test branch: one day of real headlines, drawn from the world code (absent key = no news)
         m["news"] = news_spec(derive(master, "news"))
     return m
@@ -127,6 +132,8 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: unknown world")
     if manifest["world"] != want_world:
         raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
+    if "diary_memory" in manifest and manifest["diary_memory"] not in DIARY_MEMORY[1:]:   # absent means off
+        raise ReplayMismatch("manifest: unknown diary_memory setting")
     if "news" in manifest:
         try:
             want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))

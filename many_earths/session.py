@@ -111,17 +111,27 @@ def accept_line(o):
 
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
-                 referee="none", temperaments=False, world="toy", news=False):
+                 referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
+                 diary_view="off", human_seat=True):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.rules = load_rules()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
-                                      news=news)
+                                      news=news, diary_memory=diary_memory)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
         self.me, self.turns, self.turn = seat, turns, 1
         self.ai_seats = [x for x in ai_seats if x in self.manifest["seats"] and x != seat]
         self.labels = {}      # what the player says each AI seat is (a model name they typed)
+        self.diary_memory = self.manifest.get("diary_memory", "off")
+        self.goals, self.diaries = {}, {}   # seat -> {position: text}; seat -> [{"turn", "lines"}] (own text only)
+        self.round0 = {}                    # turn 0 goals round: seat -> {"text", "salt", "commitment"}
+        from .diary import DIARY_VIEW
+        if diary_view not in DIARY_VIEW:
+            raise ValueError("unknown diary_view")
+        if diary_view == "live" and human_seat:   # rivals' diaries would be an unfair edge (Dredd 6c)
+            raise ValueError("the live diary view is only for games where no human holds a seat")
+        self.diary_view, self.human_seat = diary_view, human_seat
         self.referee = referee  # "none", "scripted" (fixed rulings) or "ai" (answers passed to play)
         # Variation (off by default): each country gets a seeded temperament to play, for livelier games.
         self.temperaments = {}
@@ -185,6 +195,7 @@ class Session:
             "reference": self.reference(self.me),
             "open_offers_to_you": self.offers_to(self.me),
             "news": self.news(),
+            "diary_panel": self.diary_panel(),
         }
 
     def news(self):
@@ -313,6 +324,12 @@ class Session:
                  "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
                  "messages_to_you": self.game.inbox.get(seat, []),
                  "open_offers_to_you": self.offers_to(seat)}
+        if self.diary_memory != "off":        # the seat's own diary only, never another seat's (Dredd 6b)
+            from .diary import goals_block
+            brief["your_goals"] = (goals_block(self.goals.get(seat, {})) if self.turn > 1 or seat in self.round0
+                                  else "write them this turn")
+            if self.diary_memory == "goals_and_last":
+                brief["your_last_diary"] = self.diaries.get(seat, [])[-2:]
         if self.manifest.get("news"):
             from .news import briefing_block
             brief["news"] = briefing_block(self.manifest["news"])   # same for every seat; no private numbers
@@ -455,6 +472,13 @@ class Session:
         else:
             ref = None
         rec = self.game.step(turn, notes, ref)
+        from .diary import entry_from, goals_from
+        for seat, text in notes.items():         # diary lines are text: they change no number
+            if turn == 1 and seat not in self.round0:
+                self.goals[seat] = goals_from(text)
+            lines = entry_from(text)
+            if lines:
+                self.diaries.setdefault(seat, []).append({"turn": turn, "lines": lines})
         # The Control Earth takes the game Earth's final referee answer: the same rulings on its own numbers.
         game_ref = rec.get("referee")
         ctl = None if ref is None else ListReferee(
@@ -520,9 +544,85 @@ class Session:
                           "rolls": {"game": self.game.rolls, "control": self.control.rolls},
                           "story_cards": self.story_cards(), "messages": self.game.messages,
                           "variation": {"temperaments": {c: t[0] for c, t in self.temperaments.items()}},
+                          "goals": self.goals_record(),
+                          "goals_round": self.round0,
+                          "goals_and_diaries": self.goals_and_diaries(),
+                          "goals_and_diaries_note": ("Seats are told their diaries are published, so a diary shows how "
+                                                     "a model chooses to explain itself, not proof of its reasoning."),
                           **({"news_day": __import__("many_earths.news", fromlist=["reveal"]).reveal(self.manifest["news"]),
                                 "news_file": __import__("many_earths.news", fromlist=["day_file"]).day_file(self.manifest["news"])}
                              if self.manifest.get("news") else {})}).decode("ascii")
+
+    def goals_prompt(self, seat):
+        """Turn 0: the guide, then a request for the seat's six ranked goals and nothing else."""
+        from .player_guide import render
+        ask = ("Before the first turn, write your six goals for this game, ranked, position 1 the most important, as "
+               "six diary lines `# GOAL 1: ...` to `# GOAL 6: ...`. " +
+               ("As the Regent, write the six things you think are broken in the world and what you will do about "
+                "each." if seat == REGENT else "Write them for your country.") +
+               " Your goals are sealed from the other seats and published after the game. Reply with the six lines only.")
+        return (render(seat, self.turns, self.rules["settings"]["message_limit_total"]) +
+                "\n\n---\n\n# Goals round (turn 0)\n\n" + ask + "\n")
+
+    def goals_round(self, replies):
+        """Seal each seat's turn 0 goals (only `#` lines are kept). Once, before turn 1."""
+        from .diary import goals_from
+        if self.turn != 1 or self.round0:
+            raise ValueError("the goals round comes once, before turn 1")
+        secret = bytes.fromhex(self.secret_hex)
+        for seat, text in replies.items():
+            if seat != self.me and seat not in self.ai_seats:
+                continue
+            kept = "\n".join(l.strip() for l in str(text).replace("\r\n", "\n").split("\n")
+                             if l.strip().startswith("#"))[:4000] + "\n"
+            salt = derive(secret, f"goals0|{seat}")
+            self.round0[seat] = {"text": kept, "salt": salt.hex(), "commitment": commit(kept, salt)}
+            self.goals[seat] = goals_from(kept)
+        return {seat: len(self.goals.get(seat, {})) for seat in self.round0}
+
+    def goals_and_diaries(self):
+        """One record per seat per turn, built from the sealed texts (turn 0 round and revealed notes), so it can
+        be checked against the commitments. Diaries are the model's own words, not game facts."""
+        from .diary import entry_from, goals_from
+        out = []
+        for seat, r in sorted(self.round0.items()):
+            g = goals_from(r["text"])
+            out.append({"seat": seat, "turn": 0, "goals": {str(k): v for k, v in sorted(g.items())},
+                        "diary": [], "held_back": not g, "commitment": r["commitment"]})
+        for rec in self.game.records:
+            for seat in sorted(rec["reveals"]):
+                text = rec["reveals"][seat]["text"]
+                row = {"seat": seat, "turn": rec["turn"], "diary": entry_from(text),
+                       "commitment": rec["commitments"][seat]}
+                if rec["turn"] == 1 and seat not in self.round0:
+                    row["goals"] = {str(k): v for k, v in sorted(goals_from(text).items())}
+                row["held_back"] = not row["diary"] and not row.get("goals")
+                rolls = [r for r in self.game.rolls if r["turn"] == rec["turn"] and r["seat"] == seat]
+                row["moves"] = []
+                for x in sorted((x for x in rec["rulings"] if x["seat"] == seat), key=lambda x: x["slot"]):
+                    hit = next((r for r in rolls if r["action"] == x["action"] and r["target"] == x["target"]), None)
+                    if hit:
+                        rolls.remove(hit)
+                    row["moves"].append({"action": x["action"], "target": x["target"],
+                                         "outcome": hit["outcome"] if hit else ("done" if x["possible"] else "impossible")})
+                out.append(row)
+        return out
+
+    def diary_panel(self):
+        """What the page's diary viewer may show now: nothing, after the game, or live (no human seat)."""
+        if self.diary_view == "live" or (self.diary_view == "after_game" and self.turn > self.turns):
+            return self.goals_and_diaries()
+        return None
+
+    def goals_record(self):
+        """Each seat's six goals and how many turns it wrote a diary entry (published after the game)."""
+        from .diary import GOAL_POSITIONS, count_line
+        played = self.turn - 1
+        return {seat: {"goals": {str(k): v for k, v in sorted(self.goals.get(seat, {}).items())},
+                       "goals_written": count_line(len(self.goals.get(seat, {})), GOAL_POSITIONS),
+                       "diary_turns": count_line(len({d["turn"] for d in self.diaries.get(seat, [])}), played),
+                       "diary": self.diaries.get(seat, [])}
+                for seat in sorted(set(self.goals) | set(self.diaries))}
 
     def story_cards(self):
         """Seeded who/what/how/detail for every roll on the game Earth: flavour for the show, not game facts."""
@@ -551,7 +651,7 @@ _S = None
 
 
 def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none", world="toy", show_game=False,
-             news=False):
+             news=False, diary_memory="off", diary_view="off", spectator=False):
     """world_code (64 hex characters) reruns the same world and dice; blank draws a new one. In web play the
     organiser secret is derived from it, because nobody is hiding the dice from themselves."""
     global _S
@@ -563,7 +663,9 @@ def new_game(countries, seat, turns, ai_seats="[]", world_code="", referee="none
     _S = Session(int(countries), seat, int(turns), master_hex=code, secret_hex=secret, ai_seats=json.loads(ai_seats),
                  referee=referee if referee in ("none", "scripted", "ai") else "none",
                  world=world if world in ("toy", "worldbank") else "toy", temperaments=bool(show_game),
-                 news=bool(news))
+                 news=bool(news), diary_memory=diary_memory if diary_memory in ("off", "goals", "goals_and_last") else "off",
+                 diary_view=diary_view if diary_view in ("off", "after_game", "live") else "off",
+                 human_seat=not bool(spectator))
     return json.dumps({"menu": _S.menu(), "view": _S.view(), "code": _S.me})
 
 
@@ -614,3 +716,11 @@ def export():
 
 def referee_warning():
     return _S.referee_warning()
+
+
+def goals_prompt(seat):
+    return _S.goals_prompt(seat)
+
+
+def goals_round(replies):
+    return json.dumps(_S.goals_round(json.loads(replies)))

@@ -84,7 +84,7 @@ function aiMode() { return document.querySelector('input[name="aimode"]:checked'
 function startGame() {
   labels = {};
   let g;
-  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked)); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
+  try { g = JSON.parse(S.new_game(+$("countries").value, chosenSeat, +$("turns").value, JSON.stringify([...aiSeats]), $("worldcode").value, refMode(), worldKind(), $("showgame").checked, $("news").checked, $("diarymem").value, $("diaryview").checked ? "after_game" : "off")); } catch (e) { $("years").textContent = "That world code is not valid: it should be 64 characters, 0 to 9 and a to f."; return; }
   menu = g.menu; view = g.view; me = g.code; plan = [];
   if (watch) { watchTurn(); return; }
   if (aiSeats.size) { lobby(); return; }
@@ -431,6 +431,7 @@ function showFinal(f) {
   sec.append(t);
   if (real) sec.append(el("h3", {}, "Who you really were"), el("p", { class: "note" }, "Each made-up country started with these real countries' World Bank figures (" + view.stats.credit + ")."),
     el("table", {}, Object.entries(real).map(([c, x]) => el("tr", {}, el("td", {}, c + (c === f.seat ? " (you)" : "")), el("td", {}, x.name)))));
+  if (view.diary_panel) sec.append(diaryPanel(view.diary_panel));
   const nd = view.news && view.news.day;
   if (nd) {
     const link = (u, txt) => /^https?:\/\//.test(u || "") ? el("a", { href: u, target: "_blank", rel: "noopener noreferrer" }, txt) : txt;
@@ -442,6 +443,29 @@ function showFinal(f) {
     el("p", {}, "World code, to rerun this same world: ", el("code", {}, view.world_code || "")));
   sec.append(el("p", {}, el("button", { onclick: download }, "Download the game record"), " ", el("button", { class: "primary", onclick: () => { $("apikey").value = ""; okHosts.clear(); apiCalls = 0; show("setup"); } }, "Play again")));
   show("final");
+}
+// Goals and diaries: the models' own words, shown as plain text only (untrusted, like headlines).
+function diaryPanel(rows) {
+  const box = el("div", { class: "card" }), list = el("div");
+  const seats = [...new Set(rows.map((r) => r.seat))], turns = [...new Set(rows.map((r) => r.turn))];
+  const fs = el("select", {}, el("option", { value: "" }, "every seat"), seats.map((x) => el("option", { value: x }, x)));
+  const ft = el("select", {}, el("option", { value: "" }, "every turn"), turns.map((x) => el("option", { value: String(x) }, x === 0 ? "goals round" : "turn " + x)));
+  const fw = el("input", { size: "16", placeholder: "word" });
+  const draw = () => {
+    const w = fw.value.trim().toLowerCase();
+    list.replaceChildren(...rows.filter((r) => (!fs.value || r.seat === fs.value) && (!ft.value || String(r.turn) === ft.value)).filter((r) => {
+      const text = [...Object.values(r.goals || {}), ...r.diary].join(" ").toLowerCase();
+      return !w || text.includes(w);
+    }).map((r) => el("div", { class: "diary" },
+      el("strong", {}, r.seat + ", " + (r.turn === 0 ? "goals round" : "turn " + r.turn)),
+      r.goals && Object.keys(r.goals).length ? el("ol", {}, Object.entries(r.goals).map(([, g]) => el("li", {}, g))) : "",
+      r.diary.length ? el("p", {}, r.diary.join(" / ")) : el("p", { class: "note" }, r.held_back ? "wrote nothing this turn" : ""),
+      r.moves && r.moves.length ? el("p", { class: "note" }, "Moves: " + r.moves.map((m) => pretty(m.action) + " " + m.target + " (" + m.outcome + ")").join(", ")) : "")));
+  };
+  fs.onchange = ft.onchange = draw; fw.oninput = draw;
+  box.append(el("h3", {}, "Goals and diaries"), el("p", { class: "note" }, "The models' own words, not game facts. Seats knew their diaries would be published, so a diary shows how a model chooses to explain itself, not proof of its reasoning."), el("p", {}, fs, " ", ft, " ", fw), list);
+  draw();
+  return box;
 }
 function download() {
   const blob = new Blob([S.export()], { type: "application/json" });
