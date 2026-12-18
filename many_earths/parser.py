@@ -30,12 +30,12 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         s = line.strip()
         if not s or s.startswith("#"):
             continue
-        if len(s) > 200:
-            rejects.append({"line": n, "reason": "line too long"})
-            continue
         parts = s.split()
         head = parts[0]
-        if head in ("TURN", "MESSAGE"):     # MESSAGE lines are read by parse_messages, not here
+        if head in ("TURN", "MESSAGE"):     # MESSAGE lines are read by parse_messages, which has its own length limit
+            continue
+        if len(s) > 200:
+            rejects.append({"line": n, "reason": "line too long"})
             continue
         if head != "ACTION" or len(parts) < 2:
             rejects.append({"line": n, "reason": "not an ACTION line"})

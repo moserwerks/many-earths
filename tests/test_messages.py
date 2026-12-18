@@ -28,6 +28,13 @@ class ParseTests(unittest.TestCase):
 
 
 class DeliveryTests(unittest.TestCase):
+    def test_long_message_line_is_not_rejected_as_a_long_action(self):
+        s = session.Session(4, "X01", 2, M, S)
+        long_msg = "MESSAGE X02: " + "b" * 250       # over the 200-char action line limit, under the message limit
+        c = s.check(long_msg + "\n")
+        self.assertEqual(c["rejects"], [])
+        self.assertEqual(len(c["messages"]), 1)
+
     def test_delivered_next_turn_to_recipient_only_and_same_on_control(self):
         s = session.Session(4, "X01", 3, M, S, ai_seats=["X03"])
         s.play("MESSAGE X02: Sign the mirror deal and we lower tariffs.\n",
