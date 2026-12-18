@@ -20,7 +20,7 @@ from .rules_load import load_rules
 from .seats import ScriptedSeat
 from .seeds import Seeds, derive
 from .validator import match_deals, spec_of, trim_overspend
-from .open_referee import ListReferee, ScriptedReferee, build_request, prompt_text, read_answer
+from .open_referee import ListReferee, ScriptedReferee, build_requests, prompt_text, read_answer
 from .world import build_world
 
 LOCATIONS = ["L1", "L2", "L3"]          # the same lists the play page offers
@@ -315,15 +315,26 @@ class Session:
         finally:
             self.me = keep
 
-    def referee_prompt(self, note, ai_notes=None, errors=None):
-        """The text to give the AI referee this turn, or "" when nobody wrote an open move. The page asks the
-        referee (by API or by paste), then passes its answers to play()."""
-        req = self._referee_request(note, ai_notes)
+    def referee_warning(self):
+        """Dredd R5: a model refereeing its own moves is unfair; say so when the typed names match."""
+        ref = self.labels.get("REFEREE", "").strip().lower()
+        seats = [c for c, v in self.labels.items() if c != "REFEREE" and v.strip().lower() == ref]
+        return (f"The referee is the same model as {', '.join(sorted(seats))}: it would rule on its own moves. "
+                "Results are for fun only.") if ref and seats else ""
+
+    def referee_seats(self, note, ai_notes=None):
+        """The seats with open moves this turn: the referee is asked once for each (Dredd R3)."""
+        return sorted(self._referee_request(note, ai_notes))
+
+    def referee_prompt(self, note, ai_notes=None, errors=None, seat=None):
+        """The text to give the AI referee for one seat's open moves, or "" when that seat wrote none. The page
+        asks the referee (by API or by paste), then passes the answers to play() as {seat: [answers]}."""
+        req = self._referee_request(note, ai_notes).get(seat)
         return prompt_text(req, errors) if req else ""
 
-    def referee_check(self, note, ai_notes, answer):
+    def referee_check(self, note, ai_notes, answer, seat=None):
         """Problems with a referee answer, so the page can ask once more with them listed."""
-        req = self._referee_request(note, ai_notes)
+        req = self._referee_request(note, ai_notes).get(seat)
         return read_answer(answer, req, self.game.world)[1] if req else []
 
     def _referee_request(self, note, ai_notes):
@@ -338,7 +349,7 @@ class Session:
             acts, _ = parse_note(text, menu, st, seat_is_regent=(seat == REGENT))
             per_seat[seat], _ = trim_overspend(acts, pts[seat], menu)
         per_seat, _ = match_deals(per_seat, menu)
-        return build_request(per_seat, self.game.world, self.turn)
+        return build_requests(per_seat, self.game.world, self.turn)
 
     def play(self, note, ai_notes=None, referee_answers=None):
         if self.turn > self.turns:
@@ -356,13 +367,14 @@ class Session:
         if self.referee == "scripted":
             ref = ScriptedReferee()
         elif self.referee == "ai":
-            ref = ListReferee(referee_answers or [])
+            ref = ListReferee(referee_answers or {})
         else:
             ref = None
         rec = self.game.step(turn, notes, ref)
         # The Control Earth takes the game Earth's final referee answer: the same rulings on its own numbers.
         game_ref = rec.get("referee")
-        ctl = None if ref is None else ListReferee(game_ref["answers"][-1:] if game_ref else [])
+        ctl = None if ref is None else ListReferee(
+            {seat: e["answers"][-1:] for seat, e in game_ref["seats"].items()} if game_ref else {})
         self.control.step(turn, notes, ctl)
         self.turn += 1
         mine = []
@@ -410,7 +422,9 @@ class Session:
         """Everything needed to check the game later; the organiser secret is revealed in it."""
         return canonical({"manifest": self.manifest, "organiser_secret": self.secret_hex,
                           "world_code": self.manifest["master_seed_hex"], "your_seat": self.me,
-                          "ai_seats": self.ai_seats, "ai_models_as_typed": self.labels,
+                          "ai_seats": self.ai_seats,
+                          "ai_models_as_typed": {k: v for k, v in self.labels.items() if k != "REFEREE"},
+                          "referee": self.referee, "referee_model_as_typed": self.labels.get("REFEREE", ""),
                           "turns_played": self.turn - 1, "game_head": self.game.head,
                           "records": self.game.records, "ledger": self.game.ledger.entries,
                           "regent_player": self.regent_player(), "how_to_verify": "docs/VERIFY.md",
@@ -487,18 +501,26 @@ def set_labels(labels):
     _S.labels = {k: str(v)[:80] for k, v in json.loads(labels).items()}
 
 
-def referee_prompt(note, ai_notes="{}", errors="[]"):
-    return _S.referee_prompt(note, json.loads(ai_notes), json.loads(errors))
+def referee_seats(note, ai_notes="{}"):
+    return json.dumps(_S.referee_seats(note, json.loads(ai_notes)))
 
 
-def referee_check(note, ai_notes, answer):
-    return json.dumps(_S.referee_check(note, json.loads(ai_notes), answer))
+def referee_prompt(note, ai_notes="{}", errors="[]", seat=""):
+    return _S.referee_prompt(note, json.loads(ai_notes), json.loads(errors), seat)
 
 
-def play(note, ai_notes="{}", referee_answers="[]"):
+def referee_check(note, ai_notes, answer, seat=""):
+    return json.dumps(_S.referee_check(note, json.loads(ai_notes), answer, seat))
+
+
+def play(note, ai_notes="{}", referee_answers="{}"):
     r = _S.play(note, json.loads(ai_notes), json.loads(referee_answers))
     return json.dumps({"result": r, "view": _S.view(), "final": _S.final() if _S.turn > _S.turns else None})
 
 
 def export():
     return _S.export()
+
+
+def referee_warning():
+    return _S.referee_warning()

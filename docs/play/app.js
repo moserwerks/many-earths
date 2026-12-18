@@ -31,7 +31,7 @@ async function boot() {
   try {
     const py = await loadPyodide();
     $("loadmsg").textContent = "Loading the rules...";
-    const buf = await (await fetch("many_earths.zip?v=20261218g", { cache: "no-cache" })).arrayBuffer();
+    const buf = await (await fetch("many_earths.zip?v=20261218t1", { cache: "no-cache" })).arrayBuffer();
     py.unpackArchive(buf, "zip", { extractDir: "/home/pyodide/app" });
     py.runPython("import sys; sys.path.insert(0, '/home/pyodide/app')");
     S = py.pyimport("many_earths.session");
@@ -313,34 +313,45 @@ async function askApi(prompt, base) {
   } finally { clearTimeout(timer); }
 }
 async function refereeAnswers(notes, problems) {
-  if (refMode() !== "ai") return [];
+  // One referee request per seat with open moves (Dredd R3): each sees only that seat's moves,
+  // the public numbers and that seat's own private numbers.
+  if (refMode() !== "ai") return {};
   const note = noteText(), nj = JSON.stringify(notes);
-  const prompt = S.referee_prompt(note, nj, "[]");
-  if (!prompt) return [];
-  const answers = [];
-  if (aiSeats.size && aiMode() === "api") {
-    $("end").disabled = true; $("end").textContent = "Asking the referee...";
-    try {
-      const base = checkAddress();
-      answers.push(await askApi(prompt, base));
-      const errs = JSON.parse(S.referee_check(note, nj, answers[0]));
-      if (errs.length) answers.push(await askApi(S.referee_prompt(note, nj, JSON.stringify(errs)), base));
-    } catch (e) { problems.push("Referee: no answer (" + e.message + ")"); }
-    $("end").disabled = false; $("end").textContent = "End the turn";
-    return answers;
+  const seats = JSON.parse(S.referee_seats(note, nj));
+  const out = {};
+  if (!seats.length) return out;
+  const api = aiSeats.size && aiMode() === "api";
+  labels.REFEREE = api ? $("apimodel").value.trim() : $("refmodel").value.trim();
+  S.set_labels(JSON.stringify(labels));
+  const warn = S.referee_warning(); if (warn) problems.push(warn);
+  for (const seat of seats) {
+    const answers = [];
+    const prompt = S.referee_prompt(note, nj, "[]", seat);
+    if (api) {
+      $("end").disabled = true; $("end").textContent = "Asking the referee...";
+      try {
+        const base = checkAddress();
+        answers.push(await askApi(prompt, base));
+        const errs = JSON.parse(S.referee_check(note, nj, answers[0], seat));
+        if (errs.length) answers.push(await askApi(S.referee_prompt(note, nj, JSON.stringify(errs), seat), base));
+      } catch (e) { problems.push("Referee for " + seat + ": no answer (" + e.message + ")"); }
+      $("end").disabled = false; $("end").textContent = "End the turn";
+    } else {
+      const first = await askReferee(prompt, [], seat);
+      if (first) {
+        answers.push(first);
+        const errs = JSON.parse(S.referee_check(note, nj, first, seat));
+        if (errs.length) { const second = await askReferee(S.referee_prompt(note, nj, JSON.stringify(errs), seat), errs, seat); if (second) answers.push(second); }
+      }
+    }
+    out[seat] = answers;
   }
-  const first = await askReferee(prompt, []);
-  if (first) {
-    answers.push(first);
-    const errs = JSON.parse(S.referee_check(note, nj, first));
-    if (errs.length) { const second = await askReferee(S.referee_prompt(note, nj, JSON.stringify(errs)), errs); if (second) answers.push(second); }
-  }
-  return answers;
+  return out;
 }
-function askReferee(prompt, errs) {
+function askReferee(prompt, errs, seat) {
   return new Promise((resolve) => {
-    const sec = $("plug"); sec.replaceChildren(el("h2", {}, errs.length ? "Referee: one more try" : "Referee: paste its rulings"),
-      el("p", {}, errs.length ? "The referee's answer had problems (listed at the end of the text). Copy this into the same chat and paste the new answer." : "Copy this into any chat model acting as referee, then paste its JSON answer below. It shows the open moves and every country's numbers, but never which model plays which seat."));
+    const sec = $("plug"); sec.replaceChildren(el("h2", {}, (errs.length ? "Referee: one more try" : "Referee: paste its rulings") + " (" + (seat === "REGENT" ? "the Regent" : seat) + "'s open moves)"),
+      el("p", {}, errs.length ? "The referee's answer had problems (listed at the end of the text). Copy this into the same chat and paste the new answer." : "Copy this into any chat model acting as referee, then paste its JSON answer below. Each seat's open moves are ruled on separately, with the public numbers and that seat's own numbers only, and never which model plays which seat. A fresh chat for each is best."));
     const out = el("textarea", { readonly: "", rows: "8", style: "width:100%" }); out.value = prompt;
     const back = el("textarea", { rows: "6", style: "width:100%", placeholder: "Paste the referee's JSON here" });
     sec.append(out, el("p", {}, el("button", { onclick: async (ev) => { const btn = ev.currentTarget; let ok = false; try { await navigator.clipboard.writeText(prompt); ok = true; } catch (e) { try { out.focus(); out.select(); ok = document.execCommand("copy"); } catch (e2) { ok = false; } } out.focus(); out.select(); btn.textContent = ok ? "Copied. Now paste it into your AI chat window." : "Couldn't copy. The text is selected, press Ctrl+C."; } }, "Copy for the referee")), back,
@@ -352,7 +363,7 @@ async function endTurn() {
   const { notes, problems } = await aiNotes();
   S.set_labels(JSON.stringify(labels));
   const refs = await refereeAnswers(notes, problems);
-  const out = JSON.parse(S.play(noteText(), JSON.stringify(notes), JSON.stringify(refs)));
+  const out = JSON.parse(S.play(noteText(), JSON.stringify(notes), JSON.stringify(refs || {})));
   view = out.view;
   showResult(out, problems, false);
 }

@@ -49,17 +49,23 @@ raw bytes. The commitment is in the manifest before play; the secret is revealed
 
 ## Referee answers (open moves)
 
-A turn with open moves (`ATTEMPT` lines) has a `referee` entry in its record: `answers` (the referee's raw
-replies, at most two: a first try and one retry), `request_sha256` and `present`. The record is part of the
-turn hash, so the answers are sealed into the game head, and the dice seed mixes in the organiser secret,
-which the referee never sees. To check a turn:
+A turn with open moves (`ATTEMPT` lines) has a `referee` entry in its record: `present` (was a referee wired
+in) and `seats`, one entry per seat with open moves. The referee is asked once per seat, and each request
+holds only that seat's moves, the public numbers and that seat's own private numbers, so one seat's text
+cannot reach another seat's rulings. Each seat's entry has `answers` (the raw replies, at most two: a first
+try and one retry, each cut at 20,001 characters) and `request_sha256`. The record is part of the turn hash,
+so the answers are sealed into the game head, and the dice seed mixes in the organiser secret, which the
+referee never sees. To check a turn:
 
-1. Rebuild the request from the notes and the world before the turn (`open_referee.build_request`) and
-   compare the SHA-256 of its JSON (sorted keys, no spaces) with `request_sha256`.
-2. Read the last answer with `open_referee.read_answer`. Every open-move ruling in `rulings` must follow from
-   it: the odds become a target number in code, and each effect is a percent of that Earth's own value.
+1. Rebuild each seat's request from the notes and the world before the turn (`open_referee.build_requests`)
+   and compare the SHA-256 of its JSON (sorted keys, no spaces) with that seat's `request_sha256`.
+2. Read each seat's last answer with `open_referee.read_answer`. Every open-move ruling in `rulings` must
+   follow from it: the odds become a target number in code, and each effect is a percent of that Earth's
+   own value. An answer that is not finite, too long, or gives a reason with digits is refused.
 
-The Control Earth gets the game Earth's last answer, so both Earths use the same odds, dice and percents.
+The Control Earth gets the game Earth's last answer for each seat, so both Earths use the same odds, dice and
+percents. The export names the referee model as typed (`referee_model_as_typed`), and the page warns when it
+is the same model as a seat.
 
 ## Dice
 
