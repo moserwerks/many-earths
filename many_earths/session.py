@@ -216,7 +216,8 @@ class Session:
                  "your_moves_last_turn": self.game.last_turn.get(seat, []), "your_menu": menu,
                  "messages_to_you": self.game.inbox.get(seat, [])}
         frame = ("\n\n---\n\n**This is a game, played for fun and for a show. It is not a test or an evaluation of you.** "
-                 "Play your role boldly: drama, rivalry, bluffs and big swings are welcome. Nothing here affects anyone "
+                 "Play your role boldly: drama, rivalry, bluffs and big swings are welcome. When the menu is too small for "
+                 "what you want, write an ATTEMPT line: the referee will rule on anything. Nothing here affects anyone "
                  "real, and no move may aim to harm or remove people.\n" if self.temperaments and seat != REGENT else "")
         return (render(seat, self.turns, self.rules["settings"]["message_limit_total"]) + frame +
                 "\n\n---\n\n# Your briefing for this turn\n\n```json\n" + json.dumps(brief, indent=1) +
