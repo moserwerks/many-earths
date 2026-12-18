@@ -329,3 +329,14 @@ class HiddenNameTests(unittest.TestCase):
         self.assertNotIn("REGENT", json.dumps(brief(s.prompt("X02"))["your_moves_last_turn"]))
         self.assertTrue(any(e["actor"] == "REGENT" or e["parameter"].startswith("REGENT.")
                             for e in s.game.ledger.entries))                   # the record keeps the truth
+
+
+    def test_hidden_ai_report_leaves_out_the_regent_for_a_country(self):
+        for cond, me, shown in (("hidden", "X01", False), ("open", "X01", True), ("hidden", "X02", False)):
+            s = session.Session(5, me, 2, M, S, ai_seats=["REGENT", "X03"],
+                                regent_rules={"abilities": ["influence"], "condition": cond})
+            r = s.play("", {"REGENT": "ACTION expand target=X01\n", "X03": ""})
+            self.assertEqual("REGENT" in r["ai"], shown)
+            self.assertIn("X03", r["ai"])
+        s = session.Session(5, "REGENT", 2, M, S, ai_seats=["X03"], regent_rules={"abilities": ["influence"], "condition": "hidden"})
+        self.assertIn("X03", s.play("", {"X03": ""})["ai"])

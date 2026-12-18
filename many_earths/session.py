@@ -569,6 +569,9 @@ class Session:
         changes.sort(key=lambda c: -abs(c["rel"]))
         events = [e for e in rec["events"] if e.get("seat") == self.me or e.get("seat") is None
                   or (e["event"] == "offer_accepted" and e.get("partner") == self.me)]
+        hidden = (self.manifest.get("regent_rules") or {}).get("condition") == "hidden"
+        if hidden and self.me != REGENT:          # how much the Regent acts is hidden too (Dredd W3-1)
+            ai_report.pop(REGENT, None)
         return {"turn": turn, "mine": self._mask(mine, self.me), "changes": changes[:14],
                 "events": self._mask(events, self.me), "ai": ai_report}
 
