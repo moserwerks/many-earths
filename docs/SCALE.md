@@ -90,6 +90,46 @@ swapping models in and out each turn costs more time than it saves.
   Four rented 24 GB cards for an overnight 193-seat game come to about $20 to $25. Buying the large lab only pays
   off after several hundred rented hours.
 
+## Running it with frontier models
+
+Frontier models are the ones the test is really about: the strongest models from each lab, playing against
+each other. A few things change when every seat is a frontier model.
+
+- **APIs only.** Most frontier models are only offered through their makers' APIs, so Option B does not
+  apply. Open models near the frontier are large (hundreds of billions of parameters) and need several 80 GB
+  GPUs each, which means renting data-centre machines, not a home lab.
+- **Reasoning costs more than it looks.** Models that think before answering can produce 5 to 10 times more
+  output tokens than the 500 a call assumed here. Set the same thinking budget for every seat, record it in the
+  manifest, and expect the output side of the bill to dominate.
+- **Rate limits are tighter.** Frontier models have the lowest per-minute limits. A 193-seat game needs the
+  top tier at every provider, or it has to run turn by turn with long waits.
+- **Batch discounts are a poor fit.** Batch APIs are often about half price, but they can take hours to
+  answer, and every turn waits on the last one. A 37-turn game on batch could take days. Prompt caching is the
+  better saving.
+- **Fair seating.** Each model sits in several countries across games (the seating rotation), with the same
+  deadline, token budget and thinking budget. Record the exact model version each call used.
+- **The referee must not be a player.** Use a frontier model from a lab with no seat in that game, or a panel
+  from different labs, and keep it fixed for the whole study.
+- **Terms of use.** Check each provider's terms on running comparisons and publishing outputs before the
+  results go public.
+
+Rough model cost at frontier prices (about $3 in / $15 out per million tokens, before caching, with thinking
+kept short):
+
+| Game | Cost per game | A study |
+|---|---|---|
+| 8 seats, this build | about $8 | 30 games (6 models rotated through the seats, 5 runs each) for about $250 |
+| 8 seats, full design | about $40 | 30 games for about $1,200 |
+| 193 seats, full design | about $810 | 10 games for about $8,000 |
+| 193 countries, full cabinets | about $12,000 | 10 games for about $120,000 |
+
+With long thinking, multiply the output share by 5 to 10. That can double or triple these totals.
+
+A sensible frontier study starts with the 8-seat full design: one model per lab, rotated through the seats,
+a fixed referee from outside the field, and a few thousand dollars of API credit. That already answers the
+headline question of how the leading models govern next to each other and against the Regent. The 193-country
+and cabinet versions are for a funded programme.
+
 ## The full vision: a whole government behind every country
 
 The numbers above treat each country as one model writing one note. The design goes much further. In a
