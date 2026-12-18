@@ -383,7 +383,9 @@ function showResult(out, problems, watching) {
   for (const [seat, x] of Object.entries(r.ai || {})) sec.append(el("p", { class: "note" }, `${seat}${x.model ? " (" + x.model + ")" : ""} reply read: ${x.accepted} action${x.accepted === 1 ? "" : "s"} accepted, ${x.ignored} line${x.ignored === 1 ? "" : "s"} ignored${x.dropped ? ", " + x.dropped + " dropped for cost" : ""}.`));
   for (const p of problems) sec.append(el("p", { class: "note" }, p));
   const eventText = (e) => e.event === "void_deal"
-    ? `Your ${pretty(e.action)} with ${e.partner} did not count: they did not write the matching line (for trade, their gives must equal your gets, word for word).`
+    ? `Your ${pretty(e.action)} with ${e.partner} did not count yet: they did not write the matching line (for trade, their gives must equal your gets, word for word). It stays open as an offer for one turn: if they write the matching line next turn, the deal happens then.`
+    : e.event === "offer_accepted"
+    ? (e.seat === me ? `You accepted ${e.partner}'s offer from last turn: the ${pretty(e.action)} happened for both of you.` : `${e.seat} accepted your ${pretty(e.action)} offer from last turn: it happened for both of you.`)
     : pretty(e.event) + (e.reason ? " (" + e.reason + ")" : "");
   for (const e of r.events) sec.append(el("p", { class: "note" }, "Note: " + eventText(e)));
   sec.append(el("h3", {}, "What changed (that you can see)"));

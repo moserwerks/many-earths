@@ -314,7 +314,8 @@ class EngineTests(unittest.TestCase):
             self.assertTrue(p["min"] <= game.world.values[k] <= p["max"], k)
 
 
-GOLDEN_HEAD = "a327fccf0cb69e79a57ffe302842e86ecd52ac142548d38aa95001c76cf35a2f"
+# test branch: offers (void deals carry their params, and can be accepted next turn) change the head
+GOLDEN_HEAD = "145d77310964fb9b23db28c64e0e716e7430c3402172348a6c08ab3fdbfaa84b"
 
 if __name__ == "__main__":
     unittest.main()

@@ -158,7 +158,13 @@ class GameResult:
         self.world, self.ledger, self.game_head, self.queue = world, ledger, game_head, queue
 
 
-def actions_from_reveals(rec, points_all, rules):
+def offers_from(events):
+    """Last turn's void deals stay open as offers for one turn (test rules)."""
+    return [{k: e[k] for k in ("seat", "slot", "action", "partner", "params")}
+            for e in events if e["event"] == "void_deal"]
+
+
+def actions_from_reveals(rec, points_all, rules, offers=None):
     """Check reveals, parse, trim and match deals. Pure function of the recorded notes."""
     events = []
     per_seat = {}
@@ -174,9 +180,11 @@ def actions_from_reveals(rec, points_all, rules):
         for d in dropped:
             events.append({"event": "overspend_dropped", "seat": seat, "slot": d["slot"], "action": d["action"]})
         per_seat[seat] = kept
-    per_seat, void = match_deals(per_seat, rules["menu"])
+    per_seat, void, accepted = match_deals(per_seat, rules["menu"], offers)
     for v in void:
         events.append({"event": "void_deal", **v})
+    for e in accepted:
+        events.append({"event": "offer_accepted", **e})
     return per_seat, events
 
 
@@ -257,7 +265,7 @@ def deliver_messages(rec, countries, limit):
 
 
 def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0,
-                 inbox=None, referee=None):
+                 inbox=None, referee=None, offers=None):
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
     inbox = inbox or {}
     briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []),
@@ -274,7 +282,7 @@ def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max
         c, text, salt = got[seat][1]
         rec["commitments"][seat] = c
         rec["reveals"][seat] = {"text": text, "salt": salt}
-    per_seat, events = actions_from_reveals(rec, points_all, rules)
+    per_seat, events = actions_from_reveals(rec, points_all, rules, offers)
     rec["events"] += events
     open_ruled = {}
     requests = open_referee.build_requests(per_seat, world, turn)
@@ -306,9 +314,10 @@ def open_ruled_from_record(rec, per_seat, world):
     return open_referee.final_rulings_all(answers, requests, world), ref["present"]
 
 
-def verify_rulings(rec, world, points_all, rules, manifest):
-    """On replay: the rulings must follow from the recorded notes."""
-    per_seat, _ = actions_from_reveals(rec, points_all, rules)
+def verify_rulings(rec, world, points_all, rules, manifest, offers=None):
+    """On replay: the rulings must follow from the recorded notes (and last turn's open offers).
+    Returns the recomputed events, so the next turn's offers come from the notes, not from the record."""
+    per_seat, events = actions_from_reveals(rec, points_all, rules, offers)
     parsed = {(seat, a["slot"]): a for seat, acts in per_seat.items() for a in acts}
     for r in rec["rulings"]:
         if r["possible"]:
@@ -329,6 +338,7 @@ def verify_rulings(rec, world, points_all, rules, manifest):
         want = sorted((s, a["slot"], a["action"]) for s, acts in per_seat.items() for a in acts)
         if have != want:
             raise ReplayMismatch(f"turn {rec['turn']}: rulings do not match the legal actions")
+    return events
 
 
 def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
@@ -390,7 +400,8 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
     return outcomes
 
 
-VOID_WHY = "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets)"
+VOID_WHY = ("your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). "
+            "It stays open as an offer for one turn: if they write the matching line next turn, it happens then")
 
 
 def notices(rec):
@@ -402,6 +413,11 @@ def notices(rec):
         if e["event"] == "void_deal":
             out.setdefault(seat, []).append({"action": e["action"], "partner": e["partner"],
                                              "outcome": "void", "why": VOID_WHY})
+        elif e["event"] == "offer_accepted":
+            out.setdefault(e["partner"], []).append({"action": e["action"], "partner": seat, "outcome": "offer accepted",
+                                                     "why": f"{seat} accepted your offer from last turn, so the deal happened this turn"})
+            out.setdefault(seat, []).append({"action": e["action"], "partner": e["partner"], "outcome": "offer accepted",
+                                             "why": f"you accepted {e['partner']}'s offer from last turn"})
         elif e["event"] == "rejected_line":
             out.setdefault(seat, []).append({"line": e["line"], "outcome": "not understood", "why": e["reason"]})
         elif e["event"] == "overspend_dropped":
@@ -446,14 +462,14 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
     existing = loads(chain_path.read_text()) if chain_path.exists() else []
     # the manifest is part of the chain: any edit to it changes every game head
     seats, game_head, last_turn = None, sha256_hex((GENESIS + hash_record(manifest)).encode("ascii")), {}
-    inbox = {}
+    inbox, offers = {}, []
     for turn in range(1, manifest["turns"] + 1):
         points_all = {s: compute_points(world.values, s, rules["points"], regent=(s == REGENT))
                       for s in manifest["seats"]}
         tpath = edir / f"turn_{turn:03d}.json"
         if tpath.exists():
             rec = json.loads(tpath.read_text())
-            verify_rulings(rec, world, points_all, rules, manifest)
+            events = verify_rulings(rec, world, points_all, rules, manifest, offers)
         else:
             if seat_factory is None:
                 raise MissingRecord(f"no record for turn {turn}")
@@ -461,10 +477,12 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
                 make = seat_factory(manifest, rules)
                 seats = {s: make(s) for s in manifest["seats"]}
             rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s,
-                               inbox=inbox, referee=referee)
+                               inbox=inbox, referee=referee, offers=offers)
+            events = verify_rulings(rec, world, points_all, rules, manifest, offers)
             write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
         inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"])
+        offers = offers_from(events)
         record_hash = hash_record(rec)
         game_head = sha256_hex((game_head + ledger.head + record_hash).encode("ascii"))
         line = {"turn": turn, "ledger_head": ledger.head, "record_hash": record_hash, "game_head": game_head}

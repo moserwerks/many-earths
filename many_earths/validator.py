@@ -29,29 +29,51 @@ def trim_overspend(actions, points: dict, menu: dict):
     return kept, [a for a in actions if a["slot"] in drop]
 
 
-def match_deals(per_seat_actions, menu):
-    """A deal stands only if the partner lists the mirrored deal. Returns (actions, void)."""
-    void = []
+OFFER_SLOT = 1000     # an accepted offer joins the offerer's moves at this slot + its original slot
+
+
+def match_deals(per_seat_actions, menu, offers=None):
+    """A deal stands only if the partner lists the mirrored deal: in the same turn, or (test rules) as an
+    offer the turn before. `offers` are last turn's void deals ({seat, slot, action, partner, params}).
+    When a deal line accepts an offer, the offerer's line from last turn joins the offerer's moves this
+    turn, so both sides happen, as if both had written it now. An offer can be accepted once.
+    Returns (actions, void, accepted)."""
+    void, accepted, used = [], [], set()
     out = {}
+    offers = offers or []
+
+    def mirrors(a, seat, b, b_seat):
+        key = menu[a["action"]]["target_key"]
+        if b["action"] != a["action"] or b["params"].get(key) != seat or a["params"].get(key) != b_seat:
+            return False
+        if "gives" in a["params"]:
+            return b["params"]["gives"] == a["params"]["gets"] and b["params"]["gets"] == a["params"]["gives"]
+        return True
+
     for seat, actions in per_seat_actions.items():
         out[seat] = []
         for a in actions:
             if a["action"] == "attempt" or not menu[a["action"]].get("deal"):
                 out[seat].append(a)
                 continue
-            key = menu[a["action"]]["target_key"]            # the other party: partner or opponent
-            partner = a["params"][key]
-
-            def mirrors(b):
-                if b["action"] != a["action"] or b["params"].get(key) != seat:
-                    return False
-                if "gives" in a["params"]:
-                    return b["params"]["gives"] == a["params"]["gets"] and b["params"]["gets"] == a["params"]["gives"]
-                return True
-
-            ok = any(mirrors(b) for b in per_seat_actions.get(partner, []))
-            if ok:
+            partner = a["params"][menu[a["action"]]["target_key"]]   # the other party: partner or opponent
+            if any(mirrors(a, seat, b, partner) for b in per_seat_actions.get(partner, [])):
                 out[seat].append(a)
-            else:
-                void.append({"seat": seat, "slot": a["slot"], "action": a["action"], "partner": partner})
-    return out, void
+                continue
+            hit = next((i for i, o in enumerate(offers) if i not in used and o["seat"] == partner
+                        and mirrors(a, seat, o, partner)), None)
+            if hit is not None:
+                used.add(hit)
+                o = offers[hit]
+                out[seat].append(a)
+                accepted.append({"seat": seat, "slot": a["slot"], "action": a["action"], "partner": partner,
+                                 "offer_slot": o["slot"]})
+                continue
+            void.append({"seat": seat, "slot": a["slot"], "action": a["action"], "partner": partner,
+                         "params": dict(a["params"])})
+    for e in accepted:                    # the offerer's side of each accepted offer
+        o = next(x for x in offers if x["seat"] == e["partner"] and x["slot"] == e["offer_slot"])
+        out.setdefault(o["seat"], []).append({"slot": OFFER_SLOT + o["slot"], "action": o["action"],
+                                              "params": dict(o["params"]), "target": o["partner"], "occ": 0,
+                                              "offer": True})
+    return out, void, accepted

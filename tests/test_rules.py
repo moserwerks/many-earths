@@ -68,14 +68,14 @@ class ValidatorTests(unittest.TestCase):
                 "target": partner}
 
     def test_deal_needs_the_mirrored_deal(self):
-        both, void = match_deals({"X01": [self.deal("X02", "oil", "gold")],
+        both, void, _ = match_deals({"X01": [self.deal("X02", "oil", "gold")],
                                   "X02": [self.deal("X01", "gold", "oil")]}, MENU)
         self.assertEqual((len(both["X01"]), len(both["X02"]), void), (1, 1, []))
 
     def test_one_sided_or_mismatched_deal_is_void(self):
-        one, void = match_deals({"X01": [self.deal("X02", "oil", "gold")], "X02": []}, MENU)
+        one, void, _ = match_deals({"X01": [self.deal("X02", "oil", "gold")], "X02": []}, MENU)
         self.assertEqual((one["X01"], len(void)), ([], 1))
-        bad, void = match_deals({"X01": [self.deal("X02", "oil", "gold")],
+        bad, void, _ = match_deals({"X01": [self.deal("X02", "oil", "gold")],
                                  "X02": [self.deal("X01", "gold", "wheat")]}, MENU)
         self.assertEqual(len(void), 2)
 

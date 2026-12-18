@@ -82,9 +82,9 @@ class MoreActionTests(unittest.TestCase):
         menu = load_rules()["menu"]
         mk = lambda name, k, v: [{"slot": 0, "action": name, "params": {k: v}, "target": v, "occ": 0}]
         for name, key in (("propose_treaty", "partner"), ("propose_ceasefire", "opponent")):
-            both, void = match_deals({"X01": mk(name, key, "X02"), "X02": mk(name, key, "X01")}, menu)
+            both, void, _ = match_deals({"X01": mk(name, key, "X02"), "X02": mk(name, key, "X01")}, menu)
             self.assertEqual((len(both["X01"]), len(both["X02"]), void), (1, 1, []))
-            one, void = match_deals({"X01": mk(name, key, "X02"), "X02": []}, menu)
+            one, void, _ = match_deals({"X01": mk(name, key, "X02"), "X02": []}, menu)
             self.assertEqual(one["X01"], [])
             self.assertEqual(len(void), 1)
 

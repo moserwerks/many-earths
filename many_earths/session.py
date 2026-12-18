@@ -11,7 +11,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, sha256_hex
 from .commits import commit
 from .dice import roll_raw
-from .engine import REGENT, apply_turn, deliver_messages, check_manifest, control_manifest, make_manifest, produce_turn
+from .engine import REGENT, apply_turn, deliver_messages, check_manifest, control_manifest, make_manifest, produce_turn, offers_from
 from .ledger import GENESIS, Ledger
 from .parser import parse_messages, parse_note
 from .points import compute_points
@@ -51,6 +51,7 @@ class _Earth:
         self.rolls, self.snapshots = [], []
         self.inbox, self.messages = {}, []
         self.last_turn = {}
+        self.offers = []          # last turn's void deals, open for one turn (test rules)
         self.head = sha256_hex((GENESIS + hash_record(manifest)).encode("ascii"))
         self.seats = {s: ScriptedSeat(s, master, rules["menu"], is_regent=(s == REGENT)) for s in manifest["seats"]}
         self.plug = {}
@@ -70,7 +71,8 @@ class _Earth:
             plug.pending = notes.get(seat, "")
         pts = self.points()
         rec = produce_turn(turn, self.world, self.seats, self.rules, pts, self.last_turn, self.manifest, 0,
-                           inbox=self.inbox, referee=referee)
+                           inbox=self.inbox, referee=referee, offers=self.offers)
+        self.offers = offers_from(rec["events"])
         self.last_turn = apply_turn(self.world, self.ledger, self.queue, rec, self.rules, self.seeds, self.graph,
                                     rolls_out=self.rolls)
         self.snapshots.append(dict(self.world.values))
@@ -348,7 +350,7 @@ class Session:
         for seat, text in notes.items():
             acts, _ = parse_note(text, menu, st, seat_is_regent=(seat == REGENT))
             per_seat[seat], _ = trim_overspend(acts, pts[seat], menu)
-        per_seat, _ = match_deals(per_seat, menu)
+        per_seat, _, _ = match_deals(per_seat, menu, self.game.offers)
         return build_requests(per_seat, self.game.world, self.turn)
 
     def play(self, note, ai_notes=None, referee_answers=None):
@@ -403,7 +405,8 @@ class Session:
             rel = (v - before[pid]) / max(abs(before[pid]), 1)
             changes.append({"parameter": pid, "before": self._num(before[pid]), "after": self._num(v), "rel": rel})
         changes.sort(key=lambda c: -abs(c["rel"]))
-        events = [e for e in rec["events"] if e.get("seat") == self.me or e.get("seat") is None]
+        events = [e for e in rec["events"] if e.get("seat") == self.me or e.get("seat") is None
+                  or (e["event"] == "offer_accepted" and e.get("partner") == self.me)]
         return {"turn": turn, "mine": mine, "changes": changes[:14], "events": events, "ai": ai_report}
 
     def final(self):
