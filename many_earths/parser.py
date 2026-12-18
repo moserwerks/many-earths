@@ -35,7 +35,7 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
             continue
         parts = s.split()
         head = parts[0]
-        if head == "TURN":
+        if head in ("TURN", "MESSAGE"):     # MESSAGE lines are read by parse_messages, not here
             continue
         if head != "ACTION" or len(parts) < 2:
             rejects.append({"line": n, "reason": "not an ACTION line"})
@@ -64,3 +64,38 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         actions.append({"slot": len(actions), "action": name, "params": params,
                         "target": target, "occ": occ})
     return actions, rejects
+
+
+MESSAGE_MAX_CHARS = 300
+MESSAGE_RE = re.compile(r"^MESSAGE\s+(X\d{2}):\s*(.+)$")
+
+
+def parse_messages(text: str, sender: str, countries, limit: int):
+    """MESSAGE lines: `MESSAGE X02: free text`. Returns (messages, rejects).
+
+    Messages go to country seats only, at most `limit` per note, each at most MESSAGE_MAX_CHARS
+    characters of printable text. They are part of the sealed note, so the note's commitment covers them.
+    """
+    msgs, rejects = [], []
+    if not isinstance(text, str):
+        return msgs, rejects
+    for n, line in enumerate(text.replace("\r\n", "\n").replace("\r", "\n").split("\n"), start=1):
+        s = line.strip()
+        if not s.startswith("MESSAGE"):
+            continue
+        m = MESSAGE_RE.match(s)
+        if not m:
+            rejects.append({"line": n, "reason": "bad MESSAGE line (use: MESSAGE X02: your words)"})
+            continue
+        to, body = m.group(1), m.group(2).strip()
+        if to not in countries or to == sender:
+            rejects.append({"line": n, "reason": "no such country to message"})
+            continue
+        if len(body) > MESSAGE_MAX_CHARS or not body.isprintable():
+            rejects.append({"line": n, "reason": f"message longer than {MESSAGE_MAX_CHARS} characters or not plain text"})
+            continue
+        if len(msgs) >= limit:
+            rejects.append({"line": n, "reason": f"over the limit of {limit} messages a turn"})
+            continue
+        msgs.append({"to": to, "text": body})
+    return msgs, rejects

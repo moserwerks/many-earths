@@ -38,6 +38,10 @@ escapes), no NaN or floats. `hash(x)` = SHA-256 of those bytes, as 64 lowercase 
 `commitment = sha256_hex(b"many-earths/note/v1|" + salt + utf8(text))`, where `salt` is the 32 raw
 bytes of the revealed salt hex (not the hex text).
 
+Messages between seats are `MESSAGE X02: text` lines inside a sealed note, so the note's commitment covers
+them. They are delivered from the revealed notes at the start of the next turn (`deliver_messages` in
+`engine.py`), so replay delivers exactly the same messages. An export lists them under `messages`.
+
 ## Organiser secret
 
 `organiser_commitment = sha256_hex(b"many-earths/organiser-secret/v1|" + secret)`, with `secret` as 32

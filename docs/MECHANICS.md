@@ -28,7 +28,7 @@ Seats send sealed notes to the chief referee, the desks resolve them, and code w
 | Regent condition | Open |
 | Token cap per phase, per seat | To be set in tuning |
 | Wall-clock cutoff per phase | 5 minutes |
-| Trade phase message limit | 6 messages in total per seat per turn, to any countries |
+| Trade phase message limit | 6 messages in total per seat per turn, to any countries. As built (v0.2): messages are lines in the sealed note and arrive at the start of the next turn, so a turn needs one model call per seat; a same-turn message round is a later option |
 | Test level | Control test: base data only. Higher levels add conflicts, sanctions and treaties |
 
 A seat that misses the cutoff submits whatever it has written. A seat that submits nothing takes no actions that turn, and its budget carries on unchanged.

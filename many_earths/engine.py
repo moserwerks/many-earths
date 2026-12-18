@@ -16,7 +16,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
 from .ledger import GENESIS, Ledger, loads, verify_chain
-from .parser import parse_note
+from .parser import parse_messages, parse_note
 from .player_guide import GOAL_MODES, goals_text, guide_hash
 from .points import compute_points
 from .propagation import Graph, propagate
@@ -220,9 +220,28 @@ def collect_notes(seats, briefings, turn, max_parallel, deadline_s, order=None):
     return out
 
 
-def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0):
+def deliver_messages(rec, countries, limit):
+    """The messages written in a turn's sealed notes, as each recipient will read them next turn.
+    A pure function of the record, so replay delivers exactly the same messages. A message from the
+    Regent arrives unsigned."""
+    inbox = {}
+    for seat in sorted(rec["reveals"]):
+        rv = rec["reveals"][seat]
+        if not check_reveal(rv["text"], rv["salt"], rec["commitments"].get(seat, "")):
+            continue
+        msgs, _ = parse_messages(rv["text"], seat, countries, limit)
+        for m in msgs:
+            inbox.setdefault(m["to"], []).append({"from": "unsigned" if seat == REGENT else seat,
+                                                  "sent_turn": rec["turn"], "text": m["text"]})
+    return inbox
+
+
+def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0,
+                 inbox=None):
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
-    briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []))
+    inbox = inbox or {}
+    briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []),
+                                      inbox.get(seat))
                  for seat in manifest["seats"]}
     ask_order = sorted(briefings, key=lambda n: derive(bytes.fromhex(manifest["master_seed_hex"]), f"ask|{turn}|{n}"))
     got = collect_notes(seats, briefings, turn, max_parallel, deadline_s, ask_order)
@@ -356,6 +375,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
     existing = loads(chain_path.read_text()) if chain_path.exists() else []
     # the manifest is part of the chain: any edit to it changes every game head
     seats, game_head, last_turn = None, sha256_hex((GENESIS + hash_record(manifest)).encode("ascii")), {}
+    inbox = {}
     for turn in range(1, manifest["turns"] + 1):
         points_all = {s: compute_points(world.values, s, rules["points"], regent=(s == REGENT))
                       for s in manifest["seats"]}
@@ -369,9 +389,11 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
             if seats is None:
                 make = seat_factory(manifest, rules)
                 seats = {s: make(s) for s in manifest["seats"]}
-            rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s)
+            rec = produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel, deadline_s,
+                               inbox=inbox)
             write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
+        inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"])
         record_hash = hash_record(rec)
         game_head = sha256_hex((game_head + ledger.head + record_hash).encode("ascii"))
         line = {"turn": turn, "ledger_head": ledger.head, "record_hash": record_hash, "game_head": game_head}

@@ -159,7 +159,11 @@ function effectText(m, chosen) {
     return `${who[key] || key} ${pretty(p)} ${pct(e.ratio_ppm / 1e6)}`;
   }).join(", ");
 }
-function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).join("\n") + "\n"; }
+function msgLines() {
+  const box = $("msgs"); if (!box) return [];
+  return box.value.split("\n").map((l) => l.trim()).filter((l) => /^X\d{2}\s*:/.test(l)).map((l) => "MESSAGE " + l.replace(/\s*:\s*/, ": "));
+}
+function noteText() { return `TURN ${view.turn}\n` + plan.map((p) => `ACTION ${p.name} ` + Object.entries(p.params).map(([k, v]) => `${k}=${v}`).join(" ")).concat(msgLines()).join("\n") + "\n"; }
 
 function render() {
   $("yearline").textContent = `${view.year}`;
@@ -175,6 +179,13 @@ function render() {
   $("world").replaceChildren(el("h3", {}, "World"), el("table", {}, el("tr", {}, el("td", {}, "Oil price"), el("td", { class: "n" }, "$" + view.world.oil_price.toFixed(1))), el("tr", {}, el("td", {}, "Food price index"), el("td", { class: "n" }, view.world.food_price.toFixed(1)))));
   const t = $("others"); t.replaceChildren(el("tr", {}, el("th", {}, ""), el("th", { class: "n" }, "GDP"), el("th", { class: "n" }, "Population"), el("th", { class: "n" }, "Partners")));
   for (const c of others()) { const r = view.countries[c]; t.append(el("tr", {}, el("td", {}, c), el("td", { class: "n" }, fmt(r.gdp)), el("td", { class: "n" }, count(r.population)), el("td", { class: "n" }, Math.round(r.partners)))); }
+  const ib = $("inbox");
+  if (ib) {
+    const got = view.messages_to_you || [];
+    ib.replaceChildren(el("h3", {}, "Messages to you"), got.length ? el("ul", {}, got.map((m) => el("li", {}, `From ${m.from}: ${m.text}`))) : el("p", { class: "note" }, "None this turn."));
+    ib.hidden = view.regent;
+  }
+  const mb = $("msgs"); if (mb) { mb.value = ""; mb.oninput = renderPlan; }
   renderMenu(); renderPlan();
 }
 
