@@ -33,6 +33,8 @@ Give the picture, the voice line and the sound.
 
 Use any model. Run your own world. Make the episode, make the commercials. Tag it #ManyEarths.
 
+First example: [the Ministry of Acceptable Moisture](examples/commercial-01-grok-softness.md), made by Grok.
+
 ## Six house rules, so it all feels like one universe
 
 1. **Game facts come only from the file.** Invent the jokes and the commentary, never the results.
