@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from many_earths import engine, markets, session
-from many_earths.canon import MICRO, canonical
+from many_earths.canon import MICRO, canonical, round_div
 
 M, S = "77" * 32, "bb" * 32
 
@@ -64,6 +64,18 @@ class Game9MarketTests(unittest.TestCase):
         b = json.loads(s.prompt("X02").split("```json\n", 1)[1].split("\n```", 1)[0])["markets"]
         self.assertIn("Vellcoin_price", b)
         self.assertEqual(b["holdings_pct_gdp"]["X01"], {"gold": 4, "Vellcoin": 0})
+
+    def test_crack_hit_capped(self):
+        # Dredd (final review, 1): a country at the 30 percent coin cap loses at most 15 percent of GDP to the crack
+        s = game(turns=2, crack=2)
+        w = s.game.world
+        w.values["X02.coin_share"] = 30 * MICRO
+        s.play("TURN 1\n", quiet(1), {})
+        g = w.values["X02.gdp"]
+        s.play("TURN 2\n", quiet(2), {})
+        hit = [e["change"] for e in s.game.ledger.entries if e["turn"] == 2 and e["parameter"] == "X02.gdp"
+               and e["cause_type"] == "market"]
+        self.assertIn(-round_div(g * 150000, MICRO), hit)
 
     def test_replay(self):
         s = game(turns=3, crack=2)

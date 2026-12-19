@@ -241,7 +241,9 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending, spec=None):
             share = "gold_share" if name == "gold_price" else "coin_share"
             for c in cs:
                 held = round_div(snap[f"{c}.gdp"] * snap.get(f"{c}.{share}", 0), 100 * MICRO)
-                put(f"{c}.gdp", round_div(held * ppm, MICRO))
+                hit = round_div(held * ppm, MICRO)
+                lim = round_div(snap[f"{c}.gdp"] * pf["shares"]["max_turn_gdp_ppm"], MICRO)   # Dredd: no cliff past 15%
+                put(f"{c}.gdp", max(-lim, min(lim, hit)))
 
     # 1b. oil and food prices move too (game 7 fixes): a seeded shock and a pull back toward the reference
     cm0 = f["commodities"]
