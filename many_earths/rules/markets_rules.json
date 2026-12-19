@@ -20,6 +20,9 @@
                  "shock_low_bp": -1500, "shock_high_bp": 1500, "pull_ppm": 250000},
  "short": {"payoff_ppm": 150000},
  "ratings": [[2, "AAA"], [3, "AA"], [4, "A"], [5, "BBB"], [7, "BB"], [10, "B"], [15, "CCC"], [999, "D"]],
+ "depression": {"about": "game 8: every country starts deep in a slump, by the same share of its own numbers",
+                "gdp_ppm": -200000, "debt_points": 25, "unrest_points": 15, "industry_ppm": -150000,
+                "index": 55, "food_price": 130, "oil_price": 105},
  "menu": {
   "buy_bonds": {
    "pool": "economic", "cost": 2, "desk": "trade", "automatic": true, "target_key": "target", "params": ["target"],

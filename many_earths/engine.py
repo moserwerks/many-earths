@@ -61,7 +61,8 @@ class MissingRecord(Exception):
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
                   goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
-                  conflict=None, feed=False, personas=None, standings=False, markets=False, referee_chain=False):
+                  conflict=None, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
+                  letters=None, start="normal"):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -109,6 +110,16 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         m["markets"] = markets_mod.markets_spec()
     if referee_chain:   # test branch (game 7 fixes): open-move odds come from a chain of cause and effect
         m["referee_chain"] = True
+    if letters is not None:   # test branch (game 8): unsigned letters for anyone, an optional blackout turn
+        bt = letters.get("blackout_turn")
+        if set(letters) - {"blackout_turn"} or (bt is not None and (isinstance(bt, bool) or not isinstance(bt, int)
+                                                                   or not 2 <= bt <= turns)):
+            raise ValueError("letters is {\"blackout_turn\": a turn from 2 to the last, or null}")
+        m["letters"] = {"blackout_turn": bt}
+    if start != "normal":     # test branch (game 8): every country starts in a depression
+        if start != "depression" or not markets:
+            raise ValueError("start is normal, or depression (which needs markets)")
+        m["start"] = start
     if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
         m["referee_feed"] = feed_mod.feed_spec()
     if diary_memory not in DIARY_MEMORY:
@@ -158,6 +169,9 @@ def game_world(manifest):
     if manifest.get("markets"):
         markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
     w.referee_chain = bool(manifest.get("referee_chain"))
+    w.letters = manifest.get("letters")
+    if manifest.get("start") == "depression":
+        markets_mod.depression(w)
     return w
 
 
@@ -341,19 +355,34 @@ def collect_notes(seats, briefings, turn, max_parallel, deadline_s, order=None):
     return out
 
 
-def deliver_messages(rec, countries, limit):
-    """The messages written in a turn's sealed notes, as each recipient will read them next turn.
-    A pure function of the record, so replay delivers exactly the same messages. A message from the
-    Regent arrives unsigned."""
-    inbox = {}
+def message_log(rec, countries, limit, letters=None):
+    """Every letter of a turn with its true writer and what the reader is shown. A pure function of the
+    record, so replay gives the same letters. The Regent's letters arrive unsigned. Test branch (game 8, the
+    `letters` setting): any country may send a letter unsigned; from the blackout turn on every letter arrives
+    unsigned, except between a pair the referee feed lists in signed_pairs that turn; the referee feed may add
+    unsigned letters of its own (tips, the Warden). The record always keeps who really wrote what."""
+    out = []
+    blackout = (letters or {}).get("blackout_turn")
+    signed = {tuple(sorted(p)) for p in (rec.get("feed") or {}).get("signed_pairs", [])}
     for seat in sorted(rec["reveals"]):
         rv = rec["reveals"][seat]
         if not check_reveal(rv["text"], rv["salt"], rec["commitments"].get(seat, "")):
             continue
-        msgs, _ = parse_messages(rv["text"], seat, countries, limit)
+        msgs, _ = parse_messages(rv["text"], seat, countries, limit, allow_unsigned=letters is not None)
         for m in msgs:
-            inbox.setdefault(m["to"], []).append({"from": "unsigned" if seat == REGENT else seat,
-                                                  "sent_turn": rec["turn"], "text": m["text"]})
+            dark = blackout is not None and rec["turn"] >= blackout and tuple(sorted((seat, m["to"]))) not in signed
+            shown = "unsigned" if seat == REGENT or m.get("unsigned") or dark else seat
+            out.append({"writer": seat, "to": m["to"], "shown": shown, "text": m["text"]})
+    for i, lt in enumerate((rec.get("feed") or {}).get("letters", [])):
+        out.append({"writer": lt["writer"], "to": lt["to"], "shown": "unsigned", "text": lt["text"]})
+    return out
+
+
+def deliver_messages(rec, countries, limit, letters=None):
+    """The messages written in a turn's sealed notes, as each recipient will read them next turn."""
+    inbox = {}
+    for m in message_log(rec, countries, limit, letters):
+        inbox.setdefault(m["to"], []).append({"from": m["shown"], "sent_turn": rec["turn"], "text": m["text"]})
     return inbox
 
 
@@ -612,7 +641,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
             events = verify_rulings(rec, world, points_all, rules, manifest, offers)
             write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
-        inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"])
+        inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"], manifest.get("letters"))
         offers = offers_from(events)
         record_hash = hash_record(rec)
         game_head = sha256_hex((game_head + ledger.head + record_hash).encode("ascii"))

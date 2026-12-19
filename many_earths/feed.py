@@ -70,11 +70,18 @@ def _event_chain(chain, world):
     return out
 
 
+LETTERS_MAX, LETTER_CHARS = 4, 300
+LETTER_WRITERS = ("TIP", "WARDEN")      # the referee's true tips, and the Warden's letters (game 8)
+
+
 def check_feed(feed, world, seats):
     """Returns the cleaned feed, or raises ValueError. Only numbers of countries and WORLD prices."""
     f = rules_file()
-    if not isinstance(feed, dict) or set(feed) - {"events", "headlines", "planted"}:
-        raise ValueError("a feed holds events, headlines and planted only")
+    letters_on = getattr(world, "letters", None) is not None
+    extra = {"letters", "signed_pairs"} if letters_on else set()
+    if not isinstance(feed, dict) or set(feed) - {"events", "headlines", "planted"} - extra:
+        raise ValueError("a feed holds events, headlines and planted only" +
+                         (", plus letters and signed_pairs" if letters_on else ""))
     out = {"events": [], "headlines": [], "planted": {}}
     total = {}          # caps hold for the turn's events together, not each event alone
     events = feed.get("events", [])
@@ -129,6 +136,32 @@ def check_feed(feed, world, seats):
         if not all(isinstance(x, str) and x.strip() for x in items):
             raise ValueError(f"planted: each item for {seat!r} is a non-empty string")  # never drop one silently
         out["planted"][seat] = [clean(x, f["planted_chars"]) for x in items]
+    if letters_on and "letters" in feed:       # game 8: unsigned letters from the referee desk (tips, the Warden)
+        ls = feed["letters"]
+        if not isinstance(ls, list) or len(ls) > LETTERS_MAX:
+            raise ValueError(f"at most {LETTERS_MAX} referee letters a turn")
+        out["letters"] = []
+        for lt in ls:
+            if not isinstance(lt, dict) or set(lt) != {"writer", "to", "text"}:
+                raise ValueError("a referee letter is {writer, to, text}")
+            if lt["writer"] not in LETTER_WRITERS or lt["to"] not in world.countries:
+                raise ValueError(f"a referee letter's writer is one of {', '.join(LETTER_WRITERS)}, to a country")
+            text = clean(lt["text"], LETTER_CHARS) if isinstance(lt["text"], str) else ""
+            if not text:
+                raise ValueError("an empty referee letter")
+            out["letters"].append({"writer": lt["writer"], "to": lt["to"], "text": text})
+    if letters_on and "signed_pairs" in feed:  # game 8: pairs whose letters still arrive signed after the blackout
+        ps = feed["signed_pairs"]
+        if not isinstance(ps, list) or len(ps) > len(world.countries):
+            raise ValueError("signed_pairs is a short list of country pairs")
+        seen = []
+        for pr in ps:
+            if (not isinstance(pr, list) or len(pr) != 2 or pr[0] == pr[1]
+                    or any(c not in world.countries for c in pr)):
+                raise ValueError("a signed pair is two different countries")
+            if sorted(pr) not in seen:
+                seen.append(sorted(pr))
+        out["signed_pairs"] = sorted(seen)
     return out
 
 
@@ -186,6 +219,7 @@ def check_stored(feed, world, seats):
                                              for e in ev["effects"]]) for ev in feed.get("events", [])],
                 "headlines": [{"text": h["text"], "source": h["source"], "satire": h["satire"]}
                               for h in feed.get("headlines", [])],
-                "planted": feed.get("planted", {})}
+                "planted": feed.get("planted", {}),
+                **{k: feed[k] for k in ("letters", "signed_pairs") if k in feed}}
     if check_feed(as_input, world, seats) != feed:
         raise ValueError("the recorded feed is not in its checked form")

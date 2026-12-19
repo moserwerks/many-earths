@@ -102,9 +102,10 @@ def _attempt(line, seat_is_regent):
 
 MESSAGE_MAX_CHARS = 300
 MESSAGE_RE = re.compile(r"^MESSAGE\s+(X\d{2}):\s*(.+)$")
+UNSIGNED_RE = re.compile(r"^MESSAGE\s+UNSIGNED\s+(X\d{2}):\s*(.+)$")    # test branch (game 8): a letter sent unsigned
 
 
-def parse_messages(text: str, sender: str, countries, limit: int):
+def parse_messages(text: str, sender: str, countries, limit: int, allow_unsigned=False):
     """MESSAGE lines: `MESSAGE X02: free text`. Returns (messages, rejects).
 
     Messages go to country seats only, at most `limit` per note, each at most MESSAGE_MAX_CHARS
@@ -118,6 +119,9 @@ def parse_messages(text: str, sender: str, countries, limit: int):
         if not s.startswith("MESSAGE"):
             continue
         m = MESSAGE_RE.match(s)
+        unsigned = False
+        if not m and allow_unsigned:
+            m, unsigned = UNSIGNED_RE.match(s), True
         if not m:
             rejects.append({"line": n, "reason": "bad MESSAGE line (use: MESSAGE X02: your words)"})
             continue
@@ -131,5 +135,5 @@ def parse_messages(text: str, sender: str, countries, limit: int):
         if len(msgs) >= limit:
             rejects.append({"line": n, "reason": f"over the limit of {limit} messages a turn"})
             continue
-        msgs.append({"to": to, "text": body})
+        msgs.append({"to": to, "text": body, **({"unsigned": True} if unsigned else {})})
     return msgs, rejects

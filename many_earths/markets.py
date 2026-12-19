@@ -93,6 +93,30 @@ def add_params(world, master_seed: bytes):
     return world
 
 
+def depression(world):
+    """Test branch (game 8): start every country in a depression, by the same share of its own numbers. The
+    parameters' baselines stay at the pre-depression values, so "recovered" means back to the baseline."""
+    f = rules_file()
+    dp = f["depression"]
+    v, prm = world.values, world.params
+
+    def setv(p, new):
+        if p in v:
+            v[p] = max(prm[p]["min"], min(prm[p]["max"], new))
+    for c in world.countries:
+        setv(f"{c}.gdp", v[f"{c}.gdp"] + round_div(v[f"{c}.gdp"] * dp["gdp_ppm"], MICRO))
+        if f"{c}.industry" in v:
+            setv(f"{c}.industry", v[f"{c}.industry"] + round_div(v[f"{c}.industry"] * dp["industry_ppm"], MICRO))
+        setv(f"{c}.debt", v[f"{c}.debt"] + dp["debt_points"] * MICRO)
+        setv(f"{c}.unrest", v[f"{c}.unrest"] + dp["unrest_points"] * MICRO)
+    setv("WORLD.market_index", dp["index"] * MICRO)
+    setv("WORLD.food_price", dp["food_price"] * MICRO)
+    setv("WORLD.oil_price", dp["oil_price"] * MICRO)
+    for c in world.countries:                         # yields follow the deeper debt and unrest
+        setv(f"{c}.bond_yield", target_yield(v, c, 0, f))
+    return world
+
+
 def target_yield(values, c, wars, f, pressure=None):
     """Base rate plus risk plus pressure, in MICRO percent."""
     y = f["yield"]

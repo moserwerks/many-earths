@@ -11,7 +11,7 @@ from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, sha256_hex
 from .commits import commit
 from .dice import roll_raw
-from .engine import REGENT, game_rules, game_world, apply_turn, deliver_messages, check_manifest, control_manifest, make_manifest, produce_turn, offers_from
+from .engine import REGENT, game_rules, game_world, apply_turn, deliver_messages, message_log, check_manifest, control_manifest, make_manifest, produce_turn, offers_from
 from .ledger import GENESIS, Ledger
 from .parser import parse_messages, parse_note
 from .points import compute_points
@@ -76,11 +76,13 @@ class _Earth:
         self.last_turn = apply_turn(self.world, self.ledger, self.queue, rec, self.rules, self.seeds, self.graph,
                                     rolls_out=self.rolls)
         self.snapshots.append(dict(self.world.values))
-        self.inbox = deliver_messages(rec, self.world.countries, self.rules["settings"]["message_limit_total"])
-        for to, msgs in sorted(self.inbox.items()):
-            for m in msgs:
-                sender = m["from"] if m["from"] != "unsigned" else REGENT
-                self.messages.append({"turn": turn, "from": sender, "to": to, "text": m["text"]})
+        letters = self.manifest.get("letters")
+        lim = self.rules["settings"]["message_limit_total"]
+        self.inbox = deliver_messages(rec, self.world.countries, lim, letters)
+        log = message_log(rec, self.world.countries, lim, letters)       # the true writers, for after the game
+        for m in sorted(log, key=lambda m: m["to"]):
+            self.messages.append({"turn": turn, "from": m["writer"], "to": m["to"], "text": m["text"],
+                                  **({"shown_as": "unsigned"} if letters is not None and m["shown"] == "unsigned" else {})})
         self.head = sha256_hex((self.head + self.ledger.head + hash_record(rec)).encode("ascii"))
         self.records.append(rec)
         return rec
@@ -113,13 +115,14 @@ class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
                  diary_view="off", human_seat=True, regent_rules=None, conflict=None,
-                 measures=False, feed=False, personas=None, standings=False, markets=False, referee_chain=False):
+                 measures=False, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
+                 letters=None, start="normal"):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
                                       news=news, diary_memory=diary_memory, regent_rules=regent_rules,
                                       conflict=conflict, feed=feed, personas=personas, standings=standings,
-                                      markets=markets, referee_chain=referee_chain)
+                                      markets=markets, referee_chain=referee_chain, letters=letters, start=start)
         self.rules = game_rules(self.manifest)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
@@ -408,7 +411,8 @@ class Session:
         for a in actions:
             sp = spec_of(a, menu)
             spent[sp["pool"]] = spent.get(sp["pool"], 0) + sp["cost"]
-        msgs, mrej = parse_messages(note, seat, self.game.world.countries, st["message_limit_total"])
+        msgs, mrej = parse_messages(note, seat, self.game.world.countries, st["message_limit_total"],
+                                    allow_unsigned=self.manifest.get("letters") is not None)
         rejects = sorted(rejects + mrej, key=lambda r: r["line"])
         return {"ok": len(actions), "rejects": rejects, "spent": spent, "points": pts, "messages": msgs,
                 "dropped": [{"action": a["action"], "target": a["target"]} for a in dropped]}
@@ -460,6 +464,12 @@ class Session:
             brief["conflicts"] = self.conflicts()
         if self.manifest.get("standings"):
             brief["standings"] = self.standings()
+        lt = self.manifest.get("letters")
+        if lt is not None and seat != REGENT:      # game 8: how letters work (the blackout turn is never shown)
+            brief["letters"] = ("Letters arrive signed (from X02, say) or unsigned. Unsigned means the writer chose "
+                                "not to sign, or the signature could not be checked: it does not tell you who wrote it, "
+                                "and a signature does not prove a letter is honest. To send one unsigned, write "
+                                "MESSAGE UNSIGNED X02: your words.")
         if self.manifest.get("referee_feed"):
             brief["current_events"] = self.current_events(seat)
         if self.manifest.get("markets"):
