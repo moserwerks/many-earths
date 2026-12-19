@@ -183,9 +183,16 @@ def post_roll(r, label, world, ledger, new_entry, condition):
             return {"report": "cannot tell", "letter": lid, "why": "no earlier letter to you with that id"}
         if e["shown_as"] == "unsigned":
             return {"report": "cannot tell", "letter": lid, "why": "an unsigned letter has no signature to check"}
-        if label not in ("success", "strong"):
-            return {"report": "cannot tell", "letter": lid}
-        return {"report": "genuine" if e["actor"] == e["shown_as"] else "forged", "letter": lid}
+        before = next((x for x in ledger.entries if x["kind"] == "verified" and x["parameter"] == f"LETTER.{lid}"
+                       and x["actor"] == seat), None)
+        if before is not None:     # Dredd (2a8dcaf, 2): checking the same letter again repeats the first answer
+            return {"report": before["report"], "letter": lid, "why": "you checked this letter before"}
+        rep = "cannot tell"
+        if label in ("success", "strong"):
+            rep = "genuine" if e["actor"] == e["shown_as"] else "forged"
+        new_entry(kind="verified", parameter=f"LETTER.{lid}", change=0, cause_type="move", caused_by=e["entry"],
+                  actor=seat, roll=None, land_turn=None, report=rep)
+        return {"report": rep, "letter": lid}
     if label not in ("success", "strong"):
         return {"report": "nothing found"}
     if kind == "break_in":     # one private number of one country, told to the Regent only (its last_turn)

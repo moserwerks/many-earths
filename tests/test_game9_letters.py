@@ -38,7 +38,7 @@ class Game9LetterTests(unittest.TestCase):
         m = game().manifest
         for bad in ({"warden": "yes"}, {"forge_from_turn": 99}, {"paper_seat": "X07"}):
             with self.assertRaises(engine.ReplayMismatch):
-                engine.check_manifest(dict(m, letters=dict(m["letters"], **bad)), S)
+                engine.check_manifest(dict(m, letters=dict(m["letters"], **bad)), bytes.fromhex(S))
 
     def test_parser_lines(self):
         t = "MESSAGE X02 AS X03: fake\nMESSAGE WARDEN: help\nPAPER X01: blessing\nVOTE: X01\nVOTE: NONE\n"
@@ -94,6 +94,34 @@ class Game9LetterTests(unittest.TestCase):
                                "written_by": "the Regent"}])
         with self.assertRaises(ValueError):
             s.set_feed({"expose": ["t1-1", "t1-2"]})
+
+    def test_ids_and_inbox_order_carry_no_writer_order(self):
+        # Dredd (2a8dcaf, 1): sorted writers put the Regent's letters first; ids and order now follow the salts
+        firsts = set()
+        for k in range(6):
+            s = session.Session(3, "X02", 3, f"{k:02d}" * 32, S, ai_seats=["REGENT", "X01", "X03"], feed=True,
+                                letters=dict(G9))
+            s.play("TURN 1\n", notes(1), {})
+            s.play("TURN 2\n", notes(2, REGENT="MESSAGE X02 AS X01: a\n", X01="MESSAGE X02: b\n",
+                                     X03="MESSAGE X02: c\n"), {})
+            box = s.game.inbox["X02"]
+            self.assertEqual(sorted(m["id"] for m in box), ["t2-1", "t2-2", "t2-3"])
+            self.assertEqual([m["id"] for m in box], sorted(m["id"] for m in box))
+            firsts.add(next(m["text"] for m in box if m["id"] == "t2-1"))
+        self.assertGreater(len(firsts), 1)                    # the Regent's letter is not always t2-1
+
+    def test_a_letter_is_checked_once(self):
+        s = game()
+        s.play("TURN 1\n", notes(1), {})
+        s.play("TURN 2\n", notes(2, REGENT="MESSAGE X02 AS X03: f\n"), {})
+        lid = s.game.inbox["X02"][0]["id"]
+        s.play(f"TURN 3\nACTION verify_letter letter={lid}\nACTION verify_letter letter={lid}\n", notes(3), {})
+        v = [o for o in s.game.last_turn["X02"] if o.get("action") == "verify_letter"]
+        self.assertEqual(sum(1 for o in v if o.get("outcome") == "impossible" or "report" not in o), 1)
+        first = next(o["report"] for o in v if "report" in o)
+        s.play(f"TURN 4\nACTION verify_letter letter={lid}\n", notes(4), {})
+        again = next(o for o in s.game.last_turn["X02"] if o.get("action") == "verify_letter")
+        self.assertEqual(again["report"], first)
 
     def test_replay_matches(self):
         s = game(turns=2)

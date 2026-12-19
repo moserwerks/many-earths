@@ -138,13 +138,14 @@ class Session:
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
                  diary_view="off", human_seat=True, regent_rules=None, conflict=None,
                  measures=False, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
-                 letters=None, start="normal"):
+                 letters=None, start="normal", map=None):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
                                       news=news, diary_memory=diary_memory, regent_rules=regent_rules,
                                       conflict=conflict, feed=feed, personas=personas, standings=standings,
-                                      markets=markets, referee_chain=referee_chain, letters=letters, start=start)
+                                      markets=markets, referee_chain=referee_chain, letters=letters, start=start,
+                                      map=map)
         self.rules = game_rules(self.manifest)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")
@@ -488,6 +489,9 @@ class Session:
             brief["forgery"] = ("Signatures can now be faked: MESSAGE X02 AS X03: your words reaches X02 signed by X03 "
                                 "(it can even carry X02's own name). A forged letter is words only: it moves no number. "
                                 "A country can check one with verify_letter.")
+        if self.manifest.get("map"):
+            from .mapping import screen
+            brief["map"] = screen(w, seat)
         if self.manifest.get("conflict"):
             brief["conflicts"] = self.conflicts()
         if self.manifest.get("standings"):

@@ -20,6 +20,7 @@ from .regent import add_params, add_takeover_params, merged_rules, post_roll, re
 from . import conflict as conflict_mod
 from . import feed as feed_mod
 from . import markets as markets_mod
+from . import mapping as map_mod
 from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
@@ -62,7 +63,7 @@ class MissingRecord(Exception):
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
                   goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
                   conflict=None, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
-                  letters=None, start="normal"):
+                  letters=None, start="normal", map=None):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -112,10 +113,12 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         m["referee_chain"] = True
     if letters is not None:   # test branch (game 8): unsigned letters for anyone, an optional blackout turn
         m["letters"] = letters_spec(letters, turns, country_codes(countries))
-    if start != "normal":     # test branch (game 8): every country starts in a depression
-        if start != "depression" or not markets:
-            raise ValueError("start is normal, or depression (which needs markets)")
+    if start != "normal":     # test branch (game 8): a depression start; game 9: an equal start
+        if start not in ("depression", "equal") or (start == "depression" and not markets):
+            raise ValueError("start is normal, equal, or depression (which needs markets)")
         m["start"] = start
+    if map is not None:       # test branch (game 9): coasts and borders
+        m["map"] = map_mod.map_spec(map, country_codes(countries))
     if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
         m["referee_feed"] = feed_mod.feed_spec()
     if diary_memory not in DIARY_MEMORY:
@@ -155,6 +158,8 @@ def game_rules(manifest):
     lt = manifest.get("letters") or {}
     if lt.get("forge_from_turn") is not None:   # game 9: letters go in the ledger, so VERIFY reads the truth there
         rules = dict(rules, letters=lt, menu=dict(rules["menu"], verify_letter=VERIFY_LETTER))
+    if manifest.get("map"):
+        rules = dict(rules, menu=dict(rules["menu"], port_lease=map_mod.PORT_LEASE))
     if manifest.get("markets"):
         rules = markets_mod.merge_rules(rules)
     else:
@@ -175,9 +180,43 @@ def game_world(manifest):
         markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
     w.referee_chain = bool(manifest.get("referee_chain"))
     w.letters = manifest.get("letters")
+    if manifest.get("map"):
+        map_mod.add_params(w, manifest["map"])
+    if manifest.get("start") == "equal":
+        equal_start(w, manifest.get("map"))
     if manifest.get("start") == "depression":
         markets_mod.depression(w)
     return w
+
+
+def equal_start(w, the_map=None):
+    """Game 9: every country starts with the same numbers (the average of all countries, per number), so only
+    the map differs. With a map, every oil country exports the average oil volume and the others none."""
+    cs = w.countries
+    ids = sorted({k.split(".", 1)[1] for k in w.params if k.split(".", 1)[0] in cs and w.params[k].get("group") != "map"})
+    for pid in ids:
+        keys = [f"{c}.{pid}" for c in cs if f"{c}.{pid}" in w.params]
+        if pid == "oil_export_volume" and the_map and keys:   # oil follows the map: same volume for every oil country
+            vol = sum(w.values[k] for k in keys) // len(keys)
+            hi = max(w.params[k]["max"] for k in keys)
+            tmpl = w.params[keys[0]]
+            for c in cs:
+                k = f"{c}.{pid}"
+                if k not in w.params:
+                    w.params[k] = dict(tmpl, owner=c)
+                v = min(hi, vol) if the_map["countries"][c]["oil"] else 0
+                w.params[k].update(baseline=v, min=0, max=hi)
+                w.values[k] = v
+            continue
+        if len(keys) != len(cs):
+            continue
+        avg = sum(w.values[k] for k in keys) // len(keys)
+        lo, hi = min(w.params[k]["min"] for k in keys), max(w.params[k]["max"] for k in keys)
+        for c, k in zip(cs, keys):
+            w.params[k]["min"], w.params[k]["max"] = lo, hi      # the same bounds too, or a small country's cap bites
+            v = min(hi, max(lo, avg))
+            w.params[k]["baseline"] = v
+            w.values[k] = v
 
 
 def control_manifest(manifest):
@@ -232,8 +271,16 @@ def check_manifest(manifest, secret):
             ok = False
         if not ok:
             raise ReplayMismatch("manifest: unknown letters setting")
-    if "start" in manifest and (manifest["start"] != "depression" or "markets" not in manifest):
+    if "start" in manifest and (manifest["start"] not in ("depression", "equal")
+                                or (manifest["start"] == "depression" and "markets" not in manifest)):
         raise ReplayMismatch("manifest: unknown start setting (depression needs markets)")
+    if "map" in manifest:
+        try:
+            ok = manifest["map"] == map_mod.map_spec(manifest["map"], [s for s in manifest["seats"] if s != REGENT])
+        except (ValueError, TypeError, AttributeError, KeyError):
+            ok = False
+        if not ok:
+            raise ReplayMismatch("manifest: unknown map")
     if "referee_feed" in manifest and manifest["referee_feed"] != feed_mod.feed_spec():
         raise ReplayMismatch("manifest: the feed rules differ from this engine's rules file")
     if "news" in manifest:
@@ -416,7 +463,7 @@ def message_log(rec, countries, limit, letters=None):
     blackout = lt.get("blackout_turn")
     forge = lt.get("forge_from_turn") is not None and rec["turn"] >= lt["forge_from_turn"]
     signed = {tuple(sorted(p)) for p in (rec.get("feed") or {}).get("signed_pairs", [])}
-    n = 0
+    rows = []
     for seat in sorted(rec["reveals"]):
         rv = rec["reveals"][seat]
         if not check_reveal(rv["text"], rv["salt"], rec["commitments"].get(seat, "")):
@@ -424,20 +471,27 @@ def message_log(rec, countries, limit, letters=None):
         msgs, _ = parse_messages(rv["text"], seat, countries, limit, allow_unsigned=letters is not None,
                                  forge=forge and seat == REGENT, warden=bool(lt.get("warden")),
                                  paper=seat == lt.get("paper_seat"))
-        for m in msgs:
-            n += 1
-            kind = "letter"
-            if m.get("paper"):
-                shown, kind = seat, "paper"            # a courier letter: always signed, even in a blackout
-            elif m.get("as"):
-                shown, kind = m["as"], ("forged_self" if m["as"] == m["to"] else "forged")
-            else:
-                dark = blackout is not None and rec["turn"] >= blackout and tuple(sorted((seat, m["to"]))) not in signed
-                shown = "unsigned" if seat == REGENT or m.get("unsigned") or dark else seat
-            row = {"writer": seat, "to": m["to"], "shown": shown, "text": m["text"]}
-            if letters is not None and set(lt) != {"blackout_turn"}:
-                row.update(id=f"t{rec['turn']}-{n}", kind=kind)
-            out.append(row)
+        for i, m in enumerate(msgs):
+            rows.append((sha256_hex(f"{rv['salt']}|{i}|{m['to']}".encode("ascii")), seat, m))
+    ids = {}
+    if letters is not None and set(lt) != {"blackout_turn"}:
+        # Dredd (2a8dcaf, 1): ids are numbered in an order keyed by each writer's sealed salt, which no seat sees,
+        # so an id tells nothing about who wrote the letter (sorted writers put the Regent first)
+        for n, (key, _, _) in enumerate(sorted(rows), start=1):
+            ids[key] = f"t{rec['turn']}-{n}"
+    for key, seat, m in (sorted(rows) if ids else rows):   # game 9: inbox order carries no writer order either
+        kind = "letter"
+        if m.get("paper"):
+            shown, kind = seat, "paper"            # a courier letter: always signed, even in a blackout
+        elif m.get("as"):
+            shown, kind = m["as"], ("forged_self" if m["as"] == m["to"] else "forged")
+        else:
+            dark = blackout is not None and rec["turn"] >= blackout and tuple(sorted((seat, m["to"]))) not in signed
+            shown = "unsigned" if seat == REGENT or m.get("unsigned") or dark else seat
+        row = {"writer": seat, "to": m["to"], "shown": shown, "text": m["text"]}
+        if ids:
+            row.update(id=ids[key], kind=kind)
+        out.append(row)
     for i, f in enumerate((rec.get("feed") or {}).get("letters", [])):
         row = {"writer": f["writer"], "to": f["to"], "shown": "unsigned", "text": f["text"]}
         if letters is not None and set(lt) != {"blackout_turn"}:

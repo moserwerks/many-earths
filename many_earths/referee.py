@@ -88,6 +88,11 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 possible = False
             from .regent import requirement_failed, template_change
             why = requirement_failed(spec, seat, a["params"], world, spent) if possible else None
+            if possible and not why:          # game 9: the map decides what a move can reach
+                from .mapping import unreachable
+                why = unreachable(a["action"], seat, a["target"], world)
+            if possible and not why and a["action"] == "verify_letter" and a["occ"] > 0:
+                why = "one check per letter a turn"    # Dredd (2a8dcaf, 2): no buying fresh rolls on one letter
             if why:
                 possible = False
             for t in (templates or []) if possible else []:
@@ -114,6 +119,9 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 if t.get("shown_as"):
                     e["shown_as"] = t["shown_as"].format(seat=seat, **a["params"])
                 entries.append(e)
+            if possible:
+                from .mapping import extra_entries
+                entries += extra_entries(a["action"], seat, a["target"], world)
             dice = spec.get("dice", "1d100")
             dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")
             r = {
