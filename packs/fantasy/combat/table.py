@@ -477,8 +477,10 @@ class Table:
                 f"{name} was not {eff['remove']}."
         if "move_to" in eff:
             c, r = parse_square(eff["move_to"])
-            if self.board.blocks(c, r) or any(t["pos"] == [c, r] for t in self.tokens.values()):
-                raise RulingError(f"{name} cannot be moved into {eff['move_to']}")
+            if self.board.blocks(c, r) or any(t["pos"] == [c, r] for t in self.tokens.values() if t is not target):
+                # Dredd F1 recheck: never refuse after a roll (that would tell the referee what the die showed).
+                # Walls are refused before rolling; an occupied square only stops the push.
+                return f"{name} cannot be moved into {eff['move_to'].upper()}, which is taken, and stays put."
             target["pos"] = [c, r]
             return f"{name} is moved to {eff['move_to'].upper()}."
         if eff.get("off_board"):

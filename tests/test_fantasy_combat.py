@@ -261,6 +261,17 @@ class TableTests(unittest.TestCase):
             faces.add(e["data"]["rolls"][0]["natural"])
         self.assertGreater(len(faces), 3)
 
+    def test_no_refusal_after_a_roll(self):
+        for vs in (1, 30):  # a branch that cannot happen is never refused once dice are rolled
+            t = table()
+            to_actor(t, "Tamsin")
+            e = t.rule({"actor": "Tamsin", "uses": ["standard"], "cite": CITE, "why": "shove",
+                        "rolls": [{"for": "shove", "dice": "1d20", "vs": vs,
+                                   "hit": [{"target": "Dockhand", "move_to": "B5"}]}]})
+            self.assertEqual(t.tokens["Dockhand"]["pos"], [5, 1])
+            if vs == 1:
+                self.assertIn("stays put", e["text"])
+
     def test_setup_commits_to_seed_and_sheets(self):
         a, b = Table("seed-1", MAP, TOKENS), Table("seed-2", MAP, TOKENS)
         self.assertNotEqual(a.record[0]["hash"], b.record[0]["hash"])

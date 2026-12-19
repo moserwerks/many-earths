@@ -101,7 +101,7 @@ cuts a wall corner, or ends on someone.
 | `why` | Required. The referee's reasoning in plain words, with the numbers. |
 | `path` | Squares walked, in order. Needs a move, a full-round action or a 5-foot step. `max_squares` overrides the speed (a charge, a withdraw); `through` lists enemy squares the referee allows walking through (a tumble that worked). |
 | `rolls` | Each roll: `for`, `dice`, and optionally `vs` (meet or beat), `effects` (always), `hit` / `miss`. `natural_1_and_20` applies "a natural 1 always fails, a natural 20 always succeeds" (attacks and saves). `threat` is the lowest natural roll that threatens a critical; `confirm` is the confirmation roll and its extra effects, rolled only on a threat. |
-| `effects` | Applied without a roll: `hp` (negative is damage, positive is healing, capped at full), `nonlethal` (written the same way), `add` a condition (not one of the hit point states, which the table sets; with `rounds`, it ends by itself at the start of that turn N rounds later), `remove`, `move_to` (pushed, pulled, teleported), `off_board` (fled, out of the fight), `note`. |
+| `effects` | Applied without a roll: `hp` (negative is damage, positive is healing, capped at full), `nonlethal` (written the same way), `add` a condition (not one of the hit point states, which the table sets; with `rounds`, it ends by itself at the start of that turn N rounds later), `remove`, `move_to` (pushed, pulled, teleported; a wall is refused before rolling, a square someone stands in just leaves the target where it is, so nothing is ever refused after the dice), `off_board` (fled, out of the fight), `note`. |
 | `say` | The narration, first in the record entry. |
 
 Damage dice can be strings (`"-1d8-3"`), rolled by the table, or plain numbers.
