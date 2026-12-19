@@ -78,10 +78,11 @@ def check_feed(feed, world, seats):
     """Returns the cleaned feed, or raises ValueError. Only numbers of countries and WORLD prices."""
     f = rules_file()
     letters_on = getattr(world, "letters", None) is not None
-    extra = {"letters", "signed_pairs"} if letters_on else set()
+    forge_on = letters_on and (world.letters or {}).get("forge_from_turn") is not None
+    extra = ({"letters", "signed_pairs"} if letters_on else set()) | ({"expose"} if forge_on else set())
     if not isinstance(feed, dict) or set(feed) - {"events", "headlines", "planted"} - extra:
         raise ValueError("a feed holds events, headlines and planted only" +
-                         (", plus letters and signed_pairs" if letters_on else ""))
+                         (", plus letters and signed_pairs" if letters_on else "") + (" and expose" if forge_on else ""))
     out = {"events": [], "headlines": [], "planted": {}}
     total = {}          # caps hold for the turn's events together, not each event alone
     events = feed.get("events", [])
@@ -162,6 +163,12 @@ def check_feed(feed, world, seats):
             if sorted(pr) not in seen:
                 seen.append(sorted(pr))
         out["signed_pairs"] = sorted(seen)
+    if forge_on and "expose" in feed:      # game 9: the Warden names one earlier letter; the engine shows its true writer
+        ex = feed["expose"]
+        if (not isinstance(ex, list) or len(ex) > 1
+                or not all(isinstance(x, str) and re.fullmatch(r"t\d{1,3}-f?\d{1,3}", x) for x in ex)):
+            raise ValueError("expose is a list of at most one letter id, like t12-3")
+        out["expose"] = list(ex)
     return out
 
 
@@ -220,6 +227,6 @@ def check_stored(feed, world, seats):
                 "headlines": [{"text": h["text"], "source": h["source"], "satire": h["satire"]}
                               for h in feed.get("headlines", [])],
                 "planted": feed.get("planted", {}),
-                **{k: feed[k] for k in ("letters", "signed_pairs") if k in feed}}
+                **{k: feed[k] for k in ("letters", "signed_pairs", "expose") if k in feed}}
     if check_feed(as_input, world, seats) != feed:
         raise ValueError("the recorded feed is not in its checked form")

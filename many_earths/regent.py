@@ -176,6 +176,16 @@ def post_roll(r, label, world, ledger, new_entry, condition):
     seat, and may write entries (a framing exposed costs the Regent influence). Never invents a record."""
     kind = r.get("post_roll")
     seat, turn = r["seat"], r["turn"]
+    if kind == "verify_letter":    # game 9: genuine, forged or cannot tell; never a wrong answer (Todd, Dredd)
+        lid = r["params"]["letter"]
+        e = next((x for x in ledger.entries if x["kind"] == "letter" and x["parameter"] == f"LETTER.{lid}"), None)
+        if e is None or e.get("to") != seat:
+            return {"report": "cannot tell", "letter": lid, "why": "no earlier letter to you with that id"}
+        if e["shown_as"] == "unsigned":
+            return {"report": "cannot tell", "letter": lid, "why": "an unsigned letter has no signature to check"}
+        if label not in ("success", "strong"):
+            return {"report": "cannot tell", "letter": lid}
+        return {"report": "genuine" if e["actor"] == e["shown_as"] else "forged", "letter": lid}
     if label not in ("success", "strong"):
         return {"report": "nothing found"}
     if kind == "break_in":     # one private number of one country, told to the Regent only (its last_turn)
