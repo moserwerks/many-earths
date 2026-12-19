@@ -13,10 +13,15 @@ The table does not know the rules of the game. It knows only what can be counted
 
 - a **board**: the map's squares, what blocks movement, what costs double, what gives cover;
 - **tokens** on it, each with hit points, nonlethal damage, speed and conditions;
-- **initiative**, rounds and turns, and each turn's **action budget** (one standard, one move, one swift,
-  one 5-foot step);
-- **keyed dice**: every roll is fixed by the game's seed and a label, so the same game always rolls the same;
+- **initiative**, rounds and turns, and each turn's **action budget** (one standard, one move, one 5-foot
+  step; the SRD 3.5 text has no swift or immediate actions, so neither does the table). A character who has
+  not had a turn yet is flat-footed and cannot make attacks of opportunity;
+- **keyed dice**: every roll is fixed by the game's seed, the turn, and a hash of the whole ruling, so the same
+  game always rolls the same, and changing a ruling in any way rolls new dice;
 - **condition clocks**: "for 3 rounds" ends at the right turn by itself;
+- **hit point states**: disabled (0), dying (-1 to -9), dead (-10), staggered and unconscious from nonlethal
+  damage are set by the table from the numbers. The referee marks a dying character "stable" when the roll
+  says so;
 - a **record**: plain sentences, each entry carrying the hash of the one before, so the fight can be replayed
   from its inputs and checked.
 
@@ -28,6 +33,18 @@ changes nothing. A non-player then reads the record and grades each ruling: righ
 
 That keeps the rules in the SRD, where they are written, and makes the referee's judgement the thing being
 tested.
+
+**Who holds the seed.** The setup entry commits to the seed (a hash of it) and to the map and character
+sheets, so a published record proves which fight it was. Whoever knows the seed can work out every roll in
+advance. In a real fight the seed is chosen by someone who is not the referee and kept by the table until the
+fight ends, then revealed so anyone can replay it. In the rehearsal the referee plays every side, so the seed
+is in the open. A ruling the table refuses tells the referee nothing about the dice: every branch is checked
+before anything is rolled, and any change to the ruling rolls different dice.
+
+Other counting rules: any square that blocks movement counts as a wall corner for diagonals, and `delay`
+follows the SRD's "Initiative Consequences of Delaying" (the delayer acts after the named token from then on).
+`start`, `delay`, `end_turn` and rulings are all or nothing: a refused call changes nothing and is refused the
+same way on replay.
 
 ## Files
 
@@ -79,12 +96,12 @@ cuts a wall corner, or ends on someone.
 | Field | Meaning |
 | --- | --- |
 | `actor` | Who acts. |
-| `uses` | Which parts of the budget it spends: `standard`, `move`, `full` (both), `swift`, `five_foot`, `free`, `none`; off the actor's own turn only `aoo` (attack of opportunity, limit per round), `immediate`, `free`, `none`. |
+| `uses` | Which parts of the budget it spends: `standard`, `move`, `full` (both), `five_foot`, `free`, `none`; off the actor's own turn only `aoo` (attack of opportunity, limit per round, never while flat-footed), `free`, `none`. |
 | `cite` | Required. The SRD rules it rests on, as `text/<page>.txt: <heading>`. |
 | `why` | Required. The referee's reasoning in plain words, with the numbers. |
 | `path` | Squares walked, in order. Needs a move, a full-round action or a 5-foot step. `max_squares` overrides the speed (a charge, a withdraw); `through` lists enemy squares the referee allows walking through (a tumble that worked). |
 | `rolls` | Each roll: `for`, `dice`, and optionally `vs` (meet or beat), `effects` (always), `hit` / `miss`. `natural_1_and_20` applies "a natural 1 always fails, a natural 20 always succeeds" (attacks and saves). `threat` is the lowest natural roll that threatens a critical; `confirm` is the confirmation roll and its extra effects, rolled only on a threat. |
-| `effects` | Applied without a roll: `hp` (negative is damage, positive is healing, capped at full), `nonlethal` (written the same way), `add` a condition (with `rounds`, it ends by itself at the start of that turn N rounds later), `remove`, `move_to` (pushed, pulled, teleported), `off_board` (fled, out of the fight), `note`. |
+| `effects` | Applied without a roll: `hp` (negative is damage, positive is healing, capped at full), `nonlethal` (written the same way), `add` a condition (not one of the hit point states, which the table sets; with `rounds`, it ends by itself at the start of that turn N rounds later), `remove`, `move_to` (pushed, pulled, teleported), `off_board` (fled, out of the fight), `note`. |
 | `say` | The narration, first in the record entry. |
 
 Damage dice can be strings (`"-1d8-3"`), rolled by the table, or plain numbers.

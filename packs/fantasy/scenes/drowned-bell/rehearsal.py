@@ -38,13 +38,24 @@ def main():
     for step in ROUND_1:
         if step == "end":
             t.end_turn()
-        else:
+            continue
+        if callable(step):  # a ruling the referee writes from the state at that moment (never from the dice)
+            step = step(t)
+        if step:
             t.rule(step)
     with open(os.path.join(HERE, "demo-record.json"), "w", encoding="utf-8") as f:
         json.dump(t.export(), f, indent=1)
     for e in t.record:
         print(f"{e['n']:>3} {e['text']}")
     print(t.view())
+
+
+def CONDS(t, name):
+    return [c["name"] for c in t.tokens[name]["conditions"]]
+
+
+def FELL(t, name):
+    return any(c in CONDS(t, name) for c in ("dying", "dead", "unconscious (nonlethal)", "stable"))
 
 
 ROUND_1 = [
@@ -54,20 +65,23 @@ ROUND_1 = [
               "text/rogue.txt: Sneak Attack"],
      "why": "With a base attack bonus of +1 a drawn weapon comes out as part of a move. Oswin has not acted yet, "
             "so he is flat-footed (AC 16, no Dexterity bonus to lose) and cannot make attacks of opportunity; "
-            "a flat-footed target is open to sneak attack (+1d6). Dagger +3.",
+            "a flat-footed target is open to sneak attack (+1d6). Dagger +3, threat 19-20, x2; on a confirmed "
+            "critical the dagger's 1d4 is rolled again (sneak attack dice are not multiplied).",
      "say": "Pell's hand comes up from under the card table with a blade in it.",
      "rolls": [{"for": "hidden dagger against Oswin", "dice": "1d20+3", "vs": 16, "natural_1_and_20": True,
                 "threat": 19,
-                "hit": [{"target": "Oswin", "hp": "-1d4"}, {"target": "Oswin", "hp": "-1d6", "source": "sneak attack"}]}]},
+                "hit": [{"target": "Oswin", "hp": "-1d4"}, {"target": "Oswin", "hp": "-1d6", "source": "sneak attack"}],
+                "confirm": {"dice": "1d20+3", "vs": 16, "hit": [{"target": "Oswin", "hp": "-1d4"}]}}]},
     "end",
     # Lisle: starts playing. Inspire courage reaches every ally who can hear, the bard included.
     {"actor": "Bard Lisle", "uses": ["standard"],
      "cite": ["text/bard.txt: Inspire Courage", "text/bard.txt: Bardic Music"],
      "why": "Starting bardic music is a standard action. Inspire courage gives allies who hear it, the bard "
-            "included, +1 morale on attack and weapon damage rolls while he plays and for 5 rounds after. "
+            "included, +1 morale on saves against charm and fear and +1 morale on attack and weapon damage rolls, "
+            "while he plays and for 5 rounds after. "
             "He is on the side of the locals, so the locals get it. The referee removes it when he stops.",
      "say": "Lisle kicks a stool aside and strikes up a fighting jig.",
-     "effects": [{"target": n, "add": "inspired (+1 attack and weapon damage)"} for n in LOCALS]},
+     "effects": [{"target": n, "add": "inspired (+1 attack, weapon damage, saves against charm and fear)"} for n in LOCALS]},
     "end",
     # Rook: two arrows into Pell. Precise Shot removes the penalty for shooting into melee.
     {"actor": "Rook", "uses": ["full"],
@@ -88,20 +102,20 @@ ROUND_1 = [
                 "hit": [{"target": "Card cheat Pell", "hp": "-1d8-3"}],
                 "confirm": {"dice": "1d20+5", "vs": 12,
                             "hit": [{"target": "Card cheat Pell", "hp": "-2d8-6", "source": "critical x3"}]}}]},
-    # The referee marks Pell's state: below 0 hit points he is dying (injuryAndDeath.txt).
+    # The referee adds what the numbers do not: a creature that drops falls prone. (Disabled, dying and dead are
+    # set by the table from hit points.)
+    lambda t: None if not FELL(t, "Card cheat Pell") else
     {"actor": "Card cheat Pell", "uses": ["none"],
-     "cite": ["text/injuryAndDeath.txt: DYING (–1 TO –9 HIT POINTS)", "text/abilitiesAndConditions.txt: Dying"],
-     "why": "Pell is at -9 hit points: dying, unconscious, and losing 1 hit point each round unless he becomes "
-            "stable (10% each round). He drops where he stands.",
-     "effects": [{"target": "Card cheat Pell", "add": "dying"}, {"target": "Card cheat Pell", "add": "unconscious"},
-                 {"target": "Card cheat Pell", "add": "prone"}]},
+     "cite": ["text/abilitiesAndConditions.txt: Unconscious", "text/abilitiesAndConditions.txt: Prone"],
+     "why": "Pell is unconscious, so he drops where he stands.",
+     "effects": [{"target": "Card cheat Pell", "add": "prone"}]},
     "end",
     # Corvo: begins sleep. Its casting time is 1 round, so it goes off just before his next turn.
     {"actor": "Corvo", "uses": ["full"],
      "cite": [A + ": Cast a Spell", A + ": Casting Time", "text/spellsS.txt: Sleep"],
      "why": "Sleep has a casting time of 1 round: a full-round action now, and the spell takes effect just "
             "before Corvo's next turn. Nobody threatens Corvo at C9, so casting provokes nothing. He will "
-            "choose the burst point when it goes off (10-foot burst, 4 Hit Dice, fewest first, Will DC 15: "
+            "choose the burst point when it goes off (10-foot-radius burst, 4 Hit Dice, fewest first, Will DC 15: "
             "10 + spell level 1 + Int 3 + Spell Focus (enchantment) 1).",
      "say": "Corvo starts a low, droning chant and draws a pinch of sand from his sleeve.",
      "effects": [{"target": "Corvo", "add": "casting sleep", "rounds": 1}]},
@@ -169,21 +183,15 @@ ROUND_1 = [
                         for n in ("Tamsin", "Oswin", "Corvo", "Rook")],
                 "miss": [{"target": "Oswin", "note": "the bless spell is lost"}]}]},
     "end",
-    # Round 2 opens on Pell, who is dying: the stabilise roll.
+    # Round 2 opens on Pell. If he is dying, the stabilise roll; the table marks him dead at -10.
+    lambda t: None if "dying" not in CONDS(t, "Card cheat Pell") else
     {"actor": "Card cheat Pell", "uses": ["none"],
      "cite": ["text/injuryAndDeath.txt: STABLE CHARACTERS AND RECOVERY"],
      "why": "On each of his turns a dying character rolls d%: 10% to become stable (91-100 here), otherwise "
             "he loses 1 hit point. At -10 he is dead.",
      "rolls": [{"for": "stabilise", "dice": "1d100", "vs": 91,
-                "hit": [{"target": "Card cheat Pell", "remove": "dying"},
-                        {"target": "Card cheat Pell", "add": "stable"}],
+                "hit": [{"target": "Card cheat Pell", "add": "stable"}],
                 "miss": [{"target": "Card cheat Pell", "hp": -1}]}]},
-    # The referee marks the result: at -10 he is dead. (Nobody tended him: Oswin chose bless over a Heal check.)
-    {"actor": "Card cheat Pell", "uses": ["none"],
-     "cite": ["text/injuryAndDeath.txt: DEAD (–10 HIT POINTS OR LOWER)"],
-     "why": "Pell is at -10 hit points, so he is dead. His body stays where it fell; he takes no more turns.",
-     "say": "The card cheat stops breathing. Lisle's jig falters for half a bar, then picks up again.",
-     "effects": [{"target": "Card cheat Pell", "remove": "dying"}, {"target": "Card cheat Pell", "add": "dead"}]},
     "end",
 ]
 

@@ -1,4 +1,5 @@
 """Fantasy pack combat table: board, dice, initiative, budget, conditions, record and replay."""
+import json
 import unittest
 
 from packs.fantasy.combat.board import Board, BoardError, parse_square
@@ -142,6 +143,12 @@ class TableTests(unittest.TestCase):
 
     def test_off_turn_attack_of_opportunity_limit(self):
         t = table()
+        if t.order.index("Dockhand") > t.order.index("Tamsin"):  # flat-footed until its first turn
+            to_actor(t, "Tamsin")
+            with self.assertRaises(RulingError):
+                t.rule({"actor": "Dockhand", "uses": ["aoo"], "cite": ["x"], "why": "flat-footed"})
+        to_actor(t, "Dockhand")
+        t.end_turn()
         to_actor(t, "Tamsin")
         t.rule({"actor": "Dockhand", "uses": ["aoo"], "cite": ["text/initiativeAndAoO.txt: Attacks of Opportunity"],
                 "why": "she left a threatened square", "rolls": [{"for": "punch", "dice": "1d20+2", "vs": 14}]})
@@ -235,6 +242,67 @@ class TableTests(unittest.TestCase):
         self.assertEqual(x["head"], t.record[-1]["hash"])
         replayed = replay(t.inputs).export()
         self.assertEqual(replayed["frames"], x["frames"])
+
+    def test_dice_follow_the_whole_ruling_and_branches_are_checked_first(self):
+        t = table()
+        to_actor(t, "Tamsin")
+        base = {"actor": "Tamsin", "uses": ["standard"], "cite": CITE, "why": "w",
+                "rolls": [{"for": "stab", "dice": "1d20", "vs": 10, "hit": [{"target": "Nobody", "hp": -1}]}]}
+        n = len(t.record)
+        with self.assertRaises(RulingError):  # refused before any roll, whatever the die would show
+            t.rule(base)
+        self.assertEqual(len(t.record), n)
+        faces = set()
+        for k in range(12):  # the same roll in different words rolls different dice
+            t2 = table()
+            to_actor(t2, "Tamsin")
+            e = t2.rule({"actor": "Tamsin", "uses": ["standard"], "cite": CITE, "why": f"wording {k}",
+                         "rolls": [{"for": "stab", "dice": "1d20"}]})
+            faces.add(e["data"]["rolls"][0]["natural"])
+        self.assertGreater(len(faces), 3)
+
+    def test_setup_commits_to_seed_and_sheets(self):
+        a, b = Table("seed-1", MAP, TOKENS), Table("seed-2", MAP, TOKENS)
+        self.assertNotEqual(a.record[0]["hash"], b.record[0]["hash"])
+        self.assertEqual(a.record[0]["data"]["setup_sha256"], b.record[0]["data"]["setup_sha256"])
+        self.assertNotIn("seed-1", json.dumps(a.record))
+
+    def test_off_board_current_actor_then_end_turn(self):
+        t = table()
+        to_actor(t, "Oswin")
+        nxt = t.order[(t.order.index("Oswin") + 1) % 3]
+        t.rule({"actor": "Oswin", "uses": ["none"], "cite": CITE, "why": "flees",
+                "effects": [{"target": "Oswin", "off_board": True}]})
+        self.assertEqual(t.current(), "Oswin")
+        e = t.end_turn()
+        self.assertIn("Oswin ends the turn", t.record[-2]["text"])
+        self.assertEqual(t.current(), nxt)
+        self.assertEqual(replay(t.inputs).head, t.head)
+
+    def test_refused_start_replays(self):
+        t = Table("seed-1", MAP, TOKENS)
+        with self.assertRaises(RulingError):
+            t.start({"Tamsin": "fast"}, CITE, "bad")
+        t.start({"Tamsin": 3, "Oswin": 0, "Dockhand": 1}, CITE, "ok")
+        self.assertEqual(replay(t.inputs).head, t.head)
+
+    def test_hit_point_states_are_automatic(self):
+        t = table()
+        to_actor(t, "Tamsin")
+        def hit(n):
+            return t.rule({"actor": "Tamsin", "uses": ["free"], "cite": CITE, "why": "w",
+                           "effects": [{"target": "Dockhand", "hp": n}]})
+        self.assertIn("is now disabled", hit(-11)["text"])
+        self.assertIn("is now dying", hit(-3)["text"])
+        with self.assertRaises(RulingError):
+            t.rule({"actor": "Tamsin", "uses": ["free"], "cite": CITE, "why": "w",
+                    "effects": [{"target": "Dockhand", "add": "dead"}]})
+        self.assertIn("is now dead", hit(-7)["text"])
+        names = [c["name"] for c in t.tokens["Dockhand"]["conditions"]]
+        self.assertEqual(names, ["dead"])
+        t.rule({"actor": "Tamsin", "uses": ["free"], "cite": CITE, "why": "w",
+                "effects": [{"target": "Oswin", "nonlethal": -21}]})
+        self.assertIn("unconscious (nonlethal)", [c["name"] for c in t.tokens["Oswin"]["conditions"]])
 
     def test_view_draws_tokens(self):
         v = table().view()

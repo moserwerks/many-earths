@@ -13,10 +13,14 @@ import hashlib
 import json
 
 from .board import Board, BoardError, parse_square, square_name
-from .dice import DiceError, roll
+from .dice import DiceError, parse, roll
 
-ACTIONS = ("standard", "move", "full", "swift", "free", "five_foot", "aoo", "immediate", "delay", "none")
-OFF_TURN = {"aoo", "immediate", "free", "none"}
+# Only action kinds the SRD 3.5 text describes (Dredd F5: swift and immediate actions are not in it).
+ACTIONS = ("standard", "move", "full", "free", "five_foot", "aoo", "delay", "none")
+OFF_TURN = {"aoo", "free", "none"}
+FRESH = {"standard": 1, "move": 1, "five_foot": 1, "moved": False, "stepped": False}
+# Conditions the table sets from hit points and nonlethal damage (injuryAndDeath.txt). The referee does not.
+AUTO = ("disabled", "dying", "dead", "staggered", "unconscious (nonlethal)")
 
 
 class RulingError(ValueError):
@@ -48,14 +52,20 @@ class Table:
         self.round = 0
         self.order = []
         self.turn = -1
+        self.actor = None
+        self.acted = set()
         self.budget = {}
         self.aoo_used = {}
         self.record = []
         self.frames = []
         self.head = "0" * 64
+        setup_data = {"tokens": sorted(self.tokens),
+                      # Dredd F2: a published record proves which fight it was, and which seed, without showing it
+                      "seed_commit": hashlib.sha256(("fantasy-seed-commit|" + seed).encode("utf-8")).hexdigest(),
+                      "setup_sha256": hashlib.sha256(_canon({"board": board_spec, "tokens": tokens}).encode("utf-8")).hexdigest()}
         self._write("setup", None, f"The fight is set at {self.board.name or 'an unnamed place'}. "
                     + "; ".join(f"{t['name']} ({t['side']}) at {self._where(t)}" for t in self.tokens.values())
-                    + ".", {"tokens": sorted(self.tokens)})
+                    + ".", setup_data)
 
     # ---- tokens and record -------------------------------------------------------------------------------------
     def _add_token(self, t: dict):
@@ -99,12 +109,32 @@ class Table:
         return self.tokens[name]
 
     def current(self):
-        return self.order[self.turn] if self.order and self.turn >= 0 else None
+        """Whose turn it is. Kept by name, so taking the actor off the board mid-turn (Dredd F3) does not move it."""
+        return self.actor
 
     # ---- initiative and turns ----------------------------------------------------------------------------------
+    def _atomic(self, call: dict, fn, *args):
+        """Record the call, then do it all or nothing: a refused call changes nothing and replays the same (Dredd F4)."""
+        self.inputs.append(copy.deepcopy(call))
+        saved = copy.deepcopy((self.tokens, self.budget, self.aoo_used, self.order, self.turn, self.round,
+                               self.actor, self.acted))
+        n_rec, head, n_fr = len(self.record), self.head, len(self.frames)
+        try:
+            return fn(*args)
+        except (RulingError, DiceError, BoardError, KeyError, TypeError, ValueError, AttributeError) as e:
+            (self.tokens, self.budget, self.aoo_used, self.order, self.turn, self.round,
+             self.actor, self.acted) = saved
+            del self.record[n_rec:]
+            del self.frames[n_fr:]
+            self.head = head
+            raise RulingError(str(e)) from None
+
     def start(self, initiative: dict, cite: list, why: str):
         """Roll initiative: initiative maps each token name to its modifier, as the referee rules it."""
-        self.inputs.append({"call": "start", "initiative": initiative, "cite": cite, "why": why})
+        return self._atomic({"call": "start", "initiative": initiative, "cite": cite, "why": why},
+                            self._start, initiative, cite, why)
+
+    def _start(self, initiative, cite, why):
         if self.order:
             raise RulingError("the fight has already started")
         if set(initiative) != {n for n, t in self.tokens.items() if t["pos"] is not None}:
@@ -130,8 +160,9 @@ class Table:
             self.turn = 0
             self.round += 1
             self.aoo_used = {}
-        actor = self.current()
-        self.budget = {"standard": 1, "move": 1, "swift": 1, "five_foot": 1, "moved": False, "stepped": False}
+        actor = self.actor = self.order[self.turn]
+        self.acted.add(actor)
+        self.budget = dict(FRESH)
         self._write("turn", actor, f"Round {self.round}, {actor}'s turn. {actor} is at "
                     f"{self._where(self.tokens[actor])}, {self._hp_text(self.tokens[actor])}.")
         expired = []
@@ -147,7 +178,9 @@ class Table:
             self._write("expire", actor, f"{who} is no longer {what}.", {"target": who, "condition": what})
 
     def end_turn(self):
-        self.inputs.append({"call": "end_turn"})
+        return self._atomic({"call": "end_turn"}, self._end_turn)
+
+    def _end_turn(self):
         if not self.order:
             raise RulingError("the fight has not started")
         self._write("end", self.current(), f"{self.current()} ends the turn.")
@@ -155,14 +188,16 @@ class Table:
 
     def delay(self, after: str, cite: list, why: str):
         """The current actor delays and from now on acts right after `after` (SRD: Delay)."""
-        self.inputs.append({"call": "delay", "after": after, "cite": cite, "why": why})
+        return self._atomic({"call": "delay", "after": after, "cite": cite, "why": why}, self._delay, after, cite, why)
+
+    def _delay(self, after, cite, why):
         if not self.order:
             raise RulingError("the fight has not started")
         self._need_cite(cite, why)
         actor = self.current()
         if after not in self.order or after == actor:
             raise RulingError("delay must name another token in the order")
-        if self.budget != {"standard": 1, "move": 1, "swift": 1, "five_foot": 1, "moved": False, "stepped": False}:
+        if self.budget != FRESH:
             raise RulingError(f"{actor} has already acted this turn, so it cannot delay")
         i = self.order.index(actor)
         last = i == len(self.order) - 1
@@ -189,9 +224,12 @@ class Table:
                 raise RulingError(f"unknown action kind {u!r}; use one of {', '.join(ACTIONS)}")
             if off_turn:
                 if u not in OFF_TURN:
-                    raise RulingError(f"{actor} can only take an attack of opportunity, an immediate or a free "
-                                      f"action outside its own turn")
+                    raise RulingError(f"{actor} can only take an attack of opportunity or a free action outside its own turn")
                 if u == "aoo":
+                    if actor not in self.acted:
+                        # initiativeAndAoO.txt: Flat-Footed (Dredd suggestion 6)
+                        raise RulingError(f"{actor} has not had a turn yet, so it is flat-footed and cannot make "
+                                          f"attacks of opportunity")
                     used = self.aoo_used.get(actor, 0)
                     if used >= self.tokens[actor]["aoo_per_round"]:
                         raise RulingError(f"{actor} has no attacks of opportunity left this round")
@@ -207,7 +245,7 @@ class Table:
                     b["standard"] -= 1  # a standard action may be taken as a move action
                 else:
                     raise RulingError(f"{actor} has no move action left")
-            elif u in ("standard", "swift", "five_foot"):
+            elif u in ("standard", "five_foot"):
                 if b[u] < 1:
                     raise RulingError(f"{actor} has no {u.replace('_', '-')} action left")
                 b[u] -= 1
@@ -217,13 +255,7 @@ class Table:
 
     def rule(self, ruling: dict):
         """Apply one referee ruling, all or nothing. See the README for the fields."""
-        self.inputs.append({"call": "rule", "ruling": copy.deepcopy(ruling)})
-        saved = copy.deepcopy((self.tokens, self.budget, self.aoo_used, self.order, self.turn))
-        try:
-            return self._rule(ruling)
-        except (RulingError, DiceError, BoardError, KeyError, TypeError, ValueError) as e:
-            self.tokens, self.budget, self.aoo_used, self.order, self.turn = saved
-            raise RulingError(str(e)) from None
+        return self._atomic({"call": "rule", "ruling": ruling}, self._rule, ruling)
 
     def _rule(self, ruling: dict):
         if not self.order:
@@ -284,11 +316,26 @@ class Table:
             data["cost"] = cost
 
         n = len(self.record)
+        # Dredd F1: every die is keyed to the whole ruling as well, so a refused ruling teaches nothing: any change
+        # to it rolls new dice. And every branch is checked before anything is rolled.
+        rh = hashlib.sha256(_canon(ruling).encode("utf-8")).hexdigest()[:16]
+        for r in ruling.get("rolls") or []:
+            if not isinstance(r, dict):
+                raise RulingError("each roll is an object")
+            for key in ("effects", "hit", "miss"):
+                for eff in r.get(key) or []:
+                    self._check_effect(eff)
+            for eff in (r.get("confirm") or {}).get("hit") or []:
+                self._check_effect(eff)
+            for eff in (r.get("confirm") or {}).get("miss") or []:
+                self._check_effect(eff)
+        for eff in ruling.get("effects") or []:
+            self._check_effect(eff)
         for i, r in enumerate(ruling.get("rolls") or []):
             if "dice" not in r or "for" not in r:
                 raise RulingError("each roll says what it is for and which dice")
             try:
-                res = roll(self._seed, f"r{self.round}|{actor}|{n}|{i}", r["dice"])
+                res = roll(self._seed, f"r{self.round}|{actor}|{n}|{rh}|{i}", r["dice"])
             except DiceError as e:
                 raise RulingError(str(e))
             text = f"{actor} rolls for {r['for']}: {res['dice']} = {res['total']}"
@@ -313,14 +360,14 @@ class Table:
             effects = list(r.get("effects") or []) + list(r.get(branch) or []) if branch != "effects" else \
                 list(r.get("effects") or [])
             for j, eff in enumerate(effects):
-                lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|{i}|e{j}"))
+                lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|{rh}|{i}|e{j}"))
             threat = branch == "hit" and "threat" in r and res["natural"] is not None \
                 and res["natural"] >= int(r["threat"])
             if threat and r.get("confirm"):
                 # The referee writes the confirmation roll and the extra damage before any dice are rolled
                 # (combatStatistics.txt: Critical Hits). It is rolled only on a threat.
                 c = r["confirm"]
-                cres = roll(self._seed, f"r{self.round}|{actor}|{n}|{i}|confirm", c["dice"])
+                cres = roll(self._seed, f"r{self.round}|{actor}|{n}|{rh}|{i}|confirm", c["dice"])
                 cok = cres["total"] >= int(c["vs"])
                 if c.get("natural_1_and_20", True) and cres["natural"] in (1, 20):
                     cok = cres["natural"] == 20
@@ -330,9 +377,9 @@ class Table:
                                       "total": cres["total"], "faces": cres["faces"], "natural": cres["natural"],
                                       "vs": c["vs"], "result": "hit" if cok else "miss"})
                 for j, eff in enumerate(c.get("hit" if cok else "miss") or []):
-                    lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|{i}|confirm|e{j}"))
+                    lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|{rh}|{i}|confirm|e{j}"))
         for j, eff in enumerate(ruling.get("effects") or []):
-            lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|top|e{j}"))
+            lines.append(self._apply(eff, f"r{self.round}|{actor}|{n}|{rh}|top|e{j}"))
 
         if "aoo" in uses:
             self.aoo_used[actor] = self.aoo_used.get(actor, 0) + 1
@@ -342,6 +389,59 @@ class Table:
             lines.insert(0, str(ruling["say"]).strip())
         text = " ".join(lines) or f"{actor} acts."
         return self._write("ruling", actor, text, data)
+
+    EFFECT_KEYS = ("hp", "nonlethal", "add", "remove", "move_to", "off_board", "note")
+
+    def _check_effect(self, eff):
+        """Refuse a malformed effect before any dice are rolled."""
+        if not isinstance(eff, dict):
+            raise RulingError("each effect is an object")
+        self.token(eff.get("target"))
+        kinds = [k for k in self.EFFECT_KEYS if k in eff]
+        if len(kinds) != 1:
+            raise RulingError(f"an effect does exactly one of {', '.join(self.EFFECT_KEYS)}")
+        k = kinds[0]
+        if k in ("hp", "nonlethal") and isinstance(eff[k], str):
+            parse(eff[k])
+        elif k in ("hp", "nonlethal"):
+            int(eff[k])
+        elif k == "move_to":
+            c, r = parse_square(eff["move_to"])
+            if self.board.blocks(c, r):
+                raise RulingError(f"nobody can be moved into {eff['move_to']}")
+        elif k == "add" and str(eff["add"]) in AUTO:
+            raise RulingError(f"the table sets {eff['add']!r} itself from hit points")
+        if "rounds" in eff:
+            int(eff["rounds"])
+
+    def _auto_state(self, t) -> str:
+        """Set disabled, dying, dead, staggered and unconscious (nonlethal) from the numbers (injuryAndDeath.txt)."""
+        hp, nl = t["hp"], t["nonlethal"]
+        names = [c["name"] for c in t["conditions"]]
+        want = []
+        if hp <= -10:
+            want = ["dead"]
+        elif hp < 0:
+            want = [] if "stable" in names else ["dying"]
+        elif hp == 0:
+            want = ["disabled"]
+        elif nl == hp:
+            want = ["staggered"]
+        elif nl > hp:
+            want = ["unconscious (nonlethal)"]
+        have = [x for x in names if x in AUTO]
+        if have == want:
+            return ""
+        t["conditions"] = [c for c in t["conditions"] if c["name"] not in AUTO
+                           and not (want == ["dead"] and c["name"] == "stable")]
+        t["conditions"] += [{"name": w, "source": "hit points"} for w in want]
+        if not want:
+            return f"{t['name']} is no longer {', '.join(have)}."
+        extra = {"dying": " (unconscious, losing 1 hit point a round until stable)",
+                 "dead": "", "disabled": " (one move or one standard action a turn)",
+                 "staggered": " (one move or one standard action a turn)",
+                 "unconscious (nonlethal)": ""}[want[0]]
+        return f"{t['name']} is now {want[0]}{extra}."
 
     def _apply(self, eff: dict, label: str) -> str:
         target = self.token(eff.get("target"))
@@ -353,12 +453,13 @@ class Table:
             if key == "hp":
                 target["hp"] = min(target["max_hp"], target["hp"] + amount)
                 verb = "heals" if amount > 0 else "takes"
-                return f"{name} {verb} {abs(amount)} {'hit points' if amount > 0 else 'damage'}" \
-                       f" ({val}); now {self._hp_text(target)}."
+                return (f"{name} {verb} {abs(amount)} {'hit points' if amount > 0 else 'damage'}"
+                        f" ({val}); now {self._hp_text(target)}. " + self._auto_state(target)).strip()
             # written like hit points: negative is more nonlethal damage, positive is recovery
             target["nonlethal"] = max(0, target["nonlethal"] - amount)
             verb = "recovers from" if amount > 0 else "takes"
-            return f"{name} {verb} {abs(amount)} nonlethal damage ({val}); now {self._hp_text(target)}."
+            return (f"{name} {verb} {abs(amount)} nonlethal damage ({val}); now {self._hp_text(target)}. "
+                    + self._auto_state(target)).strip()
         if "add" in eff:
             cond = {"name": str(eff["add"]), "source": eff.get("source", "")}
             if "rounds" in eff:
