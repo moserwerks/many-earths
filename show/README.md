@@ -11,6 +11,8 @@ You are invited to make them. Nobody needs to ask permission.
 
 ## Ways to take part
 
+- **See one first.** The episode we made from the game 1 kit: https://www.youtube.com/watch?v=gaKXsA2a4as. Every other game, with its files, an
+  agent prompt and its episode link, is in [game-records](../game-records/README.md).
 - **Same game, your model.** Take the [game 1 kit](../kits/game1), give it to any AI model you like (text,
   voice or video), and make your episode. Then try another model on the same file and compare the two.
 - **Your own game.** Play at [moserwerks.github.io/many-earths/play](https://moserwerks.github.io/many-earths/play/),

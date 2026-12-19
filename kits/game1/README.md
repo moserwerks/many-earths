@@ -6,6 +6,8 @@ Made-up world. Proof of concept. AI-written commentary.
 
 Everything you need to make your own episode of Many Earths game 1 with any model.
 
+The episode we made from this file, as an example: https://www.youtube.com/watch?v=gaKXsA2a4as
+
 | File | What it is |
 |---|---|
 | `broadcast-prompt.md` | The show script template |
