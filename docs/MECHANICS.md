@@ -364,7 +364,7 @@ Conflicts and projects are the two things in the game that last longer than one 
 - **Starting conflicts.** The control test loads no conflicts. At higher test levels, every conflict in force on the snapshot date is loaded at its real status. No seat is instructed to end it.
 - **Continuing costs.** An active war applies drift each turn to the parties’ population, GDP and military spending, scaled by intensity.
 - **Escalation.** A military operation raises intensity. Its outcome can shift control of the contested area.
-- **De-escalation.** A ceasefire needs matching notes from the parties. It sets intensity to 0 and stops the war costs. A treaty that settles the contested area closes the conflict.
+- **De-escalation.** A ceasefire needs matching notes from the parties. It sets intensity to 0 and stops the war costs. A treaty between the parties closes a ceasefire or a dispute that never became a war (test branch).
 - **Breaking a ceasefire.** Any military operation against the other party ends it. The ledger records who broke it.
 - **Nuclear weapons.** Use of a nuclear weapon is a special request resolved by the chief referee directly. Its effects are written at world scope.
 

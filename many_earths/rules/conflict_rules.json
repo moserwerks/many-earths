@@ -24,6 +24,10 @@
  ],
  "ceasefire": "propose_ceasefire",
  "settle": "propose_treaty",
+ "settle_from": [
+  "ceasefire",
+  "dispute"
+ ],
  "war_drift_per_intensity_ppm": {
   "population": -2000,
   "gdp": -5000,

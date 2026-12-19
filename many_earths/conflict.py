@@ -7,8 +7,9 @@ ledger and replays exactly:
   CONFLICT.<A>_<B>_started    the turn the current war started (0: before the game, or never)
 A landed military operation makes it an active war and raises intensity (1, or 2 on a strong roll); landed
 sanctions or a blockade make a dispute out of nothing. A ceasefire both sides list sets intensity to 0; a
-treaty between the parties during a ceasefire settles it. Each turn of active war drifts both parties'
-population and GDP down and military spending up, scaled by intensity (from the start-of-turn numbers).
+treaty between the parties during a ceasefire, or during a dispute that never became a war, settles it.
+Each turn of active war drifts both parties' population and GDP down and military spending up, scaled by
+intensity (from the start-of-turn numbers).
 The manifest's `conflict` entry holds the rules file's sha256 and the one conflict a game may start with.
 No contested areas yet.
 """
@@ -118,7 +119,7 @@ def step(rulings_with_labels, snap, world, new_entry, turn):
         elif r["action"] == f["ceasefire"] and status == "active_war":
             put(a, b, "status", STATUSES.index("ceasefire"), a)
             put(a, b, "intensity", 0, a)
-        elif r["action"] == f["settle"] and status == "ceasefire":
+        elif r["action"] == f["settle"] and status in f["settle_from"]:   # game 7 replay note: a dispute settles too
             put(a, b, "status", STATUSES.index("settled"), a)
     for key, v in sorted((k, v) for k, v in state.items() if k[0] != "actor"):
         p = f"{OWNER}.{key[0]}_{key[1]}"

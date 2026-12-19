@@ -100,6 +100,12 @@ class ConflictTests(unittest.TestCase):
         conflict.step([(r("X02", "propose_treaty", "X01"), "automatic")], dict(w.values), w,
                       lambda **f: out.append(f), 4)
         self.assertEqual([e["change"] for e in out if e["cause_type"] == "conflict"], [1 * MICRO])  # settled
+        w.values[conflict.pid("X01", "X03", "status")] = 1 * MICRO                    # a dispute (sanctions only)
+        out.clear()
+        conflict.step([(r("X03", "propose_treaty", "X01"), "automatic")], dict(w.values), w,
+                      lambda **f: out.append(f), 4)
+        self.assertEqual([e["change"] for e in out if e["cause_type"] == "conflict"], [3 * MICRO])  # dispute -> settled
+        w.values[conflict.pid("X01", "X03", "status")] = 0
         out.clear()
         conflict.step([(r("X01", "military_operation", "X02"), "failure")], dict(w.values), w,
                       lambda **f: out.append(f), 5)
