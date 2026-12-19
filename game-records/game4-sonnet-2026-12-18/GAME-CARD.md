@@ -63,6 +63,8 @@ Clone the repository, check out the commit above, and replay the record with the
 
 ## Files in this folder
 
+- `AGENT-PROMPT.md`: a ready prompt for an AI that makes a new episode or analyses this game
+
 - `STORY.md`
 - `driver.py`
 - `notes/t10_REGENT.txt`
