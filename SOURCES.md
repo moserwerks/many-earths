@@ -11,5 +11,6 @@ again before you commit any file taken from it.
 | Concordia (Google DeepMind) | Reference only | Apache-2.0 | Not a dependency |
 | pyworld3 (World3 in Python) | Reference for causal graph shape only | CeCILL 2.1 (copyleft). Do not copy its code here | Not a dependency |
 | AI Diplomacy (Good Start Labs) | Reference only | Not confirmed | Not a dependency |
+| System Reference Document 3.5 (Wizards of the Coast) | Game rules for the fantasy pack (`packs/fantasy/`) | Open Game License 1.0a, not this repository's licence. Product Identity (listed in the license notice) is not used | The pack carries the license and its Section 15 notice in `packs/fantasy/LICENSE-OGL.txt`. The SRD text itself is not in the repository: the referee cites it by page and heading |
 
 Toy World is made up. It uses no outside data.
