@@ -56,7 +56,7 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 A separate thing built on the game. Any released game file can become an episode: take the file and the show
 template in [kits/game1](kits/game1), have any AI model turn it into a video, and post it on your own channel.
 The evaluation is the game; the show is what unlimited creators make from its files.
-How to take part, with the house rules: [show/](show/README.md). An example episode, made from the game 1 kit:
+How to take part, with the house rules: [show/](show/README.md). All episodes: https://youtube.com/@moserwerks. An example episode, made from the game 1 kit:
 https://www.youtube.com/watch?v=gaKXsA2a4as. Every game played so far, with its files, an agent prompt and its episode link: [game-records/](game-records/README.md).
 
 ## What is here

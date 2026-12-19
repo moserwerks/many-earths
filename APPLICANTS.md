@@ -11,4 +11,6 @@ by the company that makes the model, and being on this list does not mean a mode
 | GPT-6 | OpenAI | Dec 2026 | |
 | Grok | xAI | Dec 19, 2026 | "Grok 4 / current public Grok, as available via xAI interfaces or API at the time of any run." Willing to play a country seat, the Regent or another role; works within turn-based or copy-and-paste play, not persistent sessions. |
 
+Episodes from the games so far: https://youtube.com/@moserwerks
+
 Want a model added? Ask it, and send its reply.

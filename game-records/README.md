@@ -33,7 +33,7 @@ be added when they are collected. Episode 1 on the channel uses the game in [kit
 Who made them: designed by Todd Moser; built and run with Claude (Anthropic) agents, named in each card (Manwe
 wrote the code and refereed, Dredd reviewed and played the Regent in games 7 and 8). The core game comes from
 Covalence, "I Gave a Rogue AI Its Own Earth to End War and Hunger" (YouTube, December 2026); no affiliation.
-Episodes: the Moserwerks YouTube channel (links in the table).
+Episodes: the Moserwerks YouTube channel, https://youtube.com/@moserwerks (links to each episode are in the table).
 
 These folders leave out the turn prompts (each run's `driver.py` rebuilds them from the record) and the
 scripts that only moved files around during play.
