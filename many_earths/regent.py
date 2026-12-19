@@ -485,7 +485,8 @@ def lich_step(snap, world, new_entry, turn, dice_seed):
                       land_turn=None)
     if snap.get(f"{REGENT}.won", 0):
         return
-    held = all(snap.get(f"{REGENT}.hosts_{c}", 0) > 0 for c in world.countries)
+    held = all(snap.get(f"{REGENT}.hosts_{c}", 0) >= MICRO for c in world.countries)   # a whole host (playtest:
+    #                                                      half a host from a partial spread counted as a foothold)
     hold = snap.get(f"{REGENT}.full_hold", 0)
     new_hold = hold + MICRO if held else 0
     if new_hold != hold:

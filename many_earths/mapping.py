@@ -89,11 +89,13 @@ def screen(world, seat):
             for c in sorted(m)}
     me = rows.get(seat)
     lines = []
+    coastal = [c for c in (me or {}).get("borders", []) if m[c]["coast"]]
+    example = coastal[0] if coastal else "X02"
     if me:
         lines.append(f"You border {', '.join(me['borders']) or 'no one'}. You "
                      + ("have a coast." if me["coast"] else "have no coast.")
                      + (" You can ship by sea." if me["sea_access"] else " You cannot ship by sea: lease a port "
-                        "from a neighbour (ACTION port_lease partner=X02, both sides) or take coastal land."))
+                        f"from a coastal neighbour (ACTION port_lease partner={example}, both sides) or take coastal land."))
         lines.append("Armies reach a neighbour, or any country when both sides can ship by sea. A blockade needs "
                      "both sides to ship by sea. Trade needs a border or both sides shipping by sea.")
     return {"you": lines, "countries": rows}

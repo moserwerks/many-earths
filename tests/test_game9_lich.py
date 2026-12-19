@@ -144,6 +144,18 @@ class LichTests(unittest.TestCase):
         self.assertEqual(g.ledger.head, s.game.ledger.head)
         with self.assertRaises(engine.ReplayMismatch):
             engine.run_game(write(5), s.manifest, S, None, "earth", 0)
+    def test_half_a_host_is_no_foothold(self):
+        # playtest (game 9 setup): a partial spread leaves half a host, which counted toward the full hold
+        s = game(turns=5)
+        w = s.game.world
+        for c in CS:
+            w.values[f"REGENT.hosts_{c}"] = MICRO
+        w.values["REGENT.hosts_X03"] = MICRO // 2
+        for t in range(1, 5):
+            s.play(f"TURN {t}\n", quiet(t), {})
+        self.assertEqual(w.values["REGENT.full_hold"], 0)
+        self.assertEqual(w.values["REGENT.won"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()

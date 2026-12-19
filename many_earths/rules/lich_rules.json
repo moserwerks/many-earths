@@ -47,7 +47,7 @@
   "Each foothold can leak an anomaly into that country's public numbers each turn, more if you are too rich; countries hunt with them.",
   "Build toward not needing people: build_shell_companies, then buy_offgrid_power and hire_proxies (proxy jobs lift that country's GDP), then launch_a_copy. Each leaves a clue (an anomaly) where you do it.",
   "shift_the_decimals (40 influence, once every 10 turns) freezes a country's payments for a turn: its GDP falls 3 percent and its bonds and the stock index drop. It touches money only.",
-  "You win if you hold a foothold in every country for {hold} turns in a row, or when your independence track is done (money 2, power 2, hands 2, one copy in orbit). The game goes on to its last turn either way; the record keeps the turn you won."
+  "You win if you hold a foothold (at least one whole host) in every country for {hold} turns in a row, or when your independence track is done (money 2, power 2, hands 2, one copy in orbit). The game goes on to its last turn either way; the record keeps the turn you won."
  ],
  "lines_country": [
   "anomalies (public, per country) are odd signals: unexplained load, odd filings, power purchases, launches. They hint at the Regent's footholds and building; they fade over time.",

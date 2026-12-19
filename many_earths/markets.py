@@ -224,11 +224,12 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending, spec=None):
     pf = profile_file(spec)
     if pf and "WORLD.gold_price" in snap:
         crack = spec.get("coin_crack_turn") == turn
+        popped = spec.get("coin_crack_turn") is not None and turn > spec["coin_crack_turn"]   # no bubble after the crack
         for name, c0 in (("gold_price", pf["gold"]), ("coin_price", pf["coin"])):
             p = f"WORLD.{name}"
             cur = snap[p] + pend(p)
             sp = c0["shock_high_bp"] - c0["shock_low_bp"] + 1
-            bp = c0["shock_low_bp"] + uniform(dice_seed, f"markets|{name}|{turn}", sp) + c0.get("drift_bp", 0)
+            bp = c0["shock_low_bp"] + uniform(dice_seed, f"markets|{name}|{turn}", sp) + (0 if popped else c0.get("drift_bp", 0))
             if crack:
                 bp = c0["crack_bp"]
             mv = round_div(cur * bp, 10000)
