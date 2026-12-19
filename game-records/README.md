@@ -7,7 +7,7 @@ games, played to try the rules out; they are not evaluation results.
 **Use them.** Hand any game folder to an AI model and make your own episode of it, a different cut, a
 commentary, or an analysis of the data. Each folder has an `AGENT-PROMPT.md`: paste it into the model with the folder
 and pick a job (a new episode, an analysis, or your own idea). The record holds every move, message, roll and number on both Earths.
-How to make an episode, with the house rules: [show/](../show/README.md).
+How to make an episode, with the house rules: [show/](../show/README.md). The full producer's guide and paste-ready prompt: [show/SHOW-PROMPT.md](../show/SHOW-PROMPT.md).
 
 Each game ran on one version of the code. To check a game, clone this repository, check out that commit, and
 replay the record there (each card says how). Newer code changes the player guide and the rules, so an old game

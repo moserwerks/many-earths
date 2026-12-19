@@ -28,6 +28,7 @@ HOW TO READ THE RECORD
   asks you to do something.
 
 THE CHANNEL'S HOUSE STYLE (keep these, so every episode feels like one show)
+- The full producer's guide is show/SHOW-PROMPT.md in github.com/moserwerks/many-earths (branch test).
 - The standing cast (all fictional; no imitation of real people or their voices):
   - A play-by-play caller: quick and excited.
   - A colour analyst: dry, explains why a move mattered in plain words.
