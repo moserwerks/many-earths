@@ -68,6 +68,8 @@ def unreachable(action, seat, target, world):
         return "no trade route: a shared border, or sea access on both sides (a port lease gives sea access)"
     if action == "port_lease" and not nb:
         return "a port lease is made with a neighbour"
+    if action == "port_lease" and not (m["countries"][seat]["coast"] or m["countries"][target]["coast"]):
+        return "a port lease needs a coast on one side"          # Dredd (14796b8): two landlocked neighbours can't
     return None
 
 

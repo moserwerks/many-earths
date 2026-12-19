@@ -96,7 +96,7 @@ def letters_help(lt, seat, turn):
     if lt.get("forge_from_turn") is not None:
         parts.append("Each letter has an id (t12-3). A signature can be forged: ACTION verify_letter letter=t12-3 "
                      "(1 diplomatic point) checks one letter sent to you and answers genuine, forged or cannot tell; "
-                     "it is never wrong. letters_exposed lists letters the Warden named, with their true writer.")
+                     "it is never wrong, and the first answer is final (checking again repeats it). letters_exposed lists letters the Warden named, with their true writer.")
     if lt.get("warden"):
         parts.append("You can write to the Warden: MESSAGE WARDEN: your words (or MESSAGE UNSIGNED WARDEN: ...).")
     if lt.get("paper_seat"):

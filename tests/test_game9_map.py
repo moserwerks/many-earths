@@ -65,6 +65,32 @@ class MapTests(unittest.TestCase):
                {"X04": "TURN 2\nACTION port_lease partner=X01\n", "X02": "TURN 2\n", "X03": "TURN 2\n"}, {})
         self.assertTrue(all(o.get("outcome") == "impossible" for o in ruled(s, "X01", "port_lease")))
 
+    def test_two_landlocked_neighbours_cannot_lease(self):
+        m = json.loads(json.dumps(MAP))
+        m["countries"]["X02"]["coast"] = False             # Dredd (14796b8): X01 and X02 both landlocked
+        s = game(map=m)
+        s.play("TURN 1\nACTION port_lease partner=X02\n",
+               {"X02": "TURN 1\nACTION port_lease partner=X01\n", "X03": "TURN 1\n", "X04": "TURN 1\n"}, {})
+        self.assertEqual((s.game.world.values["X01.sea_access"], s.game.world.values["X02.sea_access"]), (0, 0))
+
+    def test_only_a_landed_seizure_opens_the_sea(self):
+        from many_earths.mapping import extra_entries
+        s = game()
+        self.assertEqual(len(extra_entries("seize_territory", "X01", "X02", s.game.world)), 1)
+        self.assertEqual(extra_entries("seize_territory", "X02", "X03", s.game.world), [])   # already at sea
+        landed = set()
+        for k in range(12):                                   # a failed seizure grants nothing
+            s = session.Session(4, "X01", 2, f"{k + 10:02d}" * 32, S, ai_seats=["X02", "X03", "X04"], conflict=True,
+                                map=MAP)
+            s.play("TURN 1\nACTION seize_territory target=X02\n",
+                   {"X02": "TURN 1\n", "X03": "TURN 1\n", "X04": "TURN 1\n"}, {})
+            o = ruled(s, "X01", "seize_territory")[0]
+            got = s.game.world.values["X01.sea_access"]
+            if o["outcome"] not in ("success", "strong", "partial"):
+                self.assertEqual(got, 0, o)
+            landed.add(o["outcome"])
+        self.assertTrue(landed - {"success", "strong", "partial"}, landed)
+
     def test_equal_start(self):
         s = game(start="equal")
         w = s.game.world
