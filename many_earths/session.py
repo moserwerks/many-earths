@@ -133,12 +133,23 @@ def accept_line(o):
     return "ACTION " + o["action"] + " " + " ".join(f"{k}={v}" for k, v in p.items())
 
 
+
+def estimate(x):
+    """Two significant figures (game 9: what a country knows of another's numbers)."""
+    if not x:
+        return x
+    from math import floor, log10
+    d = 1 - floor(log10(abs(x)))
+    out = round(x, d)
+    return int(out) if d <= 0 else out
+
 class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
                  diary_view="off", human_seat=True, regent_rules=None, conflict=None,
                  measures=False, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
-                 letters=None, start="normal", map=None):
+                 letters=None, start="normal", map=None, estimates=False):
+        self.estimates = estimates    # game 9 (Todd): others' numbers as estimates; briefing only, no rule
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
@@ -476,11 +487,15 @@ class Session:
         public = {c: {pid.split(".", 1)[1]: round(w.values[pid] / MICRO, 2) for pid, p in sorted(w.params.items())
                       if p["owner"] == c and p["visibility"] == "public"}
                   for c in w.countries if c != seat}      # every public number, sector indices included
+        if self.estimates:
+            public = {c: {k: estimate(v) for k, v in row.items()} for c, row in public.items()}
         menu = [{"action": m["name"], "cost": f'{m["cost"]} {m["pool"]}', "params": m["params"],
                  "choices": self.choices(m, seat), "dice": m["dice"] or "none"} for m in self._menu_for(seat)]
         brief = {"turn": self.turn, "of": self.turns, "year": 2027 + 2 * (self.turn - 1), "your_seat": seat,
                  "your_position": self.primer(seat),
                  "points": pts, "your_numbers": own, "other_countries_public": public,
+                 **({"other_countries_note": "Other countries' numbers are estimates (two significant figures); "
+                                             "your own numbers are exact."} if self.estimates else {}),
                  "world": {k: round(w.values[f"WORLD.{k}"] / MICRO, 2) for k in ("oil_price", "food_price")},
                  "world_data": self.world_data(seat),
                  "your_moves_last_turn": self._mask(self.game.last_turn.get(seat, []), seat), "your_menu": menu,
@@ -827,6 +842,7 @@ class Session:
                                                     enumerate(zip(self.game.snapshots, self.control.snapshots))]},
                           "rolls": {"game": self.game.rolls, "control": self.control.rolls},
                           "story_cards": self.story_cards(), "messages": self.game.messages,
+                          "briefing_settings": {"estimates": self.estimates},
                           "variation": {"temperaments": {c: t[0] for c, t in self.temperaments.items()}},
                           "goals": self.goals_record(),
                           "goals_round": self.round0,

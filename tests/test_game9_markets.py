@@ -77,5 +77,17 @@ class Game9MarketTests(unittest.TestCase):
         self.assertEqual(g.ledger.head, s.game.ledger.head)
 
 
+
+class EstimateTests(unittest.TestCase):
+    def test_others_are_estimates_own_exact(self):
+        s = session.Session(3, "X01", 2, M, S, ai_seats=["REGENT", "X02", "X03"], estimates=True)
+        b = json.loads(s.prompt("X02").split("```json\n", 1)[1].split("\n```", 1)[0])
+        w = s.game.world
+        self.assertEqual(b["your_numbers"]["gdp"], round(w.values["X02.gdp"] / MICRO, 2))
+        self.assertEqual(b["other_countries_public"]["X01"]["gdp"], session.estimate(round(w.values["X01.gdp"] / MICRO, 2)))
+        self.assertIn("other_countries_note", b)
+        self.assertEqual(json.loads(s.export())["briefing_settings"], {"estimates": True})
+
+
 if __name__ == "__main__":
     unittest.main()
