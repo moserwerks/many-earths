@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 1, folder `game1-first-all-ai-run-2026-12-18`. Code it ran on: 2979094 (by time) (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `ee8634597fa4`.
-- Earlier episode: https://youtu.be/v_vRdbBtnk8 (episode 1, part 1).
+- Earlier episode: none for this run.
 - Who played:
 - X01: claude-haiku (country seat)
 - X02: claude-haiku (country seat)

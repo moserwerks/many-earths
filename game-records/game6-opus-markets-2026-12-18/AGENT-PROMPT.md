@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 6, folder `game6-opus-markets-2026-12-18`. Code it ran on: test bb7ec8e (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `7f020ac991cd`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: https://www.youtube.com/watch?v=pGy2EIgy268 (watch it, then make something different).
 - Who played:
 - REGENT: Claude (Manwe), rogue Regent, non-blind
 - X01: Claude Opus 5.5 (one agent per seat)

@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 4, folder `game4-sonnet-2026-12-18`. Code it ran on: test fed69ac (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `053280e6ca55`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: https://www.youtube.com/watch?v=-HahKZ_QFco (watch it, then make something different).
 - Who played:
 - REGENT: Claude (Manwe), non-blind
 - X01: Claude Sonnet (subagent)

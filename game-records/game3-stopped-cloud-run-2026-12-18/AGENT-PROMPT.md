@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 3, folder `game3-stopped-cloud-run-2026-12-18`. Code it ran on: 31914ab (by time) (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `none`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: none.
 - Who played:
 - see GAME-CARD.md
 - Files: this game stopped after two turns and has no finished record; its turn files are in `notes/` and `GAME-CARD.md` has the timeline and results; `notes`.

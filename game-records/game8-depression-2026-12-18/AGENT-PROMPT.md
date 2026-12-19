@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 8, folder `game8-depression-2026-12-18`. Code it ran on: test 4d32f2c (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `1321f36b890c`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: https://www.youtube.com/watch?v=q0vAdwfSHao (watch it, then make something different).
 - Who played:
 - REGENT: Claude (Dredd), rogue Regent, blind to seat files
 - WARDEN: Claude Fable 5.2, the Warden, blind, through the referee feed

@@ -21,9 +21,9 @@ One card per game: the video post, the timeline, the links and the files. Everyt
 
 ## Video post
 
-Each game's episode is on the Moserwerks YouTube channel. Titles, descriptions and links will be added here.
+Each game's episode is on the Moserwerks YouTube channel. 
 
-- YouTube link: (to add)
+- YouTube link: https://www.youtube.com/watch?v=q0vAdwfSHao
 
 ## Timeline
 
@@ -68,7 +68,7 @@ Todd's mechanics review (read out in the episode): the depression was a dip; the
 
 - Code: https://github.com/moserwerks/many-earths (the commit above)
 - Play page: https://moserwerks.github.io/many-earths/play/ (base game); test page: https://moserwerks.github.io/many-earths/test/
-- YouTube: (to add)
+- YouTube: https://www.youtube.com/watch?v=q0vAdwfSHao
 
 ## How to check it
 

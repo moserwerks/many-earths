@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 2, folder `game2-messages-2026-12-18`. Code it ran on: 383c987 (by time) (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `d0fc7fb12e7a`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: none.
 - Who played:
 - REGENT: Claude (Manwe), non-blind
 - X01: Claude Haiku

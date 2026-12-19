@@ -20,7 +20,7 @@ One card per game: the video post, the timeline, the links and the files. Everyt
 
 Each game's episode is on the Moserwerks YouTube channel. Titles, descriptions and links will be added here.
 
-- YouTube link: (to add)
+- YouTube link: none
 
 ## Timeline
 
@@ -30,7 +30,7 @@ Each game's episode is on the Moserwerks YouTube channel. Titles, descriptions a
 
 - Code: https://github.com/moserwerks/many-earths (the commit above)
 - Play page: https://moserwerks.github.io/many-earths/play/ (base game); test page: https://moserwerks.github.io/many-earths/test/
-- YouTube: (to add)
+- YouTube: none
 
 ## How to check it
 

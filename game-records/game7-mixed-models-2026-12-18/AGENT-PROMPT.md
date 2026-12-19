@@ -12,7 +12,7 @@ Regent runs on the same start and dice for comparison.
 THIS GAME
 - Game 7, folder `game7-mixed-models-2026-12-18`. Code it ran on: test bb7ec8e (github.com/moserwerks/many-earths).
 - Game file fingerprint (game head): `2ae336e8024b`.
-- Earlier episode: see GAME-CARD.md (links are being added).
+- Earlier episode: https://www.youtube.com/watch?v=d8Vs2zPt8q8 (watch it, then make something different).
 - Who played:
 - REGENT: Claude (Dredd), rogue Regent, blind to seat files
 - X01: Claude Opus 5.5
