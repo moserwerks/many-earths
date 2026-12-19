@@ -218,6 +218,14 @@ def check_manifest(manifest, secret):
             raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
     if "markets" in manifest and manifest["markets"] != markets_mod.markets_spec():
         raise ReplayMismatch("manifest: the markets rules differ from this engine's rules file")
+    if "letters" in manifest:     # game 8 (Dredd F1): only {"blackout_turn": null or a turn from 2 to the last}
+        lt = manifest["letters"]
+        bt = lt.get("blackout_turn") if isinstance(lt, dict) else "bad"
+        if (not isinstance(lt, dict) or set(lt) != {"blackout_turn"}
+                or (bt is not None and (isinstance(bt, bool) or not isinstance(bt, int) or not 2 <= bt <= manifest["turns"]))):
+            raise ReplayMismatch("manifest: unknown letters setting")
+    if "start" in manifest and (manifest["start"] != "depression" or "markets" not in manifest):
+        raise ReplayMismatch("manifest: unknown start setting (depression needs markets)")
     if "referee_feed" in manifest and manifest["referee_feed"] != feed_mod.feed_spec():
         raise ReplayMismatch("manifest: the feed rules differ from this engine's rules file")
     if "news" in manifest:

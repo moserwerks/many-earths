@@ -74,7 +74,7 @@ give every player more room for creative moves. Each setting is off by default. 
 ## Game 8 additions (test branch)
 - **Letters** (setting `letters`: `{"blackout_turn": N or null}`; off by default, in the manifest only when on).
   - Any country may write `MESSAGE UNSIGNED X02: ...`, and the reader sees it as unsigned.
-  - From the blackout turn on, every letter arrives unsigned, except between a pair listed in that turn's feed `signed_pairs` (a restored channel).
+  - From the blackout turn on, every letter arrives unsigned, except between a pair listed in that turn's feed `signed_pairs` (a restored channel). Letters written in the blackout turn are the first to arrive unsigned, read the next turn. `signed_pairs` covers only the turn whose feed lists it, so a restored channel is listed again each turn.
   - The referee feed may add up to four unsigned `letters` a turn, each with the writer `TIP` (a true tip) or `WARDEN`.
   - The record keeps every true writer: the sealed note, or the sealed feed. After the game, `messages` shows `from` (the true writer) and `shown_as: unsigned`.
   - The briefing explains unsigned letters, but it never names the blackout turn.

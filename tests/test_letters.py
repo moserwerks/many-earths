@@ -41,6 +41,11 @@ class LetterTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             session.Session(3, "X01", 2, M, S, start="depression")                       # needs markets
         self.assertEqual(game(letters={}).manifest["letters"], {"blackout_turn": None})
+        m = game(letters={"blackout_turn": 3}).manifest                                 # Dredd F1: replay refuses edits
+        for bad in ({"letters": 5}, {"letters": {"blackout_turn": "x"}}, {"letters": {"blackout_turn": 1}},
+                    {"start": "boom"}, {"start": "depression"}):
+            with self.assertRaises(engine.ReplayMismatch):
+                engine.check_manifest(dict(m, **bad), S)
 
     def log(self, rec, s):
         return engine.message_log(rec, s.game.world.countries, 6, s.manifest.get("letters"))
