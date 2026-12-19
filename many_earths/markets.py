@@ -174,8 +174,8 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
         shock_bp = ix["crash_bp"]
     pull = round_div((ix["start"] * MICRO - idx) * ix["pull_ppm"], MICRO)        # in index points
     move = round_div(idx * shock_bp, 10000) + pull
-    put("WORLD.market_index", move)
-    total = move + pend("WORLD.market_index")                     # the moves' pushes count too
+    total = move + pend("WORLD.market_index")                     # the moves' pushes count too (read before
+    put("WORLD.market_index", move)                                # the put: game 8 review, the move was counted twice)
     pct_ppm = round_div(total * MICRO, idx) if idx else 0          # the index move this turn, ppm
     beta = f["gdp_beta"]
     cap = ix["max_turn_gdp_ppm"]                                   # one turn's swing never ends a country's game

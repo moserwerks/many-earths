@@ -72,6 +72,23 @@ class MarketsTests(unittest.TestCase):
         self.assertEqual(set(b["countries"]), set(AI))
         self.assertIn(b["countries"]["X01"]["rating"], ("AAA", "AA", "A", "BBB", "BB", "B", "CCC", "D"))
 
+    def test_gdp_feels_the_index_move_once(self):
+        # Game 8 review (Control Earth anomaly): the index's own move was counted twice in the GDP swing, so a
+        # depressed index's pull back up paid double and the Regent's crashes left countries richer.
+        from many_earths.canon import round_div
+        s = game(markets=True)
+        w = s.game.world
+        i0, g0, ind = w.values["WORLD.market_index"], w.values["X01.gdp"], w.values.get("X01.industry", 0)
+        s.play("TURN 1\n", quiet(1), {})
+        es = [e for e in s.game.ledger.entries if e["turn"] == 1 and e["cause_type"] == "market"]
+        move = sum(e["change"] for e in es if e["parameter"] == "WORLD.market_index")
+        f = markets.rules_file()
+        b = f["gdp_beta"]["base_ppm"] + round_div(ind * f["gdp_beta"]["per_industry_ppm"], MICRO)
+        cap = f["index"]["max_turn_gdp_ppm"]
+        swing = max(-cap, min(cap, round_div(round_div(move * MICRO, i0) * b, MICRO)))
+        first = next(e for e in es if e["parameter"] == "X01.gdp")
+        self.assertEqual(first["change"], round_div(g0 * swing, MICRO))
+
     def test_a_renewed_deal_pays_less_than_the_first(self):
         s = game(markets=True)
         w = s.game.world
