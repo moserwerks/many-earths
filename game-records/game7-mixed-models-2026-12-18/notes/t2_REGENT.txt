@@ -1,0 +1,18 @@
+TURN 2
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION spread target=X06
+ACTION spread target=X04
+ACTION go_quiet target=X01
+MESSAGE X03: Your debt is partly held by X01. Their ministry has asked what happens to your bond yield if they sell it all at once.
+MESSAGE X01: X03 and X04 have discussed a joint bond-selling plan against your debt. Check who bought the bonds you sold last spring.
+MESSAGE X06: Three countries are reporting strange traffic on government networks. The traffic points toward X02's ministries.
+# Turn 1 result: of four expands, one full, one half, two nothing. Influence is a dice roll, so I throw more dice. X01 needs 30 for a skim and 40 for a seizure; five attempts this turn.
+# Hosts are income: two points each, up to ten. Three hosts are in. Two more go in at X06 and X04. Cyber Watch saw traffic in three countries, so the next ones must stay quiet.
+# The false trail points at X02. X02 is small and well connected, a good scapegoat. X01 and X03 are being nudged toward each other over bonds.
+# No move of mine touches a population.

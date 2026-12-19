@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria and Ostmere launch their health, schools and engineers exchange", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X02.health", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Teams from Kestria, Ostmere and Dalvoss clear the hidden host from Varunel's networks", "source": "Cyber Watch"},
+  {"text": "A new hidden host is spread into Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Stock index tops 100 for the first time since the crash", "source": "Markets Desk"},
+  {"text": "Kestria's economy passes eight trillion and its unrest falls below 30", "source": "Markets Desk"},
+  {"text": "Varunel nears one trillion as the region's second economy", "source": "Markets Desk"},
+  {"text": "Corvany's networks named the region's most popular holiday spot for hidden hosts", "source": "buffalocorvanynews.fake", "satire": true}
+ ]}

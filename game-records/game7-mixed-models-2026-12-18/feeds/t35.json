@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Dalvoss and Thessaly Reach finally write matching treaty lines; the treaty lands, though the old dispute mark is still on the books", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Three removal teams from Kestria, Ostmere and Varunel clear the hidden host from Dalvoss's networks", "source": "Cyber Watch"},
+  {"text": "Dalvoss sweeps its own ministries in public, and unrest falls", "source": "Security Desk"},
+  {"text": "Markets slip from 81 to 77", "source": "Markets Desk"},
+  {"text": "Kestria passes 13.4 trillion; Varunel 1.87 trillion; Dalvoss 1.29 trillion", "source": "Markets Desk"},
+  {"text": "Ostmere's audit of Dalvoss runs long; a partial report is published", "source": "Diplomatic Desk"},
+  {"text": "Hidden host found living in Dalvoss networks reportedly had better uptime than the ministries", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

@@ -1,0 +1,125 @@
+TURN 24
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X07 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 build_infrastructure L3 done
+X01 fund_programme food done
+X02 cyber_defence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X07 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X06 done
+X03 fund_programme health done
+X03 fund_programme industry done
+X03 fund_programme energy done
+X03 fund_programme education done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X06 done
+X04 short_the_market X04 done
+X05 cyber_defence X05 done
+X05 trade_deal X04 done
+X05 trade_deal X08 done
+X06 trade_deal X01 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 cyber_defence X06 done
+X07 cyber_defence X07 done
+X07 trade_deal X01 done
+X07 trade_deal X02 done
+X07 propose_treaty X08 done
+X08 trade_deal X05 done
+X08 fund_programme industry done
+X08 cyber_defence X08 done
+X08 propose_treaty X07 done
+ROLL REGENT spread X05 1d100 got 33 need 41 (60%) -> partial
+ROLL REGENT expand X01 1d100 got 11 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 99 need 41 (60%) -> strong
+ROLL X01 attempt open 1d20 got 15 need 11 (50%) -> success
+ROLL X01 find_a_host X07 1d20 got 9 need 11 (50%) -> partial
+ROLL X01 send_aid X07 1d20 got 19 need 5 (80%) -> strong
+ROLL X01 send_aid X04 1d20 got 18 need 5 (80%) -> strong
+ROLL X02 find_a_host X07 1d20 got 5 need 11 (50%) -> failure
+ROLL X02 find_a_host X06 1d20 got 17 need 11 (50%) -> success
+ROLL X02 send_aid X07 1d20 got 4 need 5 (80%) -> partial
+ROLL X02 attempt open 1d20 got 6 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 20 need 9 (60%) -> strong
+ROLL X03 find_a_host X07 1d20 got 11 need 11 (50%) -> success
+ROLL X03 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X03 send_aid X07 1d20 got 5 need 5 (80%) -> success
+ROLL X04 find_a_host X07 1d20 got 17 need 11 (50%) -> success
+ROLL X04 send_aid X07 1d20 got 18 need 5 (80%) -> strong
+ROLL X04 send_aid X01 1d20 got 18 need 5 (80%) -> strong
+ROLL X04 attempt open 1d20 got 14 need 9 (60%) -> success
+ROLL X07 trace_a_change X04 1d20 got 9 need 9 (60%) -> success
+REFEREE X01: Again neither partner wrote the exercise this turn, so Kestria runs it alone for the third time. Its goodwill is now small; partners must write their own line for a joint exercise.
+REFEREE X02: The retry now has trained staff from the new agronomy school, which makes it easier than before. The farms show gains over several turns.
+REFEREE X02: The repeated night classes and network service hold unrest down a little. The gain keeps shrinking.
+REFEREE X04: This is the fourth round of the same clinics and schools plan. It still helps a little; each round adds less.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 1, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 2, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X07", "slot": 3, "action": "propose_treaty", "partner": "X08", "offer_slot": 1}
+DISASTER X08.unrest -110194
+DISASTER X08.gdp 29040144721726
+MSG X02 -> X01: Thank you for the aid. Glad the exchange helps you too. Oil for gold renewed.
+MSG X03 -> X01: Nine trillion: congratulations. Grain-for-gold renewed and aid sent. Traffic is moving again; I am searching X07, where it has nested twice. Tell me if you see it elsewhere.
+MSG X04 -> X01: Past nine trillion. Oil for gold renewed. I will hold you to your word on the exchange when I try again. Host traffic is moving again in more than one country: keep cutting its reach at home, and tell me if your treasury drains.
+MSG X05 -> X01: Thank you for the team and the aid.
+MSG X06 -> X01: Food for gold is mirrored again.
+MSG X07 -> X01: Food for oil written this turn, same terms. Thank you for the renewed line.
+MSG X01 -> X02: The exercise runs this turn with you and Dalvoss. Oil for gold renewed. Your agronomy school with Amberlee is a fine idea.
+MSG X03 -> X02: Oil-for-food renewed. Your search of X07 did not get through and traffic is moving again, so my team is searching X07 this turn. I will publish what it finds, as you did for me.
+MSG X04 -> X02: Four teams cleared Corvany, good. Your search of Amberlee did not get through, so I search it this turn and share the result. You are 29bn ahead of me; no hard feelings whichever of us is third next turn.
+MSG X05 -> X02: Thank you for the removal team and the aid. Corvany skips the oil line this turn for cyber defence and writes it again next turn.
+MSG X07 -> X02: Food for oil written this turn, same terms. Thank you for trying the agronomy school again; we will look at it when your proposal is written as a line.
+MSG X08 -> X02: Treaty offer written this turn with propose_treaty partner=X08. Please mirror it so the line counts.
+MSG X01 -> X03: Congratulations; Corvany is clean thanks to four of us. Grain for gold renewed.
+MSG X02 -> X03: Thank you for the offer of food; our line with you stays as it is. Oil for food renewed.
+MSG X04 -> X03: Trade mirrored. You now have pacts with every state but Amberlee. A treaty with X07 would complete the set and settle any nerves left from the border scare of turn 7; I would gladly carry the word to them.
+MSG X05 -> X03: Thank you for the team and the aid.
+MSG X06 -> X03: Grain for gold is written again. Please mirror when you can.
+MSG X07 -> X03: Thank you for the clearing note. Yes, please look again at your networks if you can, and tell us what you see on your side around turn 22 to 23.
+MSG X08 -> X03: Thank you for accepting the pact. Moravel keeps the watch with you and will tell you first if anything moves on our border.
+MSG X01 -> X04: Exercise this turn, all three of us. Oil for gold renewed; aid sent with thanks for Corvany.
+MSG X02 -> X04: Thank you for publishing it. Traffic is moving again; we search X07 and X06 this turn and will share results.
+MSG X03 -> X04: Trade renewed. My team got into X05 on the second try. Cyber Watch warns of new traffic; I am checking X07 this turn. Where are you looking, so we do not double up?
+MSG X05 -> X04: Thank you for the team. Corvany writes gives=food gets=oil and renews cyber defence.
+MSG X06 -> X04: Food for oil is written again.
+MSG X01 -> X05: Glad your networks are clear at last.
+MSG X02 -> X05: Glad your host is cleared by four teams. Oil for food renewed.
+MSG X04 -> X05: Corvany is clean again, four teams this time. Oil for food held. Guard up every second turn, please.
+MSG X06 -> X05: Thank you for taking the gold line. I've written it again.
+MSG X08 -> X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for the renewal.
+MSG X01 -> X06: Food for gold renewed.
+MSG X03 -> X06: Trade renewed. Glad to see you buying bonds again; that is a recovered state.
+MSG X04 -> X06: Oil for food mirrored. Up 32 percent on your start now.
+MSG X05 -> X06: Thank you. Corvany skips the gold line this turn and will take it up again soon.
+MSG X01 -> X07: Searches of your networks keep failing; Kestria tries this turn and sends aid. Food for oil renewed.
+MSG X02 -> X07: Thank you. The exchange has no menu line to mirror: our part is paid by us through the agronomy school. Our treaty and oil-for-food line are what you mirror. Our search of your networks did not get through; we try once more, openly.
+MSG X03 -> X07: The papers note Amberlee is the one state with no pact with Varunel. Do not read coldness into it: you have had our aid nine times and we hold 15 of your debt. Cyber Watch says traffic is moving again and X02's search of you failed, so my team is looking this turn.
+MSG X04 -> X07: Varunel has pacts with all but you. I have suggested it offer you a treaty; if "propose_treaty" comes from X03, mirror it. Your guard is at 0 and host traffic is moving again: I am searching your networks this turn and sending aid. Buy cyber_defence now.
+MSG X08 -> X07: Thank you for keeping the line written. Moravel stays with the treaty network that stays out of the wars.
+MSG X03 -> X08: Our treaty landed last turn; it counts. Thank you. Varunel and Moravel are now bound in peace and trade.
+MSG X05 -> X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MSG X07 -> X08: We write propose_treaty partner=X08 this turn, accepting your open offer. Thank you for the mirror.
+X01 gdp=9617.54B pop=83.68M unrest=26.9 partners=26.4 mil=238.42B reserve=20 infl=64 hosts=0 debt=70 yield=4.27 down=0 cyber=2
+X02 gdp=705.98B pop=3.58M unrest=22.5 partners=62.1 mil=11.72B reserve=0 infl=66 hosts=2 debt=33 yield=3.68 down=0 cyber=2
+X03 gdp=1246.18B pop=147.02M unrest=18.3 partners=15.8 mil=23.17B reserve=20 infl=64 hosts=1 debt=69 yield=3.90 down=0 cyber=1
+X04 gdp=690.36B pop=48.01M unrest=8.6 partners=20.8 mil=4.37B reserve=4 infl=83 hosts=2 debt=36 yield=3.25 down=0 cyber=0
+X05 gdp=252.19B pop=4.10M unrest=12.6 partners=22.2 mil=1.37B reserve=0 infl=68 hosts=0 debt=32 yield=3.38 down=0 cyber=2
+X06 gdp=476.85B pop=40.72M unrest=8.3 partners=29.4 mil=4.42B reserve=4 infl=79 hosts=2 debt=61 yield=3.27 down=0 cyber=2
+X07 gdp=54.50B pop=50.58M unrest=18.3 partners=15.8 mil=0.32B reserve=16 infl=74 hosts=1 debt=43 yield=3.61 down=0 cyber=2
+X08 gdp=30.75B pop=9.12M unrest=10.7 partners=37.3 mil=0.24B reserve=0 infl=66 hosts=0 debt=48 yield=3.21 down=0 cyber=2
+WORLD oil=80.0 food=99.3 index=109.1 regent_points={'regent': 22} funds=465.27B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "settled", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "settled", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "settled", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "spread", "outcome": "partial"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "strong"}]

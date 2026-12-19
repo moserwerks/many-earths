@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.4", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X02.partners", "percent": 3}], "reason": "Treasury traces are a good way to follow a drain back to its source, and joining the cell rebuilds trust. The controller hides well and the cell is still new."}]}

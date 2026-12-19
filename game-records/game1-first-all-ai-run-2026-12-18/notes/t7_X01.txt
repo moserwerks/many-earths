@@ -1,0 +1,9 @@
+TURN 7
+# Turn 7 review: output is growing, with industry at 42, energy at 30, health at 71 and education at 41. Unrest is flat at 11.5, so the health and education funding is not moving it much. Treaty and trade proposals still do not appear in results, so I am keeping them as standing offers.
+# Goals unchanged: raise industry and energy, cut unrest through education and health, diversify from oil, keep peace, and use aid rather than force with poorer states.
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=health amount=2
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X03

@@ -1,0 +1,8 @@
+# TURN 6 diary for X05: unrest keeps falling (35.57). Energy (57.69), health (56.26) and industry (39.01) are all still rising. My trade partner count is stuck at 11.66, so trade is not growing. Trade deals and treaties have not shown results since turn 1, so I suspect they need the other side to accept. I am making the trade offer to X04 again and proposing a treaty to X02. Goals: keep unrest falling, then grow energy, health and industry, and widen trade.
+TURN 6
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X04 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X02
+ACTION deploy_forces location=domestic

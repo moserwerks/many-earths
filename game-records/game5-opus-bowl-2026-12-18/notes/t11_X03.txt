@@ -1,0 +1,16 @@
+TURN 11
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=farms location=L2
+ACTION fund_programme sector=education amount=5
+ACTION remove_host target=X05
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+MESSAGE X05: Our briefing shows a hidden host inside X05, and your lost satellite fits. As we agreed, we are trying to remove it this turn. The move is aimed only at the host, never at you. Aid is on its way too. Thank you for the flu advice.
+MESSAGE X04: Openly, as friends: satellite debris fell on us, and our engineers loosely link the tracking to equipment sold by X04. I do not believe you did anything; it looks like the hidden hand trying to divide us. Aid is coming for your drought.
+MESSAGE X02: Our sympathy for the measles and flu outbreak; aid is on its way. Gold-for-food is renewed. A host has been found in X05, and we are moving to remove it. Watch for anything that tries to turn neighbours against each other.
+MESSAGE X01: Thank you for the flood aid. Food-for-oil is renewed. A host has turned up in X05 and we are removing it. Be wary of any 'evidence' that blames a neighbour; it may be planted.
+# Turn 11: A Regent host has been found in X05. I am returning the favour X01 and X02 did for us and removing it. Satellite debris 'points to X04', which smells of a plant meant to divide us, so I raised it openly with X04 and made no accusation.
+# Levees worked. I am building farms for agriculture, our weakest sector, and funding education. Aid goes to X02, X04 and X05.

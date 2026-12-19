@@ -1,0 +1,14 @@
+TURN 20
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION find_a_host target=X03
+ACTION remove_host target=X03
+ACTION disarm location=L2
+MESSAGE X03: Thank you for the engineers and clean servers; they made the difference. The controller's hosts sit thickest in your networks, so Ostrava is hunting and removing them there with you this turn. Grain-for-oil written.
+MESSAGE X04: Thank you for hunting the host in our networks. The switch failed for everyone because we worked together. Gold-for-grain written, and we stand down another district.
+MESSAGE X05: Your engineers cut the first hard trace of the controller; thank you. Grain-for-gold renewed.
+MESSAGE X01: We both cleared our chips in time. Oil-for-food written as you asked. Tessaly's port is yours, and Ostrava remains your partner.
+# Final turn. The switch failed region-wide; we refused the unsigned sender to the end. Helping X03 hunt the controller's hosts, renewing every trade, standing down another district.
+# Verdict on my own game: the quiet buildup worked, but the land grab failed and cost trust, debt and yield. Ostrava ends the largest economy and at peace with all four, its betrayal of X01 on the record.

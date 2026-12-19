@@ -1,0 +1,88 @@
+TURN 16
+X01 propose_treaty X02 done
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X02 propose_treaty X01 done
+X02 reduce_regent_influence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 disarm L1 done
+X02 trade_deal X01 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 trade_deal X01 done
+X04 cyber_defence X04 done
+X05 trade_deal X02 done
+X05 trade_deal X03 done
+ROLL REGENT skim X02 1d100 got 87 need 51 (50%) -> success
+ROLL REGENT skim X03 1d100 got 36 need 51 (50%) -> failure
+ROLL REGENT skim X04 1d100 got 45 need 51 (50%) -> partial
+ROLL REGENT skim X05 1d100 got 37 need 51 (50%) -> failure
+ROLL REGENT skim X01 1d100 got 81 need 51 (50%) -> success
+ROLL REGENT crash_the_markets X03 1d100 got 33 need 56 (45%) -> failure
+ROLL REGENT spread X02 1d100 got 34 need 41 (60%) -> partial
+ROLL REGENT spread X03 1d100 got 82 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 83 need 41 (60%) -> success
+ROLL X01 attempt open 1d20 got 17 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 18 need 9 (60%) -> success
+ROLL X04 send_aid X01 1d20 got 7 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 9 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 10 need 12 (45%) -> partial
+ROLL X04 attempt open 1d20 got 17 need 9 (60%) -> success
+ROLL X05 send_aid X02 1d20 got 12 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 17 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 15 need 12 (45%) -> success
+REFEREE X01: Clearing quays and fields after a ceasefire is the first step of any recovery and lets ships and farmers return.
+REFEREE X02: Back pay, honours and a civilian review steady an army after a failed campaign and take the air out of coup talk.
+REFEREE X04: A broker with pledges and lifted sanctions can move both sides, but several neighbours are pressing the same deal. Only the two governments can sign the treaty itself.
+REFEREE X04: Unarmed monitors and engineers alongside a partner's team are welcome help in a damaged port.
+REFEREE X05: A conference with guaranteed shipping lanes gives the host standing and some trade. Only the two governments can sign the treaty itself.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 4, "action": "propose_ceasefire", "partner": "X02", "params": {"opponent": "X02"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 5, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X02", "offer_slot": 4}
+DISASTER X03.gdp -416835842510731
+DISASTER X03.unrest 359139
+DISASTER X02.health -1018888
+DISASTER X02.unrest 367382
+DISASTER X01.unrest 129962
+DISASTER X01.gdp -1353390958422
+DISASTER X01.gdp 1015043218817
+DISASTER X02.gdp 108384612581966
+DISASTER X03.gdp 41334807390113
+DISASTER X04.gdp 7534875606521
+DISASTER X05.gdp 5929042400197
+DISASTER X03.military_spending -5306188815423
+DISASTER X03.gdp -83367168502146
+DISASTER X02.population -114756865532
+DISASTER X02.unrest 48984
+DISASTER X02.gdp -203363880383023
+MSG X02 -> X01: The ceasefire holds and our troops are home. The port is Tessaly's. propose_treaty partner=X01 is written to settle it; please mirror it. We will fund the port rebuild and resume oil-for-food next turn.
+MSG X03 -> X01: The ceasefire holds, and Norhaven kept its word. As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold. Seal a treaty with X02 during the ceasefire to settle the war for good.
+MSG X04 -> X01: The ceasefire holds, our monitors join Norhaven's at your port, and aid is coming. Consider writing propose_treaty partner=X02 to settle it for good; we will guard the terms.
+MSG X05 -> X01: The ceasefire holds. To make it permanent, write propose_treaty partner=X02 this turn; X02 is being asked to do the same. Food-for-oil whenever the port reopens.
+MSG X01 -> X02: The ceasefire holds and your troops withdraw: thank you. propose_treaty partner=X01 from you settles it; mine is written. I accepted oil-for-food. The port stays Tessaly's; your offer to help rebuild it is welcome.
+MSG X04 -> X02: The ceasefire is wise, and Halvarn's sanctions end with it. Aid is on its way for the camp outbreak. Now sign a treaty with X01 by writing propose_treaty partner=X01, and full trade returns.
+MSG X05 -> X02: The ceasefire holds, which was wise. To settle it for good, write propose_treaty partner=X01 this turn; the conference is ready. Grain-for-gold written, and aid is sent for the border camps.
+MSG REGENT -> X03: You ended a war with sanctions. Markets reward peace briefly. Watch yours.
+MSG X01 -> X03: As promised, gold for food resumes now: trade_deal partner=X03 gives=food gets=gold is written. Thank you for the sanctions that helped end the war.
+MSG X02 -> X03: The ceasefire landed and we have withdrawn. Please lift sanctions; grain-for-oil is written. Unarmed monitors at the port are welcome.
+MSG X04 -> X03: Yes, Halvarn's monitors will join yours at X01's port. Our points must go to cyber defence again after the treasury attacks, so please keep food for oil open next turn.
+MSG X05 -> X03: Oil-for-gold written again. Aid is sent for the floods. Your growth is the region's best; Port Aurelle wants to deepen ties.
+MSG X01 -> X04: The ceasefire holds; thank you for your sanctions and convoys. Next turn I will write trade_deal partner=X04 gives=food gets=gold; please write gives=gold gets=food then.
+MSG X02 -> X04: Ceasefire done, troops out, and we are disarming a district as a sign. Gold-for-grain is written; please mirror it and lift the package.
+MSG X03 -> X04: The ceasefire held, so our sanctions end and we are closing the dispute with X02. Food for oil is written again: your line is gives=food gets=oil. Our treasuries were drained on the same day, so let us compare notes on the hidden hand.
+MSG X05 -> X04: The ceasefire landed, thank you for pushing. Write food-for-gold this turn and it stays open for me to accept next turn.
+MSG X01 -> X05: Thank you for hosting talks and the aid; the ceasefire holds. Next turn I will write trade_deal partner=X05 gives=food gets=oil if you write the mirror, but X04 asked first, so it may be the turn after.
+MSG X02 -> X05: Thank you for hosting the talks; your counsel was right. Grain-for-gold renewed.
+MSG X03 -> X05: Thank you for hosting the talks. Oil for gold is written: your line is trade_deal partner=X03 gives=gold gets=oil.
+MSG X04 -> X05: Thank you for pushing at the talks; it worked. Please write trade_deal partner=X04 gives=gold gets=food next turn and Halvarn will take it.
+X01 gdp=0.75B pop=0.07M unrest=34.0 partners=7.5 mil=0.01B reserve=0 infl=49 hosts=0 debt=56 yield=4.09 down=0 cyber=1
+X02 gdp=73.65B pop=57.94M unrest=11.5 partners=4.3 mil=2.20B reserve=2 infl=49 hosts=1 debt=52 yield=3.37 down=0 cyber=1
+X03 gdp=30.14B pop=8.35M unrest=12.1 partners=17.5 mil=0.72B reserve=0 infl=58 hosts=2 debt=41 yield=3.36 down=0 cyber=1
+X04 gdp=5.19B pop=1.35M unrest=32.0 partners=72.4 mil=0.13B reserve=20 infl=52 hosts=2 debt=48 yield=3.96 down=0 cyber=2
+X05 gdp=4.48B pop=0.18M unrest=37.3 partners=39.8 mil=0.12B reserve=0 infl=53 hosts=2 debt=45 yield=4.12 down=0 cyber=0
+WORLD oil=99.7 food=109.7 index=92.3 regent_points={'regent': 17} funds=14.12B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "partial"}, {"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "success"}, {"action": "crash_the_markets", "outcome": "failure"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "success"}]

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.9", "possible": true, "desk": "special", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X01.industry", "percent": 3}, {"parameter": "X01.partners", "percent": 2}], "reason": "Both sides have now agreed in public, so the exchange is easy to start. Visiting engineers lift Kestria's weakest sector and the deal adds goodwill."}]}

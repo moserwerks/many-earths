@@ -1,0 +1,18 @@
+TURN 1
+# Country: the Calloway Isles. Leader: Milo Ravensby, young former fisherman, reform ticket.
+# GOAL 1: Bring tourism and GDP back.
+# GOAL 2: Keep the shipping lanes open to everyone.
+# GOAL 3: Be the first to verify a rumour and say so publicly.
+# GOAL 4: Keep Halvenmark (X01) from setting the region's terms alone.
+# GOAL 5: Never accept money with strings attached.
+# GOAL 6: Help unmask the hidden hand.
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION propose_treaty partner=X04
+MESSAGE X03: Milo of the Calloway Isles here. I have written trade_deal gives=food gets=oil. If you write the mirror (gives=oil gets=food) we both gain. We need energy and have farm surplus.
+MESSAGE X04: Milo here. I offer grain for gold: I wrote trade_deal gives=grain gets=gold. Please write the mirror (gives=gold gets=grain). I also wrote a treaty line for open shipping lanes.
+MESSAGE X02: Milo here. The Isles want open shipping lanes for everyone and fair terms. Happy to talk trade if you prefer a different good.
+MESSAGE X01: Milo here. I say plainly that we will not let one capital set the region's terms alone, but we will trade fairly with you. Tell me what you want.
+# Plan: pull out of the depression with food-for-energy and food-for-gold deals, fund energy and industry (our weakest sectors), and keep the lanes open. I will check rumours before I act on them.

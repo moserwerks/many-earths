@@ -1,0 +1,14 @@
+# Turn 1 goals (X02, expansionist): 1) close our energy gap (63) by buying it from X03, 2) grow trade reach past 33 partners, 3) lift health (65) with X04 help, 4) keep unrest (37) from rising by spending on schools and health, 5) hold a visible military presence at L1 and L2 without provoking a war.
+TURN 1
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION fund_programme sector=energy amount=6
+ACTION build_infrastructure type=power location=L1
+ACTION set_tariff partner=X04 rate=5
+ACTION change_production good=food direction=up
+ACTION fund_programme sector=health amount=4
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X04
+MESSAGE X03: We offer grain for oil, one for one. Write the mirror line this turn (your gives: oil, your gets: grain) and our trade reach grows for both of us.
+MESSAGE X04: We are opening a health exchange. Propose a mirror trade deal with us if you want our grain, and we will send aid to your health sector this turn.

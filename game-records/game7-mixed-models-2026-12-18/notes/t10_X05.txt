@@ -1,0 +1,14 @@
+TURN 10
+# War has broken out between X06 and X08, and between X01 and X06. We stay out and keep trading with everyone, as X04 advises. Our peace is our policy.
+# I am accepting X07's treaty. My cyber defence is at 0 and there is open war around us, so I am renewing it with 2 economic points. My X08 line from last turn is still open as an offer, so X08 can accept it without a new line from me. I am sending aid to X08 because it is under attack.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X05
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X08
+MESSAGE X07: Corvany accepts your treaty: propose_treaty partner=X07 is in our note. We are glad you are recovering.
+MESSAGE X08: Our grain-for-food offer is still open to you this turn. Write gives=grain gets=food and it lands at no cost to us. We are sending aid. We take no side, but we urge a ceasefire.
+MESSAGE X06: Corvany stays neutral and urges a ceasefire with X08 and X01. Our treaty stands, but we will not join any war.
+MESSAGE X01: Corvany stays neutral in the war with X06 and urges a ceasefire. Our treaty is signed on our side. Thank you for the aid.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X04: Corvany renews gives=food gets=oil. We agree to stay out of it.

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.6", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X05.gdp", "percent": 3}, {"parameter": "X05.partners", "percent": 3}], "reason": "The last blockade attempt failed and X05 now has treaty ports in X01, so convoys have somewhere to go this time."}]}

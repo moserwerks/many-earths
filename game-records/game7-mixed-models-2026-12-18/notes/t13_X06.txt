@@ -1,0 +1,15 @@
+TURN 13
+# Varunel (X03) signed. Only Kestria (X01) still fights me, and it has taken a border strip. X01 promised to mirror a ceasefire this turn, so I'm writing it. X04 also offered a dispute-closing ceasefire, so I'm accepting that too.
+# Debt is 89 and my yield is near 10. Austerity now, then recovery. No mobilising.
+# I'm declining X03's request to lease it the border valley, but I'm keeping the pact warm.
+ACTION propose_ceasefire opponent=X01
+ACTION propose_ceasefire opponent=X04
+ACTION austerity target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=energy amount=2
+MESSAGE X01: I have written propose_ceasefire opponent=X01 as you asked. Please mirror it this turn, then we can talk about a treaty.
+MESSAGE X04: Thank you. I have written propose_ceasefire opponent=X04 to close our dispute. Please lift your sanctions.
+MESSAGE X03: Thank you for keeping your word and signing. I decline the valley lease, but I value our pact and our trade, and I'll renew the grain deal when the dust settles.
+MESSAGE X02: Thank you. The X08 and X03 ceasefires are in force, and X01 and X04 lines are written this turn.
+MESSAGE X05: Thank you. Only Kestria remains, and I've written my line.

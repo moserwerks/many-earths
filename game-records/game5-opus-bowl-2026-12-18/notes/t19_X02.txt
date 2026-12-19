@@ -1,0 +1,16 @@
+TURN 19
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ACTION find_a_host target=X05
+MESSAGE X01: Plainly and first: our search found a hidden host in X01. With the consent you gave, we try to remove it this turn; the move targets the host only. Aid for the pipeline quake is on its way. Grain-for-oil renewed.
+MESSAGE X03: The X03 host is removed, thank you for your consent. A new one turned up in X01 and we remove it now. Aid for the flu is on its way; gold-for-food renewed for the last years.
+MESSAGE X04: Aid is on its way for the drought and dust storms. Gold-for-grain renewed.
+MESSAGE X05: Food-for-gold renewed. We check X05 once more for a returning host, as a precaution.
+# Diary 2063: Fourth removal landed, in X03. Our search found a host in X01 next, so I remove it openly with X01's consent and check X05 again.
+# Flu hits us and X03; drought hits X04 and a quake X01. Aid goes out to all three and every trade is renewed, as promised from the first years.

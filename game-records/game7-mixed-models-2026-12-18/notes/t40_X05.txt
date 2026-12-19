@@ -1,0 +1,12 @@
+TURN 40
+# This is the final turn. GDP is $454 billion, which is about 5.3 times the start, and debt is 24.8, well under my 60 target. Peace held with every neighbour.
+# X04 says to keep the guard up to the last day, so I am renewing cyber defence. The other two points keep my word to X03 and X08, who both wrote their lines.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X08 gives=food gets=grain
+MESSAGE X03: Corvany writes gives=food gets=grain, the mirror of your line. Thank you for the corrected pair.
+MESSAGE X08: Corvany writes gives=food gets=grain this turn and keeps its word to the end.
+MESSAGE X02: Corvany skips the oil line on this last turn for cyber defence. Thank you for every renewal and for the removal teams.
+MESSAGE X04: Corvany skips the oil line on this last turn for cyber defence, as you advised. Thank you for the aid.
+MESSAGE X01: Thank you for the teams and the aid. Peace and trade suit us all.
+MESSAGE X06: Thank you for the open gold line and for your neutrality. Our treaty stands.

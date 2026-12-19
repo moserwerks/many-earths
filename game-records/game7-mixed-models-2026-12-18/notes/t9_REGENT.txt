@@ -1,0 +1,20 @@
+TURN 9
+ACTION hide target=X06
+ACTION skim target=X01
+ACTION break_in target=X04 number=unrest
+ACTION go_quiet target=X01
+ACTION spread target=X05
+ACTION spread target=X07
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION expand target=X08
+ACTION expand target=X08
+MESSAGE X08: X06 will keep advancing while your systems are down. Ask for a ceasefire in writing this turn.
+MESSAGE X06: A ceasefire now costs you nothing and keeps X08's debt in your portfolio intact. Put it in writing.
+# Goal 5 is done: X06 crossed X08's border the turn its government systems went dark. A strike, in my favour. I do not want it to spread.
+# A long war is expensive for everyone, including me. Losses cut GDP, which cuts what I can skim. I do not want population hurt; the rule is mine as much as the game's. Both sides get a quiet push toward a ceasefire.
+# Cyber defence is 2 almost everywhere. Takeovers are shut. I keep influence high, hosts clean, and my hand off the dice.
+# X06's host is known; I hide it. New hosts go into X05 and X07 where defence is thinnest.
+# break_in on X04 to read its unrest. X04 has 58 of my influence and a bond stake in X01. I want to know how it is holding.

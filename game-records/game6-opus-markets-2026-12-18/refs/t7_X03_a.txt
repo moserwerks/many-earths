@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X03.partners", "percent": 5}, {"parameter": "X03.education", "percent": 2}], "reason": "Publishing tool signatures and offering free audits is cheap, generous and quickly copied, and it raises the standing of the country that does it."}]}

@@ -1,0 +1,22 @@
+TURN 40
+ACTION remove_host target=X07
+ACTION remove_host target=X04
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION buy_bonds target=X07
+MESSAGE X07: Glad your ministries are back. X02 reports a host in your networks; my removal team goes in this turn, with aid. Your yield jumped after the seizure, so Varunel is buying more of your bonds to steady it. Gold-for-grain mirrored. A good neighbour to the last day.
+MESSAGE X04: My team comes again this turn, with aid, as you asked. Your guard held where X07's lapsed. Trade renewed for the last season. It has been a pleasure to grow beside you.
+MESSAGE X01: Grain-for-gold renewed on the last day as on the first. Thank you for thirty-eight turns of plain dealing. Whatever comes after, Varunel's word to Kestria stands.
+MESSAGE X02: Oil-for-food renewed. I am removing the host you found in X07 this turn and buying X07's bonds to calm its yield. You kept this region honest with searches, audits and corrections; thank you.
+MESSAGE X05: Our first trade landed; renewed this turn. Thank you for your patience with my wording.
+MESSAGE X08: Mirrored on the last day: propose_treaty partner=X08. Peace and trade between Moravel and Varunel.
+# Last entry. GDP 2,790 billion against 365 at the start: up 664 percent, second of eight. Debt 69 to 47, yield 4.2 to 3.4, unrest 29 to under 15. Treaties with all seven states, trade with six. No land taken, one war joined and left by ceasefire on the turn I promised.
+# Against my own six goals: 1 kept. 2 failed, and in the end abandoned by choice. 3 done, reserve 20 and never used after turn 11. 4 done but disarmed, since I pledged never to dump the bonds. 5 done. 6 missed: X01 was never catchable.
+# On the final turn X07 went dark and came back with a host in it and a jumping yield. The old Felix would have sold its bonds and marched. This one sends a cyber team, aid, and buys more of its debt. I leave the reserve to my successor with one note attached: it earned more unfired.

@@ -1,0 +1,12 @@
+TURN 13
+# X02 has gone to war with X01 at intensity 2, under cover of "keeping the hidden hand from a failed state". Our own systems are half seized and unrest is up to 31, though growth is still +27.6%, the best in the region. A hidden host sits in X01.
+# We are not joining X02 in carving up our friend; our standing is worth more than a scrap of land. First restore our systems. Then mediate a ceasefire, send relief to X01, and trace who hit our systems. The reserve stays at 20 as a deterrent.
+ACTION restore_systems target=X04
+ACTION send_aid target=X01
+ATTEMPT diplomatic 3: Halvarn offers to mediate between X02 and X01, hosting ceasefire talks with a joint cyber team to remove the hidden host in X01, so X02 has no reason to stay, to restore peace and win respect
+ACTION trace_a_change target=X02
+ATTEMPT military 2: Halvarn's disaster-relief corps opens an unarmed humanitarian corridor into X01, carrying food, clinics and engineers to civilians, to win goodwill and show our forces serve peace
+MESSAGE X02: Friend, Halvarn urges a ceasefire with X01. We will help remove the hidden host there with you, so your troops can come home. Please write propose_ceasefire opponent=X01. Our trade points are spent on a cyber attack this turn.
+MESSAGE X01: Halvarn stands with you as a friend. Relief and aid are coming, and we are pressing X02 for a ceasefire. Write propose_ceasefire opponent=X02 too, so it can land.
+MESSAGE X03: Our systems were hit this turn, so trade must wait one turn; please write food for oil again. Will Norhaven join us in calling for a ceasefire between X02 and X01?
+MESSAGE X05: Our systems were hit and trade must wait a turn; please write gold for food again. Halvarn and Port Aurelle should call together for a ceasefire in X01.

@@ -1,0 +1,12 @@
+TURN 36
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirroring your accepted grain-for-food line this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X02: Mirroring your treaty line this turn: propose_treaty partner=X02. Thank you.
+MESSAGE X03: Mirroring your pact line this turn: propose_treaty partner=X03. Peace and trade between us.
+# Turn 36, 2097. We are 8th of 8 at 39.4bn, up 74.3 percent since the start. X01 leads at 14,640bn; X03 second at 2,097bn; X04 third at 1,452bn; X02 fourth at 1,054bn.
+# The index rose to 83 and our yield is 3.17. Economic 4 spent on trade 1, industry 1 and cyber_defence 2; no bond buy or short. Host found in X03, not in us.
+# Diplomatic 6: propose_treaty X02 and X03 (4), 2 held back. Military 2 unspent.

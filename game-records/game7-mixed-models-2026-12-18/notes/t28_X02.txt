@@ -1,0 +1,19 @@
+TURN 28
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X06
+ATTEMPT diplomatic 2: publish a full open ledger of every Ostmere trade, aid and search since 2027, so any neighbour can check our dealings without needing to trace them
+ACTION remove_host target=X06
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest down
+MESSAGE X07: We saw you tried to trace our dealings. No need: we publish our full ledger this turn. Ask us anything; we answer plainly. Oil for food renewed.
+MESSAGE X08: Mirrored again: propose_treaty partner=X08 is in our note this turn. If our treaty already stands, this renews it.
+MESSAGE X04: Two oil sellers, one pledge: it held. We send a removal team to Thessaly Reach on your find this turn.
+MESSAGE X06: Dalvoss confirmed a host in your networks; our removal team goes in this turn, with aid.
+MESSAGE X01: Thank you for the aid and the pledge. Oil for gold renewed.
+MESSAGE X03: Thank you for clearing Corvany. Oil for food renewed, terms unchanged.
+# Rebound to 71; our GDP back to 654bn, debt 39.6 after stimulus: no more stimulus.
+# Amberlee tried to trace our dealings; answer with an open ledger. Remove the Thessaly Reach host. Unrest 20.8.

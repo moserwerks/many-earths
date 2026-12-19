@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Earthquake damages roads and a power plant in X04", "source": "Seismic Survey",
+   "effects": [{"parameter": "X04.industry", "percent": -5}, {"parameter": "X04.gdp", "percent": -2}, {"parameter": "X04.unrest", "percent": 4}]},
+  {"headline": "Early frost hurts X01's banana and cocoa harvest", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X01.agriculture", "percent": -5}, {"parameter": "X01.gdp", "percent": -1.5}]}
+ ],
+ "headlines": [
+  {"text": "Government payroll stops in X05; public workers go unpaid and ministries go dark", "source": "Port Desk"},
+  {"text": "Stocks plunge as the regional index loses about a seventh of its value in one turn", "source": "Markets Desk"},
+  {"text": "Engineers say the X05 outage used the same intrusion tool found earlier abroad; agencies urge cyber defence", "source": "Cyber Watch"},
+  {"text": "Bond yields jump in X02 as investors sell; its large holdings of neighbours' debt draw attention", "source": "Markets Desk"},
+  {"text": "Cholera programme in X04 stalls as clinics run short of supplies", "source": "Health Desk"},
+  {"text": "Nation's printers jam in solidarity with X05", "source": "comedysite.fake", "satire": true}
+ ]}

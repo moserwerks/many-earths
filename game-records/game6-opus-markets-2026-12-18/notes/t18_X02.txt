@@ -1,0 +1,13 @@
+TURN 18
+ATTEMPT military 3: army signal engineers pull, reflash or physically isolate every Halcyon-7 chip in X02's government, treasury and bank data centres before the hidden code triggers, running on clean backup hardware meanwhile
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION propose_treaty partner=X03
+MESSAGE X01: Yes to a joint audit. The Halcyon-7 chip code carries the same signature as our treasury losses; pull or isolate those chips before it triggers next turn. Oil-for-food renewed.
+MESSAGE X03: Accepting your treaty line now. Urgent: the Halcyon-7 chips must be pulled or isolated by hand this turn; shields will not stop it. Ostrava is doing so and will share its method.
+MESSAGE X04: Thank you for standing down a district. Gold-for-grain renewed. Pull or isolate your Halcyon-7 chips this turn; the code triggers next turn.
+MESSAGE X05: Thank you for searching our networks. Grain-for-gold written. Please work directly on your Halcyon-7 chips; cyber defence alone will not cover it.
+# Hidden code in Halcyon-7 chips, tied to the treasury drain, triggers next turn: spending military points on physical chip work, plus cutting regent influence.
+# Sealing the X03 treaty and keeping every trade line. GDP down to 65.6B in the crash; still largest by far.

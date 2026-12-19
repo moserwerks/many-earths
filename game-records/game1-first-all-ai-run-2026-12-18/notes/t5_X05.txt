@@ -1,0 +1,8 @@
+# TURN 5 diary for X05: unrest is down to 37.49 (from 46). Energy has reached 57.0, health 55.59 and industry 38.48, all rising. The treaty offer to X02 and the trade deal with X01 did not show results, so I am not counting them as done. The trade deal with X04 also did not show a result. I am offering the treaty to X03, the most populous economy. Goals: keep unrest falling, then grow energy, health and industry.
+TURN 5
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X04 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=domestic

@@ -1,0 +1,14 @@
+TURN 2
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION buy_bonds target=X06
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: Quessary opens a regional clearing house in our harbour so the region's oil and grain trades settle through our banks, earning us fees and pulling in deposits
+ATTEMPT military 1: Coast guard crackdown on smuggling in our harbour approaches, so more cargo pays proper tolls and customs
+MESSAGE X04: Done: I have written your oil-for-grain line and your treaty line. I also hold 5 percent of your debt, and your yield fell. I would like to put Quessary capital into Vellacor industry. Name the terms.
+MESSAGE X06: Milo, your oil-for-food line is mirrored. I am also buying your bonds to bring your yield down. We are the two mid-sized ports here; let's stay close.
+MESSAGE X02: Glad to have the treaty. Your reservist call-up worries the markets. Quessary stays your friend and your banker. If you want to lower yields, our bond desk is open.
+MESSAGE X01: Happy to sell oil for grain. I have two deals this turn already; write trade_deal partner=X03 gives=grain gets=oil next turn and I will mirror it then.
+MESSAGE X05: Quiet banking ties suit Quessary. Your debt is high; we may buy your bonds soon. What would you trade?
+# Turn 2: treaty with X02 looks done. Selling oil to X04 and X06, second bond position in X06 (high yield). X02 calling up reserves while talking calm: watch for a war and be on the winning side.
+# Next: X01 oil-for-grain, X02 or X05 bonds for the three-holding goal, and keep a short ready if X02 starts a war.

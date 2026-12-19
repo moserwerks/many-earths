@@ -1,0 +1,21 @@
+TURN 26
+# Read: third place. The index crashed 109 to 80, my bet paid, and I fell 1 percent where X02 fell 12 and X03 ten. GDP 684bn; X02 is 61bn behind me; X03 at 1,127 is 443bn ahead, the closest in ten turns.
+# So the bet on a fall is worth more than I thought: it does not just pay, it shields me while the others drop. Three right of four. At 80 there is nothing to short; I spend on growth while the rest are winded: a stimulus, since my debt is the second lowest in the region.
+# X07 has stopped my oil line: its trace named me as the start of a large change to its GDP. That is my own oil trade and aid, and I tell it so plainly. A small quarrel, but my only one, so I mend it now.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION stimulus target=X04
+ACTION fund_programme sector=education amount=6
+ACTION find_a_host target=X05
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+ATTEMPT military 3: Army engineers and medical corps build and staff more district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X07: Your trace is right and there is nothing dark in it: the large change to your GDP that starts with X04 is our oil-for-food trade and the aid I send, about one part in ten of your economy each turn. Check: the change was upward. My line is open again this turn.
+MESSAGE X03: Trade mirrored. Both hosts are cleared, by your team and Ostmere's. I have passed your terms to X07: two clean seasons, then a pact. The crash cost you a tenth; the trade line is steady and I will keep it so.
+MESSAGE X01: The crash took you back under nine trillion; it will come back as fast. Oil for gold renewed, and I hold your bonds as before. Glad the treasury is steady. Host traffic is surging in Corvany again; I am searching there now.
+MESSAGE X02: Well said, and I feel the same now that the crash has swapped us. Your team cleared Amberlee where mine failed. Traffic is surging in Corvany again; I search it this turn. Take X07 again if you can; it distrusts me this week.
+MESSAGE X05: Host traffic is surging in Corvany again. I am searching this turn and will clear whatever is found next turn; aid is sent. Oil for food held.
+MESSAGE X06: My line went in last turn and yours did not meet it; it is in again now, write gives=food gets=oil. Your networks are clean again. The crash hit you hard: steady trade is the cure.

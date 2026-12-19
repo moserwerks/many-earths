@@ -1,0 +1,1 @@
+{"rulings": [{"id": "REGENT.0", "possible": true, "desk": "intelligence", "dice": "1d100", "odds": 45, "effects": [{"parameter": "WORLD.oil_price", "percent": 4.0}], "reason": "An anonymous leak is a cheap move that harms no one, but traders may discount an unsourced memo and X01 can deny it. If it lands, the oil price rises a few percent."}]}

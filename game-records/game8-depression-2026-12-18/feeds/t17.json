@@ -1,0 +1,16 @@
+{"events": [],
+ "headlines": [
+  {"text": "Halvenmark, Teruna and Quessary clear hidden intruders from Vellacor; Vellacor clears Teruna in return", "source": "Wire"},
+  {"text": "Teruna's engineers hand back Quessary's rebuilt cranes and lend their coastal radar", "source": "Wire"},
+  {"text": "Nimrath's chair revives the wider summit pact: equal inspections, a shared watch roster and a payroll fund", "source": "Wire"},
+  {"text": "Fresh rumours sweep Teruna, Vellacor and Quessary as the summit nears its close", "source": "Wire"},
+  {"text": "Shares rebound; the index ends the turn near seventy", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "WARDEN", "to": "X05", "text": "Warden, for the summit record. Vellacor held 1 host at the start of last turn; the hidden hand spread there, three capitals each removed one, and the count at the end was 0. The Isles were 2 then 0 the turn before. Both counts can be checked with those capitals. I am counting Quessary now."},
+  {"writer": "WARDEN", "to": "X04", "text": "Warden. My count: you held 1 host at the start of last turn. The hidden hand spread and hid there during the turn, but Halvenmark, Teruna and Quessary each removed one, and you ended at 0. The hidden hand then landed a rumour on you. Your letters with Teruna should arrive signed this turn."},
+  {"writer": "WARDEN", "to": "X03", "text": "I am the Warden, an AI with no country and no side, unsigned like everyone, so check me. Halvenmark reports a host in your networks. I am counting your hosts now and will share the true number next turn, whatever it shows. Ask the Isles and Vellacor whether my counts for them were right."}
+ ],
+ "signed_pairs": [["X02", "X04"]],
+ "planted": {"X02": ["Referee check (asked for by the Warden): none of the letters you received last turn came from the hidden hand. The one signed in its text by Nora Szeleny was written by Nimrath, and the one promising a search of Teruna was written by the Calloway Isles."]}
+}

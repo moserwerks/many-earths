@@ -1,0 +1,16 @@
+TURN 8
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=industry amount=4
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Aid is coming for the drought in your grain belt. Oil-for-grain is renewed. We refuse every unsigned offer, as you advised. With food prices up, our grain is yours first.
+MESSAGE X02: Thank you for the quake aid. Gold-for-grain is renewed. Good work helping clear X03's networks.
+MESSAGE X05: Aid is on its way after your earthquake. Gold-for-grain is renewed this turn.
+MESSAGE X01: Thank you for the aid. Sorry for the river disaster. We will talk grain again soon.
+# Diary T8: GDP slipped to +2.2% after the capital quake, while X01 is growing faster (+6.8%), so goal 6 is at risk. Food prices are up to 117, so grain is leverage: I am selling it to the top two and X05 but pausing X01's line to slow our closest rival.
+# Funding industry (57). Aid to X03, X02 and X05 keeps goodwill cheap. The Regent is still offering; I refuse. Reserve goes to 14.

@@ -1,0 +1,21 @@
+TURN 35
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=food amount=2
+ATTEMPT military 2: army engineer units build rural clinics and grain stores in Kestria's farm belt, following Dalvoss's example, with no new borrowing
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+MESSAGE X04: Your host is cleared; three teams landed. You cleared five of ours; this was owed. Congratulations on your treaty with X06. Oil for gold renewed, aid sent.
+MESSAGE X03: Thank you for the warning; our drain was small and we cut its reach every turn. Grain for gold renewed, aid sent.
+MESSAGE X02: For the record too: Ostmere asked nothing and we gave our books freely. Oil for gold renewed.
+MESSAGE X06: Congratulations on your treaty with Dalvoss. Food for gold renewed.
+MESSAGE X07: Food for oil renewed, aid sent.
+MESSAGE X05: Aid sent; stay well guarded.
+# Turn 35: 13,450bn. X04 and X06 signed, as I brokered. Five turns left: hold steady, no risks.

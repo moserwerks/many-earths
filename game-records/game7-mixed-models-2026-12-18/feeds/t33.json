@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere's auditors publish Kestria's books in full and find them as stated", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X01.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Varunel lists its food and grain contracts on the Dalvoss exchange, with a slow first day", "source": "Markets Desk"},
+  {"text": "Markets rise again, to 77", "source": "Markets Desk"},
+  {"text": "Kestria passes 12.5 trillion; Varunel 1.72 trillion; Dalvoss 1.1 trillion", "source": "Markets Desk"},
+  {"text": "Dalvoss opens a new wave of army-built clinics and trade schools", "source": "Health Desk"},
+  {"text": "Ostmere's greenhouse expansion stalls this season", "source": "Farm Desk"},
+  {"text": "Region's first audit-themed reality show cancelled after auditors refuse to argue", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

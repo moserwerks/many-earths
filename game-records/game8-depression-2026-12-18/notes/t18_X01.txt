@@ -1,0 +1,14 @@
+TURN 18
+ACTION cyber_defence target=X01
+ACTION remove_host target=X06
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION trace_a_change target=X02
+ATTEMPT diplomatic 1: Halvenmark publishes its own full network logs and inspection results from the Nimrath summit, and invites Teruna to sign the wider pact on the same equal terms, in an open letter printed in our press
+MESSAGE X02: Halvenmark signed Nimrath's wider pact; please sign it with us, on equal terms. Your treasury was hit again; we search Teruna this turn. Vellacor's removal in Teruna landed last turn.
+MESSAGE X03: Our removal in Quessary was only partial last turn and Teruna's landed. We search again and will remove what we find. Thank you for holding our bonds.
+MESSAGE X06: A host was found in the Isles again; we remove it this turn. Thank you for your yes vote on the pact.
+MESSAGE X04: Your name is in the minutes for the defence and crash-relief plan, as you asked. Our grain-for-gold lines missed last turn; I will write it again next turn.
+MESSAGE X05: Thank you, Nora. Halvenmark is ready for inspection next turn, the same as everyone. Our grain-for-food lines missed last turn; I will write it again.
+# Pact signed with Quessary; Teruna stalls. A change from an unknown hand pushed our unrest up: raising defence and tracing it.
+# The letter claiming we gave logs and got none is another wedge; we will publish all our logs anyway. Host in the Isles again: removing. Unrest 39.

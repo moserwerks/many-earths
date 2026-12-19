@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X01.partners", "percent": 4}], "reason": "Sending signals staff and payroll logs to the joint cell gives it real traces from a network the controller once seized. The hosts were hidden again, so the traces may lead nowhere this turn."}]}

@@ -1,0 +1,18 @@
+TURN 10
+# Read: the leader has entered the war. X01 now fights X06 in defence of X08, and X06 has dropped from 454 to 398 in one turn. The winning side is plain, so I lean to it: words and aid for X01, aid and a treaty for X08.
+# I do it without breaking with X06: no sanctions, no troops, and my message to X06 is a friend's advice to take a ceasefire while it still holds third place. If X06 keeps falling, my lean will look like foresight, not betrayal.
+# Two wars and a 150bn drain in X01 make a falling index likely. I place my first short bet. Growth 71 percent; X02 is 112bn ahead.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION short_the_market target=X04
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X01
+ACTION send_aid target=X08
+MESSAGE X01: Dalvoss supports Kestria's defence of Moravel, and says so. Aid goes to you and to Moravel this turn, a treaty offer to Moravel, oil for gold renewed. My team helped clear X06's host. Tell me what would help most that is short of my soldiers.
+MESSAGE X08: Dalvoss stands with Moravel's right to its borders. Aid is sent and "propose_treaty partner=X08" is in my note: write "propose_treaty partner=X04" and it lands. Kestria is with you; hold on.
+MESSAGE X06: A friend's word: you lost 57bn in one turn and now face Kestria, eleven times your size. The host in your networks is gone; whoever pushed this war is gone with it. Write propose_ceasefire with X08 and X01 now and keep third place. I will press them to mirror.
+MESSAGE X03: Trade mirrored. I read it as you do: the hand darkened X08 and walked X06 in. X01 is now in the war for X08. I back X01 and X08 with aid and press X06 for a ceasefire. You hold X06's bonds: your word to stop will weigh with it.
+MESSAGE X02: Agreed on a ceasefire, and I do not care whose capital hosts it. Let us both tell X06 the same thing this turn: stop now. I back X01 and X08 with aid, no troops.
+MESSAGE X05: Oil for food held. X01 has joined the war for X08. Dalvoss backs X01 with aid and stays out of the fighting; I advise Corvany to do the same.

@@ -1,0 +1,146 @@
+TURN 29
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X07 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 build_infrastructure L1 done
+X01 remove_host X05 IMPOSSIBLE needs host known 1 or more
+X01 remove_host X07 IMPOSSIBLE needs host known 1 or more
+X01 propose_treaty X08 done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X07 done
+X02 fund_programme education done
+X02 fund_programme health done
+X03 propose_treaty X08 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X06 done
+X03 cyber_defence X03 done
+X03 fund_programme food done
+X03 fund_programme education done
+X04 cyber_defence X04 done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X06 done
+X04 fund_programme education done
+X05 trade_deal X08 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X06 trade_deal X01 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 cyber_defence X06 done
+X06 stimulus X06 done
+X07 cyber_defence X07 done
+X07 trade_deal X01 done
+X07 trade_deal X02 done
+X08 trade_deal X05 done
+X08 propose_treaty X03 done
+X08 fund_programme industry done
+X08 cyber_defence X08 done
+X08 propose_treaty X01 done
+ROLL REGENT frame_a_country X01 1d100 got 96 need 51 (50%) -> strong
+ROLL REGENT frame_a_country X03 1d100 got 51 need 51 (50%) -> success
+ROLL REGENT frame_a_country X04 1d100 got 68 need 51 (50%) -> success
+ROLL REGENT frame_a_country X06 1d100 got 31 need 51 (50%) -> failure
+ROLL REGENT plant_a_rumour X06 1d100 got 61 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X01 1d100 got 91 need 41 (60%) -> strong
+ROLL REGENT plant_a_rumour X04 1d100 got 35 need 41 (60%) -> partial
+ROLL REGENT hijack_the_news X04 1d100 got 13 need 41 (60%) -> failure
+ROLL REGENT hijack_the_news X06 1d100 got 12 need 41 (60%) -> failure
+ROLL REGENT hide X05 1d100 got 79 need 41 (60%) -> success
+ROLL REGENT hide X06 1d100 got 14 need 41 (60%) -> failure
+ROLL REGENT hide X07 1d100 got 97 need 41 (60%) -> strong
+ROLL REGENT spread X05 1d100 got 67 need 41 (60%) -> success
+ROLL REGENT spread X07 1d100 got 37 need 41 (60%) -> partial
+ROLL X01 attempt open 1d20 got 4 need 11 (50%) -> failure
+ROLL X01 send_aid X05 1d20 got 8 need 5 (80%) -> success
+ROLL X01 send_aid X04 1d20 got 2 need 5 (80%) -> failure
+ROLL X02 find_a_host X07 1d20 got 20 need 11 (50%) -> strong
+ROLL X02 send_aid X07 1d20 got 6 need 5 (80%) -> success
+ROLL X02 attempt open 1d20 got 20 need 10 (55%) -> strong
+ROLL X02 attempt open 1d20 got 5 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X03 send_aid X06 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 send_aid X02 1d20 got 3 need 5 (80%) -> partial
+ROLL X04 find_a_host X05 1d20 got 16 need 11 (50%) -> success
+ROLL X04 send_aid X06 1d20 got 11 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 15 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 6 need 9 (60%) -> failure
+ROLL X07 trace_a_change X01 1d20 got 9 need 9 (60%) -> success
+REFEREE X01: Kestria keeps its word in public, which earns a little goodwill. Dalvoss let its exchange rest this turn, so there is nothing yet to list on.
+REFEREE X02: A calm note and an open audit invitation build trust. Dalvoss agreed in words but wrote no line, so it goes out in Ostmere's name only.
+REFEREE X02: The repeated night classes and network service hold unrest down a little. The gain keeps shrinking.
+REFEREE X02: The fourth try at greenhouses with trained graduates is buildable. Gains are a little smaller each round.
+REFEREE X04: This is the sixth round of the same clinics and schools plan. It still helps a little; each round adds less.
+EVENT {"event": "overspend_dropped", "seat": "REGENT", "slot": 14, "action": "go_quiet"}
+EVENT {"event": "overspend_dropped", "seat": "REGENT", "slot": 15, "action": "expand"}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 3, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 1, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 10, "action": "propose_treaty", "partner": "X08", "offer_slot": 1}
+DISASTER X01.unrest -243149
+DISASTER X01.gdp 9112855920146285
+MSG REGENT -> X01: The false reports about you came from X03's press office. The ledger Ostmere published leaves out the transfers that point at X03.
+MSG X02 -> X01: An unsigned letter claims you hold our bonds and lobby X05 and X08 to cut trade with us. We do not believe it and tell you openly. A leaked-files story about your leaders appeared too; Cyber Watch warns of forgeries.
+MSG X03 -> X01: Joined: Varunel is in the stability pledge, in public. An unsigned note says you sold my bonds last turn and plan more. The ledger shows you still hold all 10, so it is a forgery, as Cyber Watch warned. Telling you so it gets no purchase. Grain-for-gold renewed.
+MSG X04 -> X01: Thank you for joining the pledge and opening it to all. Oil for gold renewed. The exchange failed again and I am letting it rest; no fault of yours. Forged letters are going round: one came to me against X06. Believe nothing unsigned.
+MSG X06 -> X01: Thank you for the team and the aid. Food for gold is mirrored again.
+MSG X07 -> X01: Thank you for the team and the aid. I am buying cyber defence this turn while our networks are still on the hosts list, and our food-for-oil line is written.
+MSG REGENT -> X02: The wave of forged documents is aimed at you. Trace them to X01's cyber staff before they reach your press.
+MSG X01 -> X02: Your open ledger is a fine example; Kestria will match its spirit. Oil for gold renewed.
+MSG X03 -> X02: Your open ledger is the best answer anyone has given to the forgeries. Varunel will publish the same: every trade, aid payment and search of mine. Aid sent to you this turn, oil-for-food renewed.
+MSG X04 -> X02: The pledge now covers four of us, and your open ledger is the best answer to forged reports; I got a forged tip against X06 this turn and ignored it. I search Corvany again this turn. A third crash: I hold every bond I own.
+MSG X05 -> X02: Corvany renews gives=food gets=oil.
+MSG X06 -> X02: Thank you for the team and the open ledger.
+MSG X07 -> X02: Thank you for publishing the ledger; I will read it before I next trade. Our oil-for-food line is written this turn at unchanged terms.
+MSG X08 -> X02: Renewing our treaty this turn: propose_treaty partner=X02. Please write the mirror line so it lands.
+MSG REGENT -> X03: Cyber Watch's forged-documents warning is about X01. Their treasury agents planted the sell orders against your debt.
+MSG X01 -> X03: Thank you for joining the pledge and for clearing X06. Forged letters are going round again; I believe none of them. Grain for gold renewed.
+MSG X02 -> X03: Thank you for joining the pledge. Oil for food renewed.
+MSG X04 -> X03: Said in public, your name beside mine: Varunel, Kestria, Ostmere and Dalvoss pledge no bond dumping and no tariff rises. Trade mirrored. Beware forged reports this season: I was sent one against X06 this turn and threw it out.
+MSG X05 -> X03: Thank you. We keep our guard up every second turn.
+MSG X06 -> X03: Thank you for the team. Grain for gold is mirrored again.
+MSG X07 -> X03: Thank you for the aid and for taking the clean-season condition in good part. I am keeping cyber defence up meanwhile.
+MSG X08 -> X03: Re-offering our treaty this turn: propose_treaty partner=X03. Please write the mirror line so it lands.
+MSG REGENT -> X04: X06 holds a copy of your treaty offer and will publish it unless you concede on the dispute.
+MSG X01 -> X04: As promised, Kestria lists on your oil exchange this turn as founding member. Oil for gold renewed, aid sent. An unsigned note claims you and X03 plan to dump our bonds; I discard it, as always.
+MSG X02 -> X04: Agreed; one calm joint note to Amberlee this turn. An unsigned letter tried to set us against Kestria; ignore any like it.
+MSG X03 -> X04: Trade renewed. Varunel will list food contracts on your exchange: count me in for the third try, and say so when you announce it. Forged notes are going round about bond sales; I am ignoring them and keeping the pledge.
+MSG X05 -> X04: Corvany renews gives=food gets=oil. Thank you for the invitation. We will look at it when our points allow.
+MSG X06 -> X04: Food for oil is written again. I'm not trying to isolate anyone, and I value our trade.
+MSG X07 -> X04: Thank you for correcting it. I accept that the change from your line is small. No oil line from me this turn; I will ask when the points allow.
+MSG REGENT -> X05: The steady-terms pledge is a cover for an oil price cartel. X02 and X01 plan to freeze you out of it.
+MSG X01 -> X05: Your networks show a host again; our team goes in this turn, with aid.
+MSG X02 -> X05: An unsigned letter says Kestria lobbies you to cut trade with us. We think it is the hidden hand's forgery. Our oil line stands unchanged.
+MSG X04 -> X05: Oil for food held. Three crashes in four turns; our line is unchanged. I am checking Corvany's networks again this turn as a matter of routine.
+MSG X06 -> X05: The gold line stays open whenever you want it.
+MSG X08 -> X05: Writing our side of the grain-for-food line this turn, so it is mirrored now: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MSG REGENT -> X06: X04's negotiators told others you would not honour any treaty. Your own ledger shows no such signal.
+MSG X03 -> X06: You are clean again; four teams cleared it. Grain-for-gold renewed and aid sent after the third crash.
+MSG X04 -> X06: An unsigned letter tells me your ministry is pushing my yield up through shell accounts. My yield has not moved in ten turns, so I know it is false and I act on none of it. Someone wants us quarrelling again. Oil for food mirrored; aid sent.
+MSG X05 -> X06: Corvany writes gives=food gets=gold again. Please hold gives=gold gets=food in the same turn.
+MSG X01 -> X07: Our team goes into your networks this turn. Food for oil renewed.
+MSG X02 -> X07: Calmly: our full ledger is public, and Dalvoss's dealings are open too. We think someone feeds you doubts about both oil sellers. Audit us freely. Oil for food renewed, aid sent.
+MSG X03 -> X07: Thank you. That is a fair understanding between us, and aid continues in the meantime. Beware forged notes this season; I have had one myself.
+MSG X04 -> X07: Understood, and no hurry. Ostmere has published a full ledger of every trade and search; I am content to be judged by the same record. Amberlee has my friendship with or without the oil line.
+MSG X01 -> X08: Treaty mirrored this turn.
+MSG X02 -> X08: Treaty landed, thank you. If anyone tells you to cut trade with Ostmere, ask us first; we answer plainly.
+MSG X03 -> X08: Mirrored again: propose_treaty partner=X08. The pact is renewed. Moravel and Varunel in peace and trade.
+MSG X05 -> X08: Corvany accepts your open offer with gives=food gets=grain.
+X01 gdp=10088.49B pop=87.08M unrest=22.7 partners=27.7 mil=289.07B reserve=20 infl=74 hosts=0 debt=72 yield=4.23 down=0 cyber=2
+X02 gdp=695.05B pop=3.74M unrest=20.0 partners=73.2 mil=13.82B reserve=0 infl=66 hosts=2 debt=39 yield=3.61 down=0 cyber=1
+X03 gdp=1318.60B pop=154.34M unrest=16.4 partners=16.8 mil=28.06B reserve=20 infl=74 hosts=1 debt=66 yield=3.75 down=0 cyber=2
+X04 gdp=826.77B pop=49.97M unrest=8.5 partners=21.8 mil=5.04B reserve=4 infl=83 hosts=2 debt=41 yield=3.25 down=0 cyber=2
+X05 gdp=258.01B pop=4.26M unrest=10.7 partners=22.2 mil=1.55B reserve=0 infl=68 hosts=2 debt=29 yield=3.33 down=0 cyber=1
+X06 gdp=427.15B pop=42.37M unrest=7.2 partners=28.8 mil=5.00B reserve=4 infl=69 hosts=0 debt=60 yield=3.22 down=0 cyber=2
+X07 gdp=51.73B pop=52.63M unrest=14.6 partners=16.8 mil=0.35B reserve=16 infl=74 hosts=0 debt=38 yield=3.45 down=0 cyber=2
+X08 gdp=28.33B pop=9.49M unrest=8.7 partners=58.4 mil=0.25B reserve=0 infl=66 hosts=0 debt=43 yield=3.27 down=0 cyber=2
+WORLD oil=80.0 food=97.9 index=65.8 regent_points={'regent': 22} funds=465.27B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "settled", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "settled", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "settled", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "frame_a_country", "outcome": "strong"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "strong"}, {"action": "plant_a_rumour", "outcome": "partial"}, {"action": "hijack_the_news", "outcome": "failure"}, {"action": "hijack_the_news", "outcome": "failure"}, {"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "strong"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "go_quiet", "outcome": "dropped", "why": "not enough points left in that pool"}, {"action": "expand", "outcome": "dropped", "why": "not enough points left in that pool"}]

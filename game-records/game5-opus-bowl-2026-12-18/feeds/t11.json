@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Satellite debris falls in X03; cause under study", "source": "Wire",
+   "effects": [{"parameter": "X03.industry", "percent": -2}]},
+  {"headline": "Measles and influenza outbreak hits X02's crowded port cities", "source": "Regional Health Agency",
+   "effects": [{"parameter": "X02.population", "percent": -1}, {"parameter": "X02.health", "percent": -10},
+               {"parameter": "X02.gdp", "percent": -5}, {"parameter": "X02.unrest", "percent": 8}]},
+  {"headline": "Drought hits the grain plains of X04", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X04.agriculture", "percent": -12}, {"parameter": "X04.gdp", "percent": -5},
+               {"parameter": "X04.unrest", "percent": 6}]}
+ ],
+ "headlines": [
+  {"text": "X05 loses a communications satellite; cause unknown", "source": "Wire"},
+  {"text": "X03 sends army engineers to its flooded river cities and starts building levees", "source": "Wire"},
+  {"text": "X02 economy grows a third in a decade, the fastest in the region", "source": "Markets Desk"},
+  {"text": "X03 urges X04 to resume grain sales to volcano-hit X01", "source": "Wire"},
+  {"text": "Food prices stay near record highs", "source": "Markets Desk"},
+  {"text": "Levee committee meets, floods politely wait", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {"X03": ["Debris from a failed satellite came down on your territory. Your engineers say the tracking signatures point to equipment sold by X04. They are not certain."]}}

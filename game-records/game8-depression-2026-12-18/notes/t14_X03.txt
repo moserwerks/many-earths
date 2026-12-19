@@ -1,0 +1,14 @@
+TURN 14
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X03
+ACTION buy_bonds target=X01
+ACTION remove_host target=X02
+ATTEMPT diplomatic 2: Quessary accepts Teruna's (X02) offer to repair the typhoon-damaged cranes and berths at Teruna's cost, under Quessary's harbour authority and customs, speeding the harbour's return to full toll income
+ATTEMPT diplomatic 1: Quessary brings its full network logs and intruder traces to the regional summit in neutral Nimrath, as Teruna did, to help every capital
+MESSAGE X02: Accepted with thanks: your engineers repair the cranes and berths under our harbour authority. Gold for oil mirrored. We tried to clear the listing in Teruna again.
+MESSAGE X04: Five percent, no board seat, the oil contract as written. Agreed. A good start between partners.
+MESSAGE X05: Thank you for the aid. Quessary brings its full logs to your summit in Nimrath. A neutral chair is the right choice.
+MESSAGE X06: Your removal and your aid both helped, Milo. The sweep cleared us. Oil for grain next turn.
+MESSAGE X01: Quessary is buying Halvenmark bonds this turn. Thank you for searching for us. Our logs go to the Nimrath summit.
+# Turn 14: GDP slipped to 96bn as the index slid, but our debt (59.7) is the region's lowest. The host in Quessary has been cleared. X02 repairs the harbour for free. A 5 percent stake in X04 is agreed (goal 4).
+# Buying X01 bonds: five holdings, the region's banker. No war in sight; I keep X02, the winner, close.

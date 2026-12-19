@@ -1,0 +1,17 @@
+TURN 38
+ACTION seize_government_systems target=X04
+ACTION seize_government_systems target=X07
+ACTION go_quiet target=X04
+ACTION frame_a_country target=X06 blame=X03
+ACTION frame_a_country target=X01 blame=X06
+ACTION plant_a_rumour target=X01 kind=partners
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION plant_a_rumour target=X06 kind=unrest
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION hijack_the_news target=X03 story=scandal
+ACTION spread target=X03
+MESSAGE X01: Two governments have just lost their systems while Kestria's invitation to inspect its farm belt stands unanswered. Ask who benefits.
+MESSAGE X06: Dalvoss and Amberlee's networks are reported dark. Ask whether your own backups are as good as you were told.
+MESSAGE X03: Ostmere's audit of Varunel stopped at the books. Ask who audits the auditors.
+# Two turns after this one. X04 and X07 have no cyber defence and I hold 83 and 74 influence there with a host in each. Seize both. Goal 1: seize one government's systems and keep them down as long as I can. The game ends before they can recover.
+# Frames, rumours, a headline and three questions. X03 lost its host; spread. Quiet on X04. I leave population alone: the cost is GDP and unrest, never lives.

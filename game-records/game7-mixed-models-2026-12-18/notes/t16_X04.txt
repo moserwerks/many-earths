@@ -1,0 +1,19 @@
+TURN 16
+# Read: GDP 345bn, up 185 percent, fourth. X02 +122bn, X03 +338bn. The X06 treaty is reported signed; every seat is now my treaty partner and nobody has a grievance against Dalvoss.
+# Index at 104 is its season high after a long climb: I watch for the turn to short, but with peace everywhere I see no trigger yet. X06's yield fell from 9.8 to 3.7 on my bonds; I hold them rather than dump and make an enemy.
+# Odd traffic grows in X07 again. I look for the host there: finding and clearing hosts is the cheapest goodwill I can buy. Guard renewed.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X08
+ATTEMPT military 2: Army engineers maintain the district clinics and trade schools already built and train local staff to take them over, raising health and education.
+MESSAGE X06: Our treaty is signed and the quarrel is over. Your yield is back to its pre-war level and I still hold your bonds. When you want oil, write "trade_deal partner=X04 gives=food gets=oil" and I mirror it.
+MESSAGE X01: Self-government and monitors for the towns is a settlement I can defend to anyone who asks. Oil for gold renewed. You passed 6,500bn; Dalvoss has grown 185 percent beside you. Long may it last.
+MESSAGE X02: X06 is steady: three of us hold its debt and its yield is 3.7. Odd traffic is growing in Amberlee again; I am searching it this turn. Where are you searching?
+MESSAGE X03: Trade mirrored. X01 gave the towns self-government and outside monitors; that seems to have calmed the small states. You are up 87 percent and well clear in second. I am glad to be your oil seller.
+MESSAGE X07: Odd traffic in your networks has grown again. Dalvoss is searching them this turn and sending aid; if I find a host I will remove it next turn. Keep cyber_defence up. Oil for food mirrored.
+MESSAGE X08: Moravel is growing again and signing treaties. Dalvoss sends aid this turn. If energy is short, write "trade_deal partner=X04 gives=food gets=oil".

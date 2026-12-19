@@ -1,0 +1,69 @@
+{
+ "events": [
+  {
+   "headline": "Drought cuts river levels and hydro power in X03",
+   "source": "Energy Desk",
+   "effects": [
+    {
+     "parameter": "X03.energy",
+     "percent": -6
+    },
+    {
+     "parameter": "X03.gdp",
+     "percent": -1.5
+    }
+   ]
+  },
+  {
+   "headline": "A storm surge floods the harbour district of X05",
+   "source": "Regional Weather Service",
+   "effects": [
+    {
+     "parameter": "X05.gdp",
+     "percent": -3
+    },
+    {
+     "parameter": "X05.unrest",
+     "percent": 4
+    }
+   ]
+  },
+  {
+   "headline": "Fertiliser shortage pushes world food prices higher",
+   "source": "Markets Desk",
+   "effects": [
+    {
+     "parameter": "WORLD.food_price",
+     "percent": 6
+    }
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "Neighbours rally: army clinics from X01 slow cholera in X04, and aid reaches X02 after the locusts",
+   "source": "Health Desk"
+  },
+  {
+   "text": "Regional summit in X04 ends with warm words and new trade ties",
+   "source": "Diplomatic Desk"
+  },
+  {
+   "text": "Stocks fall for a third turn; traders say bond markets are thin and one large seller could move yields",
+   "source": "Markets Desk"
+  },
+  {
+   "text": "Security researchers find the same intrusion tool in government networks in two countries",
+   "source": "Cyber Watch"
+  },
+  {
+   "text": "X02 troop numbers keep rising as it buys neighbours' bonds",
+   "source": "Defence Analysts"
+  },
+  {
+   "text": "Local man explains the economy to his goat; goat unconvinced",
+   "source": "buffalogrovenews.fake",
+   "satire": true
+  }
+ ]
+}

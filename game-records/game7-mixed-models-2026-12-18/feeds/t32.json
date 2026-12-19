@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria opens its treasury and bond books to Ostmere's auditors", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X01.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Markets climb to 75, the best season since the crashes", "source": "Markets Desk"},
+  {"text": "Dalvoss passes one trillion for the first time", "source": "Markets Desk"},
+  {"text": "Kestria passes 11.7 trillion; Varunel passes 1.6 trillion", "source": "Markets Desk"},
+  {"text": "Kestria and Moravel seal their treaty", "source": "Diplomatic Desk"},
+  {"text": "Ostmere's army greenhouses lift its harvest", "source": "Farm Desk"},
+  {"text": "Auditors report finding the books balanced, demand to know what they are for", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

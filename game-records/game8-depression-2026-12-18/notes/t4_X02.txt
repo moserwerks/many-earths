@@ -1,0 +1,21 @@
+TURN 4
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION fund_programme sector=food amount=5
+ATTEMPT economic 2: A wage-and-bread pact: cap staple prices and tie public wages to the recovery, paid from mine royalties, to bring street unrest down
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT military 2: Invite Halvenmark and Isles officers to observe a reserve engineering exercise, to show the call-up is road and relief work and lower foreign alarm
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+MESSAGE X01: Fair question. The reserve is paid work and a guard for our own hills. I invite your officers to observe. Our treaty is honoured.
+MESSAGE X03: Thank you for the bonds. There is no move to tell. I wrote gold for oil again: write gives=oil gets=gold this turn.
+MESSAGE X06: No strings on the bonds. Gold for grain again: write gives=grain gets=gold. Treaty written again; mirror it with propose_treaty partner=X02.
+MESSAGE X05: Another round: I wrote gives=gold gets=food. Mirror it.
+MESSAGE X04: Aid sent to help with the strikes. Our deals stand.
+# GDP grows; unrest will not fall. Try a bread pact. Quessary buys our bonds and asks about troops: a banker who fears us.
+# Reserve to 15 this turn, quietly. Invite observers to look at shovels, not rifles.

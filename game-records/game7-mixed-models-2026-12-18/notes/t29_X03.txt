@@ -1,0 +1,20 @@
+TURN 29
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X06
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=education amount=5
+MESSAGE X01: Joined: Varunel is in the stability pledge, in public. An unsigned note says you sold my bonds last turn and plan more. The ledger shows you still hold all 10, so it is a forgery, as Cyber Watch warned. Telling you so it gets no purchase. Grain-for-gold renewed.
+MESSAGE X04: Trade renewed. Varunel will list food contracts on your exchange: count me in for the third try, and say so when you announce it. Forged notes are going round about bond sales; I am ignoring them and keeping the pledge.
+MESSAGE X02: Your open ledger is the best answer anyone has given to the forgeries. Varunel will publish the same: every trade, aid payment and search of mine. Aid sent to you this turn, oil-for-food renewed.
+MESSAGE X08: Mirrored again: propose_treaty partner=X08. The pact is renewed. Moravel and Varunel in peace and trade.
+MESSAGE X07: Thank you. That is a fair understanding between us, and aid continues in the meantime. Beware forged notes this season; I have had one myself.
+MESSAGE X06: You are clean again; four teams cleared it. Grain-for-gold renewed and aid sent after the third crash.
+# Read: third crash in four turns, index 59. GDP 1,150, up 215 percent; all my sectors are above 90 so I ride the index up and down harder than most. Nothing to do but hold the lines.
+# An unsigned note says X01 is dumping my bonds. The public table shows X01 still holds all 10. It is forged; I tell X01 at once so the lie dies between us. Same hand that tried to walk me into X07 in turn 8.
+# I am now inside the stability pledge with X01, X02 and X04, and promising an open ledger like X02's. Felix the schemer has become the man who publishes his books. Reserve 20, untouched since turn 11.

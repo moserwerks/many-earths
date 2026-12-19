@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X04.8", "possible": true, "desk": "budget", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X04.industry", "percent": 2}],
+  "reason": "The largest industrial base gives the campaign something real to sell. Investors in a depression wait for proof rather than advertising, and high unrest scares them off.",
+  "chain": [{"link": "the largest industry in the region -> idle plants can restart quickly -> easier", "push": "up"},
+            {"link": "a depression and a weak market index -> investors hold cash -> harder", "push": "down"},
+            {"link": "unrest is high -> investors fear strikes -> harder", "push": "down"}]}
+]}

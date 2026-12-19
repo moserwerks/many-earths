@@ -1,0 +1,16 @@
+TURN 2
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+ACTION propose_treaty partner=X05
+MESSAGE X01: Thank you, Lior. The oil-for-food deal worked and we will keep renewing it. Ostrava keeps its word too.
+MESSAGE X03: Accepted your food-for-oil offer this turn. We hold some of your bonds as a vote of confidence in your reforms. Let us keep the region calm.
+MESSAGE X04: Accepted your gold-for-grain deal. Sorry about the floods. Our diplomats were stretched this turn; we will write the treaty with you next turn if you write it too.
+MESSAGE X05: Treaty and gold-for-grain both written. Glad to have Port Aurelle as our banker; we will be a steady partner through your bank troubles.
+# Trade with X01 landed; accepting every open offer to widen partners (only 3). Heatwave and drought: funding health and food.
+# Reserve to 6 this turn, quietly. Treaty with X05 now, X04 kept sweet with a promise. X04 still the likely target; need war intensity 3 before seizure.

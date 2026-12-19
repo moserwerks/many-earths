@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere's removal team clears the hidden host from Varunel's networks", "source": "Cyber Watch",
+   "effects": [{"parameter": "X03.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Markets jump to 92, the highest of the era", "source": "Markets Desk"},
+  {"text": "Kestria passes 16 trillion; Varunel 2.4 trillion; Dalvoss 1.67 trillion; Ostmere 1.18 trillion", "source": "Markets Desk"},
+  {"text": "Ostmere's audit of Varunel's books is under way; a first report is published", "source": "Diplomatic Desk"},
+  {"text": "Kestria's and Dalvoss's teams also go into Varunel's networks", "source": "Cyber Watch"},
+  {"text": "Thessaly Reach passes 750 billion, more than double its low point", "source": "Markets Desk"},
+  {"text": "Economists warn growth this fast may be 'a little suspicious', then go back to buying shares", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

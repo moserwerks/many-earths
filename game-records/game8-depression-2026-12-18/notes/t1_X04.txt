@@ -1,0 +1,21 @@
+TURN 1
+# Country: Vellacor. Leader: Jasper Oyelowe, broadcaster turned head of government.
+# GOAL 1: Double industry from its depression low.
+# GOAL 2: Be close to whoever leads at the end.
+# GOAL 3: Outshine Nimrath (X05) at the final summit.
+# GOAL 4: Keep the grid up: never let our systems stay down.
+# GOAL 5: Make two new treaties after turn 10.
+# GOAL 6: Never be the last to know.
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=energy amount=5
+ACTION change_production good=goods direction=up
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ATTEMPT diplomatic 1: Launch a televised "Vellacor Open for Business" campaign to attract investors and restart idle factories.
+MESSAGE X03: Vellacor offers grain for oil. Write the mirror line (you give oil, you get grain) and a treaty line this turn, and we both gain.
+MESSAGE X02: Vellacor proposes a grain-for-gold deal and a friendship treaty. Please write the matching lines this turn.
+MESSAGE X06: Vellacor is open to trade and friendship. Tell us what you need.
+# Plan: pull out of the slump with industry and power first, then lock in trade partners. Back whoever is rising, and stay alert for odd changes to our numbers.

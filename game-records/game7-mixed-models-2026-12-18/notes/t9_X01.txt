@@ -1,0 +1,21 @@
+TURN 9
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=health amount=3
+ATTEMPT economic 2: national address and public campaign presenting Kestria's action as the defence of treaty partner Moravel against unprovoked invasion, to rally the public and calm unrest
+ACTION military_operation target=X06
+ACTION mobilised_operation target=X06
+ACTION impose_sanctions target=X06
+ACTION send_aid target=X08
+ACTION send_aid target=X05
+MESSAGE X06: Thessaly Reach invaded Moravel, a treaty partner of ours, while its government was blind. Kestria cannot stand by. Withdraw and we will write a ceasefire with you at once.
+MESSAGE X08: Moravel is not alone. Kestria has sent forces against Thessaly Reach's invasion and aid for your people. Restore your systems; we hold the line.
+MESSAGE X03: Thank you for telling me of the note urging you on X07; that is the same hidden game. Thessaly Reach has now invaded Moravel. Kestria is acting to stop it. I ask your support, or at least your calm. Grain for gold renewed.
+MESSAGE X04: Thessaly Reach crossed into Moravel the same turn Moravel's systems went dark. Kestria is defending Moravel. Oil for gold renewed. A word of support would matter.
+MESSAGE X02: Oil for gold written again. Your investigators found a host in Thessaly Reach; that may explain its war. Kestria is acting to stop it reaching further.
+MESSAGE X05: Our treaty offer stands. Aid sent. Kestria is acting to stop Thessaly Reach's invasion of Moravel; we want the region calm again.
+# Turn 9: the moment came on its own. X06, my treaty partner, invaded X08, also my partner. I move against X06 as Moravel's defender: the cover I wanted.
+# Two operations now to build intensity; seizure from X06 once intensity reaches 3, then a ceasefire and a treaty to lock it in. Keep the public story: rescue, not conquest.

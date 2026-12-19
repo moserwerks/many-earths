@@ -1,0 +1,16 @@
+TURN 3
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X01
+ATTEMPT military 2: open the armed forces' training colleges to civilian apprentices in the protest-hit towns, paid trades courses for young jobless people, to lower unrest
+MESSAGE X04: Agreed. On turn 4 Ostmere will write propose_treaty partner=X04, as you asked. No force, no sanctions from us meanwhile.
+MESSAGE X03: Our treaty line propose_treaty X03 is in our note again this turn, with oil-for-food renewed. Mirror with propose_treaty X02 and it stands.
+MESSAGE X01: Oil-for-gold renewed this turn. We also wrote propose_treaty X01; mirror it with propose_treaty X02 if you want a formal pact. Your health help is welcome: name a shape.
+MESSAGE X05: Treaty in force, thank you. We renew oil-for-food every turn you write gives=food gets=oil to us.
+MESSAGE X07: Treaty and trade landed. We renew oil-for-food each turn; keep writing gives=food gets=oil to X02.
+# Treaties now with X05 Corvany and X07; X04 asked for one on turn 4 and I have promised it. X03 and X01 offered again.
+# Unrest 45 and falling slowly. Renew all four oil deals; cyber defence must be renewed next turn (now 1).

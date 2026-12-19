@@ -1,0 +1,18 @@
+TURN 7
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ATTEMPT economic 1: build a deep-water grain port at L2 and open new export markets to lift partners and GDP
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: We accept your oil-for-grain deal again. Line written.
+MESSAGE X02: We accept your treaty and food-for-grain deal. Both lines written.
+MESSAGE X03: Treaty and oil-for-grain written on our side again. Please hold yours.
+MESSAGE X04: Sanctions will be answered. We keep our ships at L2 to guard our own grain lanes. Lift your sanctions and we talk.
+# Turn 7: accept X01 and X02 offers, retry the X03 treaty, keep funding health, education and industry, hold all lanes, and answer X04 sanctions with strength and allies.

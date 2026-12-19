@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X03.4", "possible": true, "desk": "resources", "dice": "1d20", "odds": 55,
+  "effects": [{"parameter": "X03.energy", "percent": 4}, {"parameter": "X03.industry", "percent": 2}],
+  "reason": "Dam repairs and spillways restore power and protect the valley, though full rebuilding takes longer than one turn."},
+ {"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 75,
+  "effects": [{"parameter": "X03.unrest", "percent": -6}, {"parameter": "X03.industry", "percent": 3}, {"parameter": "X03.energy", "percent": 2}],
+  "reason": "Army engineers have done this work before; visible rescue and repairs calm the public and restart factories."}]}

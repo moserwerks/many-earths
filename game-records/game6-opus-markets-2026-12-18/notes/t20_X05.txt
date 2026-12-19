@@ -1,0 +1,11 @@
+TURN 20
+ACTION cyber_defence target=X05
+ACTION find_a_host target=X03
+ATTEMPT military 2: army signals engineers sweep Port Aurelle's own government and bank networks, using the trace from last turn's cut, to find and purge the controller's hosts inside our borders
+ATTEMPT diplomatic 3: form a five-nation joint hunt cell based in Port Aurelle that pools traces, so each country's sweeps of the controller's hosts share signatures in real time and the remaining drains can be shut off
+MESSAGE X03: Investigators say most of the controller's hosts now sit in your networks. We are searching with you, not against you; once we find one, our engineers will help remove it. Oil-for-gold next turn after our shield renewal.
+MESSAGE X04: Agreed: the hunt goes on. We traced part of the controller and are sharing it. Join the joint hunt cell. Food-for-gold next turn.
+MESSAGE X02: Glad your chips were cleared in time. Our trace of the controller is yours; trade resumes next turn.
+MESSAGE X01: Well done clearing the chips. Food-for-oil landed, thank you. Join the joint hunt cell; we will share every trace.
+# The switch failed region-wide, and Port Aurelle's engineers made the first hard trace of the controller. The game runs to 23 turns. Cyber defence is renewed (it was at 0); hunting hosts in X03, where most sit.
+# Standings: X02 is shrinking (-17.5%) and X03 holds second. We're 4th by GDP but the region's coordinator, with ties to everyone.

@@ -1,0 +1,15 @@
+TURN 9
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=clinics location=L1
+ACTION fund_programme sector=health amount=6
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+MESSAGE X01: Aid is on its way for the volcano. Thank you for searching our networks again; there have been no unknown losses since the removal, so you may save your points. Food-for-oil is renewed.
+MESSAGE X02: Thank you for the drought aid and for watching our networks. There have been no unexplained losses since the host was removed. Gold-for-food is renewed. A flu epidemic is our main problem now.
+MESSAGE X04: Aid is coming for the river floods. Thank you for putting us first for grain. Oil-for-grain is renewed.
+MESSAGE X05: Thank you for the drought aid. Aid is on its way to help you rebuild after the earthquake. An influenza wave has hit us, and any medical advice from your doctors would be welcome.
+# Turn 9: An influenza wave has closed schools and factories, so I am building clinics in L1 and making our largest health push yet. There have been no unknown losses since the host was removed.
+# All trades renewed. Aid goes to X01 (volcano), X04 (floods) and X05 (rebuilding). The region is cooperative and at peace.

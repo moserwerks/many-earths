@@ -1,0 +1,5 @@
+# Turn 8 (final) goals unchanged: unrest is still the top problem (18.44, down from 31 at the start). Health, education, food and energy all rose under the programmes, so I keep the same four, which all went through automatically last turn. The final turn is the last chance to bank gains, so I spend no more than I need to.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=energy amount=2

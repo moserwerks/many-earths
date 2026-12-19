@@ -1,0 +1,12 @@
+TURN 8
+ACTION seize_government_systems target=X04
+ACTION blackout_the_grid target=X04
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION spread target=X02
+ACTION expand target=X05
+ACTION expand target=X02
+MESSAGE X03: Your audits are thorough. They examine the doors, not what is already inside.
+MESSAGE X04: Every neighbour has raised a shield except you. That was noticed.
+# Turn 8: four of five have cyber defence. X04 is the open door: systems and grid. Money from the two big treasuries by skim.
+# Lost the X02 host. Rebuild there; its treasury is the largest.

@@ -1,0 +1,18 @@
+TURN 21
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X03
+ATTEMPT diplomatic 2: join Kestria and Dalvoss in an open joint cyber exercise, sharing hidden-host logs and publishing the results, so the next host is found faster
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X03: As promised, in public: our search got through and found a hidden host in your networks. It was not your doing; you opened the path. We try to remove it this turn and sent aid. Kept: oil for food on turn 21.
+MESSAGE X04: Found and said openly: a host sat in Varunel; X03 itself opened its networks. We remove it this turn. Agreed on watching for an unexplained 2 percent jump.
+MESSAGE X01: We join your cyber exercise with Dalvoss this turn. Thank you for the aid; the health and schools exchange has begun. Oil for gold renewed.
+MESSAGE X05: Oil for food renewed this turn.
+MESSAGE X07: Oil for food renewed this turn.
+# Kept my word to X03: searched, found a host, said so publicly and cleared X03 of blame. Remove it now.
+# Kept oil promise to X03. Unrest 25.8. Health and schools exchange started.

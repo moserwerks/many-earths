@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.6", "possible": true, "desk": "budget", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X01.unrest", "percent": -4}, {"parameter": "X01.partners", "percent": 1}], "reason": "A leader who goes to war to defend a small treaty partner can rally the public for a time. Some citizens will doubt the story, so the lift is real but modest."}]}

@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Deadly blizzards cut power and roads across X01", "source": "Wire",
+   "effects": [{"parameter": "X01.energy", "percent": -10}, {"parameter": "X01.population", "percent": -0.5},
+               {"parameter": "X01.gdp", "percent": -5}, {"parameter": "X01.unrest", "percent": 6}]},
+  {"headline": "Locusts strike X04's grain plains for the second time", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X04.agriculture", "percent": -12}, {"parameter": "X04.gdp", "percent": -4},
+               {"parameter": "X04.unrest", "percent": 6}]},
+  {"headline": "Global harvest failures send food prices to new records", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.food_price", "percent": 15}]}
+ ],
+ "headlines": [
+  {"text": "Four countries help remove a hidden foreign host from X04", "source": "Wire"},
+  {"text": "X03 capital quake: thousands dead, factories shut", "source": "Wire"},
+  {"text": "X03 reports a new 6.8 billion dollar loss of unknown cause", "source": "Wire"},
+  {"text": "Cholera aid reaches X05 from X01, X02 and X03", "source": "Wire"},
+  {"text": "X02 recession deepens but trade with all four partners continues", "source": "Markets Desk"},
+  {"text": "Hidden foreign host reportedly 'tired of moving house'", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {}}

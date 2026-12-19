@@ -1,0 +1,15 @@
+TURN 32
+# GDP is 513 billion, my best level in the game. Peace and trade keep paying.
+# X04 offered to mirror a treaty line that wipes the last dispute mark on the books, so I'm writing propose_treaty partner=X04.
+# I'm mirroring X05's open line and renewing the three standing trades. That is 4 trades plus cyber defence, 6 points.
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+MESSAGE X04: I have written propose_treaty partner=X04 as you asked. Please mirror it. Food for oil is written again, and thank you for the aid.
+MESSAGE X05: The mirror is written: gives=gold gets=food.
+MESSAGE X03: Thank you for the team and the aid. Grain for gold is mirrored again.
+MESSAGE X01: Thank you for the team. Food for gold is mirrored again.
+MESSAGE X02: Thank you for your continued openness.

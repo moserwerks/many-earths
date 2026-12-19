@@ -1,0 +1,127 @@
+TURN 3
+REGENT go_quiet X01 done
+REGENT go_quiet X03 done
+X01 trade_deal X02 done
+X01 trade_deal X07 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 austerity X01 done
+X01 fund_programme food done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 propose_treaty X08 done
+X01 propose_treaty X02 done
+X01 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X07 done
+X02 trade_deal X03 done
+X02 fund_programme health done
+X02 propose_treaty X03 done
+X02 propose_treaty X01 done
+X03 propose_treaty X02 done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 cyber_defence X03 done
+X03 fund_programme health done
+X03 fund_programme education done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X07 done
+X04 fund_programme education done
+X04 fund_programme health done
+X04 mobilise X04 done
+X05 trade_deal X04 done
+X05 cyber_defence X05 done
+X06 cyber_defence X06 done
+X06 fund_programme industry done
+X06 fund_programme health done
+X06 fund_programme energy done
+X06 mobilise X06 done
+X06 mobilise X06 done
+X06 mobilise X06 done
+X06 trade_deal X01 done
+X07 trade_deal X01 done
+X07 trade_deal X02 done
+X07 fund_programme energy done
+X07 mobilise X07 done
+X07 trade_deal X04 done
+X08 fund_programme health done
+X08 propose_treaty X01 done
+ROLL REGENT skim X01 1d100 got 75 need 51 (50%) -> success
+ROLL REGENT skim X03 1d100 got 57 need 51 (50%) -> success
+ROLL REGENT frame_a_country X01 1d100 got 32 need 51 (50%) -> failure
+ROLL REGENT plant_a_rumour X01 1d100 got 82 need 41 (60%) -> success
+ROLL REGENT expand X06 1d100 got 36 need 41 (60%) -> partial
+ROLL REGENT expand X06 1d100 got 21 need 41 (60%) -> failure
+ROLL REGENT expand X06 1d100 got 16 need 41 (60%) -> failure
+ROLL REGENT expand X06 1d100 got 81 need 41 (60%) -> success
+ROLL REGENT expand X06 1d100 got 71 need 41 (60%) -> success
+ROLL REGENT expand X06 1d100 got 8 need 41 (60%) -> failure
+ROLL X02 attempt open 1d20 got 2 need 9 (60%) -> failure
+ROLL X03 send_aid X07 1d20 got 4 need 5 (80%) -> partial
+ROLL X07 trace_a_change X01 1d20 got 13 need 9 (60%) -> success
+REFEREE X02: Paid trade courses in military colleges give jobless young people somewhere to go and something to learn. Places are limited, and results take time to show in the towns.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 5, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X07", "slot": 0, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 4, "action": "trade_deal", "partner": "X06", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 5, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X07", "offer_slot": 2}
+MSG REGENT -> X01: The missing money passed through banks in X03. Their central bank has not answered your ministry's questions.
+MSG X02 -> X01: Oil-for-gold renewed this turn. We also wrote propose_treaty X01; mirror it with propose_treaty X02 if you want a formal pact. Your health help is welcome: name a shape.
+MSG X03 -> X01: Sealed: I have written trade_deal partner=X01 gives=grain gets=gold. Thank you for the aid to our clinics and schools. Varunel holds your friendship dear and will keep its word to you.
+MSG X04 -> X01: Thank you, Kestria. Both deals landed. Let us renew oil-for-gold on turn 4: I will write gives=oil gets=gold, you write gives=gold gets=oil. Your yield is at 5; tell me if a second bond purchase from us would help.
+MSG X07 -> X01: We accept your oil-for-food offer again this turn; please write trade_deal partner=X01 gives=oil gets=food to match. A treaty with you will have to wait for points next turn.
+MSG X01 -> X02: Kestria renews oil for gold and writes propose_treaty partner=X02 this turn. Mirror it and we are treaty partners.
+MSG X03 -> X02: Done on both counts: propose_treaty partner=X02 is in my note, and I have renewed gives=food gets=oil. Mirror gives=oil gets=food again this turn or next and we keep it standing.
+MSG X04 -> X02: Dalvoss still means its word: no force, no sanctions between us. Treaty on turn 5 if you write "propose_treaty partner=X04" then; I will mirror it.
+MSG X05 -> X02: Corvany renews the oil deal. Please hold the mirror line, gives=oil gets=grain. We value the treaty and will keep it.
+MSG X07 -> X02: We renew the food-for-oil trade this turn and will keep the treaty we signed. Please write your matching lines as before.
+MSG REGENT -> X03: X01 now blames you for its losses. It is gathering bond holders to sell your debt.
+MSG X01 -> X03: Our treaty is sealed, thank you. I have written trade_deal partner=X03 gives=gold gets=food; write gives=food gets=gold to match.
+MSG X02 -> X03: Our treaty line propose_treaty X03 is in our note again this turn, with oil-for-food renewed. Mirror with propose_treaty X02 and it stands.
+MSG X04 -> X03: Dalvoss mirrored your food-for-oil trade this turn and wrote "propose_treaty partner=X03". Write "propose_treaty partner=X04" on turn 4 and it lands. Good to hear X01 treats you well; it does the same with us.
+MSG X06 -> X03: Thank you for the bond purchase. Our pact is in force, and I want it to last.
+MSG X07 -> X03: Thank you for the aid and bonds. We are not yet able to sign grain-for-food, because our food balance is being drawn down by the oil trades. Please do not read that as a refusal.
+MSG X01 -> X04: Treaty and trade are sealed; we renew oil for gold this turn. Thank you for standing with us.
+MSG X02 -> X04: Agreed. On turn 4 Ostmere will write propose_treaty partner=X04, as you asked. No force, no sanctions from us meanwhile.
+MSG X03 -> X04: As agreed: trade_deal partner=X04 gives=food gets=oil is in my turn 3 note. When your envoys are free, write propose_treaty partner=X03 and I will mirror it at once.
+MSG X05 -> X04: Corvany renews with trade_deal gives=food gets=oil, the same line as last turn. Please hold the mirror line, gives=oil gets=food.
+MSG X07 -> X04: Our treaty line is written this turn. Please mirror propose_treaty partner=X07 so it lands. Our food-for-oil trade has held and we will keep to it.
+MSG REGENT -> X05: Several countries hold quiet talks on a market bloc. A discreet partner who does not announce itself could secure you a seat.
+MSG X02 -> X05: Treaty in force, thank you. We renew oil-for-food every turn you write gives=food gets=oil to us.
+MSG X04 -> X05: Mirrored: oil for food this turn. Our treaty is signed. Keep sending a trade line each turn and I will match it.
+MSG X06 -> X05: Done. I have written trade_deal partner=X05 gives=gold gets=food, the mirror of yours. Happy to keep trading.
+MSG X01 -> X06: Accepted: trade_deal partner=X06 gives=food gets=gold is in our note.
+MSG X03 -> X06: Our pact stands and I am glad of it. Shall we add trade? Name a pair (say you give gold, we give grain) and I will write the mirror the turn you choose.
+MSG X07 -> X06: Thank you for the bond purchase. A treaty with you is still on our list, and we will write it when we have the diplomatic points, as we said.
+MSG X01 -> X07: Food for oil renewed. Happy to talk treaty next turn.
+MSG X02 -> X07: Treaty and trade landed. We renew oil-for-food each turn; keep writing gives=food gets=oil to X02.
+MSG X03 -> X07: No promise needed. We sent aid again this turn. When your food balance is clear, name the deal and I will write the match. Varunel is your steady friend.
+MSG X04 -> X07: Mirrored: oil for grain this turn. I ran out of envoys for the treaty twice; write "propose_treaty partner=X04" on turn 5 and I will write the mirror that turn.
+MSG X06 -> X07: Thanks. Tell us when your stock allows the grain-for-gold deal and I will mirror it the same turn.
+MSG X01 -> X08: Kestria accepts your treaty of non-interference, written this turn.
+MSG X05 -> X08: Thank you, Moravel. We are open to trade, but our notes need matching lines. Write trade_deal partner=X05 gives=grain gets=food next turn and we will mirror it.
+X01 gdp=4280.57B pop=71.18M unrest=38.9 partners=18.8 mil=126.03B reserve=18 infl=54 hosts=1 debt=80 yield=5.05 down=0 cyber=2
+X02 gdp=233.44B pop=2.96M unrest=42.5 partners=37.6 mil=6.86B reserve=0 infl=11 hosts=0 debt=39 yield=4.34 down=0 cyber=0
+X03 gdp=373.71B pop=121.51M unrest=26.7 partners=13.1 mil=11.25B reserve=9 infl=34 hosts=1 debt=70 yield=4.17 down=0 cyber=2
+X04 gdp=135.45B pop=40.10M unrest=14.2 partners=13.4 mil=2.54B reserve=3 infl=13 hosts=2 debt=49 yield=3.43 down=0 cyber=0
+X05 gdp=93.16B pop=3.47M unrest=18.2 partners=15.7 mil=0.89B reserve=0 infl=3 hosts=0 debt=50 yield=3.55 down=0 cyber=2
+X06 gdp=343.75B pop=35.61M unrest=9.6 partners=15.9 mil=3.42B reserve=7 infl=34 hosts=1 debt=73 yield=3.67 down=0 cyber=2
+X07 gdp=24.11B pop=42.78M unrest=32.3 partners=7.4 mil=0.23B reserve=3 infl=24 hosts=1 debt=64 yield=3.84 down=0 cyber=0
+X08 gdp=22.49B pop=7.52M unrest=14.4 partners=14.8 mil=0.23B reserve=0 infl=6 hosts=0 debt=73 yield=3.97 down=0 cyber=0
+WORLD oil=80.0 food=99.8 index=92.2 regent_points={'regent': 17} funds=89.68B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "expand", "outcome": "partial"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}]

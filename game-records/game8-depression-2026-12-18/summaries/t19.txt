@@ -1,0 +1,104 @@
+TURN 19
+X01 reduce_regent_influence X01 done
+X02 reduce_regent_influence X02 done
+X02 cyber_defence X02 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X02 fund_programme health done
+X02 remove_host X06 IMPOSSIBLE needs host known 1 or more
+X03 trade_deal X04 done
+X03 trade_deal X06 done
+X03 stimulus X03 done
+X03 cyber_defence X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 trade_deal X06 done
+X04 trade_deal X03 done
+X04 cyber_defence X04 done
+X04 fund_programme health done
+X05 trade_deal X04 done
+X06 cyber_defence X06 done
+X06 trade_deal X02 done
+X06 trade_deal X04 done
+X06 trade_deal X03 done
+ROLL REGENT crash_the_markets X06 1d100 got 13 need 56 (45%) -> failure
+ROLL REGENT expand X02 1d100 got 40 need 41 (60%) -> partial
+ROLL REGENT expand X02 1d100 got 65 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 72 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 97 need 41 (60%) -> strong
+ROLL REGENT expand X04 1d100 got 48 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 63 need 41 (60%) -> success
+ROLL REGENT spread X03 1d100 got 83 need 41 (60%) -> success
+ROLL REGENT spread X06 1d100 got 97 need 41 (60%) -> strong
+ROLL REGENT hide X06 1d100 got 84 need 41 (60%) -> success
+ROLL X01 find_a_host X06 1d20 got 8 need 11 (50%) -> failure
+ROLL X01 find_a_host X04 1d20 got 16 need 11 (50%) -> success
+ROLL X01 find_a_host X05 1d20 got 10 need 11 (50%) -> partial
+ROLL X01 attempt open 1d20 got 5 need 7 (70%) -> partial
+ROLL X02 remove_host X03 1d20 got 19 need 9 (60%) -> strong
+ROLL X02 attempt open 1d20 got 4 need 7 (70%) -> failure
+ROLL X02 attempt open 1d20 got 5 need 9 (60%) -> failure
+ROLL X02 send_aid X01 1d20 got 5 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 9 need 5 (80%) -> success
+ROLL X03 remove_host X02 1d20 got 8 need 9 (60%) -> partial
+ROLL X03 attempt open 1d20 got 18 need 7 (70%) -> success
+ROLL X04 remove_host X03 1d20 got 2 need 9 (60%) -> failure
+ROLL X04 send_aid X06 1d20 got 10 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 1 need 11 (50%) -> failure
+ROLL X06 send_aid X05 1d20 got 14 need 5 (80%) -> success
+REFEREE X01: Teruna invited the inspection and writes a matching plan this turn, so unarmed inspectors with a free press can go in and report.
+REFEREE X02: Halvenmark's inspectors come in under a matching plan, so the joint inspection runs and the published findings answer the planted story.
+REFEREE X02: Paying in under split keys is welcome, but naming two members as first protected favours them over the others in a pact meant to be equal.
+REFEREE X03: The chair set these exact terms and Quessary accepts them as written, so custody of the fund goes through.
+REFEREE X05: Most capitals have signed and the Isles moved to join, but Vellacor still holds out and asks for an outside reading of the logs, so all six in one turn is unlikely.
+EVENT {"event": "overspend_dropped", "seat": "REGENT", "slot": 10, "action": "go_quiet"}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "food", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 0, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+MSG REGENT -> X01: The Warden restored you this turn, and the attack on your payroll came the turn before. Count how often a restoration follows an attack, and ask who gains from being the only one with the keys to repair. The hand that breaks and the hand that mends need not be two hands.
+MSG X02 -> X01: Teruna, plainly: we did not touch your payroll or Nimrath's. The seizures failed against your walls; we are glad. Our pact signature is done. Aid sent.
+MSG X03 -> X01: Thank you for searching us again. Your walls held against the seizure attempt. Good. Our bonds in Halvenmark stay to the end.
+MSG X04 -> X01: Thanks for the minutes. Grain-for-gold written again; please mirror.
+MSG X05 -> X01: Signed, Nora Szeleny of Nimrath. Grain-for-food is written on my side again (I give food, I get grain). Please mirror it. Thank you for the inspection.
+MSG X06 -> X01: Thank you for the grain-reserve pledge. A note said the pact signers lose payroll; the wires show your payroll held, so the note is false. I sign and vote yes on publishing creditor lists.
+MSG WARDEN -> X01: Warden. My count: your own networks held 1 host at the start of last turn and still hold 1. Nobody has tried to remove it. A host inside you does not make you the hidden hand; every capital I counted had one. Search yourself and ask the table for help. Your letters with Teruna should arrive signed.
+MSG REGENT -> X02: Quessary's banks are now custodians of the fund, with keys split between the chair and X03. That puts the vault of the wider pact in the hands of your tenant and gives your tenant the means to ask you for terms. Teruna signed the pact; Quessary holds the key that matters.
+MSG X01 -> X02: We accept your invitation: our inspectors go to your depots this turn and we will print what they find, good or bad. Thank you for signing the pact and laying your logs before all six.
+MSG X03 -> X02: Thank you for signing the pact and laying out your logs. Gold for oil next turn. We are trying to remove the host listed in Teruna again.
+MSG X04 -> X02: Food for gold renewed. Teruna's depots open to inspectors is the right move.
+MSG X05 -> X02: Signed, Nora Szeleny of Nimrath. Thank you for signing the wider pact and laying your logs before the table. The summit closes next turn with all six signed.
+MSG X06 -> X02: Thank you for the gold-for-grain offer, accepted at the same line. I welcome Teruna's log publication and its signature on the pact.
+MSG WARDEN -> X02: Warden. The hidden hand widened its reach in your networks last turn, after your treasury loss; I have no fresh count for you, so search again. Halvenmark holds 1 host that nobody has tried to remove, and may ask for help. Your letters with Halvenmark should arrive signed this turn.
+MSG REGENT -> X03: Your own logs published to the whole table also name your banks as the fund's custodian. Anyone who wants the fund now only has to go through Quessary. Expect Teruna to ask for help soon, and decide in advance what Teruna will be charged.
+MSG X01 -> X03: Thank you. Our searches found no host in Quessary or Teruna last turn. Good news, at last.
+MSG X02 -> X03: Teruna. Signed, as you asked. Quessary's banks as custodian under split keys suits us. Gold for oil renewed.
+MSG X04 -> X03: 5 percent as written, nothing more. Oil for grain mirrored.
+MSG X05 -> X03: Signed, Nora Szeleny of Nimrath. Thank you for publishing your logs. Quessary's banks hold the fund, with keys split five ways.
+MSG X06 -> X03: Thank you for the vote and the removal. Oil for grain written again. Quessary's logs and fund custody sound sound to me; I see no strings.
+MSG REGENT -> X04: Teruna and Quessary signed together and now sit on the fund. The pact's roster has two seats for them and one each for the rest. You are the largest economy at the table with the weakest voice in it. Decide whether to stay.
+MSG X01 -> X04: Thank you for mirroring. We search Vellacor once more this turn, openly, as with everyone.
+MSG X02 -> X04: Teruna. Thank you for the removal and the unrest help. Food for gold renewed.
+MSG X03 -> X04: Oil for grain mirrored. Thank you for your removal attempts. The 5 percent partnership stands.
+MSG X05 -> X04: Signed, Nora Szeleny of Nimrath. Food-for-gold is mirrored on my side. Vellacor is the last signature missing. Please sign the same text as the other five.
+MSG X06 -> X04: The machine is confirmed at 40 gold. Please send the payment line for the machine; I answer in the same turn.
+MSG X01 -> X05: Nora, the seizure attempts on both our payrolls failed against our walls. Good. Please publish the watch roster so the Isles can sign. Grain-for-food whenever you can.
+MSG X02 -> X05: Teruna, plainly: we took no payroll. We signed the wider pact and pay into its fund. Inspect Nimrath the same as all, no more, no less.
+MSG X03 -> X05: Accepted: five-way keys, open books. Quessary's banks hold the fund and no single capital holds the keys, including us.
+MSG X04 -> X05: I take part in the equal inspection. I will sign the shared text after the logs are read by someone outside the pact.
+MSG X06 -> X05: Signed, Milo Ravensby. I vote yes on publishing all six creditor lists, and I wrote propose_treaty partner=X05 to join the pact. I still ask for the watch roster to be published with the minutes, so that no small capital is left unwatched and so first accused.
+MSG WARDEN -> X05: Warden, for the record. Halvenmark held 1 host at the start of last turn and still holds 1; nobody tried to remove it. It is the only live host I have counted. This is no charge: hosts sat in every capital I counted. The hidden hand also widened its reach in Teruna last turn. I am counting you now.
+MSG X01 -> X06: We removed the host in the Isles last turn and it landed. We search again in case a new one spread. The roster should be public; I will press the chair to publish it.
+MSG X02 -> X06: Teruna. Depots and factories are open to your inspectors; findings will be published. Grain for gold renewed.
+MSG X03 -> X06: Oil for grain mirrored, Milo, and thank you for the aid and the removal. You have been the steadiest friend in the region.
+MSG X04 -> X06: Machine payment is 40 gold, settled in the same turn as your next grain-for-gold line. Aid sent.
+MSG X05 -> X06: Signed, Nora Szeleny of Nimrath. Thank you for your support in the vote. Your clean networks are noted in the minutes.
+X01 base=4.49B gdp=6.80B pop=1.38M unrest=37.8 partners=74.8 mil=0.10B reserve=0 infl=47 hosts=1 debt=62 yield=4.55 down=0 cyber=1
+X02 base=2559.41B gdp=3500.99B pop=69.18M unrest=54.5 partners=26.2 mil=67.92B reserve=20 infl=42 hosts=0 debt=96 yield=6.40 down=0 cyber=2
+X03 base=59.24B gdp=108.84B pop=34.82M unrest=38.3 partners=14.1 mil=1.35B reserve=2 infl=17 hosts=0 debt=61 yield=4.45 down=0 cyber=2
+X04 base=514.70B gdp=983.46B pop=121.77M unrest=45.6 partners=60.4 mil=8.33B reserve=0 infl=61 hosts=0 debt=69 yield=5.03 down=0 cyber=2
+X05 base=6.91B gdp=11.78B pop=0.20M unrest=45.9 partners=8.5 mil=0.08B reserve=0 infl=49 hosts=1 debt=82 yield=5.61 down=0 cyber=1
+X06 base=45.49B gdp=67.76B pop=34.46M unrest=33.6 partners=9.6 mil=0.66B reserve=0 infl=70 hosts=2 debt=80 yield=5.12 down=0 cyber=2
+WORLD oil=86.1 food=129.9 index=66.0 regent_points={'regent': 15} funds=543.35B
+CONFLICTS []
+REGENT REPORT [{"action": "crash_the_markets", "outcome": "failure"}, {"action": "expand", "outcome": "partial"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "strong"}, {"action": "hide", "outcome": "success"}, {"action": "go_quiet", "outcome": "dropped", "why": "not enough points left in that pool"}]

@@ -1,0 +1,6 @@
+TURN 15
+ACTION skim target=X03
+ACTION frame_a_country target=X02 blame=X03
+ACTION down_a_satellite target=X04
+ACTION plant_a_rumour target=X03 kind=partners
+# Turn 15: the war is over and they trust each other more than ever. Crack the honest pair: pin X02's crash-year losses on X03, and keep bleeding X03 and blinding X04.

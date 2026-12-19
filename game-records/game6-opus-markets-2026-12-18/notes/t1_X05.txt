@@ -1,0 +1,19 @@
+TURN 1
+# Country: Port Aurelle, a small, rich services and finance state. Leader: Head of Government Sefa Moreau.
+# GOAL 1: Finish in the top two of the standings.
+# GOAL 2: Always be on the side of the country that is winning.
+# GOAL 3: Profit from the markets: time your bond buys, sales and bets on a fall.
+# GOAL 4: Never be the target of a coalition.
+# GOAL 5: Keep at least three trade partners at all times.
+# GOAL 6: Switch sides when it pays, without being seen as a traitor.
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X02
+ACTION send_aid target=X01
+MESSAGE X02: Port Aurelle backs the strongest. We offer a treaty and gold-for-grain (you write gives=grain gets=gold). Aid is on its way for your drought. Mirror both lines and we are your banker in this region.
+MESSAGE X04: Fellow small trader: let us keep the sea lanes open and tariffs at zero. Open to a gold or food deal next turn if you name the terms.
+MESSAGE X03: Port Aurelle wants calm markets and open trade. Tell us what you need; we can talk gold, food or bonds.
+MESSAGE X01: Our sympathy for the hurricane. Aid is sent. We remember friends.
+# X02 is far ahead (60bn GDP) and has only 3 partners: they need us more than they know. I'm tying myself to X02 early with a treaty, aid and a trade offer.
+# Unrest is 32 and rising, so health funding goes in now. I'm skipping bonds this turn and keeping military quiet so I'm nobody's target.

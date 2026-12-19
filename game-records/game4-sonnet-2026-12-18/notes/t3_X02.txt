@@ -1,0 +1,10 @@
+TURN 3
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION fund_programme sector=education amount=7
+ACTION deploy_forces location=L1
+MESSAGE X03: We write trade_deal partner=X03 gives=food gets=oil and propose_treaty partner=X02. Mirror them this turn: your gives=oil, your gets=food.
+MESSAGE X01: Thank you for the treaty. We stand as friends. Let us share energy know-how.
+MESSAGE X04: Thank you for the open schools and your treaty. We will send students.
+MESSAGE X05: We would welcome a grain trade or a treaty when you are ready.
+# Turn 3: treaty with X01 holds. Try again for X03 treaty plus oil-for-food trade. Keep raising education.

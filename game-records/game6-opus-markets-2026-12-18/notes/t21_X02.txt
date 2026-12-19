@@ -1,0 +1,12 @@
+TURN 21
+ACTION remove_host target=X03
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION reduce_regent_influence target=X02
+ATTEMPT diplomatic 2: join the five-nation hunt cell in Port Aurelle, pooling X02's treasury and network traces to locate and shut the controller's hosts inside X02 and stop the treasury drain
+MESSAGE X03: Our treaty is sealed at last; thank you. Port Aurelle found a controller host in your networks; Ostrava is writing remove_host on it this turn before it moves. Grain-for-oil next turn.
+MESSAGE X04: Gold-for-grain written again; please take it. Thank you for hunting hosts in our networks.
+MESSAGE X05: Ostrava joins the hunt cell and is sending our treasury traces. Grain-for-gold next turn.
+MESSAGE X01: Oil-for-food written to match yours. Thank you for hunting hosts in our networks.
+# Extended game: three more turns. Treaty with X03 sealed, so we are at peace with all four. Removing the found host in X03 before it moves.
+# Unrest rising to 21 and GDP 52.5B: trade, cut regent influence, join the hunt. No more military adventures.

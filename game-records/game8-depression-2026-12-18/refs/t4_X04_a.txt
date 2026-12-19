@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X04.9", "possible": true, "desk": "special", "dice": "1d20", "odds": 30,
+  "effects": [{"parameter": "X04.unrest", "percent": -2}],
+  "reason": "Rail and dock workers are on strike for a share of the growth. A speech about doubled industry tells them the money is there, which may harden the strike rather than end it, and it is the fourth publicity move in four turns.",
+  "chain": [{"link": "a strike over wages lagging the recovery -> boasting of growth angers strikers -> harder", "push": "down"},
+            {"link": "the fourth broadcast campaign in four turns -> diminishing returns -> harder", "push": "down"},
+            {"link": "health and education spending this turn -> some goodwill to point to -> no change", "push": "even"}]}
+]}

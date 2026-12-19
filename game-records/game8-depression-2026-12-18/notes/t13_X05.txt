@@ -1,0 +1,13 @@
+TURN 13
+ACTION cyber_defence target=X05
+ACTION remove_host target=X02
+ACTION send_aid target=X03
+ATTEMPT diplomatic 2: Send Nimrath's delegation to Halvenmark's open summit and offer to chair a neutral working session on intruder searches, giving no side any advantage
+MESSAGE X01: Thank you for mirroring the trade. Nimrath is sending a delegation to your summit, and I am glad to chair a neutral session if the capitals wish.
+MESSAGE X03: Sorry about the typhoon, and aid is going to you. Our quiet ties hold.
+MESSAGE X02: Thank you for mirroring. A host was reported in Teruna again, and I am trying to clear it. Please open your networks to the other capitals' teams too.
+MESSAGE X04: Treaty is already mirrored. A rumour says banned weapons are being built in Vellacor. I do not believe it, but a visit by inspectors would end the rumour.
+MESSAGE X06: I will write gold-for-grain this turn if my points allow. I am short on economic points, so next turn.
+# Turn 13: Cyber defence is 0, so I renew it, since seizures keep hitting the weakest. The unsigned letters have stopped. I try to remove the host in X02, because Teruna is the biggest and most dangerous place for it.
+# A summit is on, and I would like to chair it. Rumours say X04 is building banned weapons, so I tell X04 openly and keep my distance.
+# I am not choosing a side: aid goes to X03 while X01 and X02 are friends.

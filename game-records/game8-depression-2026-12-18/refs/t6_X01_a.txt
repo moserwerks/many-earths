@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.partners", "percent": 3}],
+  "reason": "Unarmed signals crews running payroll by hand and radio are real help to a neighbour whose systems are dark. Halvenmark's own gain is goodwill; Quessary's recovery is its own move.",
+  "chain": [{"link": "a treaty partner's government systems are down -> it needs hands and radios now -> easier", "push": "up"},
+            {"link": "the help is small and unarmed -> it cannot fix the seized systems -> no change", "push": "even"}]}
+]}

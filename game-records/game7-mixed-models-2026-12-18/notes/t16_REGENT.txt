@@ -1,0 +1,10 @@
+TURN 16
+ACTION skim target=X01
+ACTION go_quiet target=X01
+ACTION expand target=X02
+ACTION expand target=X06
+MESSAGE X04: Treaties are being signed across the region this turn. Yours with X06 is still a dispute. Write propose_treaty with X06 on the same turn they do.
+MESSAGE X03: Your ceasefire with X06 is the last open pair of the three. A propose_treaty line matched on the same turn closes it.
+# Index 104, highest of the season. The treaties went through. I helped; I also now harvest. Peace is the best soil there is.
+# One skim on X01, quiet on. It is the richest economy by far and its treasury has been recovering. Two percent of 6,500 billion buys me nothing I need, but the drain keeps its investigators looking inward and not at my hosts.
+# Hosts sit in X02, X03, X04, X05, X06, X07. Influence over 55 in every country but none are at war. No population is touched.

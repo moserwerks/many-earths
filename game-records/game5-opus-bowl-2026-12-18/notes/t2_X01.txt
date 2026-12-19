@@ -1,0 +1,13 @@
+TURN 2
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION fund_programme sector=energy amount=5
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+MESSAGE X03: We accept your food-for-oil offer; our note holds the mirror line. Sympathy for the floods: aid is on its way. We would welcome a place in the rail corridor talks.
+MESSAGE X05: Thank you for your aid. Our treaty line with you is written again this turn. Please mirror it: propose_treaty partner=X01. Energy cooperation can follow.
+MESSAGE X02: Glad to trade. Write trade_deal partner=X01 gives=grain gets=oil and we will mirror it from the open offer next turn.
+MESSAGE X04: Our thoughts are with you through the aftershocks. More aid is coming. Calm neighbours make a strong region.
+# Turn 2: Mobilise failed last turn (it is home-only), so the reserve starts now. Locking in X03 trade and courting X05 and X02 as partners who would stay with us in a war. X04 is still the quiet target. It is shaken and has few friends.

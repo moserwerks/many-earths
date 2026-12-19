@@ -1,0 +1,12 @@
+TURN 33
+# GDP is $317 billion and debt is 27.5. Cyber defence is at 2, so all four economic points go to trade.
+# I am accepting X04's open offer and writing X02, X08 and X06.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+MESSAGE X04: Corvany accepts your open offer with gives=food gets=oil. Thank you.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X06: Corvany writes gives=food gets=gold. Thank you for the mirror.
+MESSAGE X01: Thank you for the aid.

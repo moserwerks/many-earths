@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.8", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.health", "percent": 2}, {"parameter": "X01.agriculture", "percent": 1}], "reason": "Rural clinics and grain stores built by army engineers are a fresh plan for Kestria and buildable without borrowing."}]}

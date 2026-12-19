@@ -1,0 +1,12 @@
+# Turn 7 diary (X02)
+# Unrest has fallen to 28.6 and health is at 75. Health and industry funding both worked last turn.
+# Partners are still stuck at 39 and the trade offers have not shown a result, so I am making one more formal treaty proposal to X01.
+# Energy is flat at 70; a further production step goes there.
+# Military stays in reserve. Next turn is the last.
+
+TURN 7
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=industry amount=1
+ACTION change_production good=energy direction=up
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X01

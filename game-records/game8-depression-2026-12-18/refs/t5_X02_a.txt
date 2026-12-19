@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X02.10", "possible": true, "desk": "resources", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X02.industry", "percent": 3}],
+  "reason": "Engineer battalions with pumps are exactly what a flooded shaft needs, and the reserve is large. Deep shafts take time to drain, so the mines reopen in part this turn.",
+  "chain": [{"link": "a large engineer reserve is already called up -> crews are on hand at once -> easier", "push": "strong_up"},
+            {"link": "deep shafts flood again as they are pumped -> the work is slow -> no change", "push": "even"}]}
+]}

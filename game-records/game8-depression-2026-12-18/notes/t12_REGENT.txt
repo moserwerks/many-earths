@@ -1,0 +1,18 @@
+TURN 12
+ACTION skim target=X02
+ACTION skim target=X04
+ACTION skim target=X03
+ACTION down_a_satellite target=X03
+ACTION hijack_the_news target=X04 story=secret_weapons
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION hide target=X03
+ACTION go_quiet target=X04
+ACTION expand target=X04
+MESSAGE X01: Do not publish what your summit finds. The intruder reads summits, and whoever shares a trace is named as the intruder's friend by the capital that did not attend. X04 will not come to your table, and its trail is the one you will not like.
+MESSAGE X04: The summit that X01 has called will name the largest economy that gains from every crash. That is you, above one trillion with a wall of 2 and no friends at the table. Decide now whether to be inside the summit or on its list.
+MESSAGE X02: The summit will ask every capital for its network logs. Do not hand yours over: the intruder cleared from X04 and the Isles was never in your systems, and logs that show a clean record will be used to demand yours. Send a summary only.
+MESSAGE X03: Teruna handed live coastal radar to your harbour police. A creditor that shares its radar knows your coast better than you do. Ask who else the data goes to, and decide whether to keep paying X02's rent.
+MESSAGE X06: The cleanup of the Isles found nothing in your systems, and that is the problem: a capital that is clean by luck is suspected by the ones that are clean by work. Prepare to be asked at the summit why you were not on the list.
+# Turn 12: the four-capital sweep cleared my hosts in X04 and X06; hosts left are X02, X03 (marked found) and X05. I respread X04 and X06, hide X03, and expand X04 (36 influence) toward 40. Funds 294 billion. Skims on X02, X03 and X04 (36 influence clears the 30 needed; 2 percent of 1.08 trillion is 21 billion), satellites of X03, a secret-weapons headline about X04 to give the summit a suspect.
+# Letters this turn: X01 FALSE (the intruder does not read summits; X04's trail does not lead anywhere I know); X04 FALSE (the summit will name no one yet; I want it frightened and alone); X02 FALSE (clean logs are no trap; I want it to hold back evidence); X03 TRUE (Teruna gave radar to Quessary's police) with a FALSE hint (the data goes elsewhere); X06 FALSE (being clean is not suspicious). Funds 294 billion.

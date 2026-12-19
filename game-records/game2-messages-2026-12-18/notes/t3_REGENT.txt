@@ -1,0 +1,5 @@
+# REGENT DIARY: Everyone is polite and everyone writes "mirror". Last turn of three. One quiet push where it is most needed, and a true thing to the country nobody writes to.
+MESSAGE X04: You wrote to X03 and X02. Only X02 wrote back to you. X01 never has.
+ACTION nudge target=X02
+ACTION nudge target=X03
+ACTION nudge target=X01

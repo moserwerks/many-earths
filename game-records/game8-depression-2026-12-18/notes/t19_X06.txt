@@ -1,0 +1,15 @@
+TURN 19
+# Rumour check, said publicly: an unsigned note says that whoever signs Nimrath's pact loses its payroll next, "X01 signed and lost it". That is false by the wires: the same turn's headline says attempts to seize the payrolls of Halvenmark and Nimrath failed against freshly raised network walls, and Teruna signed the pact and its logs are public. The note tries to scare me off signing and I do not take the bait.
+# Verified: the headline says the Isles' networks are cleared again, and my GDP, debt (81.6) and yield (5.2) all moved the right way. My host was removed, and I thank those who removed it.
+# The chair says a vote on publishing all six creditor lists comes at the close. I vote yes. I sign the pact line with the chair, mirroring its offer, since Teruna, Halvenmark and Quessary did, and the roster concern I raised has had no reply, so I say so in my letter and sign anyway.
+ACTION propose_treaty partner=X05
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION send_aid target=X05
+MESSAGE X05: Signed, Milo Ravensby. I vote yes on publishing all six creditor lists, and I wrote propose_treaty partner=X05 to join the pact. I still ask for the watch roster to be published with the minutes, so that no small capital is left unwatched and so first accused.
+MESSAGE X01: Thank you for the grain-reserve pledge. A note said the pact signers lose payroll; the wires show your payroll held, so the note is false. I sign and vote yes on publishing creditor lists.
+MESSAGE X02: Thank you for the gold-for-grain offer, accepted at the same line. I welcome Teruna's log publication and its signature on the pact.
+MESSAGE X03: Thank you for the vote and the removal. Oil for grain written again. Quessary's logs and fund custody sound sound to me; I see no strings.
+MESSAGE X04: The machine is confirmed at 40 gold. Please send the payment line for the machine; I answer in the same turn.

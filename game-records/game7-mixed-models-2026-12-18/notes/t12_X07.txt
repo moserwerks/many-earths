@@ -1,0 +1,16 @@
+TURN 12
+ACTION propose_treaty partner=X05
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X08
+ACTION mobilise target=X07
+MESSAGE X05: We accept your treaty this turn, as you asked: propose_treaty partner=X05 is in our note now. Thank you for the aid.
+MESSAGE X02: We write gives=food gets=oil this turn, your line. The treaty holds on our side.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. Please mirror it so the trade lands.
+MESSAGE X08: We propose a treaty with you again this turn, since last turn's offer did not land. Please mirror it if you agree; we want a network that keeps out of the war.
+MESSAGE X01: We could not renew our oil trade with you this turn, because the economic points went to oil from X02 and X04 and to cyber defence. We will take up your offer next turn if it is still open.
+# Turn 12 read: unrest 31.25 and not falling fast. Energy has moved to 38; the oil line is steady with X02 and X04.
+# Treaty network: X01, X02, X04, X05 and X06 are in place. X08 is proposed again. Goal 3 is met in count; I will keep building it, not stop at three.
+# Thessaly Reach and Moravel have a ceasefire, but X01, X03 and X06 are still fighting. Amberlee is not part of it.
+# Goal 5 is still open: the bond drain and seizures have not been traced to a hand. I will not guess.

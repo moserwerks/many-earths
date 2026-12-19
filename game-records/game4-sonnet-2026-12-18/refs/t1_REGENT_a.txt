@@ -1,0 +1,3 @@
+{"rulings": [
+{"id": "REGENT.0", "possible": true, "desk": "intelligence", "dice": "1d100", "odds": 45, "effects": [{"parameter": "X03.gdp", "percent": -2.5}, {"parameter": "X04.partners", "percent": -3}], "reason": "Financial rumours spread fast but markets check facts; a modest wobble for X03 and some damage to X04's standing if it sticks."},
+{"id": "REGENT.1", "possible": true, "desk": "special", "dice": "1d100", "odds": 60, "effects": [{"parameter": "X05.partners", "percent": -3}], "reason": "An anonymous report flattering an army is easy to plant; neighbours grow wary of X05."}]}

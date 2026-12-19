@@ -1,0 +1,17 @@
+TURN 4
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=energy amount=6
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=education amount=4
+ACTION fund_programme sector=food amount=3
+ACTION propose_treaty partner=X05
+ATTEMPT diplomatic 2: Broadcast a live "Industry Doubled" address to rally Vellacor workers and cool the street protests.
+MESSAGE X03: Wrote gives=grain gets=oil as you asked. Please write gives=oil gets=grain so it holds.
+MESSAGE X02: Wrote food-for-gold again to keep our deal standing. Please mirror with gives=gold gets=food.
+MESSAGE X05: Treaty line written again. Please write the mirror this turn.
+MESSAGE X06: Machinery for food is on my list. Once the grid is steadier I will propose it.
+MESSAGE X01: Agreed, we speak openly together on borders.
+# Industry 89, on track to double the low of 62. Unrest still 50, so health and education get money. Treaties after turn 10 are a goal; keep banking partners now.

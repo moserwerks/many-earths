@@ -1,0 +1,14 @@
+TURN 7
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT diplomatic 2: open a joint cyber inquiry with X04 and X05, sharing logs to show the intrusion servers in X02 were hijacked by a third party, clearing our name and lowering our bond yield
+MESSAGE X01: Welcome, partner. The treaty with Tessaly is an honour. Oil-for-food renewed.
+MESSAGE X03: Thank you, Norhaven. Grain-for-oil renewed. Our servers were hijacked by the same hidden hand that hit X05; we are cleaning them out and sharing the logs.
+MESSAGE X04: Yes to sharing cyber intelligence; we have opened our logs to a joint inquiry. Grain-for-gold renewed. Glad Halvarn wants calm, as do we.
+MESSAGE X05: Our own treasury saw unexplained transfers too; the intrusion used our servers without our knowledge. We are purging it and opening logs to you. Grain-for-gold offer stands when you are ready.
+# White paper worked: yield back to 3.72, GDP 67.5B. A hidden hand is framing us for the X05 hack and draining accounts: reducing regent influence, opening logs.
+# X04 is arming fast; watch it. Reserve 16. Treaties now with X01, X04, X05: the mask is strong, but every likely target is a treaty partner.

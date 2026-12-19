@@ -1,0 +1,14 @@
+TURN 17
+# X01 and X02 have signed a treaty, the port stays with X01, and the war we helped end is settled. Partners stand at 72, the most in the region, and growth is back to +15.6%. Unrest of 32 is still above our target, and analysts ask why we keep a large army.
+# Take the peace dividend: restore trade with X02 and X03, and stand one district down as a public sign. Put the relief corps to work rebuilding after the quake to calm unrest. Build a joint treasury guard against the hidden hand with X03.
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION disarm location=L1
+ATTEMPT military 1: Halvarn turns its relief corps to rebuilding factories and homes hit by the earthquake aftershocks, putting soldiers to work at home to restore industry and lower unrest
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+ATTEMPT diplomatic 3: Halvarn and Norhaven set up a joint treasury-security compact with X01, X02 and X05, sharing data on the same-day losses to trace and block the hidden hand draining our treasuries
+MESSAGE X02: Gold-for-grain is accepted; our sanctions are over and trade is back. Congratulations on the treaty with X01. Halvarn is standing down a district too, as a sign of peace.
+MESSAGE X03: Food for oil is accepted. Yes to comparing notes: we propose a joint treasury-security compact against the hidden hand. Thank you for leading the peace talks.
+MESSAGE X01: Congratulations on the treaty and on keeping your port. Aid is on its way. Halvarn will write gold for food next turn to match your line.
+MESSAGE X05: Cyber Watch says your defences have lapsed; please raise them now. Aid is on its way. Halvarn will write food for gold next turn.

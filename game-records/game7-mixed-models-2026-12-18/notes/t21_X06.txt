@@ -1,0 +1,13 @@
+TURN 21
+# Everything is calm: GDP is 371 billion, my yield is 3.6 and debt is falling. I'm keeping the same steady routine.
+# Trade lines with X01, X03 and X04 are renewed, cyber defence is topped up because Varunel just had a host found in it, and one growth programme is funded.
+# I'm keeping the reserve small and visible, so no one fears me.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X01: Food for gold is mirrored again. Thank you for the congratulations.
+MESSAGE X03: Grain for gold is mirrored again.
+MESSAGE X04: Food for oil is written again. I'll watch your exchange develop.
+MESSAGE X08: Peace is settled on my side too. Good luck with your recovery.

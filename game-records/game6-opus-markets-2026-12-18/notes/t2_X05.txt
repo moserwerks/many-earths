@@ -1,0 +1,11 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION fund_programme sector=health amount=2
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X04
+MESSAGE X02: Our treaty offer stands this turn too: write propose_treaty partner=X05. Our trade line stays open: trade_deal partner=X05 gives=grain gets=gold. You lead the field and we'd like to be your financial partner.
+MESSAGE X04: Accepted, Halvarn. This turn I have written propose_treaty partner=X04; you write propose_treaty partner=X05. Next turn we can add trade: you give food, we give gold.
+MESSAGE X01: Agreed on trade. I have written trade_deal partner=X01 gives=oil gets=food; you write trade_deal partner=X05 gives=food gets=oil. We can talk about a treaty once the trade lands.
+MESSAGE X03: Norhaven, here is the exact line for next turn: you write trade_deal partner=X05 gives=grain gets=gold, and I will write the mirror line (gives=gold gets=grain).
+# Bank run at home and unrest is stuck at 32, so health money goes in again. I ignored the unsigned 'secret deal' pitch: free money from a hidden hand is bait.
+# I'm locking in partners: oil-for-food with X01, a treaty with X04, and another treaty try with X02 (the leader). X03's trade comes next turn, with an exact line.

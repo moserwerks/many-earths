@@ -1,0 +1,20 @@
+TURN 32
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=education amount=2
+ACTION send_aid target=X04
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+ACTION send_aid target=X06
+MESSAGE X04: Oil for gold is written this turn: count it as Kestria's founding listing on your exchange. Congratulations on one trillion. Aid sent.
+MESSAGE X02: Your auditors are welcome in our books for as long as they like. Oil for gold renewed. Congratulations on the harvest.
+MESSAGE X03: Thank you for clearing X06. Our books are open alongside yours and Ostmere's. Grain for gold renewed.
+MESSAGE X06: Our team cleared your host. Food for gold renewed, aid sent.
+MESSAGE X07: Food for oil renewed, aid sent.
+MESSAGE X05: Aid sent. Peace and trade suit us all.
+# Turn 32: 11,751bn, unrest 22, debt 70, books open. Every goal holds. Eight turns left: stay the anchor, grow, keep the strip.

@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X05.2", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X05.partners", "percent": 4}],
+  "reason": "Discreet vaults draw nervous money in a slump. A small state with heavy debt and high yields looks like a risk to depositors, so the hub starts slowly.",
+  "chain": [{"link": "a depression makes savers look for safe vaults -> a neutral hub draws deposits -> easier", "push": "up"},
+            {"link": "public debt is very high and yields are rising -> depositors doubt the state -> harder", "push": "strong_down"}]},
+ {"id": "X05.3", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X05.unrest", "percent": -1}],
+  "reason": "A quiet army reads as neutral and calms the street. It changes nothing abroad, so the effect is small.",
+  "chain": [{"link": "no wars nearby -> a quiet army looks sensible -> easier", "push": "up"},
+            {"link": "neutrality is a statement, not an act -> little changes -> no change", "push": "even"}]}
+]}

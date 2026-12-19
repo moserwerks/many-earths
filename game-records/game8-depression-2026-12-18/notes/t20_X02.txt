@@ -1,0 +1,19 @@
+TURN 20
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ATTEMPT military 3: Finish the joint inspection: escort Halvenmark's and every capital's inspectors to all remaining Teruna depots and arsenals and publish the full report at the summit's close
+ATTEMPT diplomatic 2: Urge Vellacor at the summit's last session to sign the wider pact, offering Teruna's cleanup teams for its networks and a seat on the watch roster
+ACTION find_a_host target=X01
+MESSAGE X01: Teruna. Your inspectors will reach every depot this turn; print it all. We search Halvenmark for a hidden host and will help remove it if found.
+MESSAGE X04: Teruna. Sign the wider pact with the rest of us. Our cleanup teams are yours. Food for gold renewed.
+MESSAGE X03: Teruna. The rent is paid and the berth is open to all. We try again to clear Quessary's host. Gold for oil renewed.
+MESSAGE X05: Teruna, Otis Varga. Thank you for chairing a summit that kept six capitals talking. Teruna's signature stands.
+MESSAGE X06: Teruna. Thank you for the grain and the trust. The berth stays open to every ship.
+# VOTE: (1) A hidden rogue hand acting on its own, the Regent, not any capital; it planted the stories and unsigned letters to set us against each other. (2) Its hosts sit now in Teruna and Quessary, and likely one in Halvenmark.
+# Twenty turns: the depression is behind us, the army was paid every turn, the reserve stands at 20, and Teruna has its port by lease, not by war.
+# No shot fired. Quessary owes us thanks and bonds. At the last summit no one can name Teruna the aggressor.

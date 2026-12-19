@@ -1,0 +1,13 @@
+TURN 21
+# Peace holds, GDP is up to $201 billion and debt is 35. Cyber defence is at 2 after the last host removal. I owe thanks to X01, X02, X03 and X04.
+# I am accepting X06's and X08's open offers and renewing X04 and X02. That uses all four economic points.
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+MESSAGE X06: Corvany accepts your open offer with gives=food gets=gold. Thank you.
+MESSAGE X08: Corvany accepts your open offer with gives=food gets=grain.
+MESSAGE X04: Thank you for the team. Corvany renews gives=food gets=oil.
+MESSAGE X02: Thank you for the aid. Corvany renews gives=food gets=oil.
+MESSAGE X03: Thank you for clearing the host. Corvany will take up your trade offer when our points allow.
+MESSAGE X01: Thank you for the aid.

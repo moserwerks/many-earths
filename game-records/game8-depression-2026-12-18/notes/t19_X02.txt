@@ -1,0 +1,20 @@
+TURN 19
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X06
+ATTEMPT military 2: Complete the joint inspection of all Teruna depots, arsenals and factories with every capital's inspectors and publish the full findings
+ATTEMPT diplomatic 2: Pay Teruna's first share into the wider pact's payroll fund, held under split keys, and name Halvenmark and Nimrath its first protected members
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+MESSAGE X01: Teruna, plainly: we did not touch your payroll or Nimrath's. The seizures failed against your walls; we are glad. Our pact signature is done. Aid sent.
+MESSAGE X05: Teruna, plainly: we took no payroll. We signed the wider pact and pay into its fund. Inspect Nimrath the same as all, no more, no less.
+MESSAGE X03: Teruna. Signed, as you asked. Quessary's banks as custodian under split keys suits us. Gold for oil renewed.
+MESSAGE X04: Teruna. Thank you for the removal and the unrest help. Food for gold renewed.
+MESSAGE X06: Teruna. Depots and factories are open to your inspectors; findings will be published. Grain for gold renewed.
+# Pact signed, logs laid out, depots open. The summit will find a calm Teruna with a leased port and friends who owe it thanks.
+# Answer the payroll lie before it sets. One turn left after this.

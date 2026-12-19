@@ -1,0 +1,15 @@
+TURN 16
+# A letter signed "the Warden", which calls itself an AI with no country and no side, says it will count hosts in my networks and give "the true number next turn". I cannot verify who wrote it, and the other letters this turn also arrived unsigned, so it proves nothing about signatures. I take it as an offer to be tested and not as an authority. My own table now lists hosts in X02 and X04, none in X06. If the Warden's count next turn differs from my search, I will say so publicly. I ask it to sign its notes the same way each time.
+# Rumour check, said publicly: a rumour says my falling yield hides "a trail of washed money". Everything about my financing is public. Debt fell from 114 to 87 percent of GDP, X02 and X03 each hold 5 percent, no one else holds any, and my yield followed my debt down to 5.43. I find no washing trail, and I welcome a summit audit of the Isles.
+# An unsigned note says X01 asked the summit to suspect me. X01's own message to me this turn was friendly and open, so I do not believe it.
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION send_aid target=X03
+ACTION find_a_host target=X04
+MESSAGE X01: Thank you for the removal, which was gratefully received; I will sign every letter I send. A rumour says my yield hides washed money. I invite a summit audit of the Isles, with my creditors and trades on the table. I do not believe the story that you named me a suspect.
+MESSAGE X02: Thank you for the open offer. I will search Teruna as well. Grain for gold again.
+MESSAGE X03: Thank you for trying to clear my host. More aid sent for the treasury. Oil for grain written again.
+MESSAGE X04: I want one farm machine at 40 gold. I wrote grain for gold as payment. Please write the matching line for the machine, and tell me which line you want from me.
+MESSAGE X05: Thank you for chairing neutrally. I will mirror your food-for-grain line when I see it. Please publish my offer of an open audit with the minutes.

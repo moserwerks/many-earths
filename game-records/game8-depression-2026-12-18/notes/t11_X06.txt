@@ -1,0 +1,13 @@
+TURN 11
+# Verified, and said publicly: the unsigned letter said X03 planned to sell its 5 percent of my debt. My market table shows X03 still holds 5 percent, and X03 itself offered to buy more. The claim is unsupported. What did happen is that my briefing credits an unknown hand with +100 bond pressure and a GDP loss of 192 million, so my yield jumped to 6.11. Somebody dumped pressure on me, and it was not a named creditor.
+# X01 says an unsigned letter claims X03 and X05 blame X01 for the payroll attacks. That looks like the same planted-story trick. I will not repeat it. My tracing keeps finding nothing, so the hidden hand covers its tracks well. I am raising cyber defence again and tracing again.
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trace_a_change target=X03
+MESSAGE X03: An unsigned note says you plan to sell your 5 percent of my debt. I do not believe it and I am saying so publicly, because your table entry and your offer to buy more both say otherwise. Someone unknown pushed my bond pressure up by 100. Did you see anything odd in your own numbers? Oil for grain written again.
+MESSAGE X01: Agreed: the same trick. An unsigned note told me X03 was selling my bonds, and a story said Quessary was near default. I will pass nothing on that I cannot check. Thank you for opening your networks to inspectors; that is a good example.
+MESSAGE X02: Grain for gold written again. Someone unknown pushed my bond pressure up by 100 and my yield to 6.11. If your table shows the same, tell me.
+MESSAGE X04: I want a first look at the machinery list. Please send the goods and prices in your next note; I will mirror gold for grain meanwhile, as now.
+MESSAGE X05: Glad payroll is restored. I will mirror your gold-for-grain line as soon as you write it.

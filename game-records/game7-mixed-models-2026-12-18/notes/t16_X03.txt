@@ -1,0 +1,23 @@
+TURN 16
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION find_a_host target=X07
+ACTION send_aid target=X08
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=energy amount=3
+MESSAGE X01: Grain-for-gold renewed. Good to see your books mending. I am keeping my own house in order and looking again at the strange traffic in the smaller states; I will share what I find.
+MESSAGE X06: Grain-for-gold matched again. The ceasefire holds and trade is back to normal between us. On a full treaty, my council wants to see two quiet seasons first; I trust you understand after what we have both been through.
+MESSAGE X04: Trade renewed. Fair point on the towns. I will bring a treaty with X06 to my council; they are cautious after being told 'limited' once. I am funding energy this turn and would welcome advice from the region's leader in it.
+MESSAGE X02: Oil-for-food renewed. Your terms for the towns are fair and I back the residents' vote. Cyber Watch says the traffic in X07 is growing again; I am sending a team to look. Have you seen the same in your own networks?
+MESSAGE X07: Cyber Watch reports the strange traffic in your networks has grown again. My team is checking for a host this turn, as a friend, and will tell you what it finds. On the treaty, my council meets next season.
+MESSAGE X08: Aid sent this turn. Glad to see you signing with your neighbours. Varunel's watch on the border stands.
+# Read: a wave of treaties. X06 now has pacts with X01, X02 and X04; X07 with X02 and X08. Both my doors have more friends behind them than last turn. The unsigned hand and X04 both nudge me to sign with X06 and close it. I will not, yet.
+# GDP 683, up 87 percent. Debt 70.3, yield 4.14, unrest stuck at 24. Reserve to 20 this turn: enough for three operations and a seizure with room to spare.
+# X07's networks carry growing traffic again. If a host is found there, or its systems go dark again, that is my reason: last time I went too early with too little. I wait for the dark turn and then go in hard, before X02 can clear it.

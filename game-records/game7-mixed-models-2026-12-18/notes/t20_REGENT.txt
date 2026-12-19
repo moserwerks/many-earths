@@ -1,0 +1,6 @@
+TURN 20
+ACTION hide target=X05
+ACTION expand target=X01
+ACTION expand target=X01
+# Halfway. Index 97, the best since the early turns. Kestria passes seven trillion and no losses from its treasury for three turns. I let it recover.
+# X05's host is still marked; one more hide. X01 influence slipped to 54; two expands. X04 is at 83, my highest. No population is touched.

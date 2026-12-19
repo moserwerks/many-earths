@@ -1,0 +1,24 @@
+TURN 15
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION buy_bonds target=X02
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X02
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: invite Ostmere to co-chair a civilian monitoring commission for the border towns, with dual citizenship for residents and open crossings to Thessaly Reach, to answer calls for their return
+MESSAGE X02: Kestria invites Ostmere to co-chair a monitoring commission for the border towns: dual citizenship, open crossings, your observers on the ground. We also bought your bonds and are clearing a host reported in your networks. Oil for gold renewed.
+MESSAGE X03: Your bond purchase helped; our yield nearly halved. Thank you, friend. Grain for gold renewed.
+MESSAGE X04: The treaty with X06 is signed and the towns get self-government and outside monitors. That is our settlement. Thank you for holding our bonds through it all.
+MESSAGE X06: Treaty sealed. Food for gold is written again; mirror it with gives=gold gets=food and trade resumes.
+MESSAGE X08: Treaty accepted, written this turn.
+MESSAGE X07: Food for oil renewed. Your food went to our people; we keep our word to you.
+# Turn 15: war settled and the strip is ours by treaty. Yield back to 4.7. Now the long calm: bonds as leverage (X02 first, the loudest critic), trade, slow reserve rebuild.
+# Ostmere's town campaign is the one threat to goal 1; answer with a commission, not a handback.

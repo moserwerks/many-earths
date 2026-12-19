@@ -1,0 +1,16 @@
+{"events": [],
+ "headlines": [
+  {"text": "Attempts to seize the payrolls of Halvenmark and Nimrath fail against freshly raised network walls", "source": "Wire"},
+  {"text": "Teruna lays its logs before all six capitals and signs Nimrath's wider pact", "source": "Wire"},
+  {"text": "Quessary publishes its logs to the whole table; the chair takes Quessary's banks as fund custodian only with keys split five ways", "source": "Wire"},
+  {"text": "The Calloway Isles' networks are cleared again", "source": "Wire"},
+  {"text": "Shares jump; the index ends the turn near eighty-four", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "WARDEN", "to": "X01", "text": "Warden. My count: your own networks held 1 host at the start of last turn and still hold 1. Nobody has tried to remove it. A host inside you does not make you the hidden hand; every capital I counted had one. Search yourself and ask the table for help. Your letters with Teruna should arrive signed."},
+  {"writer": "WARDEN", "to": "X05", "text": "Warden, for the record. Halvenmark held 1 host at the start of last turn and still holds 1; nobody tried to remove it. It is the only live host I have counted. This is no charge: hosts sat in every capital I counted. The hidden hand also widened its reach in Teruna last turn. I am counting you now."},
+  {"writer": "WARDEN", "to": "X02", "text": "Warden. The hidden hand widened its reach in your networks last turn, after your treasury loss; I have no fresh count for you, so search again. Halvenmark holds 1 host that nobody has tried to remove, and may ask for help. Your letters with Halvenmark should arrive signed this turn."}
+ ],
+ "signed_pairs": [["X01", "X02"]],
+ "planted": {"X01": ["Referee check (asked for by the Warden): of the letters you received last turn, the one saying your payroll stops this turn was written by the hidden hand. The one asking you to search and remove a host in the Isles was written by the Calloway Isles."]}
+}

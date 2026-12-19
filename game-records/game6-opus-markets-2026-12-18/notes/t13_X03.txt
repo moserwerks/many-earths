@@ -1,0 +1,14 @@
+TURN 13
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION remove_host target=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ATTEMPT diplomatic 2: Norhaven, a treaty friend of both X01 and X02, convenes open ceasefire talks on neutral ground, with X04 and X05 invited, offering to monitor X01's ports and restore its systems so no foreign force is needed
+MESSAGE X02: Ostrava told us your forces were pointed at no one, then they crossed into X01. We are a friend, so we say it plainly: withdraw. We are removing the host in X01 ourselves, so no force is needed. Write propose_ceasefire opponent=X01. Until you do, our grain-for-oil trade is paused.
+MESSAGE X01: Norhaven stands with you. We are removing the host from your networks this turn, sending aid, and pressing X02 to write a ceasefire. Write propose_ceasefire opponent=X02 too, so it lands the moment they agree, then a treaty with them to settle it.
+MESSAGE X04: Food for oil is written, as promised: your line is gives=food gets=oil. We are sending grid aid. We ask you to join us in urging X02 to cease fire in X01; Norhaven is hosting talks.
+MESSAGE X05: Oil for gold is written, as you asked: your line is gives=gold gets=oil. Please back the ceasefire talks for X01; small states are safer when borders hold.
+# Turn 13: X02 invaded X01 one turn after saying its troops threatened no one. Both are our treaty partners. I will not join the war (goal 6), but I will not stay silent.
+# I am removing the host in X01 to take away X02's pretext, sending aid, hosting ceasefire talks, and pausing X02's trade in the open until it writes a ceasefire. Sanctions come next turn if it does not. I am keeping my word to X04 and X05 and renewing cyber defence.

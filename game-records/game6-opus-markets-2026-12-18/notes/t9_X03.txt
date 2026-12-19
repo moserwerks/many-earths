@@ -1,0 +1,13 @@
+TURN 9
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION remove_host target=X02
+ACTION find_a_host target=X02
+ACTION find_a_host target=X01
+MESSAGE X02: Unexplained losses are still draining your treasury, so the hidden hand may be back. With your consent in spirit, Norhaven is searching again and removing any host on your servers. Grain for oil is written: your line is gives=oil gets=grain.
+MESSAGE X04: Thank you for the honest answer; we accept it, and observers are welcome both ways. As you asked, food for oil is written again: your line is trade_deal partner=X03 gives=food gets=oil. Congratulations on the harvest.
+MESSAGE X01: Thank you for keeping gold for food. This turn our points go to cyber defence and host hunting, so no trade line. I will write gives=gold gets=food next turn. We are also searching your networks for the ransom sender's host.
+MESSAGE X05: Glad the strikes are over. This turn our trade points go to defence; oil for gold comes back next turn: I write gives=oil gets=gold, and you write gives=gold gets=oil.
+# Turn 9: the index is down 40% over four years and our GDP is slightly below the start. Debt is 51% with unrest at 13. The unsigned whisper says our audits miss what is already inside, which may be a lure, but X02's drains persist.
+# I am renewing cyber defence, searching X02 and X01 for hosts and removing any in X02, keeping my promise to X04, and renewing X02. I told X01 and X05 openly their trades resume next turn.

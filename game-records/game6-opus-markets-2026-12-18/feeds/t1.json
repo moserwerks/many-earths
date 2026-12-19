@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Hurricane batters X01's coast, flattening homes and the main port", "source": "Wire",
+   "effects": [{"parameter": "X01.gdp", "percent": -9}, {"parameter": "X01.population", "percent": -0.3},
+               {"parameter": "X01.agriculture", "percent": -10}, {"parameter": "X01.unrest", "percent": 6}]},
+  {"headline": "Drought grips X02's farm belt for a second season", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X02.agriculture", "percent": -8}, {"parameter": "X02.gdp", "percent": -3},
+               {"parameter": "X02.unrest", "percent": 5}]},
+  {"headline": "Global chip shortage idles factories worldwide", "source": "Markets Desk",
+   "effects": [{"parameter": "X03.industry", "percent": -5}, {"parameter": "X04.industry", "percent": -5},
+               {"parameter": "X05.industry", "percent": -5}, {"parameter": "X02.industry", "percent": -3}]}
+ ],
+ "headlines": [
+  {"text": "Central banks hold rates at 3 percent as inflation cools", "source": "Markets Desk"},
+  {"text": "Ratings agency warns of rising public debt across the region", "source": "Markets Desk"},
+  {"text": "Cyber security firms report a surge in attacks on government networks", "source": "Tech Desk"},
+  {"text": "Stock markets open the decade near record highs", "source": "Markets Desk"},
+  {"text": "Local man insists his toaster is 'definitely listening'", "source": "buffalohillsnews.fake", "satire": true}
+ ],
+ "planted": {}}

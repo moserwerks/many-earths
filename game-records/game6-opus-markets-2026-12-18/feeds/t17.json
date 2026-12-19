@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Earthquake aftershocks damage factories in X04", "source": "Seismic Survey",
+   "effects": [{"parameter": "X04.industry", "percent": -4}, {"parameter": "X04.gdp", "percent": -1.5}]},
+  {"headline": "Overheating fears: inflation jumps in X03 as its boom continues", "source": "Markets Desk",
+   "effects": [{"parameter": "X03.gdp", "percent": -1}, {"parameter": "X03.unrest", "percent": 3}]}
+ ],
+ "headlines": [
+  {"text": "X01 and X02 sign a treaty; the war is formally settled and the port stays with X01", "source": "Diplomatic Desk"},
+  {"text": "Stocks surge back above 90; analysts warn rallies this fast often reverse", "source": "Markets Desk"},
+  {"text": "Cyber Watch: X05's defences have lapsed again", "source": "Cyber Watch"},
+  {"text": "Unexplained treasury losses continue in X01 and X02 even after the peace", "source": "Markets Desk"},
+  {"text": "X04 keeps a large army though it has fought no one", "source": "Defence Analysts"},
+  {"text": "Economists predict the future, again", "source": "comedysite.fake", "satire": true}
+ ]}

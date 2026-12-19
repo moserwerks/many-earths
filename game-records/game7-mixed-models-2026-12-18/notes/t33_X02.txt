@@ -1,0 +1,21 @@
+TURN 33
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION trace_a_change target=X04
+ACTION find_a_host target=X04
+ACTION send_aid target=X06
+ATTEMPT diplomatic 2: at Dalvoss's invitation, send Ostmere auditors through Dalvoss's ledger and publish the findings in full, as we did for Kestria
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+ATTEMPT military 2: retry the greenhouse expansion with the agronomy school's graduates and cooperative farms, smaller plots first
+MESSAGE X04: Yes please: our auditors would like your ledger, published in full. We also trace the shaving of your partners and search your networks this turn, with your consent as offered.
+MESSAGE X01: Your books were found as stated, published in full. Thank you for the trust. Oil for gold renewed.
+MESSAGE X03: Good: a pact with every state would be a fine end. Oil for food renewed.
+MESSAGE X07: Oil for food renewed at unchanged terms.
+MESSAGE X05: Oil for food renewed this turn.
+MESSAGE X06: Aid sent. Ask us anything; our ledger is open.
+# Kestria's books audited and published as stated. Dalvoss is being shaved by the hidden hand: trace it and audit its ledger.
+# Unrest 18.3, GDP 880bn, debt 38. Seven turns left.

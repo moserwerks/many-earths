@@ -1,0 +1,19 @@
+TURN 37
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=education amount=2
+ATTEMPT diplomatic 2: invite Ostmere's auditors to inspect every army engineer site in Kestria's farm belt and publish what they find, answering whispers about what the army builds there
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+MESSAGE X02: An unsigned note asks what Kestria's army builds in the farm belt. Clinics and grain stores; your auditors are invited to see every site this turn and publish. Oil for gold renewed.
+MESSAGE X03: Your host is cleared; Ostmere, Dalvoss and we all went in. Congratulations on 2.4 trillion. Grain for gold renewed, aid sent.
+MESSAGE X04: Glad the idea travelled. Oil for gold renewed. Our farm-belt sites are open to Ostmere's auditors from this turn.
+MESSAGE X06: Congratulations on more than doubling from your low point. Food for gold renewed, aid sent.
+MESSAGE X07: Food for oil renewed.
+MESSAGE X08: Peace holds. Thank you.
+# Turn 37: 16,080bn, debt 65, yield 3.8. Last three turns: open everything to auditors, keep the peace, finish first by a wide margin.

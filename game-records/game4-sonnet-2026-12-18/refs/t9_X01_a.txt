@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.6", "possible": true, "desk": "trade", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.gdp", "percent": 3}], "reason": "Both giants want secure oil and X01 already trades with each, so firm contracts are likely, though at prices the buyers will push down."}]}

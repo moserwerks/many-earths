@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Amberlee's government systems go dark: ministries lose their networks after its cyber defence lapsed", "source": "Cyber Watch",
+   "effects": [{"parameter": "X07.partners", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "An attempt to seize Dalvoss's government systems fails against its renewed guard", "source": "Cyber Watch"},
+  {"text": "Markets slip from 92 to 89", "source": "Markets Desk"},
+  {"text": "Ostmere's inspectors visit Kestria's farm-belt sites and report them as described", "source": "Diplomatic Desk"},
+  {"text": "Kestria passes 17.3 trillion; Varunel 2.69 trillion; Dalvoss 1.89 trillion", "source": "Markets Desk"},
+  {"text": "Kestria and Amberlee sign a treaty", "source": "Diplomatic Desk"},
+  {"text": "Amberlee civil servants rediscover paper, report it 'surprisingly reliable'", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

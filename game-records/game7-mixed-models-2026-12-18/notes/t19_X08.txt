@@ -1,0 +1,13 @@
+TURN 19
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X07
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for the renewal.
+MESSAGE X07: Treaty mirrored this turn with propose_treaty partner=X08. Moravel stays out of the regional wars with you.
+MESSAGE X06: Thank you for the aid and for settling our peace. Moravel keeps the peace on our side.
+MESSAGE X01: Our treaty holds. Moravel stands with the largest economy and keeps the peace.
+# Standings: we are 8th of 8 at 23.6bn, up 4.4 percent since the start. X01 leads at 6,730bn; X03 second at 743bn; X02 third at 469bn; X04 fourth at 402bn.
+# Peace is settled with X06 and X08 by treaty. X05's grain-for-food was renewed and mirrored this turn. X07's treaty was mirrored this turn.
+# Economic 4: trade_deal 1, fund_programme health 1 (amount 3), cyber_defence 2. Diplomatic 2 spent on propose_treaty X07; 2 held back (no treaty needed with X06 or X01 this turn). Military 2 unspent.
+# Debt 54.8 percent, yield 3.44, rating A, unrest 14.0. Stock index 88.1 and recovering. I am not trading bonds or shorting this turn.

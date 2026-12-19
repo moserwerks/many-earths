@@ -1,0 +1,17 @@
+TURN 7
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION propose_treaty partner=X01
+ACTION impose_sanctions target=X05
+ACTION send_aid target=X03
+ACTION blockade target=X05
+ACTION deploy_forces location=L2
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=energy amount=4
+ACTION build_infrastructure type=schools location=L1
+MESSAGE X03: Oil-for-gold mirrored. Aid sent. Keep trade open with us first.
+MESSAGE X01: Treaty accepted. Hold the bloc.
+MESSAGE X02: Our pact stands. Education reforms continue.
+MESSAGE X05: You refused to stand down at L2. Our blockade is the repayment, and the sanctions stay. Withdraw and we will lift both.
+# Turn 7: X05 climbs to 530B against our 557B and holds our lanes, so we blockade and sanction to pay the slight back and keep first place. Accept X01 treaty and X03 trade. Keep funding health, education, industry and energy.

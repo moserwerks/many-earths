@@ -1,0 +1,23 @@
+TURN 8
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION austerity target=X01
+ACTION remove_host target=X08
+ATTEMPT military 2: modernise Kestria's defence industry under contracts billed as cyber-security and border-surveillance upgrades, raising readiness without new troop numbers
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X08
+ACTION send_aid target=X05
+MESSAGE X08: Hosts were found in Moravel's networks. Kestria sends a team to remove one this turn, and aid. No price asked.
+MESSAGE X05: Kestria has not yet spoken with you, which is our loss. I have written propose_treaty partner=X05; mirror it and we are partners. A small aid package is on its way.
+MESSAGE X03: Grain for gold renewed. Glad your teams stood down. My search found only faint traces in your networks, nothing confirmed. Rumours about you reach me too; I weigh deeds, not letters.
+MESSAGE X04: Oil for gold renewed. We hit Moravel's host too this turn; between us it should fall. Sorry to hear of your terminal troubles.
+MESSAGE X02: Nothing to search for in Ostmere; we trust you. Oil for gold renewed.
+# Turn 8: reserve capped at 20, enough for three operations and a seizure. Deploy at L1/L2 under cover of host-hunting; modernise quietly.
+# Over 5,000bn. Debt 82 is the weak spot for a war chest: one more austerity round. Window for X03 maybe turns 10 to 14, once treaties settle and my record as rescuer is fixed.

@@ -1,0 +1,7 @@
+# TURN 2 diary for X05: unrest fell from 46 to 43.7 and health and energy rose slightly. The infrastructure build was impossible, so I will try a different type. I am not sure the treaty and trade deal from turn 1 went through, so I am proposing them again. Goals unchanged: unrest first, then health, energy and industry.
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X01 gives=agricultural_goods gets=industrial_goods
+ACTION build_infrastructure type=power_plant location=national
+ACTION propose_treaty partner=X04
+ACTION deploy_forces location=domestic

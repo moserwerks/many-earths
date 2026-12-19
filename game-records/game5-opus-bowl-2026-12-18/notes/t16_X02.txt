@@ -1,0 +1,16 @@
+TURN 16
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION find_a_host target=X01
+MESSAGE X04: A host is now confirmed in X04. As you asked, we try to remove it this turn; the move targets the host only. Gold-for-grain renewed.
+MESSAGE X03: Our deepest sympathy for the capital earthquake; aid is on its way despite our recession. Gold-for-food renewed. The valley commission has begun farm rebuilding.
+MESSAGE X01: Thank you for finding the host in X04. Grain-for-oil written this turn as you said (mirror: gives=oil gets=grain). We check X01 too, as a precaution only.
+MESSAGE X05: Aid is on its way for the cholera. Food-for-gold renewed every turn.
+# Diary 2057: X01 found a third Regent host, in X04; X04 asked us to remove it and I do so openly. I check X01 as the last unsearched place.
+# Our property crash and recession cut GDP to 43% above the start. I still send aid to quake-hit X03 and cholera-hit X05, and keep all four trades going.

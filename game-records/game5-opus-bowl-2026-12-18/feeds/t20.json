@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Wildfires sweep X03's southern forests and farm towns", "source": "Wire",
+   "effects": [{"parameter": "X03.agriculture", "percent": -8}, {"parameter": "X03.gdp", "percent": -3},
+               {"parameter": "X03.population", "percent": -0.2}, {"parameter": "X03.unrest", "percent": 5}]},
+  {"headline": "Typhoon strikes X05's coast as valley floods recede", "source": "Regional Disaster Agency",
+   "effects": [{"parameter": "X05.gdp", "percent": -6}, {"parameter": "X05.population", "percent": -0.8},
+               {"parameter": "X05.health", "percent": -6}, {"parameter": "X05.unrest", "percent": 6}]},
+  {"headline": "Oil price crash after a global demand slump", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.oil_price", "percent": -18}, {"parameter": "X01.gdp", "percent": -5},
+               {"parameter": "X02.gdp", "percent": -2}]}
+ ],
+ "headlines": [
+  {"text": "X03 and X04 remove a hidden foreign host from X01", "source": "Wire"},
+  {"text": "X05 loses a satellite; cause unknown", "source": "Wire"},
+  {"text": "X01 reports a new loss of unknown cause", "source": "Wire"},
+  {"text": "Drought and dust storms hit X04's grain belt", "source": "Regional Food Agency"},
+  {"text": "Flu spreads through X02 and X03 as X03 opens new clinics", "source": "Health Desk"},
+  {"text": "Hidden foreign host evicted again, now 'considering the countryside'", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

@@ -1,0 +1,9 @@
+TURN 3
+# The deals with X02, X04 and X06 landed and our GDP is up 5.8 percent. I am renewing the two oil deals with the same lines that worked.
+# Unexplained traffic is now on five countries' networks, so I am spending 2 economic points on cyber defence for goal 5. Debt is 52, so no new programmes this turn.
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X05
+MESSAGE X02: Corvany renews the oil deal. Please hold the mirror line, gives=oil gets=grain. We value the treaty and will keep it.
+MESSAGE X04: Corvany renews with trade_deal gives=food gets=oil, the same line as last turn. Please hold the mirror line, gives=oil gets=food.
+MESSAGE X08: Thank you, Moravel. We are open to trade, but our notes need matching lines. Write trade_deal partner=X05 gives=grain gets=food next turn and we will mirror it.

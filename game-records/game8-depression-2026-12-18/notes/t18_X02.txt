@@ -1,0 +1,19 @@
+TURN 18
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X06
+ATTEMPT military 2: Open every Teruna army depot and arsenal to a joint inspection by all five other capitals, with the results published, to answer the banned-weapons story
+ATTEMPT diplomatic 3: Sign Nimrath's wider pact as already signed by Halvenmark and Quessary, after laying our protocol logs before all six capitals as the chair asked
+ACTION send_aid target=X05
+MESSAGE X05: Teruna, Otis Varga. Our protocol logs go before all six capitals this turn, as you ask. Then we sign the pact as Halvenmark and Quessary did.
+MESSAGE X01: Teruna. A paper says we build banned weapons. It is false. Every depot and arsenal is open to your inspectors this turn. Come and look.
+MESSAGE X04: Teruna. The weapons story now names us, as it named you. Same hand. Our depots are open to your inspectors, as your factories were to ours.
+MESSAGE X03: Teruna. Thank you for the help clearing us. A host shows in Quessary again; we try to remove it. Gold for oil renewed.
+MESSAGE X06: Teruna. Thank you, Milo. A host now shows in the Isles; we try to remove it. Grain for gold renewed.
+# The planted weapons story turns on us now. Answer it the way Vellacor did: open the depots.
+# Lay the logs before all six, then sign. The last summit must find Teruna calm, open and owed.

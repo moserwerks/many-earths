@@ -1,0 +1,14 @@
+TURN 4
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X02 gives=oil gets=food
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=health amount=4
+ACTION build_infrastructure type=schools location=L2
+ACTION deploy_forces location=L1
+MESSAGE X01: Accepting your treaty offer; I wrote propose_treaty partner=X01. Stable oil prices.
+MESSAGE X02: Accepted your food-for-oil deal; I wrote gives=oil gets=food.
+MESSAGE X04: Writing propose_treaty partner=X03 mirror again. Please write it this turn.
+MESSAGE X05: Our treaty from last turn stands; keep the grain and food flowing.
+# Turn 4: accept X01 treaty and X02 trade, push X04 treaty, keep funding industry and education.

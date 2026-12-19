@@ -1,0 +1,14 @@
+TURN 14
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION send_aid target=X03
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ATTEMPT military 2: army crews and idle town workers on paid public works at home, rebuilding the fire-burned rail sidings and farms of our south, to cut joblessness and unrest
+MESSAGE X04: Welcome to the summit. Halvenmark backs a shared network defence and crash-relief plan; bring the text and I will put my name to it in public. Grain-for-gold is in my note.
+MESSAGE X05: Thank you for chairing in Nimrath. Grain-for-food is in my note again: trade_deal partner=X05 gives=grain gets=food. Please write the mirror.
+MESSAGE X03: Sorry for the typhoon and your lost satellites. Aid is on its way. Thank you for opening your systems to the summit.
+MESSAGE X02: Thank you for giving the summit your full logs and for clearing Quessary's and Vellacor's networks. Our removal in Teruna landed last turn. An unsigned letter now tries to make me print some logs and hide others. I will print all or none: all.
+MESSAGE X06: You asked: X04 and X03 have both said they will share results at the summit. Your clean search is good news; we search again in case a new host has spread.
+# Five capitals at the summit; hosts cleared in Teruna, Quessary, Vellacor and X06. The unsigned letters keep trying to split the table. I publish everything.
+# Market slide cut GDP back to up 84 percent. Unrest 38. Rebuilding the burned south with paid work.

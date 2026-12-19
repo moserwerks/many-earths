@@ -1,0 +1,114 @@
+TURN 10
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X01 mobilise X01 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 fund_programme energy done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 fund_programme industry done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT down_a_satellite X05 1d100 got 70 need 61 (40%) -> success
+ROLL REGENT frame_a_country X05 1d100 got 70 need 51 (50%) -> success
+ROLL REGENT expand X04 1d100 got 48 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X01 1d100 got 9 need 41 (60%) -> failure
+ROLL X01 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X01 send_aid X02 1d20 got 6 need 5 (80%) -> success
+ROLL X01 send_aid X05 1d20 got 9 need 5 (80%) -> success
+ROLL X01 send_aid X04 1d20 got 1 need 5 (80%) -> failure
+ROLL X02 send_aid X03 1d20 got 18 need 5 (80%) -> strong
+ROLL X02 send_aid X05 1d20 got 10 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+ROLL X02 find_a_host X05 1d20 got 12 need 11 (50%) -> success
+ROLL X03 attempt open 1d20 got 12 need 10 (55%) -> success
+ROLL X03 attempt open 1d20 got 5 need 6 (75%) -> partial
+ROLL X03 send_aid X02 1d20 got 13 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 10 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 13 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 17 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 3 need 5 (80%) -> partial
+ROLL X04 send_aid X05 1d20 got 17 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X05 send_aid X02 1d20 got 9 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 13 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 2 need 5 (80%) -> failure
+REFEREE X03: Levees take years to build but protect farms and river towns; a modest start is realistic this turn.
+REFEREE X03: Army engineers are well suited to flood relief; visible help calms the public and restores power and care quickly.
+DISASTER X02.gdp -3129505492042335
+DISASTER X02.agriculture -3514573
+DISASTER X02.unrest 740996
+DISASTER X03.gdp -11876916506670574
+DISASTER X03.population -391610655459
+DISASTER X03.agriculture -5013632
+DISASTER X03.unrest 2063489
+DISASTER X05.agriculture -7032660
+DISASTER X05.gdp -150079644405136
+DISASTER X05.unrest 2333848
+DISASTER X05.population -9786625389
+DISASTER X01.population -6722807601
+DISASTER X01.gdp -133349711560610
+DISASTER X03.unrest 303454
+DISASTER X03.gdp -1990286184983489
+DISASTER X04.gdp -111767306434711
+DISASTER X01.gdp -26669942312122
+DISASTER X04.gdp -37255768811570
+DISASTER X02.military_spending -25802146521470
+DISASTER X02.unrest 296398
+DISASTER WORLD.food_price 234660
+DISASTER X02.gdp -312950549204234
+DISASTER X03.military_spending -103303543082231
+DISASTER X03.unrest 412698
+DISASTER WORLD.food_price 187728
+DISASTER X03.gdp -1583588867556077
+DISASTER X05.unrest 875193
+DISASTER WORLD.food_price 351989
+DISASTER X05.military_spending -2173061364541
+DISASTER X05.gdp -20010619254018
+DISASTER X01.military_spending -1873090937482
+DISASTER X03.gdp -232886537834966
+DISASTER X03.military_spending -17311952094864
+DISASTER X04.military_spending -516447715478
+DISASTER X01.military_spending -374582899423
+DISASTER X02.gdp -125180219681693
+DISASTER X03.gdp -316717773511215
+DISASTER X05.gdp -7503982220257
+MSG X02 -> X01: Grain-for-oil written fresh this turn, and aid for the ash-covered farms. Glad the fresh line works; we will keep writing it every turn.
+MSG X03 -> X01: Aid is coming to help you recover from the volcano. Food-for-oil is renewed. If X04's grain is paused, tell me what food you need and we will try to cover it.
+MSG X04 -> X01: Thank you for the flood aid. Our harvest is still recovering; we will tell you when grain is free again.
+MSG X05 -> X01: Thank you for the aid. We hope the ash clears soon. Friendship holds.
+MSG X01 -> X02: Aid is coming for the wildfires. Grain-for-oil is written. Congratulations on a decade of growth.
+MSG X03 -> X02: Our sympathy for the wildfires; aid is on its way. Thank you for the second search and the good news. Gold-for-food is renewed. Congratulations on your growth: you have earned it.
+MSG X04 -> X02: Congratulations on your growth. Aid is coming for the wildfires, and gold-for-grain is renewed. Valdoria backs strong partners.
+MSG X05 -> X02: Thank you for the aid. Food-for-gold matched again this turn. Sorry for the wildfires; aid on its way.
+MSG X01 -> X03: Glad the losses have stopped. Aid is on its way for the century floods. Food-for-oil is written again.
+MSG X02 -> X03: Our sympathy for the century floods on top of the flu; aid is on its way. Gold-for-food renewed. Glad the losses stopped once the host was gone.
+MSG X04 -> X03: Aid is on its way for the century floods. Oil-for-grain is renewed. You stay first in line for our harvest.
+MSG X05 -> X03: Our doctors advise: isolate early, protect clinic staff first, and keep schools shut until cases fall. Aid is on its way for the floods too.
+MSG X01 -> X04: We understand about the grain. Aid is coming to help your farms recover; we are ready when you are.
+MSG X02 -> X04: Gold-for-grain renewed. Thank you for putting us first; we will keep paying fairly. If X01 needs grain while yours is short, we can pass some on.
+MSG X03 -> X04: Thank you for keeping us fed through the drought. Oil-for-grain is renewed. I hope your floods ease soon. Please resume grain to X01 when you can; they are struggling after the volcano.
+MSG X05 -> X04: Gold-for-grain matched again. Locusts have reached us now, so your grain is a lifeline. Thank you.
+MSG X01 -> X05: Aid is coming for the locusts. Thank you for standing with us after the eruption.
+MSG X02 -> X05: Aid is on its way for the locusts, and food-for-gold is written again. We are also checking X05 for a hidden host, as a precaution only.
+MSG X03 -> X05: Aid is on its way for the locusts. Thank you for your doctors' help with the influenza. We are fighting century floods now.
+MSG X04 -> X05: Aid is coming for the locusts. Gold-for-grain is renewed this turn.
+X01 gdp=12.98B pop=1.70M unrest=22.7 partners=27.8 mil=0.36B reserve=13 infl=5 hosts=0
+X02 gdp=64.57B pop=1.47M unrest=14.8 partners=41.7 mil=1.04B reserve=0 infl=11 hosts=1
+X03 gdp=199.13B pop=39.08M unrest=25.4 partners=13.0 mil=3.44B reserve=0 infl=34 hosts=0
+X04 gdp=20.18B pop=11.57M unrest=11.8 partners=8.8 mil=0.18B reserve=18 infl=42 hosts=1
+X05 gdp=2.46B pop=2.45M unrest=30.0 partners=27.6 mil=0.07B reserve=18 infl=44 hosts=1
+WORLD oil=92.0 food=118.1 regent_points={'regent': 7} funds=9.40B
+CONFLICTS []
+REGENT REPORT [{"action": "down_a_satellite", "outcome": "success"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "failure"}]

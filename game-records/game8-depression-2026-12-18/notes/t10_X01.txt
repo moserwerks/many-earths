@@ -1,0 +1,14 @@
+TURN 10
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION find_a_host target=X06
+ACTION trace_a_change target=X05
+ATTEMPT diplomatic 2: open Halvenmark's government networks to inspectors from every neighbour and our own free press, publishing the audit in full, to prove we are not the source of the payroll attacks and to expose who is planting that claim
+ATTEMPT military 2: continue the army's paid public-works crews at home, hiring idle workers to repair clinics, roads and grain stores, to cut unrest
+MESSAGE X03: An unsigned letter tells me you and Nimrath name our networks as the trace for the payroll attacks. Is that true? I say plainly it was not us. Come and inspect our networks; the audit will be public. Grain-for-oil is in my note.
+MESSAGE X05: An unsigned letter says Nimrath traced the payroll attack to Halvenmark. Did you? It was not us. We helped pay your wages. Inspect our networks freely. Glad your payroll is back; grain-for-food waits whenever you are ready.
+MESSAGE X04: Grain-for-gold is back in my note, as promised. An unsigned letter is trying to paint Halvenmark as the intruder. It is false; inspect us any time.
+MESSAGE X06: You asked who plants stories. Now an unsigned letter claims X03 and X05 blame us for the payroll attacks. Same trick as the default story, I think: someone wants friends to turn on each other.
+MESSAGE X02: The unsigned letters you warned about reached us, trying to set neighbours against Halvenmark. I trust neither. A question as a treaty partner: what is the army's rail spur and radar at the leased berth for?
+# An unsigned letter tries to frame Halvenmark for the payroll attacks. I answer with openness: invite inspections, ask X03 and X05 directly.
+# Keeping my trade promises to X03 and X04. GDP up 85 percent, rating BBB. Teruna's army building rail to its leased berth: watching, not accusing.

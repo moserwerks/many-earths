@@ -1,0 +1,20 @@
+TURN 27
+# Read: a second crash, 80 to 64. I had no bet on and fell with the rest, to 659bn. Still third, 81bn clear of X02; X03 at 1,041 is 381bn ahead, the smallest gap since turn 19. Crashes help me against X03: its industry ties it tighter to the index.
+# The stimulus cost me five points of debt for little; I will not repeat it. At 64 the index has more room up than down, so no bet.
+# X02 asks me to pledge steady oil terms, no bond dumping, no tariff rises. All three suit me and cost nothing: yes, in public. Host confirmed in X05; I clear it. X07 still holds back my oil line; I keep it open and do not press.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION remove_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+ACTION send_aid target=X07
+MESSAGE X02: Yes, and I say it openly: Dalvoss pledges steady oil terms, no bond dumping, no tariff rises. I have never set a tariff or sold a bond in 26 turns and will not start in a crash. Two oil sellers saying it together should carry weight.
+MESSAGE X01: Two crashes in two turns. Dalvoss pledges with Ostmere: steady oil terms, no bond dumping, no tariff rises. I hold your bonds through this as I did through the war. Oil for gold renewed.
+MESSAGE X03: Trade mirrored. We both confirmed the Corvany host; my team removes it this turn. New traffic is seen in Thessaly Reach; I search there now. I have pledged with Ostmere: no bond dumping, no tariff rises. Will Varunel say the same?
+MESSAGE X05: Host confirmed in Corvany; my team goes in this turn and aid is sent. My oil-for-food line is in again: write gives=food gets=oil when your points allow and it lands.
+MESSAGE X07: No pressure on the oil line: it stays open every turn and lands whenever you write gives=food gets=oil. Kestria cleared your host again. Aid sent. Good that your guard is going up.
+MESSAGE X06: Oil for food mirrored. New host traffic is reported in Thessaly Reach; I am searching your networks this turn to confirm. Keep cyber_defence up.

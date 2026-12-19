@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.4", "possible": true, "desk": "budget", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X05.unrest", "percent": -8}, {"parameter": "X05.gdp", "percent": -1.5}], "reason": "Settling all back pay in public with the unions directly answers the anger, but it drains a small treasury, and loans come with terms."}]}

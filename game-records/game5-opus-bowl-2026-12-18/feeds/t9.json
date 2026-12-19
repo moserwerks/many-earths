@@ -1,0 +1,98 @@
+{
+ "events": [
+  {
+   "headline": "Volcanic eruption buries farmland and villages in X01",
+   "source": "Regional Geological Survey",
+   "effects": [
+    {
+     "parameter": "X01.gdp",
+     "percent": -10
+    },
+    {
+     "parameter": "X01.population",
+     "percent": -1
+    },
+    {
+     "parameter": "X01.agriculture",
+     "percent": -10
+    },
+    {
+     "parameter": "X01.unrest",
+     "percent": 10
+    }
+   ]
+  },
+  {
+   "headline": "New influenza strain sweeps X03; schools and factories close",
+   "source": "Regional Health Agency",
+   "effects": [
+    {
+     "parameter": "X03.population",
+     "percent": -1.5
+    },
+    {
+     "parameter": "X03.health",
+     "percent": -12
+    },
+    {
+     "parameter": "X03.gdp",
+     "percent": -6
+    },
+    {
+     "parameter": "X03.unrest",
+     "percent": 10
+    }
+   ]
+  },
+  {
+   "headline": "River floods swamp the lowland farms of X04",
+   "source": "Wire",
+   "effects": [
+    {
+     "parameter": "X04.agriculture",
+     "percent": -10
+    },
+    {
+     "parameter": "X04.gdp",
+     "percent": -5
+    },
+    {
+     "parameter": "X04.unrest",
+     "percent": 6
+    }
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "Earthquake in X05 leaves thousands homeless; aid arrives from all four neighbours",
+   "source": "Wire"
+  },
+  {
+   "text": "X01 chemical spill cleanup to take years, officials say",
+   "source": "Wire"
+  },
+  {
+   "text": "X03 builds farms as drought grips its grain belt",
+   "source": "Wire"
+  },
+  {
+   "text": "Food prices hold near record highs",
+   "source": "Markets Desk"
+  },
+  {
+   "text": "Search for hidden foreign hosts continues across the region",
+   "source": "Wire"
+  },
+  {
+   "text": "Region declares itself the most helpful neighbourhood in recorded history",
+   "source": "comedysite.fake",
+   "satire": true
+  }
+ ],
+ "planted": {
+  "X01": [
+   "Your intelligence service reports that a rival's border garrisons have been stood down for two years because of a budget crisis, and that its government will not notice a build-up in time. The source is a single contact whose past reports were right twice and wrong once. A strike in the next few turns could take land cheaply, if the report is true."
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+TURN 8
+X01 trade_deal X04 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X01 propose_treaty X05 done
+X02 propose_treaty X03 done
+X02 trade_deal X03 done
+X02 fund_programme education done
+X02 deploy_forces L1 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 build_infrastructure L1 done
+X03 deploy_forces L1 done
+X03 propose_treaty X02 done
+X03 trade_deal X02 done
+X04 trade_deal X01 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 build_infrastructure L2 done
+X04 deploy_forces L2 done
+X05 trade_deal X01 done
+X05 trade_deal X03 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 propose_treaty X01 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+X05 deploy_forces L2 done
+ROLL REGENT attempt open 1d100 got 90 need 61 (40%) -> success
+ROLL REGENT attempt open 1d100 got 70 need 61 (40%) -> success
+ROLL X01 attempt open 1d20 got 7 need 9 (60%) -> partial
+ROLL X02 send_aid X05 1d20 got 5 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 2 need 5 (80%) -> failure
+ROLL X04 impose_sanctions X05 3d6 got 5 need 10 (63%) -> failure
+ROLL X04 send_aid X01 1d20 got 9 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 12 need 11 (50%) -> success
+ROLL X04 blockade X05 2d10 got 8 need 11 (55%) -> failure
+ROLL X05 attempt open 1d20 got 8 need 12 (45%) -> failure
+REFEREE REGENT: Sailing schedules leak in every navy; if X05 shadows the squadron in public, the blockade looks weak and X04 loses face.
+REFEREE REGENT: Bank runs need a grain of truth; X03 does trade with X05, so a rumour can spark a short panic before the central bank steps in.
+REFEREE X01: With two giants at odds, a small oil seller can auction its barrels and earn more, though treaty partners will grumble.
+REFEREE X04: Joint tariffs ask partners to pay a price for X04's feud; some will join, others will quietly keep their X05 grain.
+REFEREE X05: Convoys can slip a blockade, but X05 has few allied ports to use, so only part of the grain gets through.
+EVENT {"event": "overspend_dropped", "seat": "X02", "slot": 5, "action": "send_aid"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 0, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 4, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 0, "action": "propose_treaty", "partner": "X03", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 7, "action": "propose_treaty", "partner": "X01", "offer_slot": 4}
+X01 gdp=44.46B unrest=33.5 partners=58.3 mil=1.17B
+X02 gdp=15.66B unrest=17.6 partners=36.9 mil=0.43B
+X03 gdp=439.58B unrest=22.5 partners=36.6 mil=7.17B
+X04 gdp=615.50B unrest=27.5 partners=50.5 mil=6.03B
+X05 gdp=592.75B unrest=31.4 partners=8.6 mil=17.68B
+WORLD oil=80.0 food=99.6

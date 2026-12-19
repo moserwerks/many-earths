@@ -1,0 +1,13 @@
+# Turn 2 diary (X02)
+# Unrest fell from 37 to 33.5 with health and education spending. Keep it up.
+# Last turn's build_infrastructure was impossible; retrying with a different type.
+# The trade deal with X01 did not show a result; proposing it again.
+# Military stays in reserve; no offensive moves.
+
+TURN 2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION build_infrastructure type=energy_grid location=national
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X04

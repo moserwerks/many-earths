@@ -1,0 +1,17 @@
+TURN 8
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION buy_bonds target=X03
+ACTION stimulus target=X02
+ACTION mobilise target=X02
+ATTEMPT diplomatic 3: Accept Quessary's own counter-offer as written: lease of one berth in its harbour for 25 years at full commercial rent, paid up front by Teruna, freely agreed and published
+ACTION send_aid target=X04
+MESSAGE X03: Accepted: one berth, 25 years, commercial rent, paid up front. Written this turn. I have also bought more of your bonds; the default talk in the papers is false and we will not let it stick.
+MESSAGE X06: Yes. Teruna offered Quessary a berth lease, in public. Quessary countered with 25 years at full rent and we have accepted. Freely chosen on both sides. Thank you for saying our networks are clean.
+MESSAGE X01: The lease is Quessary's own terms, freely offered, and we took them. No pressure. Your press may print every line.
+MESSAGE X04: Aid sent for your grid. Food for gold renewed.
+MESSAGE X05: Understood. Teruna will wait until your valleys recover.
+# Quessary named its price and it is fair. A berth by contract is a port without a war. Take it.
+# Unsigned letters now point at Halvenmark. The hidden hand wants us all suspicious. I will not dance.

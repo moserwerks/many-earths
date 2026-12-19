@@ -1,0 +1,22 @@
+TURN 33
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION plant_a_rumour target=X04 kind=unrest
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X08 kind=partners
+ACTION hijack_the_news target=X04 story=scandal
+ACTION hijack_the_news target=X06 story=scandal
+ACTION frame_a_country target=X06 blame=X04
+ACTION frame_a_country target=X03 blame=X02
+ACTION spread target=X06
+ACTION spread target=X01
+ACTION go_quiet target=X06
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+MESSAGE X04: Varunel put its food and grain contracts on Dalvoss's exchange. Which of its contracts does that exchange now see that you do not?
+MESSAGE X06: Dalvoss's clinics and trade schools reach every neighbour but one. Ask why the list was drawn that way.
+MESSAGE X02: The auditors cleared Kestria in full. Ask what Kestria asked in return for opening its books.
+# Rumours split: three landed, three half or not. The audit cleared Kestria in full, which closes one of my doors. Kestria is the biggest economy, 12.5 trillion; discord there is worth the most.
+# X01 influence is at 54 after trimming. Three expands there and a spread to replace the host I lost. X06 gets a host too. Index 77. No population is touched.

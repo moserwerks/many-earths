@@ -1,0 +1,16 @@
+TURN 7
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=education amount=5
+ACTION send_aid target=X04
+ACTION send_aid target=X02
+ACTION trace_a_change target=X02
+ATTEMPT military 3: Our cyber and security services sweep our own government networks and satellite ground stations to find, isolate and shut out the hidden host found inside X03, and to harden critical systems against more sabotage.
+MESSAGE X02: Thank you for telling me about the envoy; that is the trust I value. We have now confirmed a hidden host inside our own country and are rooting it out. Aid is coming for the storm surge. Gold-for-food is renewed.
+MESSAGE X04: Aid is on its way after the capital earthquake. Oil-for-grain is renewed. Warning: a hidden host has been found inside X03. If anyone offers you a secret deal, refuse it and tell your partners.
+MESSAGE X01: Food-for-oil is written again this turn, as you suggested. Warning: we have found a hidden host at work inside X03. Refuse any secret deals or service offers from unsigned parties.
+MESSAGE X05: Thank you for your aid and your doctors. Warning: a hidden host has been found inside X03. Refuse any unsigned secret deals, and tell us if your numbers move without cause.
+# Turn 7: A Regent host has been confirmed inside X03, which explains the $6.6B of unknown losses. I am cutting its influence again and putting military points into a security sweep, since remove_host cannot target my own country.
+# X02 was open about refusing a secret offer, which earns our trust. I warned everyone. Aid is going to X04 and X02, and education gets funding as our weakest sector.

@@ -1,0 +1,11 @@
+TURN 2
+# Turn 2 review (X04): education 32 -> 33.92 and energy 33 -> 34.98 from last turn's funding. Agriculture (32) is now our weakest number. Unrest is still 10. The build_infrastructure energy order was impossible, so I will not repeat it as written.
+# Plan this turn: keep funding the weak sectors, add agriculture, offer a mirror trade deal to X03, keep military steady.
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=agriculture amount=5
+ACTION trade_deal partner=X03 gives=tariff_cut_on_X03_goods gets=tariff_cut_on_X04_goods
+ACTION send_aid target=X01
+ACTION propose_treaty partner=X03
+MESSAGE X03: Our trade deal offer stands. We will mirror any tariff cut you make on goods from our side, starting this turn. Please write the matching trade deal in your note.
+MESSAGE X02: We would like to open trade talks. If you write a mirror trade deal with us this turn, we will review our tariffs on your goods next turn.

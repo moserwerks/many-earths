@@ -1,0 +1,14 @@
+TURN 17
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+ACTION remove_host target=X03
+MESSAGE X03: Thank you for helping clear the host from X04. Your new $6.8B 'unknown' loss looks like the same pattern, so we are searching X03 this turn and will move to remove anything found. Oil-for-grain is renewed, and quake aid is coming.
+MESSAGE X01: Thank you for finding and helping remove our host. Grain-for-oil is renewed this turn; mirror it with gives=oil gets=grain.
+MESSAGE X02: Thank you for removing the host from X04. Gold-for-grain is renewed. With food at record prices, our grain stays with our friends.
+MESSAGE X05: Thank you for helping clear our host. Gold-for-grain is renewed this turn.
+# Diary T17: The host is gone from X04, removed by X02 with the others' help, and the unsigned 'quiet help' offer came again; refused. We are at +35.7%, our best yet. X03 shows a new unknown loss, so I am searching the leader's networks to bank more of its trust.
+# Food is at record prices and our grain is gold. All four lines are on. Three turns left; holding 3rd, with X02 too far ahead to catch.

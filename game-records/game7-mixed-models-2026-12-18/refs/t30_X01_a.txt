@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.9", "possible": true, "desk": "diplomatic", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.partners", "percent": 2}], "reason": "An open ledger lets partners check forged letters against the record. Ostmere did this first, so the gain is modest."}]}

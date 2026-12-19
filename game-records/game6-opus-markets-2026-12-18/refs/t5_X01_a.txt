@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X01.4", "possible": true, "desk": "security", "dice": "1d20", "odds": 55,
+  "effects": [{"parameter": "X01.unrest", "percent": -3}, {"parameter": "X01.education", "percent": 2}],
+  "reason": "Army signals staff can patch systems and train clerks, which steadies the ministries, but a lasting shield needs the cyber defence programme on the menu."}]}

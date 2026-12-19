@@ -1,0 +1,15 @@
+TURN 3
+ACTION propose_treaty partner=X04
+ACTION trace_a_change target=X01
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=5
+ACTION mobilise target=X07
+MESSAGE X04: Our treaty line is written this turn. Please mirror propose_treaty partner=X07 so it lands. Our food-for-oil trade has held and we will keep to it.
+MESSAGE X01: We accept your oil-for-food offer again this turn; please write trade_deal partner=X01 gives=oil gets=food to match. A treaty with you will have to wait for points next turn.
+MESSAGE X02: We renew the food-for-oil trade this turn and will keep the treaty we signed. Please write your matching lines as before.
+MESSAGE X06: Thank you for the bond purchase. A treaty with you is still on our list, and we will write it when we have the diplomatic points, as we said.
+MESSAGE X03: Thank you for the aid and bonds. We are not yet able to sign grain-for-food, because our food balance is being drawn down by the oil trades. Please do not read that as a refusal.
+# Turn 3 read: the oil trades and treaties with X02 and X04 landed or are landing, and energy is now being funded. Unrest is falling slowly (33), so I will keep spending on energy and services rather than austerity.
+# Our bond yield is down and markets are weaker (index 91.7, Kestria rated BB). I will not buy X01 debt, and I will keep our own borrowing modest.
+# I am tracing the largest change to our numbers to see who moved them. The gdp changes look like market noise, but I want to know.

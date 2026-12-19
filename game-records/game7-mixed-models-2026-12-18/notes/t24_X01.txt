@@ -1,0 +1,20 @@
+TURN 24
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L3
+ACTION fund_programme sector=food amount=2
+ATTEMPT military 2: hold the joint cyber-defence exercise with Ostmere and Dalvoss, whose staff are ready this turn, hardening all three governments' networks against hidden hosts
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+MESSAGE X02: The exercise runs this turn with you and Dalvoss. Oil for gold renewed. Your agronomy school with Amberlee is a fine idea.
+MESSAGE X04: Exercise this turn, all three of us. Oil for gold renewed; aid sent with thanks for Corvany.
+MESSAGE X03: Congratulations; Corvany is clean thanks to four of us. Grain for gold renewed.
+MESSAGE X07: Searches of your networks keep failing; Kestria tries this turn and sends aid. Food for oil renewed.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X05: Glad your networks are clear at last.
+# Turn 24 (2073): 9,020bn. Goal 2 met before 2075. Now farming at home, cyber cooperation abroad, and keep the reserve full but idle.

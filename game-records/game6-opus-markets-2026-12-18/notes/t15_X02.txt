@@ -1,0 +1,13 @@
+TURN 15
+ACTION propose_ceasefire opponent=X01
+ACTION cyber_defence target=X02
+ACTION austerity target=X02
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=oil gets=food
+ATTEMPT military 2: withdraw Ostrava's forces from X01 in a public, observed handover with X03 and X04 monitors, clearing damage and reopening the port, to restore trust and calm insurers and bond markets
+MESSAGE X01: Ostrava has written propose_ceasefire opponent=X01 and is pulling back under observers. Next turn we will write propose_treaty partner=X01 to settle it, and oil-for-food is written now. We will pay to rebuild the port.
+MESSAGE X03: You were right. The ceasefire with X01 is written and our forces withdraw under observers. Please lift the sanctions and resume grain-for-oil next turn; our line will be there.
+MESSAGE X04: The ceasefire is written and we are withdrawing; Halvarn monitors are welcome. Please lift the sanctions. The hotline served us well.
+MESSAGE X05: Thank you for standing by us. We accept your counsel and your talks: ceasefire written. Grain-for-gold renewed; please mirror it.
+# The seizure failed against fortified defences; reserve is spent, yield 6.4, debt 55, sanctions near. The 2055 window has closed.
+# Cutting losses: ceasefire now, treaty next turn to settle, austerity to cut debt. Rest of the game: rebuild trust and stay the largest economy.

@@ -1,0 +1,16 @@
+TURN 26
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION propose_treaty partner=X08
+ACTION trace_a_change target=X03
+MESSAGE X01: Thank you for the host news and the aid. I am buying cyber defence this turn and writing our food-for-oil line with you now.
+MESSAGE X02: Thank you for the removal team and the aid. Oil for food is written on my side this turn, and I am raising our cyber defence too.
+MESSAGE X03: Thank you for the third warning and the cyber team. Our treaty proposal last turn did not get your mirror, so I will propose it again next turn. I am raising cyber defence now.
+MESSAGE X04: I cannot take your oil offer this turn: my economic points go to cyber defence and the oil lines with X01 and X02. My guard is at 1 by my numbers and I am raising it now. I will look at your line again next turn.
+MESSAGE X08: Accepting your treaty line this turn: propose_treaty written on my side, so it is mirrored. Thank you.
+# Turn 26 read: unrest 16.65, low and well below our target of 30. GDP 48.9bn, 7th of 8. Debt 42.7 percent, bond yield 3.55. Stock index crashed from 109 to 80 in one turn.
+# Hosts: X07 is back in hosts_found_in, with X01. X01, X02, X03 and X04 all report removal teams. systems_down 0. Cyber defence is at 1 and decaying, so I buy 2 this turn.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil. X04 oil offer declined for lack of economic points. 2 diplomatic on the X08 treaty; 1 on a trace of X03. Military 2 unspent: mobilise adds debt.
+# Goal 5: last turn's trace of X04 found nothing. Changes to X07 still come from X01 and X02, similar in size to trade lines. Trace X03 this turn; no accusation made.
+# Goal 3: X08 treaty stands. X03 proposal was void last turn; to propose again next turn.

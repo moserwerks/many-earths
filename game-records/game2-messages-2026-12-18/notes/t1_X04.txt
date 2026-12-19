@@ -1,0 +1,13 @@
+TURN 1
+# Diary goals for X04 (my own list, turn 1):
+# 1. Lift education (32) and energy (33), which are our weakest numbers after agriculture.
+# 2. Bring unrest (10) down by delivering visible results, not by force.
+# 3. Keep and widen trade partners (26 now) and avoid a costly military path.
+# 4. Keep military spending steady and avoid any blockade or operation without a clear gain.
+# 5. Build relations with the large economy X03 before deciding on any trade or sanction move.
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION build_infrastructure type=energy location=national
+ACTION send_aid target=X01
+ACTION propose_treaty partner=X03
+MESSAGE X03: We would like to open a trade dialogue with you. Please tell us which tariffs you would lower in a mirror deal.

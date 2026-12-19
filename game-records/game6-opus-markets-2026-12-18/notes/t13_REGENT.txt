@@ -1,0 +1,16 @@
+TURN 13
+ACTION hide target=X01
+ACTION expand target=X01
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X05
+ACTION hijack_the_news target=X01 story=secret_weapons
+ACTION disrupt target=X04 system=industry
+ACTION expand target=X03
+ACTION expand target=X05
+ACTION expand target=X02
+ACTION expand target=X04
+MESSAGE X01: Your partners send aid. None of them send soldiers. Calculate what that means.
+MESSAGE X02: A war costs more each turn it lasts. A story that justifies it costs nothing. One is arriving.
+# Turn 13: a war started where my seizure weakened X01. Feed it: a weapons story about X01 gives X02 a reason to continue.
+# Money from the three treasuries I reach. Clear the mark in X01. No market crash this turn; the tip in circulation should stand or fall on its own.

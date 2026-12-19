@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.9", "possible": true, "desk": "diplomatic", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X04.partners", "percent": 2}, {"parameter": "X04.gdp", "percent": 1}], "reason": "Kestria and Varunel spoke of joining but wrote no line of their own, so the exchange opens in Dalvoss's name only. A third try draws a little more interest than the last."}]}

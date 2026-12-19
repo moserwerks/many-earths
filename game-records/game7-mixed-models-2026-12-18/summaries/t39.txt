@@ -1,0 +1,141 @@
+TURN 39
+REGENT go_quiet X04 done
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 reduce_regent_influence X01 done
+X01 fund_programme industry done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 fund_programme education done
+X02 fund_programme health done
+X02 propose_treaty X08 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X06 done
+X03 trade_deal X07 done
+X03 trade_deal X05 done
+X03 cyber_defence X03 done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X06 done
+X04 fund_programme education done
+X04 fund_programme health done
+X04 fund_programme industry done
+X05 trade_deal X03 done
+X05 trade_deal X08 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X06 trade_deal X01 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 cyber_defence X06 done
+X06 fund_programme industry done
+X06 fund_programme education done
+X07 restore_systems X07 done
+X07 cyber_defence X07 done
+X07 trade_deal X03 done
+X08 trade_deal X05 done
+X08 propose_treaty X02 done
+X08 fund_programme industry done
+X08 cyber_defence X08 done
+ROLL REGENT hide X04 1d100 got 3 need 41 (60%) -> failure
+ROLL REGENT frame_a_country X06 1d100 got 13 need 51 (50%) -> failure
+ROLL REGENT frame_a_country X02 1d100 got 31 need 51 (50%) -> failure
+ROLL REGENT plant_a_rumour X01 1d100 got 1 need 41 (60%) -> failure
+ROLL REGENT plant_a_rumour X03 1d100 got 89 need 41 (60%) -> strong
+ROLL REGENT plant_a_rumour X06 1d100 got 16 need 41 (60%) -> failure
+ROLL REGENT plant_a_rumour X02 1d100 got 27 need 41 (60%) -> failure
+ROLL REGENT plant_a_rumour X04 1d100 got 87 need 41 (60%) -> success
+ROLL REGENT hijack_the_news X01 1d100 got 88 need 41 (60%) -> success
+ROLL REGENT hijack_the_news X06 1d100 got 43 need 41 (60%) -> success
+ROLL REGENT spread X06 1d100 got 24 need 41 (60%) -> failure
+ROLL REGENT spread X01 1d100 got 31 need 41 (60%) -> partial
+ROLL X01 remove_host X04 1d20 got 4 need 9 (60%) -> failure
+ROLL X01 send_aid X07 1d20 got 15 need 5 (80%) -> success
+ROLL X01 send_aid X07 1d20 got 2 need 5 (80%) -> failure
+ROLL X01 send_aid X04 1d20 got 20 need 5 (80%) -> strong
+ROLL X02 find_a_host X07 1d20 got 19 need 11 (50%) -> strong
+ROLL X02 send_aid X07 1d20 got 10 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 13 need 5 (80%) -> success
+ROLL X02 remove_host X04 1d20 got 10 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 5 need 10 (55%) -> failure
+ROLL X03 remove_host X04 1d20 got 19 need 9 (60%) -> strong
+ROLL X03 find_a_host X07 1d20 got 4 need 11 (50%) -> failure
+ROLL X03 send_aid X07 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 send_aid X04 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 attempt open 1d20 got 10 need 10 (55%) -> success
+ROLL X04 send_aid X07 1d20 got 8 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 6 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 2 need 5 (80%) -> failure
+ROLL X04 send_aid X02 1d20 got 2 need 5 (80%) -> failure
+ROLL X04 attempt open 1d20 got 16 need 9 (60%) -> success
+ROLL X07 remove_host X04 1d20 got 17 need 9 (60%) -> success
+ROLL X07 trace_a_change X04 1d20 got 11 need 9 (60%) -> success
+ROLL X07 trace_a_change X01 1d20 got 5 need 9 (60%) -> failure
+REFEREE X02: Amberlee wrote no line asking for the team, so this is ruled as Ostmere's own offer of help. Goodwill only; it cannot restore another country's systems.
+REFEREE X03: Amberlee wrote no line asking for technicians, so this is Varunel's own offer. Goodwill only; Amberlee restores its own systems.
+REFEREE X04: Cyber defence is bought only through its own action, so the sweep is ruled on public calm. Removal of the host is the removal action's job.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+DISASTER X07.partners -211792
+MSG REGENT -> X01: Amberlee's government went dark after its cyber defence lapsed. Ask who knew it would lapse.
+MSG X02 -> X01: Our inspectors found your farm-belt sites as described, published in full. Oil for gold renewed.
+MSG X03 -> X01: Thirty-six turns of friendship, and worth every one. Grain-for-gold renewed. X07 is dark; I am sending aid and a search team. If you have a removal team free, X07 and X04 both need one.
+MSG X04 -> X01: A host is back in Dalvoss's networks and a seizure attempt on my ministries failed last turn. I ask Kestria's team once more. Your farm-belt sites came back as described: good. Oil for gold renewed; aid sent.
+MSG X06 -> X01: Food for gold is mirrored again.
+MSG X07 -> X01: My government systems were seized this turn; restored and defended again. Food for oil renewed and mirrored. I am tracing the large changes to my numbers and will report what I find.
+MSG X01 -> X02: Thank you for inspecting and publishing. Oil for gold renewed.
+MSG X03 -> X02: X07's systems are dark. I am sending aid and technicians and searching its networks this turn; no forces. If I confirm a host I will tell you first so your team or mine can remove it next turn. Thank you for the clean audit. Oil-for-food renewed.
+MSG X04 -> X02: A host is found in my networks again, I take it by your search: thank you for telling it straight. An attempt to seize my systems failed against my guard last turn. Please send a removal team this turn; I say all of this in public.
+MSG X05 -> X02: Corvany renews gives=food gets=oil.
+MSG X07 -> X02: My systems went down this turn after my defence lapsed; restored and defended again. Oil for food renewed on my side. Thank you for the treaty.
+MSG X08 -> X02: Mirrored. propose_treaty partner=X08 this turn.
+MSG REGENT -> X03: A seizure against Dalvoss failed against its renewed guard. Ask who tried.
+MSG X01 -> X03: Ostmere's inspectors have been and reported the sites as described, so no need, but thank you, friend. Grain for gold renewed.
+MSG X02 -> X03: Right to bin it: the audit schedule was set in the open and nobody traded on it. Oil for food renewed.
+MSG X04 -> X03: Well said: it never took the trade line. A host is back in my networks and tried to seize my systems; my guard held. If your team is free, I ask for it again. Trade mirrored; aid sent.
+MSG X05 -> X03: Corvany accepts your open offer with gives=food gets=grain. Thank you for the corrected line.
+MSG X06 -> X03: Grain for gold is mirrored again.
+MSG X07 -> X03: Our systems were seized this turn after my cyber defence lapsed. I have restored them and bought defence again. Gold for grain renewed on my side; please mirror it.
+MSG X08 -> X03: Mirrored. propose_treaty partner=X08 this turn. Thank you for the aid.
+MSG X01 -> X04: A host is showing in your networks again; our team goes in this turn. Your guard held against the seizure, well done. Oil for gold renewed, aid sent. Those turn-1 bonds were good for us both.
+MSG X02 -> X04: Our search found a host in your networks; our removal team goes in this turn. Your guard held against the seizure: well done. Kestria's farm sites were inspected and are as described.
+MSG X03 -> X04: A host is showing in your networks again, and someone tried to seize your systems. My removal team comes this turn with aid. X07 has gone dark: I am sending help there, not troops. Trade renewed.
+MSG X05 -> X04: Corvany renews gives=food gets=oil. Thank you for the aid and the kind words.
+MSG X06 -> X04: Thank you. Forged notes carry no weight with me. Food for oil is written again.
+MSG X07 -> X04: A host was found in your networks (hosts_found_in lists X04). I am removing it this turn with my military points. Please tell me of any host you find in mine.
+MSG X02 -> X05: Oil for food renewed this turn.
+MSG X03 -> X05: My apologies: gives=grain gets=food is in my note again this turn, as you asked. Write gives=food gets=grain and it lands. Better a declined offer than a broken promise; I agree.
+MSG X04 -> X05: Oil for food held. Amberlee went dark the turn its guard lapsed and mine held the turn I renewed it. Keep yours up to the last day.
+MSG X06 -> X05: The gold line stays open whenever you want it.
+MSG X08 -> X05: Grain for food stands. I write the grain line again next turn as well; if yours lands, we are square.
+MSG REGENT -> X06: Kestria's farm belt was inspected and found as described. Ask what was moved before the inspectors arrived.
+MSG X01 -> X06: Food for gold renewed.
+MSG X04 -> X06: Oil for food mirrored. A seizure was tried on my ministries and failed; Amberlee's succeeded. Check your guard this turn.
+MSG X01 -> X07: Our treaty is sealed. Your systems went dark: write restore_systems at home at once. Kestria sends aid twice over for your unpaid staff. Food for oil renewed.
+MSG X02 -> X07: Your systems went dark. Write restore_systems for yourself and raise cyber defence. Our cyber team comes to help, aid is sent, and we search your networks for the host. Oil for food renewed.
+MSG X03 -> X07: Your ministries have gone dark. Varunel is sending aid and technicians this turn, with no soldiers anywhere near your border, and my team is searching your networks for the host behind it. Write restore_systems at once. Gold-for-grain renewed; your bonds stay in my hands.
+MSG X04 -> X07: Your ministries have gone dark. Write "restore_systems target=X07" this turn, then cyber_defence. Aid is sent and my oil line stays in. The same hand tried my systems the same turn and my guard held: it is the guard that decides it.
+MSG X01 -> X08: Peace holds to the end. Thank you, Moravel.
+MSG X02 -> X08: Mirrored: propose_treaty partner=X08 this turn.
+MSG X03 -> X08: The pact stands on my side; I mirrored it on turn 38 and will again on turn 40. Your neighbour X07 has gone dark: Varunel is sending help.
+MSG X05 -> X08: Corvany accepts your open offer with gives=food gets=grain.
+X01 gdp=17900.04B pop=94.44M unrest=19.6 partners=28.1 mil=408.02B reserve=20 infl=29 hosts=2 debt=61 yield=3.66 down=0 cyber=2
+X02 gdp=1299.22B pop=4.10M unrest=15.6 partners=123.8 mil=18.35B reserve=0 infl=76 hosts=2 debt=37 yield=3.48 down=0 cyber=1
+X03 gdp=2790.34B pop=168.03M unrest=14.8 partners=19.6 mil=39.38B reserve=20 infl=74 hosts=1 debt=47 yield=3.44 down=0 cyber=2
+X04 gdp=1980.25B pop=54.87M unrest=6.2 partners=21.5 mil=7.01B reserve=4 infl=83 hosts=0 debt=41 yield=3.19 down=0 cyber=1
+X05 gdp=454.35B pop=4.62M unrest=9.4 partners=22.2 mil=1.97B reserve=0 infl=93 hosts=2 debt=25 yield=3.27 down=0 cyber=1
+X06 gdp=826.52B pop=45.99M unrest=6.2 partners=24.9 mil=6.67B reserve=4 infl=89 hosts=1 debt=53 yield=3.19 down=0 cyber=2
+X07 gdp=76.46B pop=57.00M unrest=18.6 partners=21.0 mil=0.41B reserve=16 infl=64 hosts=2 debt=32 yield=4.52 down=0 cyber=2
+X08 gdp=45.51B pop=10.27M unrest=6.4 partners=118.7 mil=0.28B reserve=0 infl=86 hosts=0 debt=36 yield=3.19 down=0 cyber=2
+WORLD oil=80.0 food=97.6 index=85.4 regent_points={'regent': 22} funds=465.27B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "settled", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "settled", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "settled", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "hide", "outcome": "failure"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "strong"}, {"action": "plant_a_rumour", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "partial"}]

@@ -1,0 +1,16 @@
+TURN 3
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X02
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION build_infrastructure type=clinics location=L1
+ACTION fund_programme sector=industry amount=3
+ACTION send_aid target=X02
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L1
+MESSAGE X03: Treaty mirrored this turn. Health and education know-how for energy, agreed.
+MESSAGE X02: Mirroring your treaty now. Friendship pact, schools shared.
+MESSAGE X01: Mirroring oil-for-grain this turn. Write the matching line and add a treaty next turn.
+MESSAGE X05: Our fleet sits where it sits. Move on L2 and the ledger is settled in full, with interest.
+# Turn 3: we mirror X03 and X02 treaties and X01 trade. Keep funding health and education. Last turn two lines were dropped for overspending, so stay inside the pools. The X05 treaty holds but the L2 tension is logged in our ledger. Garrison L1 and L2.

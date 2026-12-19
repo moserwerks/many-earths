@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria joins the steady-terms pledge, which now covers four of the region's largest economies", "source": "Trade Desk",
+   "effects": [{"parameter": "X01.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index crashes a third time in four turns, from 71 to 59", "source": "Markets Desk"},
+  {"text": "Four nations' teams clear the hidden host from Thessaly Reach", "source": "Cyber Watch"},
+  {"text": "Ostmere publishes a full open ledger of every trade, aid payment and search since the start", "source": "Diplomatic Desk"},
+  {"text": "Dalvoss's second try at an oil exchange fails again", "source": "Trade Desk"},
+  {"text": "Cyber Watch warns of a wave of forged documents and false reports this season; check sources before you act", "source": "Cyber Watch"},
+  {"text": "Market now so jumpy it crashed during its own recovery speech", "source": "comedysite.fake", "satire": true}
+ ]}

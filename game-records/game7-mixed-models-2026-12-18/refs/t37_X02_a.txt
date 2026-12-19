@@ -1,0 +1,2 @@
+{"rulings": [{"id": "X02.8", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.partners", "percent": 1}], "reason": "Varunel asked in public for the full audit to be printed, so it is joint. Each further report adds a little less."},
+ {"id": "X02.10", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.unrest", "percent": -1}], "reason": "The same night classes and network service. A small gain."}]}

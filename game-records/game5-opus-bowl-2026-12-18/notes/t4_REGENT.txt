@@ -1,0 +1,6 @@
+TURN 4
+ACTION skim target=X03
+ACTION expand target=X03
+ACTION secret_deal partner=X05
+MESSAGE X05: The offer is still open. Write secret_deal partner=UNSIGNED and two points of GDP arrive with no one the wiser.
+# Turn 4: X03 is richest and my reach there is deepest, so skim it; keep the X05 hook in the water.

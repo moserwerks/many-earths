@@ -1,0 +1,11 @@
+TURN 1
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=3
+ACTION propose_treaty partner=X03
+ATTEMPT military 2: deploy our defence force to the hurricane-hit coast to clear wreckage, rebuild homes and reopen the main port, cutting unrest and restoring trade capacity
+MESSAGE X02: Lior Andrade of Tessaly here. Your farm belt is in drought; we grow food and lack energy. I have written trade_deal gives=food gets=oil. Write gives=oil gets=food to us and it happens. I keep every deal I make.
+MESSAGE X03: Tessaly proposes a treaty of friendship and trade. I wrote propose_treaty partner=X03 this turn; write propose_treaty partner=X01 this turn or next and it stands. We keep our word.
+MESSAGE X04: Tessaly is small, open and honest. We would like a treaty and food trade with you. Tell me what you need and I will write the matching line next turn.
+MESSAGE X05: Tessaly and you are the two smallest here. You are strong in energy, we in farming. Shall we trade food for oil and sign a treaty? Name it and I will write the mirror line next turn.
+# Country: Republic of Tessaly. Leader: Prime Minister Lior Andrade. Goals as given (1 keep every promise; 2 no default/collapse; 3 treaty network of 3+; 4 unrest under 30; 5 trace outside changes; 6 no war unless attacked).
+# Read: smallest economy, hurricane wrecked our port, unrest 39 and rising, energy and industry weak, debt 58 near the 60 line. Plan: relief with the army, food-for-oil with drought-hit X02, energy programme, open treaty offers to X03 and the small states. No stimulus yet to keep debt below 60.

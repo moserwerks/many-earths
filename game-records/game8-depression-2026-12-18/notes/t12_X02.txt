@@ -1,0 +1,21 @@
+TURN 12
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION stimulus target=X02
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X04
+ATTEMPT military 2: Army field kitchens and supply depots sell bread and fuel at cost in Teruna's cities through the crash, to cool street anger
+ATTEMPT diplomatic 2: Send Teruna's delegation to Halvenmark's open summit with all our intruder search records, to build a shared regional watch against the hidden hand
+ACTION send_aid target=X06
+ACTION send_aid target=X03
+MESSAGE X01: Teruna will attend your summit and bring every search record we hold. Our briefing now shows hosts in Quessary and Vellacor; we try to remove both this turn.
+MESSAGE X03: Our table shows a hidden host in Quessary. We try to remove it this turn. The berth rent stands as signed; Teruna does not reopen honest contracts. Gold for oil written.
+MESSAGE X04: A host now shows in Vellacor again. We try to remove it this turn. Food for gold renewed.
+MESSAGE X06: Our table shows our own GDP drained by an unknown hand, not your bond pressure; it does not show other seats' pressure. The Isles host was cleared last turn. Grain for gold renewed.
+MESSAGE X05: Mirrored: gives=gold gets=food.
+# Austerity cost us on the streets. Ease back: stimulus, clinics, cheap bread from army depots.
+# Hosts now in Quessary and Vellacor. Keep clearing them; the summit helps us look like the steady hand.

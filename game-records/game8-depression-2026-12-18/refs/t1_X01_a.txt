@@ -1,0 +1,13 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "resources", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.industry", "percent": 3}, {"parameter": "X01.unrest", "percent": -2}],
+  "reason": "Soldiers on public works put wages back in idle towns and clear the rail and depot backlog. It costs the army little in a quiet season, though engineers are not factory workers.",
+  "chain": [{"link": "the slump has left rail and depots idle -> repair work restarts goods traffic -> easier", "push": "up"},
+            {"link": "army engineers are trained for building, not factory work -> gains stay in transport -> no change", "push": "even"}]},
+ {"id": "X01.5", "possible": true, "desk": "trade", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.partners", "percent": 2}, {"parameter": "X01.agriculture", "percent": 1}],
+  "reason": "An open grain office wins goodwill with neighbours in a hungry year. Stores are thin after a weak harvest, so the office can promise more than it can lend.",
+  "chain": [{"link": "food prices are high across the region -> neighbours welcome a public reserve -> easier", "push": "up"},
+            {"link": "a weak harvest at home -> stores are thin -> the office can lend little", "push": "down"},
+            {"link": "many trade partners already -> word spreads quickly -> easier", "push": "up"}]}
+]}

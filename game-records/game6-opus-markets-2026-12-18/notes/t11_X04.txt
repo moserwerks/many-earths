@@ -1,0 +1,14 @@
+TURN 11
+# GDP is up 17.9%, the best in the region, and the reserve reaches 20 this turn. X02 and we now dwarf the region's forces, so all eyes are on the two of us. X05 is still down 15% with weak defences, and X01 has payroll glitches and measles.
+# Keep the calm face and lower the temperature with X02 through confidence-building talks. Sell food to X05, take X02's grain, and aid X01 and X03. A cyclone hits our port, so recovery comes first. Reserve 20 is enough to move; we decide on the strike next turn.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: Halvarn and X02 open confidence-building talks: a hotline, troop-number exchanges and a joint pledge that our forces point at no one, to calm regional fears and keep X02 a friendly giant
+MESSAGE X02: Agreed: our forces point at no one. Halvarn proposes a hotline and yearly troop-number exchanges between us. Gold-for-grain is written again this turn.
+MESSAGE X05: Accepted: food for gold is written, and we will keep it every turn. Thank you for the kind words.
+MESSAGE X01: Aid is on its way for the measles outbreak. Watch your payroll systems; the ransom hand may be back. Food for gold whenever you write it.
+MESSAGE X03: Aid sent, and congratulations on the audit. We will take food for oil when you write it next turn.

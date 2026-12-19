@@ -1,0 +1,6 @@
+# Turn 2 goals unchanged: unrest is still the top problem (30.07). Health and education are rising slightly, so keep funding them. Agriculture (27) and energy (59) are the weakest base lines, so push on both. Last turn's energy build was marked impossible, so this turn I try a different project type. The treaty proposal to X01 did not show a result, so I propose it again.
+ACTION fund_programme sector=agriculture amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=1
+ACTION build_infrastructure type=power_grid location=domestic
+ACTION propose_treaty partner=X01

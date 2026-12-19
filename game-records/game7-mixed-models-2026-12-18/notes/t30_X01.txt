@@ -1,0 +1,20 @@
+TURN 30
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L2
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X06
+ATTEMPT diplomatic 2: publish Kestria's own open ledger of bonds held, trades, aid and searches, following Ostmere's lead, so forged letters about our dealings can be checked against the record by anyone
+ACTION send_aid target=X07
+ACTION send_aid target=X06
+MESSAGE X02: Thank you for telling me. It is false: we have never lobbied against you. We hold your bonds in support, and we publish our own ledger this turn so you can check. Oil for gold renewed.
+MESSAGE X03: Thank you; you read the ledger right. A note now blames your press office for forgeries; I do not believe it. Kestria publishes its own ledger this turn. Grain for gold renewed.
+MESSAGE X04: Agreed: believe nothing unsigned. The exchange can rest; my offer to list stands. Oil for gold renewed.
+MESSAGE X06: A host is found in your networks again; our team goes in this turn, with aid. Food for gold renewed.
+MESSAGE X07: Food for oil renewed, aid sent.
+MESSAGE X08: Treaty sealed. Thank you, Moravel.
+# Turn 30: past 10 trillion; unrest 23, agriculture 48. Forgeries everywhere; answer with an open ledger, which costs me nothing since the strip is already settled by treaty.

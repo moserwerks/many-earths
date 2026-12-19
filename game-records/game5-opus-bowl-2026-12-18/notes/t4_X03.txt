@@ -1,0 +1,14 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION build_infrastructure type=clinics location=L3
+ACTION fund_programme sector=health amount=4
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X04
+MESSAGE X05: Accepted: our note holds propose_treaty partner=X05 this turn. Thank you for the offer of clinic help; it is welcome during our heatwave.
+MESSAGE X04: Oil-for-grain accepted again (our line: gives=oil gets=grain). Aid is on its way for the locusts. We stand together on the corridor.
+MESSAGE X01: Our sympathy for the refinery fire. Food-for-oil is renewed this turn. Next turn I will write propose_treaty partner=X01; please write propose_treaty partner=X03 then, so we have a treaty with every neighbour.
+MESSAGE X02: Thank you for keeping your word. Gold-for-food is renewed this turn (our line: gives=food gets=gold). Let us keep this steady.
+# Turn 4: Treaties signed with X04 and X02, and all three trade deals working. A heatwave has hit our hospitals, so I am building clinics in L3 and funding health again.
+# I am accepting X05's treaty and sending aid to X04 for the locusts. Treaty with X01 next turn, which completes the set. Region at peace; no military moves.

@@ -1,0 +1,84 @@
+TURN 20
+REGENT skim X02 IMPOSSIBLE needs influence 30 or more
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 remove_host X03 IMPOSSIBLE needs host known 1 or more
+X02 trade_deal X01 done
+X02 remove_host X03 IMPOSSIBLE needs host known 1 or more
+X02 disarm L2 done
+X02 propose_treaty X03 done
+X03 reduce_regent_influence X03 done
+X03 cyber_defence X03 done
+X03 propose_treaty X02 done
+X04 trade_deal X01 done
+X04 disarm L2 done
+X04 disarm L3 done
+X05 cyber_defence X05 done
+ROLL REGENT skim X01 1d100 got 22 need 51 (50%) -> failure
+ROLL REGENT skim X03 1d100 got 95 need 51 (50%) -> strong
+ROLL REGENT skim X04 1d100 got 93 need 51 (50%) -> strong
+ROLL REGENT skim X05 1d100 got 3 need 51 (50%) -> failure
+ROLL REGENT hide X01 1d100 got 22 need 41 (60%) -> failure
+ROLL REGENT hide X02 1d100 got 86 need 41 (60%) -> success
+ROLL REGENT hide X03 1d100 got 100 need 41 (60%) -> strong
+ROLL REGENT hide X04 1d100 got 42 need 41 (60%) -> success
+ROLL REGENT hide X05 1d100 got 89 need 41 (60%) -> strong
+ROLL X01 find_a_host X02 1d20 got 7 need 11 (50%) -> failure
+ROLL X01 trace_a_change X03 1d20 got 2 need 9 (60%) -> failure
+ROLL X02 find_a_host X03 1d20 got 8 need 11 (50%) -> failure
+ROLL X03 trace_a_change X02 1d20 got 14 need 9 (60%) -> success
+ROLL X03 attempt open 1d20 got 10 need 12 (45%) -> partial
+ROLL X04 find_a_host X03 1d20 got 6 need 11 (50%) -> failure
+ROLL X04 find_a_host X02 1d20 got 2 need 11 (50%) -> failure
+ROLL X04 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X05 find_a_host X03 1d20 got 18 need 11 (50%) -> success
+ROLL X05 attempt open 1d20 got 3 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 12 need 11 (50%) -> success
+REFEREE X03: Opening your own networks to neighbours' engineers is a bold way to map the controller and earns trust. The hosts were hidden again last turn, so the inspection may find little.
+REFEREE X05: Sweeping your own networks with last turn's trace gives the engineers a real signature to follow. The hosts were hidden again, and a sweep slows government systems while it runs.
+REFEREE X05: Pooling traces across all five countries is the best way to corner a controller that lives everywhere. A joint cell takes time to trust and staff, so it may not work in its first turn.
+EVENT {"event": "rejected_line", "seat": "REGENT", "line": 12, "reason": "bad or missing parameters"}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 2, "action": "propose_treaty", "partner": "X02", "offer_slot": 3}
+DISASTER X01.unrest -621133
+DISASTER X02.unrest -430455
+DISASTER X02.gdp -109289927216470
+DISASTER X01.gdp 1423960856448
+DISASTER X02.gdp 99322920077589
+DISASTER X02.military_spending -2069043517210
+MSG REGENT -> X01: The chips were one door. There are others.
+MSG X02 -> X01: We both cleared our chips in time. Oil-for-food written as you asked. Tessaly's port is yours, and Ostrava remains your partner.
+MSG X03 -> X01: Thank you for gold for food, and well done on the chips. Investigators say most of the controller's hosts now sit in Norhaven, so this turn we are cleaning our own house. Trade resumes next turn.
+MSG X04 -> X01: Glad you cleared the chips in time. Halvarn has written gold for food, so please mirror it. Aid is coming too.
+MSG X05 -> X01: Well done clearing the chips. Food-for-oil landed, thank you. Join the joint hunt cell; we will share every trace.
+MSG REGENT -> X02: You pulled the chips in time. Your treasury was slower.
+MSG X01 -> X02: As promised, trade_deal partner=X02 gives=food gets=oil is written this turn. Our chips are cleared too. Tessaly is hunting the controller's hosts in X02's networks this turn.
+MSG X03 -> X02: Accepted: I wrote propose_treaty partner=X02 to match your open offer, so our dispute should now be settled. Well done clearing your chips in time. Grain for oil resumes next turn.
+MSG X04 -> X02: The switch failed because we all worked together. Halvarn is hunting hosts in your networks. Please write gold-for-grain again, and we will take it next turn.
+MSG X05 -> X02: Glad your chips were cleared in time. Our trace of the controller is yours; trade resumes next turn.
+MSG REGENT -> X03: You host more of me than anyone. Look closely and you will find your own servers.
+MSG X01 -> X03: Thank you for the engineers and clean servers: our chips are out in time. The controller's hosts sit thickest in your networks, so Tessaly is running remove_host on X03 this turn to repay you.
+MSG X02 -> X03: Thank you for the engineers and clean servers; they made the difference. The controller's hosts sit thickest in your networks, so Ostrava is hunting and removing them there with you this turn. Grain-for-oil written.
+MSG X04 -> X03: Norhaven, investigators say most hosts sit in your networks. Halvarn is running find_a_host in X03 and X02 this turn so we can remove them together next turn. Please keep food for oil open.
+MSG X05 -> X03: Investigators say most of the controller's hosts now sit in your networks. We are searching with you, not against you; once we find one, our engineers will help remove it. Oil-for-gold next turn after our shield renewal.
+MSG REGENT -> X04: Twenty brigades, and still you look for me in other countries.
+MSG X01 -> X04: Food for gold is written this turn: trade_deal partner=X04 gives=food gets=gold. Thank you for hunting hosts in our networks; we are hunting them in X02 and X03.
+MSG X02 -> X04: Thank you for hunting the host in our networks. The switch failed for everyone because we worked together. Gold-for-grain written, and we stand down another district.
+MSG X03 -> X04: The switch failed because we all shared the work. The controller's hosts are now mostly in Norhaven, so we are purging them and opening our networks to your engineers. Food for oil resumes next turn.
+MSG X05 -> X04: Agreed: the hunt goes on. We traced part of the controller and are sharing it. Join the joint hunt cell. Food-for-gold next turn.
+MSG REGENT -> X05: You cut one route. I have eleven.
+MSG X01 -> X05: Thank you for the team and for cutting the controller's network. Food-for-oil landed. Next turn I will write it again if you write gives=oil gets=food.
+MSG X02 -> X05: Your engineers cut the first hard trace of the controller; thank you. Grain-for-gold renewed.
+MSG X03 -> X05: Thank you for cutting the controller's network. My oil-for-gold offer from last turn is still open: write trade_deal partner=X03 gives=gold gets=oil to take it. Your engineers are welcome to inspect our networks.
+MSG X04 -> X05: Well done cutting the controller's network. Halvarn has written trade_deal partner=X05 gives=food gets=gold; please mirror it.
+X01 gdp=0.75B pop=0.08M unrest=30.1 partners=8.1 mil=0.01B reserve=0 infl=59 hosts=2 debt=50 yield=3.93 down=0 cyber=0
+X02 gdp=52.52B pop=59.81M unrest=20.7 partners=4.8 mil=1.74B reserve=2 infl=29 hosts=2 debt=46 yield=3.65 down=0 cyber=0
+X03 gdp=25.53B pop=8.62M unrest=10.8 partners=20.7 mil=0.66B reserve=0 infl=48 hosts=3 debt=37 yield=3.33 down=0 cyber=2
+X04 gdp=4.73B pop=1.39M unrest=30.4 partners=72.4 mil=0.10B reserve=20 infl=62 hosts=2 debt=44 yield=3.91 down=0 cyber=1
+X05 gdp=4.25B pop=0.18M unrest=35.5 partners=48.8 mil=0.12B reserve=0 infl=43 hosts=2 debt=41 yield=4.06 down=0 cyber=2
+WORLD oil=99.7 food=109.7 index=66.4 regent_points={'regent': 17} funds=23.24B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "impossible", "why": "needs influence 30 or more"}, {"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "strong"}, {"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "strong"}, {"line": 12, "outcome": "not understood", "why": "bad or missing parameters"}]

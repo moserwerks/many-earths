@@ -1,0 +1,20 @@
+TURN 26
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION build_infrastructure type=farms location=L1
+ACTION remove_host target=X07
+ACTION find_a_host target=X05
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+MESSAGE X03: Thank you for the offer; I will name a date when the markets settle. Grain for gold renewed. Our team tries X07 again this turn.
+MESSAGE X04: No fault; the exercise ran anyway. Well played on the market bet. Oil for gold renewed.
+MESSAGE X07: Our first team failed in your networks; a second goes in this turn. Food for oil renewed, aid sent.
+MESSAGE X05: Host traffic is surging in your networks again. Kestria searches this turn and sends aid.
+MESSAGE X06: Food for gold renewed. Glad your networks are clean again.
+MESSAGE X02: Oil for gold renewed. The crash hurts us all; trade keeps us steady.
+# Turn 26: the crash cut 750bn. A small stimulus; keep trading and building farms. Still far ahead of X03 (1,127bn).

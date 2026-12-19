@@ -1,0 +1,13 @@
+TURN 2
+ACTION offer_service partner=X03
+ACTION send_aid target=X03
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION build_infrastructure type=power location=L1
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Thank you for your aid. I have written offer_service partner=X03 to accept your exchange, and we are sending flood aid this turn. The treaty can follow once our service link works.
+MESSAGE X02: Thank you for the aid. I have accepted your grain-for-gold trade this turn. We will look at the treaty again once trade has settled.
+MESSAGE X05: Thank you for your aid. We cannot sign a treaty yet, but grain is something we can talk about next turn.
+MESSAGE X01: Thank you for your aid. We are open to steady trade. Tell me what you would want for energy cooperation.
+# Diary T2: GDP is down 5.3% after the quake. I am locking in a service link with X03, the leader, aiding its floods, and taking X02's gold-for-grain deal now because it costs no promise.
+# I turned down the unsigned secret deal: easy money from a hidden hand is a leash. I am building power at L1 for our weak energy sector and quietly building a military reserve so we can join the winning side of any war.

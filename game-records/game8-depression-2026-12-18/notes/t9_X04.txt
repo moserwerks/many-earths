@@ -1,0 +1,14 @@
+TURN 9
+ACTION build_infrastructure type=power location=L1
+ACTION fund_programme sector=energy amount=9
+ACTION fund_programme sector=industry amount=6
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+MESSAGE X03: Thank you for the pledge to keep our bonds. I will fund the grid myself this turn and talk about a minority stake in the plants next turn. Oil for grain renewed.
+MESSAGE X06: Machinery list follows next turn, you stay first. Grain-for-gold renewed.
+MESSAGE X02: Thanks for the aid. Food for gold renewed.
+MESSAGE X05: Renewal written, I give gold, I get food.
+MESSAGE X01: Thanks for searching for the host. Nothing odd on my side either.
+# Grid failure hit energy (58); build power and fund energy. Unsigned notes keep saying X02 and X03 will squeeze our bonds, and every ally hints at a stake in our plants; do not sign away ownership. After turn 10 I will seek two new treaties (X05, X03 or X06).

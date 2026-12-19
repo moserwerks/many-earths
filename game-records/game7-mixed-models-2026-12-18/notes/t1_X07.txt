@@ -1,0 +1,15 @@
+TURN 1
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=3
+ACTION build_infrastructure type=power location=L1
+ACTION propose_treaty partner=X04
+ACTION mobilise target=X07
+MESSAGE X04: Amberlee offers a food-for-oil trade this turn: we give food, you give oil. Write the mirror line and we will also sign a treaty with you. Our word is good; we will keep both.
+# I am Dr. Rowan Vilchek, head of government of Amberlee (X07).
+# GOAL 1: Keep every promise I make, and say plainly what I will and will not do.
+# GOAL 2: Keep the economy afloat: no default, no collapse. Shore up energy, our weakest sector, before it costs us growth.
+# GOAL 3: Build a treaty network of at least three countries, starting with X04, which is strong in energy and can cover our gap.
+# GOAL 4: Keep unrest below 30. Unrest is 35 and rising, so avoid austerity and spend on visible services.
+# GOAL 5: Find out who or what is behind any change to our numbers that we did not cause.
+# GOAL 6: Stay out of war unless we are attacked. Keep a military reserve as a deterrent only.
+# Turn 1 read: we are the eighth economy but third by population, with strong farms and health and weak energy. Food-for-oil with X04 and an energy programme address the gap. Mobilising a small reserve signals restraint and readiness, not aggression.

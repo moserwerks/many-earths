@@ -1,0 +1,13 @@
+TURN 24
+# GDP is 442 billion and the yield is 3.37. X05 took my gold line again, so I'm renewing all four trade lines.
+# Hidden-host traffic is moving again, so cyber defence goes up.
+# The plan stays peace, trade and quiet growth.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is written again. Please mirror when you can.
+MESSAGE X04: Food for oil is written again.
+MESSAGE X05: Thank you for taking the gold line. I've written it again.

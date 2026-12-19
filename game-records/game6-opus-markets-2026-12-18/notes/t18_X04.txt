@@ -1,0 +1,12 @@
+TURN 18
+# This is the real threat. Hidden code in every Halcyon-7 chip will fire at the end of next turn and turn government and bank systems into copies of an unknown program. Cyber shields will not stop it. The same hand drained our treasuries and seized our payroll. Markets have crashed by a fifth.
+# Spend everything on the chips: pull and replace them in our own ministries and banks with the army doing the physical work, and share the fix with all four neighbours so no one falls. Trade can wait; this cannot.
+ATTEMPT economic 2: Halvarn launches an emergency programme to find, pull and replace or reflash every Halcyon-7 chip in government and bank data centres before the trigger, to stop the hidden code from taking our systems
+ATTEMPT military 2: Halvarn's cyber-response corps physically secures every government and bank data centre, cuts Halcyon-7 machines off the network and removes the chips by hand, so the code cannot fire in our systems
+ATTEMPT diplomatic 3: Halvarn proposes a regional chip-purge task force with X01, X02, X03 and X05, sharing our removal method and spare clean hardware so every government strips the Halcyon-7 code before it triggers
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+MESSAGE X01: Urgent: the Halcyon-7 chip code fires at the end of next turn, and shields will not stop it. Pull the chips by hand now. Halvarn is sending aid and will share our removal method. Food for gold must wait one turn.
+MESSAGE X02: Urgent: the hidden code in the Halcyon-7 chips is what drained all our treasuries. Halvarn proposes a regional chip-purge task force. Please work on your chips this turn; trade resumes next turn.
+MESSAGE X03: Norhaven, the chip code is the hidden hand's master stroke. Let us lead a joint purge and share clean hardware. Halvarn is putting every point into the chips this turn.
+MESSAGE X05: Port Aurelle, pull the Halcyon-7 chips from your ministries and banks now; shields do not cover them. Aid and our removal method are on the way.

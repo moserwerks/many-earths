@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X04.partners", "percent": 3}, {"parameter": "X04.unrest", "percent": -2}], "reason": "Two capitals offered talks this turn, so a broker role is contested. If it lands, standing rises. Talks cannot end the fighting; only the two sides can write a ceasefire."}]}

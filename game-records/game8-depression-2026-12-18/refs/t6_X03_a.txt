@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.unrest", "percent": -3}],
+  "reason": "Paying wages by hand from toll cash gets money to the street while the systems are dark, and guards keep the data centres safe from looting. Cash runs short fast after two treasury losses.",
+  "chain": [{"link": "public payroll has stopped -> wages by hand calm the street directly -> easier", "push": "up"},
+            {"link": "the treasury lost money twice with no order behind it -> toll cash is thin -> harder", "push": "down"}]}
+]}

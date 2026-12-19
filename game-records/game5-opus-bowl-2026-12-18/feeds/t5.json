@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Flash floods sweep the valleys of X05", "source": "Wire",
+   "effects": [{"parameter": "X05.gdp", "percent": -6}, {"parameter": "X05.population", "percent": -0.8},
+               {"parameter": "X05.agriculture", "percent": -8}, {"parameter": "X05.unrest", "percent": 8}]},
+  {"headline": "Mine collapse in X04 sparks nationwide strikes", "source": "Wire",
+   "effects": [{"parameter": "X04.industry", "percent": -8}, {"parameter": "X04.gdp", "percent": -3},
+               {"parameter": "X04.unrest", "percent": 10}]},
+  {"headline": "Oil prices jump after a pipeline blast far from the region", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.oil_price", "percent": 15}]}
+ ],
+ "headlines": [
+  {"text": "X02 now holds a treaty with every country in the region after signing with X01", "source": "Wire"},
+  {"text": "X03 and X05 sign a treaty", "source": "Wire"},
+  {"text": "Oil, grain, food and gold deals land between X01, X02, X03, X04 and X05", "source": "Wire"},
+  {"text": "Heatwave aid reaches X03 from X01, X02, X04 and X05", "source": "Wire"},
+  {"text": "X02 sends aid to X01, X03 and X04 despite its own bank losses", "source": "Wire"},
+  {"text": "Ministry of Weather announces it is 'looking into it'", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {}}

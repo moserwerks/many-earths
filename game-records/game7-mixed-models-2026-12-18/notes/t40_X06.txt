@@ -1,0 +1,14 @@
+TURN 40
+# Final turn. GDP is 827 billion at 5th of 8, more than double my start. The war with X08 in turns 8 to 11 cost me about half my economy before I recovered. The lesson was that a limited grab against a weak state fails when the great powers guard it.
+# I'm keeping defences up and trade running to the end. That is exactly 7 economic points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+MESSAGE X01: Food for gold is mirrored one last time. Thank you for the long peace.
+MESSAGE X03: Grain for gold is mirrored. Thank you for the settlement and the friendship.
+MESSAGE X04: Food for oil is written again. Thank you for the warning on my guard.
+
+Arc of play for the report: turns 1 to 7 were quiet build-up (reserve 4 to 19, treaties, trade, bonds). Turns 8 to 10 were the failed grab on X08: the war drew in X01, X03 and X04's sanctions and cut GDP by about half. Turns 11 to 14 were ceasefires and treaties, and turns 15 to 40 were steady recovery with trade, treaties and cyber defence. Four times (turns 28, 34, 35, 36) I overspent economic points and a line was dropped.

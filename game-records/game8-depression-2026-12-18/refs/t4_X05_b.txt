@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X05.3", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X05.partners", "percent": 2}],
+  "reason": "Whispered praise for the vaults is the fourth version of the banking hub. It also lands in the turn markets fall and one capital's systems go dark, when cautious money stays home.",
+  "chain": [{"link": "the fourth banking hub move in four turns -> nothing new to say -> harder", "push": "down"},
+            {"link": "markets fall sharply this turn -> some savers do look for safe vaults -> easier", "push": "up"},
+            {"link": "debt is still very high -> depositors doubt the state -> harder", "push": "down"}]}
+]}

@@ -1,0 +1,77 @@
+TURN 23
+X01 trade_deal X02 done
+X01 remove_host X05 IMPOSSIBLE needs host known 1 or more
+X02 remove_host X05 IMPOSSIBLE needs host known 1 or more
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X01 done
+X03 trade_deal X05 done
+X03 trade_deal X02 done
+X03 trade_deal X04 done
+X03 remove_host X01 IMPOSSIBLE needs host known 1 or more
+X04 trade_deal X02 done
+X04 trade_deal X03 done
+X05 trade_deal X03 done
+ROLL REGENT hide X01 1d100 got 71 need 41 (60%) -> success
+ROLL REGENT hide X02 1d100 got 31 need 41 (60%) -> partial
+ROLL REGENT hide X03 1d100 got 1 need 41 (60%) -> failure
+ROLL REGENT hide X04 1d100 got 2 need 41 (60%) -> failure
+ROLL REGENT hide X05 1d100 got 25 need 41 (60%) -> failure
+ROLL X01 attempt open 1d20 got 15 need 7 (70%) -> success
+ROLL X02 send_aid X01 1d20 got 14 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 5 need 5 (80%) -> success
+ROLL X03 find_a_host X01 1d20 got 17 need 11 (50%) -> success
+ROLL X03 find_a_host X04 1d20 got 20 need 11 (50%) -> strong
+ROLL X04 send_aid X01 1d20 got 9 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 11 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 attempt open 1d20 got 11 need 9 (60%) -> success
+ROLL X04 attempt open 1d20 got 3 need 8 (65%) -> failure
+ROLL X05 find_a_host X02 1d20 got 5 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 14 need 9 (60%) -> success
+REFEREE X01: Shipping the promised food as a gift keeps your word in kind and wins goodwill, at a small cost to a small economy.
+REFEREE X04: A standing charter with a hunt cell, shared alerts and chip audits builds on what already worked this year. Five governments signing a permanent pledge in one turn may only get partway.
+REFEREE X04: Turning an unused reserve into a civil-defence corps eases worry at home and costs less to keep. Retraining soldiers takes time.
+REFEREE X05: Making the hunt cell a standing watch keeps the remaining hosts contained and puts Port Aurelle at the centre. Standing bodies need steady funding and trust to last.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+DISASTER X03.gdp 254440295234434
+DISASTER X04.gdp 46242751575723
+DISASTER X03.gdp 25567524701801
+DISASTER X03.military_spending 3207704362954
+DISASTER X04.military_spending 496263197653
+MSG REGENT -> X01: You were the smallest and the first I took. You are still here.
+MSG X02 -> X01: The hosts in Tessaly have been removed by the joint team. Oil-for-food written for the final turn, with aid. Ostrava owes Tessaly for the war, and we know it.
+MSG X03 -> X01: As promised, gold for food is written: your line is gives=food gets=gold. We are searching your networks and writing remove_host on X01. The host list was cleared, so it may need a fresh find first, but we are trying.
+MSG X04 -> X01: From your first hurricane to the last host, Tessaly has been our steadiest friend. Aid is on its way. Halvarn will always mirror your food for gold.
+MSG X05 -> X01: Food-for-oil written: gives=oil gets=food. Thank you for clearing our host. Tessaly and Port Aurelle, friends to the end.
+MSG REGENT -> X02: The accounts are frozen. Your army never found me; your treasury did.
+MSG X01 -> X02: As promised, trade_deal partner=X02 gives=food gets=oil is written. We ended a war with a treaty and kept it. Thank you for removing the host in Tessaly.
+MSG X03 -> X02: Grain for oil is written for the final turn, as you said: your line is gives=oil gets=grain. Thank you for keeping the peace and the treaty.
+MSG X04 -> X02: Gold-for-grain is accepted. Aid is on its way. Halvarn proposes a standing five-nation hunt cell and charter, so no hidden hand divides us again.
+MSG X05 -> X02: The drains are stopped. Thank you for clearing X01 and for your traces. Port Aurelle proposes keeping the hunt cell as a standing regional watch.
+MSG REGENT -> X03: You kept every promise. I could not use you.
+MSG X01 -> X03: I promised more trade lines than I had points for, and I own that. Your food comes anyway, shipped as a gift this turn. Norhaven stood by us through war and seizure; thank you.
+MSG X02 -> X03: Grain-for-oil accepted. Thank you for searching our networks and for a treaty that held.
+MSG X04 -> X03: Thank you for removing the host in Halvarn, true friend. Food for oil is accepted. We propose a permanent five-nation security charter.
+MSG X05 -> X03: Oil-for-gold written as agreed: gives=gold gets=oil. Thank you for clearing X04 and for your partnership all game.
+MSG REGENT -> X04: You never fired. That was the right move.
+MSG X01 -> X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Thank you for removing the host in our networks and for every convoy.
+MSG X02 -> X04: Gold-for-grain written. The hosts in X04 are gone; Ostrava is removing the one in X05 this turn.
+MSG X03 -> X04: Food for oil is written: your line is gives=food gets=oil. We are searching your networks again so whoever comes next can remove what is left. Thank you for removing ours.
+MSG X05 -> X04: Thank you for clearing X01 and joining the cell. We propose keeping it as a standing regional watch, based in Port Aurelle.
+MSG REGENT -> X05: The cell was yours. It worked.
+MSG X01 -> X05: I overpromised: only two trade points, and X04 and X02 had my word first. Your food comes as a gift this turn instead, and we run remove_host on X05 again. Thank you for the talks and the hunt.
+MSG X02 -> X05: Writing remove_host on X05 this turn, and grain-for-gold. Port Aurelle was the steadiest partner of the whole game; thank you.
+MSG X03 -> X05: As promised, oil for gold is written: your line is gives=gold gets=oil. Thank you for taking X04's host. Port Aurelle's hunt cell turned this region's luck.
+MSG X04 -> X05: Port Aurelle led the hunt; thank you. Aid is on its way. Let us keep food for gold, and a regional charter, long after this year.
+X01 gdp=0.79B pop=0.08M unrest=28.3 partners=8.9 mil=0.01B reserve=0 infl=59 hosts=1 debt=46 yield=3.88 down=0 cyber=1
+X02 gdp=58.12B pop=61.25M unrest=20.4 partners=5.1 mil=1.80B reserve=2 infl=29 hosts=2 debt=44 yield=3.61 down=0 cyber=1
+X03 gdp=26.78B pop=8.84M unrest=10.7 partners=21.7 mil=0.66B reserve=0 infl=38 hosts=2 debt=35 yield=3.32 down=0 cyber=0
+X04 gdp=4.82B pop=1.43M unrest=29.8 partners=79.1 mil=0.10B reserve=20 infl=52 hosts=2 debt=42 yield=3.89 down=0 cyber=1
+X05 gdp=4.56B pop=0.19M unrest=34.1 partners=54.1 mil=0.12B reserve=0 infl=33 hosts=2 debt=38 yield=4.06 down=0 cyber=0
+WORLD oil=99.7 food=109.7 index=67.8 regent_points={'regent': 17} funds=24.49B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "partial"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}]

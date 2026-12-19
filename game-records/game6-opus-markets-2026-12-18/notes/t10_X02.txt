@@ -1,0 +1,15 @@
+TURN 10
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION fund_programme sector=industry amount=3
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION propose_treaty partner=X03
+MESSAGE X03: Accepted your grain-for-oil offer. Thank you for searching our servers. Ostrava proposes a formal treaty of friendship: propose_treaty partner=X03 is written; mirror it now or next turn.
+MESSAGE X04: Gold-for-grain written again; please mirror it. Congratulations on the harvest sales. Our forces and yours both grew after the intrusions; let us keep them pointed at no one.
+MESSAGE X05: Grain-for-gold written again. Thank you for helping hunt the hidden hand. Sorry about the bridges.
+MESSAGE X01: Thank you for keeping your promise and for the search. Oil-for-food renewed; with oil prices up, it is a good deal for both of us.
+# Second host found and removed; drain may ease. GDP 57.6B, oil price rising helps us. X03 hit by bribery leaks: a weakened rival.
+# X04 is now matching our troops; topping reserve to 21. Treaty offer to X03 completes the ring of friendship. Target still undecided; X05 remains the softest.

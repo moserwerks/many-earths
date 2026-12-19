@@ -1,0 +1,15 @@
+TURN 12
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION mobilised_operation target=X01
+ACTION mobilised_operation target=X01
+ACTION mobilised_operation target=X01
+ATTEMPT diplomatic 2: present Ostrava's move into X01 as a stabilisation mission to protect ports and payroll systems after the seizure there, with pledges of food, oil and an early handover, to blunt regional anger and keep trade partners
+MESSAGE X03: Our treaty is sealed; thank you. Grain-for-oil accepted. X01's government has lost control of its systems; Ostrava is sending a stabilisation force to secure its ports until order returns. It is no threat to Norhaven.
+MESSAGE X04: Yes to the hotline and yearly troop exchanges. Gold-for-grain renewed. Our forces in X01 are there to keep the hidden hand from using a failed state; nothing more.
+MESSAGE X05: Grain-for-gold written again. Our stabilisation force in X01 secures the region's shipping after the payroll seizure. Your contracts and bonds are safe with us.
+MESSAGE X01: Your systems are seized and your streets in protest. Ostrava's forces are coming to hold the ports and keep oil and food flowing. Cooperate and Tessaly keeps its government and our trade.
+# The moment: X01 is at its weakest, systems seized, protests, yield near 5. Three mobilised operations to push war intensity to 3; seizure next turn (reserve 8 left, seizure needs 5).
+# Cost to goal 1 is real; framing it as stabilisation and keeping every other trade line warm. Deadline 2055 is turn 15.

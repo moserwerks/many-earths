@@ -1,0 +1,16 @@
+TURN 19
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION send_aid target=X06
+MESSAGE X01: Thanks for the minutes. Grain-for-gold written again; please mirror.
+MESSAGE X02: Food for gold renewed. Teruna's depots open to inspectors is the right move.
+MESSAGE X03: 5 percent as written, nothing more. Oil for grain mirrored.
+MESSAGE X05: I take part in the equal inspection. I will sign the shared text after the logs are read by someone outside the pact.
+MESSAGE X06: Machine payment is 40 gold, settled in the same turn as your next grain-for-gold line. Aid sent.
+# Penultimate turn: keep deals steady and the grid defended. Warnings say signers lose payrolls first, so I sign nothing until inspections are run. GDP is back above 1.09 trillion; the aim is to end second close to the leader.

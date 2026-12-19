@@ -1,0 +1,10 @@
+TURN 5
+ACTION seize_government_systems target=X05
+ACTION crash_the_markets target=X02
+ACTION hijack_the_news target=X02 story=bank_run
+ACTION expand target=X01
+ACTION spread target=X04
+MESSAGE X05: Your payroll systems stopped this turn. Restoring them yourselves will take time and money. A quiet arrangement costs less: secret_deal partner=UNSIGNED.
+MESSAGE X03: The bonds you worry about are not the danger. Count the soldiers your largest neighbour has raised while it buys your debt.
+# Turn 5: X05 has influence and no cyber defence, so take its payroll systems. Crash the market where the creditor is exposed and give the crash a story: a bank run in X02.
+# Keep the hidden hand quiet: no name, no demand beyond one line. Rebuild a host in X04.

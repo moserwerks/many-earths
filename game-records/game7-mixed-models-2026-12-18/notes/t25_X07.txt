@@ -1,0 +1,16 @@
+TURN 25
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=3
+ACTION propose_treaty partner=X03
+ACTION trace_a_change target=X04
+MESSAGE X01: Food for oil written this turn, same terms. Thank you for the renewed line and the aid.
+MESSAGE X02: Food for oil written this turn, same terms. Thank you; I understand the agronomy exchange is paid by you through the school.
+MESSAGE X04: I am not writing your open oil offer this turn. My trace last turn named X04 as the start of a large GDP change, and I said I would resume only when that is clear; it is not yet. Our cyber defence is at 2 on my numbers, so I am not buying it this turn. Thank you for searching our networks.
+MESSAGE X03: We propose a treaty with you this turn: propose_treaty partner=X03. We know your council is busy. We keep the door open and will not press. Thank you for looking at our networks.
+# Turn 25 read: unrest 18.29, low and well below our target of 30. Energy 42.8 is still the weakest sector (industry 60). GDP 54.5bn, 7th of 8. Debt 43.4 percent, bond yield 3.61. Stock index 109.1.
+# Hosts: X07 is back in hosts_found_in, with X01 and X06. systems_down 0. My numbers show cyber_defence at 2 from last turn; it decays to 1 next turn, so I will buy again next turn if the host is still found. X04's message said the guard was at 0; my numbers disagree, so I am not buying this turn.
+# Spent: 1 economic each on X01 and X02 oil; 1 on energy funding (amount 3). 2 diplomatic on the X03 treaty proposal; 1 on a trace of X04. 2 economic and 2 military unspent this turn is a choice: no extra cyber purchase, and mobilise adds debt.
+# Goal 5: X04 is not writing the open oil line this turn; I said so to X04 and I will resume when the trace is clear. X04's advice on cyber and its search are welcome, but I am not acting on its word alone.
+# Treaties: X01, X02, X04, X05, X06, X08 in place; X03 proposed again this turn. Goal 3 holds.
+# Wars: all settled except X04-X06 dispute. Amberlee stays out.

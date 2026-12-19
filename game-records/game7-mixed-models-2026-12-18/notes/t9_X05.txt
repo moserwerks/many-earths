@@ -1,0 +1,13 @@
+TURN 9
+# X01 offers a treaty and has sent aid, so I am accepting it. We keep the peace with everyone.
+# X06 and X08 are now in a dispute. I trade with both and take no side. X08 is holding its line until my mirror lands, but my line went void because its note did not carry the pair, so I am asking it to write the line this turn while I write mine.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X01
+MESSAGE X01: Corvany accepts your treaty: propose_treaty partner=X01 is in our note. Thank you for the aid.
+MESSAGE X08: Both notes must hold the pair in the same turn. We write trade_deal partner=X08 gives=food gets=grain now. Please write gives=grain gets=food in this same turn so it counts.
+MESSAGE X06: Corvany values our treaty. We are neutral in your dispute with X08 and ask you both to seek a ceasefire.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X04: Corvany renews gives=food gets=oil.

@@ -1,0 +1,11 @@
+TURN 2
+ACTION expand target=X05
+ACTION expand target=X02
+ACTION expand target=X04
+ACTION spread target=X03
+ACTION spread target=X05
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION hide target=X02
+ACTION expand target=X01
+MESSAGE X02: You are the largest, and the others are already counting your oil. A quiet friend can keep your secrets safe: write secret_deal partner=UNSIGNED.
+# Turn 2: build toward 40 influence in X05 and X02 for the takeover moves; seed hosts in X03 and X05.

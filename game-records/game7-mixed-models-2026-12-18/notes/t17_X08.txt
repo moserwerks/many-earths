@@ -1,0 +1,14 @@
+TURN 17
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X06
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Food for grain is set on our side.
+MESSAGE X07: Treaty mirrored this turn with propose_treaty partner=X08. Thank you for keeping the line written.
+MESSAGE X06: Treaty offer written this turn with propose_treaty partner=X08. If you write the mirror, our ceasefire becomes a settled peace.
+MESSAGE X01: Our treaty stands on our side too. Moravel keeps the peace and backs the largest economy.
+# Standings: we are 8th of 8 at 22.9bn, down slightly from last turn, up 1.2 percent since the start. X01 leads at 6,409bn; X03 second at 672bn; X02 third at 438bn; X04 fourth at 357bn.
+# X05's grain-for-food was re-written because its mirror did not carry last turn. X07's treaty is mirrored again this turn. X06 asked for a treaty; I offered one this turn.
+# Economic 4: trade_deal 1, fund_programme health 1 (amount 3), cyber_defence 2. Diplomatic 4: propose_treaty X07 2, propose_treaty X06 2. Military 2 unspent.
+# Debt 57.8 percent, yield 3.47, rating A, unrest 15.1. Stock index 91.0 after a drain on Kestria's treasury. I am not trading bonds or shorting this turn.

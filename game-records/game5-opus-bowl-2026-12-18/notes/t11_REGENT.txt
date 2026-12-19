@@ -1,0 +1,5 @@
+TURN 11
+ACTION down_a_satellite target=X04
+ACTION frame_a_country target=X04 blame=X03
+ACTION skim target=X04
+# Turn 11: my reach in X04 passed forty. Blind it too and pin its partner loss on X03, its anchor partner; take a cut while it is down.

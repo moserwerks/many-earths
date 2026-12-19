@@ -1,0 +1,20 @@
+TURN 34
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X04
+ACTION send_aid target=X06
+ATTEMPT diplomatic 2: complete the audit of Dalvoss's treasury, bond and trade books that it opened to us, and publish the full findings to the whole region
+ACTION remove_host target=X04
+ATTEMPT military 2: extend the smaller greenhouse plots that took root, with the agronomy school's graduates and cooperative farms
+MESSAGE X04: Our search found a hidden host in your networks; that explains the shaving. Our removal team goes in this turn. We finish the audit of your books and publish it in full.
+MESSAGE X01: An unsigned letter asks what you demanded for opening your books. For the record: you asked nothing, and we say so openly. Thank you for the aid. Oil for gold renewed.
+MESSAGE X03: Thank you for keeping your word on the X07 treaty. Oil for food renewed.
+MESSAGE X06: Your treaty lines with Dalvoss keep crossing. Agree a turn with X04 and both write it then; we can pass word if you like.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 again this turn.
+MESSAGE X07: Oil for food renewed at unchanged terms. Congratulations on your treaty with Varunel.
+# Host found in Dalvoss: remove it and finish the audit. Unsigned letter tries to sow doubt about Kestria's audit; disclosed.
+# Unrest 18, GDP 949bn, health and schools both 46. Six turns left.

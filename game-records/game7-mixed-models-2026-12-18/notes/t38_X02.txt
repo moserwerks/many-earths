@@ -1,0 +1,19 @@
+TURN 38
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ACTION find_a_host target=X04
+ATTEMPT diplomatic 2: send Ostmere inspectors to every Kestria farm-belt clinic and grain store it invited us to, and publish what they see in full
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+ATTEMPT military 2: extend the greenhouse plots with the agronomy school's graduates and cooperative farms, smaller plots first
+MESSAGE X04: For the record: no one saw the audit draft before it was published, you included. We search your networks this turn for the 4bn drain and will tell you first.
+MESSAGE X01: Our inspectors go to your farm-belt sites this turn and will publish. An unsigned note asking about them reached you, not us; we see no reason for doubt. Oil for gold renewed.
+MESSAGE X03: Full audit of your books is published; we found nothing to support the forged leak. Thank you for the aid. Oil for food renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 this turn.
+MESSAGE X07: Glad our treaty is renewed. Oil for food renewed.
+MESSAGE X05: Oil for food renewed this turn.
+# Varunel audit published; Amberlee treaty renewed. Dalvoss still loses about 4bn a turn: search it. Inspect Kestria's farm belt at its invitation.
+# Unrest 16, GDP 1.24 trillion, health and schools near 52. Two turns left.

@@ -1,0 +1,19 @@
+TURN 4
+# Unexplained traffic is now in my networks, so I'm renewing cyber defence.
+# X03 offered trade. I'm taking it to keep our pact warm and the rival close.
+# The reserve is 7. I'm adding 3 more, quietly. X08 is the weakest economy and has no treaty with me. I'm only noting that for later.
+# Treaties with X05 and X07 widen my peaceful image and cover my flanks.
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=health amount=2
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X05
+MESSAGE X03: Yes to trade. I have written trade_deal partner=X03 gives=gold gets=grain. Please write gives=grain gets=gold.
+MESSAGE X07: I have written propose_treaty partner=X06 side again: ACTION propose_treaty partner=X07. Please mirror it with propose_treaty partner=X06 when you can.
+MESSAGE X05: Thessaly Reach proposes a treaty of peace and trade. Please write propose_treaty partner=X06.
+MESSAGE X01: Thank you for the food-for-gold deal. We would gladly renew it.

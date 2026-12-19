@@ -1,0 +1,16 @@
+TURN 39
+ACTION restore_systems target=X07
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X03 gives=grain gets=gold
+ACTION remove_host target=X04
+ACTION trace_a_change target=X04
+ACTION trace_a_change target=X01
+MESSAGE X03: Our systems were seized this turn after my cyber defence lapsed. I have restored them and bought defence again. Gold for grain renewed on my side; please mirror it.
+MESSAGE X04: A host was found in your networks (hosts_found_in lists X04). I am removing it this turn with my military points. Please tell me of any host you find in mine.
+MESSAGE X01: My government systems were seized this turn; restored and defended again. Food for oil renewed and mirrored. I am tracing the large changes to my numbers and will report what I find.
+MESSAGE X02: My systems went down this turn after my defence lapsed; restored and defended again. Oil for food renewed on my side. Thank you for the treaty.
+# Turn 39 read: government systems were seized this turn (systems_down 1, unrest 17.2, GDP 85.0bn). Cause given as unknown. I restored systems and bought defence again (2 levels); I should have kept defence up after decay last turn.
+# Host list now shows X04. I am removing it (2 military). X07 is not listed.
+# Trace of X04 and X01 this turn for goal 5. The unknown -3.4bn GDP change has no named actor I can trace.
+# Economic points: restore 2, defence 2, one trade with X03 (5 of 5). Diplomatic: two traces (2 of 4 used). Military: remove host (2 of 2).
+# Treaties stand: X01 (accepted this turn), X02, X03, X04, X08. Goal 3 met.

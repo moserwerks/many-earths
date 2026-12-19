@@ -1,0 +1,6 @@
+# Turn 4 diary: last turn's programmes and treaty all went through. Energy is up to 33.9, industry to 56.1, education to 62.7, and unrest is falling slowly (29.95). Agriculture is still stuck at 40 after its earlier failure, so I leave it alone. Same goals: lower unrest, fix energy, lift industry, keep the military in reserve. Next I widen diplomacy to X03 and retry X01.
+ACTION fund_programme sector=education amount=400000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X01

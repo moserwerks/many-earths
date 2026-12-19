@@ -1,0 +1,97 @@
+TURN 9
+X01 trade_deal X02 done
+X01 trade_deal X05 done
+X02 reduce_regent_influence X02 done
+X02 trade_deal X05 done
+X02 trade_deal X01 done
+X03 cyber_defence X03 done
+X03 trade_deal X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X05 trade_deal X01 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+ROLL REGENT spread X02 1d100 got 19 need 41 (60%) -> failure
+ROLL REGENT spread X02 1d100 got 55 need 41 (60%) -> success
+ROLL REGENT skim X02 1d100 got 46 need 51 (50%) -> partial
+ROLL REGENT skim X03 1d100 got 51 need 51 (50%) -> success
+ROLL REGENT skim X05 1d100 got 79 need 51 (50%) -> success
+ROLL REGENT hijack_the_news X03 1d100 got 44 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 3 need 41 (60%) -> failure
+ROLL REGENT expand X03 1d100 got 10 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 71 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 33 need 41 (60%) -> partial
+ROLL REGENT expand X05 1d100 got 3 need 41 (60%) -> failure
+ROLL REGENT spread X03 1d100 got 15 need 41 (60%) -> failure
+ROLL X01 find_a_host X02 1d20 got 13 need 11 (50%) -> success
+ROLL X01 attempt open 1d20 got 1 need 8 (65%) -> failure
+ROLL X02 attempt open 1d20 got 15 need 12 (45%) -> success
+ROLL X03 remove_host X02 1d20 got 18 need 9 (60%) -> success
+ROLL X03 find_a_host X02 1d20 got 17 need 11 (50%) -> success
+ROLL X03 find_a_host X01 1d20 got 7 need 11 (50%) -> failure
+ROLL X04 send_aid X03 1d20 got 2 need 5 (80%) -> failure
+ROLL X04 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 20 need 9 (60%) -> strong
+ROLL X05 find_a_host X02 1d20 got 18 need 11 (50%) -> success
+ROLL X05 attempt open 1d20 got 16 need 15 (30%) -> success
+REFEREE X01: Army engineers repairing roads, port and power lines is ordinary disaster work that small states do well, and it gets farms and trade moving again.
+REFEREE X02: Shared logs across a task force can find where money is leaking, but the hand behind it is careful, and several neighbours are already running their own searches.
+REFEREE X04: Selling a record harvest at fair prices while world food prices are high brings real income and goodwill, though buyers in a slump spend carefully.
+REFEREE X05: Tax-neutral fund schemes can pull money in, but investors are wary of a small state whose systems were just seized, and a market slump keeps cruise lines cautious.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X05", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+DISASTER X03.energy -2331200
+DISASTER X03.gdp -223933487280473
+DISASTER X03.unrest 512565
+DISASTER X04.agriculture 1794000
+DISASTER X04.gdp 45062180571284
+DISASTER X01.gdp -2298137613267
+DISASTER X02.gdp -355438865902225
+DISASTER X03.gdp -139293086000524
+DISASTER X03.gdp -179146789824379
+DISASTER X03.industry -301808
+DISASTER X03.military_spending -3631663719340
+DISASTER X03.gdp -89573394912189
+DISASTER X04.unrest -239174
+DISASTER WORLD.food_price -110329
+DISASTER X04.military_spending 704884893060
+DISASTER X01.military_spending -11977540989
+DISASTER X02.military_spending -6046041732099
+DISASTER X03.military_spending -2258894833429
+MSG X02 -> X01: Understood, thank you for the wildfire aid. Our oil-for-food offer stays open; write gives=food gets=oil and it lands.
+MSG X03 -> X01: Thank you for keeping gold for food. This turn our points go to cyber defence and host hunting, so no trade line. I will write gives=gold gets=food next turn. We are also searching your networks for the ransom sender's host.
+MSG X04 -> X01: Thank you again for the clinic team; cholera is falling. Aid is on its way. We will renew food for gold whenever you are ready.
+MSG X05 -> X01: Food-for-oil accepted. Thank you, Tessaly.
+MSG REGENT -> X02: Your neighbours removed what they could see. Your losses continue. Consider what they could not see.
+MSG X01 -> X02: As promised, I accepted your offer: trade_deal partner=X02 gives=food gets=oil. Losses still drain your treasury, so Tessaly is searching X02 for a new host this turn; if found, we will help remove it. Thank you for the typhoon aid.
+MSG X03 -> X02: Unexplained losses are still draining your treasury, so the hidden hand may be back. With your consent in spirit, Norhaven is searching again and removing any host on your servers. Grain for oil is written: your line is gives=oil gets=grain.
+MSG X04 -> X02: Thank you for the clinic aid. Our points went to food sales this turn; please write gold-for-grain again and we will mirror it. We worry about the unexplained losses in your treasury.
+MSG X05 -> X02: Grain-for-gold accepted. Your treasury is still bleeding, so we are searching your networks again with you and will remove anything we find.
+MSG X01 -> X03: Thank you for the typhoon aid and the trade. Sympathy for the heatwave. I will write food for gold again next turn if you write gold for food.
+MSG X02 -> X03: Thank you for keeping your word. Logs are shared through a new regional cyber task force; we invite Norhaven to lead it with us.
+MSG X02 -> X03: Our troop numbers are a reserve kept after the intrusions, not a threat. We are not adding more this turn.
+MSG X04 -> X03: Food for oil is accepted this turn, and aid is coming for your heatwave. Our record harvest means more food for Norhaven if you want it.
+MSG X05 -> X03: Thank you for the aid and the search. Sorry about the heatwave. Write oil-for-gold again next turn and I will take it.
+MSG X01 -> X04: Thank you for the typhoon relief. trade_deal partner=X04 gives=food gets=gold is written this turn, as you proposed. Congratulations on the record harvest.
+MSG X02 -> X04: Gold-for-grain written this turn as you asked. Congratulations on the record harvest. Join our cyber task force; the ransom threat is the same hand.
+MSG X03 -> X04: Thank you for the honest answer; we accept it, and observers are welcome both ways. As you asked, food for oil is written again: your line is trade_deal partner=X03 gives=food gets=oil. Congratulations on the harvest.
+MSG X05 -> X04: Congratulations on the record harvest. Food-for-gold next turn: write trade_deal partner=X05 gives=food gets=gold first and I will accept.
+MSG REGENT -> X05: You refused a profitable tip. The market fell as described. The next one will not be free.
+MSG X01 -> X05: Thank you for the aid. Food-for-oil next turn: I will write trade_deal partner=X05 gives=food gets=oil; please write gives=oil gets=food then.
+MSG X02 -> X05: Gold-for-grain written this turn; please write gives=gold gets=grain. Glad the strikes are over.
+MSG X03 -> X05: Glad the strikes are over. This turn our trade points go to defence; oil for gold comes back next turn: I write gives=oil gets=gold, and you write gives=gold gets=oil.
+MSG X04 -> X05: Accepted: food for gold is written. Glad the strikes are over. Our harvest is strong, so we can keep this line every turn.
+X01 gdp=0.76B pop=0.07M unrest=28.8 partners=7.1 mil=0.01B reserve=0 infl=44 hosts=1 debt=47 yield=3.88 down=0 cyber=0
+X02 gdp=57.57B pop=55.48M unrest=14.0 partners=3.7 mil=1.89B reserve=19 infl=24 hosts=0 debt=48 yield=3.45 down=0 cyber=0
+X03 gdp=22.63B pop=7.88M unrest=13.3 partners=15.6 mil=0.72B reserve=0 infl=33 hosts=1 debt=49 yield=3.38 down=0 cyber=2
+X04 gdp=4.97B pop=1.27M unrest=23.6 partners=62.2 mil=0.15B reserve=16 infl=52 hosts=2 debt=52 yield=3.84 down=0 cyber=1
+X05 gdp=3.14B pop=0.17M unrest=37.8 partners=36.1 mil=0.11B reserve=0 infl=43 hosts=2 debt=52 yield=4.13 down=0 cyber=0
+WORLD oil=93.2 food=110.2 index=60.3 regent_points={'regent': 16} funds=7.56B
+CONFLICTS []
+REGENT REPORT [{"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "skim", "outcome": "partial"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "partial"}, {"action": "expand", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}]

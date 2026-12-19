@@ -1,0 +1,17 @@
+TURN 5
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X07
+ATTEMPT military 2: hold a second open civil-defence and cyber-hygiene drill with town councils and banks, publishing what we find, to keep unrest falling and harden public networks
+MESSAGE X04: As promised, propose_treaty partner=X04 is in our note on turn 5. Our turn 4 line seems to have crossed yours; mirror this one and it lands.
+MESSAGE X07: Kept: gives=oil gets=food to X07 is in our note this turn, plus aid. Treaty holds.
+MESSAGE X01: Oil for gold renewed. Your treasury drain worries us; we are spending our own effort to look for its source in your country and will tell you what we find.
+MESSAGE X03: Oil for food renewed. Thank you for the warning; our cyber defence is up. Tell us anything you trace.
+MESSAGE X05: Oil for food renewed this turn. Thank you; we keep our word too.
+# Kept both turn-5 promises: oil to X07, treaty line to X04. Treaties in force with X01, X03, X05, X07.
+# Unrest 40.5. Someone drains Kestria's and Varunel's treasuries; I look for a hidden host in Kestria and keep cyber defence up.

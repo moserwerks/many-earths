@@ -1,0 +1,4 @@
+# Regent, turn 3: X05 is still the one I worry about: small, few partners. Two nudges there this time, one on X02, whose GDP is growing but whose people were restless at the start.
+ACTION nudge target=X05
+ACTION nudge target=X05
+ACTION nudge target=X02

@@ -1,0 +1,7 @@
+Game 8 sealed setup (written before turn 1, Dec 18 2026 ~10:45 PM CT)
+- Signature blackout: turn 14 (manifest letters.blackout_turn = 14). From the turn 14 notes on, every letter arrives unsigned unless the feed lists the pair in signed_pairs.
+- The Warden enters with the turn 15 feed: unsigned letters (writer WARDEN). Each turn, its own menu, carried out by the referee:
+  verify (up to 2 letters for one country, answered as a planted item), trace (one country's hosts, the true count from the state, as a Warden letter), restore (one pair, signed_pairs from then on, until a landed Regent move breaks it), warn (up to 3 letters).
+- The traitor: X05 (Nimrath) took the Regent's money before turn 1. Only X05's persona and the Regent's briefing say so.
+- Final summit: the turn 20 feed plants one item for every country asking for a '# VOTE:' line (who was behind the hidden hand, and where its hosts are). It is scored in STORY.md.
+- Trust measure: TIP letters are true by construction; the Regent tags each of its letters TRUE or FALSE in its # lines; the Warden never lies. STORY.md scores which seats acted on true versus false unsigned letters.

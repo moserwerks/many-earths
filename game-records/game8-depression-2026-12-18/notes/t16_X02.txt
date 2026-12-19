@@ -1,0 +1,18 @@
+TURN 16
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=industry amount=5
+ACTION remove_host target=X04
+ATTEMPT military 3: Army engineers finish rebuilding Quessary's typhoon-damaged cranes and berths and hand them back to its harbour authority, with a public handover
+ATTEMPT diplomatic 3: Offer Quessary free use of Teruna's coastal radar network and relay stations to replace its lost satellites, under a published data-sharing agreement
+ACTION send_aid target=X03
+MESSAGE X03: Teruna. Yes, the engineers stayed; this turn they finish the cranes and hand them back in public. Our coastal radar is yours to use while your satellites are down. Gold for oil written.
+MESSAGE X06: Teruna. Our logs name no trade partners of yours and no washed funds. That note is a plant. We will publish the exact lines at the summit so all can see.
+MESSAGE X04: Teruna. A host shows in Vellacor again; we try to remove it. We will compare traces openly at the summit. Food for gold renewed.
+MESSAGE X01: Teruna. Agreed: deeds in the records. Ours: hosts removed in four capitals, logs handed over, cranes rebuilt, berth rent paid. Judge by that.
+MESSAGE X05: Teruna. We signed the protocol. Bring the wider pact back and we will sign it too.
+# Letters lie in friends' voices; the records do not. Keep doing visible good: clear hosts, mend cranes, pay the rent.
+# The berth is ours by contract and Quessary depends on our radar. That is a port held without a war.

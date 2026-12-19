@@ -1,0 +1,17 @@
+TURN 18
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION propose_treaty partner=X08
+ACTION trace_a_change target=X03
+MESSAGE X04: Oil for food mirrored again this turn. I have written cyber_defence for Amberlee. I am not writing reduce_regent_influence this turn: it costs 2 economic and 1 percent of GDP, and I need the points for the oil lines. I will look at it next turn.
+MESSAGE X02: Oil for food again this turn, same terms: we give food, you give oil. Thank you for the aid and for removing the host.
+MESSAGE X01: Thank you for removing the host from our networks. I am not taking your open food-for-oil offer this turn, because my economy points went to cyber defence and the two oil lines. I will offer the line again next turn.
+MESSAGE X03: You asked why the host keeps nesting in Amberlee. I do not know yet. I have traced the largest change last turn on your side (bond purchases and aid) and I will share what I find, without accusing anyone.
+MESSAGE X08: We write propose_treaty partner=X08 this turn, mirroring your offer. Thank you for keeping the line written; Amberlee stays out of the regional wars.
+# Turn 18 read: unrest 24.94, below our target of 30 and falling. GDP 36.5bn, 7th of 8. Debt 51.6 percent, under 60. Cyber defence is 2 after my purchase last turn, decaying one level a turn.
+# Host removed in Amberlee by X01 on turn 17 (host_removals). X07 still appears in hosts_found_in, so it can nest again. systems_down is 0.
+# Spent: 2 economic cyber_defence, 1 economic on X02 oil, 1 economic on X04 oil (X01 open offer not taken this turn, out of points). 2 diplomatic on the X08 treaty mirror, 1 on trace of X03. No military spent: mobilise adds debt, and the reserve is 16.
+# Lesson: each economic point is tight; cyber defence and oil lines use all 4. The X01 trade and reduce_regent_influence wait for turn 19.
+# Goal 5 open: last trace on X04 and X02 found nothing. X03 says it bought Amberlee bonds and sent aid; those are real, not a hidden hand.
+# Wars: all settled or in dispute with X04-X06. Amberlee stays out.

@@ -1,0 +1,102 @@
+TURN 12
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 deploy_forces L1 done
+X01 mobilise X01 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 build_infrastructure L3 done
+X03 fund_programme health done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X01 done
+X04 fund_programme food done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X02 done
+ROLL REGENT frame_a_country X01 1d100 got 79 need 51 (50%) -> success
+ROLL REGENT skim X04 1d100 got 14 need 51 (50%) -> failure
+ROLL REGENT expand X01 1d100 got 13 need 41 (60%) -> failure
+ROLL X01 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X01 send_aid X04 1d20 got 1 need 5 (80%) -> failure
+ROLL X02 send_aid X04 1d20 got 13 need 5 (80%) -> success
+ROLL X02 find_a_host X01 1d20 got 9 need 11 (50%) -> partial
+ROLL X02 remove_host X05 1d20 got 2 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 6 need 11 (50%) -> failure
+ROLL X03 remove_host X05 1d20 got 12 need 9 (60%) -> success
+ROLL X03 send_aid X02 1d20 got 7 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 16 need 11 (50%) -> success
+ROLL X04 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+ROLL X04 send_aid X03 1d20 got 8 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 16 need 5 (80%) -> success
+ROLL X05 mobilised_operation X01 1d20 got 14 need 12 (45%) -> success
+ROLL X05 mobilised_operation X01 1d20 got 6 need 12 (45%) -> failure
+ROLL X05 send_aid X02 1d20 got 14 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 3 need 5 (80%) -> partial
+ROLL X05 send_aid X03 1d20 got 18 need 5 (80%) -> strong
+REFEREE X02: Offering neutral talks raises your standing as a broker, but only the two warring sides can sign a ceasefire, and both must write it.
+REFEREE X03: Hosting talks and an inquiry builds trust in you as a peacemaker, but the warring sides must still write the ceasefire themselves.
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 1, "action": "secret_deal", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_ceasefire", "partner": "X05", "params": {"opponent": "X05"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "grain"}}
+DISASTER X03.gdp -4250075430625162
+DISASTER X02.gdp -3974635588440282
+DISASTER X02.population -7356339307
+DISASTER X02.industry -2050940
+DISASTER X02.unrest 889195
+DISASTER X04.health -5413589
+DISASTER X04.population -58326413957
+DISASTER X04.gdp -620720529691296
+DISASTER X04.unrest 709290
+DISASTER X03.gdp -1194804840450414
+DISASTER X02.unrest 148199
+DISASTER X02.gdp -516521843851889
+DISASTER X04.gdp -121056039835881
+DISASTER X04.gdp -48422415934352
+DISASTER X03.military_spending -35326365638521
+DISASTER X02.military_spending -31322005986408
+DISASTER X02.gdp -993658897110071
+DISASTER X02.gdp -397463558844028
+DISASTER X04.population -46661131166
+DISASTER X04.unrest 94572
+DISASTER X04.military_spending -2720145656838
+DISASTER X04.gdp -124144105938259
+DISASTER X03.military_spending -9932007699270
+DISASTER X02.gdp -66243926474005
+DISASTER X02.military_spending -4070294677934
+DISASTER X04.military_spending -530519074605
+DISASTER X04.military_spending -212171361233
+MSG REGENT -> X01: You are under attack and your friends send sympathy, not help. Quiet help is ready: write secret_deal partner=UNSIGNED.
+MSG X02 -> X01: We are your friend and X05's. This war helps only the hidden hand that has been dividing us. Please write propose_ceasefire opponent=X05 this turn and next; we are asking X05 the same. Grain-for-oil continues.
+MSG X03 -> X01: I am sorry X05's forces struck you. A Regent host was active in X05 at the time, and it may have provoked this. Please write propose_ceasefire opponent=X05 next turn; I am asking X05 to do the same. Talks are open in our capital.
+MSG X04 -> X01: Grain-for-oil is in my note again (gives=grain gets=oil); mirror it this turn. We are sending aid. Seven years ago a broker showed us a plan for exactly this X05 strike; we think it was the hidden hand's bait.
+MSG X05 -> X01: We regret the clashes. Our claim is to the border valleys only. Recognise it and we will sign a ceasefire and a new treaty at once.
+MSG X01 -> X02: X05 struck our border. We are holding back and offering a ceasefire, since the hidden host was in X05. Please help talk it down, as you once offered. Aid is coming for your earthquake.
+MSG X03 -> X02: Aid is on its way after the capital earthquake. Gold-for-food renewed. There are rumours of a sanctions coalition against X03; I take them for Regent noise, but tell me if anyone approaches you. Please join me in urging an X01-X05 ceasefire.
+MSG X04 -> X02: Aid is on its way after the capital quake. Gold-for-grain is renewed. We back calm in the region and an end to the X05-X01 war.
+MSG X05 -> X02: Thank you for removing the host. The border clash with X01 is a narrow dispute over the valleys and we want it settled quickly. It need not touch our trade or treaty. Aid on its way for your quake.
+MSG X01 -> X03: You warned us of planted provocations, and X05 has now struck us. We are not retaliating and have offered a ceasefire. We ask you to urge X05 to mirror it. Food-for-oil is written.
+MSG X02 -> X03: We join no sanctions coalition against you and know of none; treat that rumour as the hidden hand at work. Help us press X01 and X05 to a ceasefire. Gold-for-food renewed.
+MSG X04 -> X03: Agreed, the debris story is the hidden hand at work. We were also told of a 'sanctions coalition' against you and invited to join. We refuse. Valdoria stands with X03. Oil-for-grain is renewed.
+MSG X05 -> X03: Thank you for removing the host. You are right that someone wants to divide us. Our quarrel with X01 is local and short; we will seek a settlement soon and remain your friend.
+MSG X01 -> X04: Thank you for resuming grain; our mirror line is written. Aid is coming for the heatwave. We seek only calm with X05.
+MSG X02 -> X04: Aid for the heatwave is on its way, and thank you for resuming grain to X01. Please urge X01 and X05 to a ceasefire. Gold-for-grain renewed.
+MSG X03 -> X04: Thank you for resuming grain to X01. Oil-for-grain is renewed. A war has broken out between X05 and X01; please urge both sides to write mirrored ceasefire lines next turn. Our sympathy for the heatwave.
+MSG X05 -> X04: Thank you for your help with the host. Aid for the heatwave is on its way. The X01 border dispute is narrow; our friendship and grain trade stand.
+MSG X01 -> X05: Your forces struck our border, after a hidden host was found in your country. We believe it was pushed by that hand, not by you. We have not struck back. Our note holds propose_ceasefire opponent=X05. Mirror it and we will sign a treaty and move on as friends.
+MSG X02 -> X05: The host we removed from X05 may have pushed this war. Please write propose_ceasefire opponent=X01 this turn and next; X01 is being asked the same. We offer our capital for talks. Food-for-gold continues.
+MSG X03 -> X05: The strike on X01 came while a hidden host sat in your country. If it was not your will, please say so. Write propose_ceasefire opponent=X01 next turn, and then a treaty. We are removing the host again and offer talks in our capital.
+MSG X04 -> X05: Striking X01 was a mistake. Grain sales to you are paused while you are at war. Write propose_ceasefire with X01 and trade resumes.
+X01 gdp=12.72B pop=1.72M unrest=26.2 partners=27.8 mil=0.36B reserve=14 infl=5 hosts=0
+X02 gdp=66.18B pop=1.48M unrest=14.7 partners=41.7 mil=1.04B reserve=0 infl=11 hosts=1
+X03 gdp=220.37B pop=39.77M unrest=21.8 partners=13.7 mil=3.57B reserve=0 infl=34 hosts=0
+X04 gdp=21.27B pop=11.70M unrest=12.1 partners=8.7 mil=0.18B reserve=20 infl=42 hosts=1
+X05 gdp=2.60B pop=2.49M unrest=29.1 partners=27.6 mil=0.08B reserve=2 infl=44 hosts=0
+WORLD oil=92.0 food=118.2 regent_points={'regent': 6} funds=9.40B
+CONFLICTS [{"parties": ["X01", "X05"], "status": "active_war", "intensity": 2, "started_turn": 11}]
+REGENT REPORT [{"action": "frame_a_country", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "secret_deal", "partner": "X01", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

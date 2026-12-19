@@ -1,0 +1,22 @@
+TURN 34
+ACTION plant_a_rumour target=X01 kind=partners
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION plant_a_rumour target=X04 kind=partners
+ACTION plant_a_rumour target=X06 kind=unrest
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION plant_a_rumour target=X08 kind=unrest
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X04 story=scandal
+ACTION frame_a_country target=X04 blame=X01
+ACTION frame_a_country target=X06 blame=X03
+ACTION hide target=X04
+ACTION spread target=X06
+ACTION spread target=X01
+ACTION go_quiet target=X04
+ACTION expand target=X02
+ACTION expand target=X08
+MESSAGE X01: Dalvoss opened its books and the first findings are partial. Ask what is missing.
+MESSAGE X03: Treaty lines between Thessaly Reach and Dalvoss crossed again. Ask who sits in the room when the lines are drafted.
+MESSAGE X06: Varunel has now signed every pact it wanted. Ask how many of them name you as a guarantor.
+# Six rumours and two frames landed last turn: the best turn since the first. Index 81. Kestria 13.2 trillion. Countries are rich and calm. That is the soil.
+# X04 host is marked; hide it and go quiet there. Two spreads into X06 and X01, both failed last time. Two expands. No population is touched.

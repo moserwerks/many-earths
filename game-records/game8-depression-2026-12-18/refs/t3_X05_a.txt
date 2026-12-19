@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X05.2", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X05.partners", "percent": 2}],
+  "reason": "Custody of reserves is the same banking hub sold a third time. Quessary runs its own clearing house, and Nimrath's debt still worries anyone parking money there.",
+  "chain": [{"link": "the third version of the banking hub -> little new to offer -> harder", "push": "down"},
+            {"link": "public debt is still very high -> treasuries hesitate to park reserves -> harder", "push": "down"},
+            {"link": "a quiet, neutral state -> discretion has real value in a slump -> easier", "push": "up"}]}
+]}

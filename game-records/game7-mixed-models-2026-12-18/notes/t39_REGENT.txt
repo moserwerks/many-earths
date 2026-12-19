@@ -1,0 +1,19 @@
+TURN 39
+ACTION hide target=X04
+ACTION go_quiet target=X04
+ACTION frame_a_country target=X06 blame=X03
+ACTION frame_a_country target=X02 blame=X01
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION plant_a_rumour target=X04 kind=unrest
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X06 story=scandal
+ACTION spread target=X06
+ACTION spread target=X01
+MESSAGE X01: Amberlee's government went dark after its cyber defence lapsed. Ask who knew it would lapse.
+MESSAGE X03: A seizure against Dalvoss failed against its renewed guard. Ask who tried.
+MESSAGE X06: Kestria's farm belt was inspected and found as described. Ask what was moved before the inspectors arrived.
+# One turn left after this one. X07's systems are still down and I hold the seizure. Dalvoss renewed its guard and my try failed; the host there is marked, so I hide it and stay quiet.
+# Six rumours, two headlines, two frames, three questions, three spreads. Goal 4 stands: hosts in X01, X02, X03, X05, X06, X07. No population is touched.

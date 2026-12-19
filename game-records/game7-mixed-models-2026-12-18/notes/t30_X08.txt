@@ -1,0 +1,12 @@
+TURN 30
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirrored your acceptance this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X01: Mirroring your treaty line this turn: propose_treaty partner=X01. Thank you.
+MESSAGE X03: Mirroring your renewed pact this turn: propose_treaty partner=X03. Peace and trade between us.
+# Turn 30, 2085. We are 8th of 8 at 28.3bn, up 25.2 percent since the start. X01 leads at 10,088bn; X03 second at 1,319bn; X04 third at 827bn; X02 fourth at 695bn.
+# The index recovered from 59 to 66. Economic 4 spent on trade, industry and cyber_defence, so no bond buy. Hosts found in X01 and X06, not in us.
+# X02's treaty landed last turn, so no renewal this turn. Diplomatic 5: propose_treaty X01 and X03 (4), 1 held back. Military 2 unspent.

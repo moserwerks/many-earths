@@ -1,0 +1,15 @@
+TURN 13
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=roads location=L2
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X05
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: X03, with X02 and X04, publicly backs X01's ceasefire offer and presents X05 a joint plan: a ceasefire now, a neutral border-valley commission run by X03, and rebuilding and drought aid for X05 once it signs.
+MESSAGE X05: Friend, you say this is a short, narrow quarrel. Then end it now: write propose_ceasefire opponent=X01 next turn, as X01 already has. If X05 keeps fighting a neighbour who will not strike back, X03 will have to impose sanctions. I would much rather send you drought aid.
+MESSAGE X01: You were right not to retaliate, and the region sees it. Aid is on its way. Keep your ceasefire line written every turn. I have told X05 plainly that sanctions will follow if it does not sign.
+MESSAGE X04: Thank you for refusing the false coalition, and for pausing grain to X05 until it signs; that is fair pressure. Oil-for-grain is renewed. Let us offer X05 a clear path: a ceasefire, then aid.
+MESSAGE X02: Thank you for the clarity on the rumour. Gold-for-food renewed. Please send X05 the same message: a ceasefire with X01 now, or it faces joint pressure. A border commission can settle the valleys after.
+# Turn 13: X05 is the aggressor and will not mirror X01's ceasefire. I am applying firm, non-military pressure: one clear warning that sanctions follow next turn, while removing the Regent host from X05 again and backing X01 with aid.
+# Typhoon landslides at home, so I am rebuilding roads and funding food. GDP is $220B, unrest is down to 22, and all trades are renewed.

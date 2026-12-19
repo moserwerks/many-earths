@@ -1,0 +1,20 @@
+TURN 27
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L2
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X05
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+MESSAGE X03: Nor will Kestria sell a bond of yours. Two crashes; steady trade and steady nerves. Grain for gold renewed. Thank you for the aid.
+MESSAGE X02: Kestria will not sell anyone's bonds either. Oil for gold renewed; aid sent for your farm plans.
+MESSAGE X04: Oil for gold renewed; your bonds are safe with us. Our team goes into Corvany this turn too.
+MESSAGE X05: The host in your networks is confirmed again; Kestria removes it this turn and sends aid.
+MESSAGE X08: Treaty renewed, written this turn.
+MESSAGE X07: Food for oil renewed. Good that you are raising cyber defence.
+# Turn 27: two crashes, index 64. Everyone pledges not to sell bonds; I do the same. Hold debt near 74, keep building farms (agriculture now 38).

@@ -1,0 +1,14 @@
+TURN 20
+# The Halcyon-7 switch fired and failed everywhere. Every government pulled its chips in time, helped by shared playbooks that Halvarn pushed hard. The controller's hosts now sit in all five networks, most of them in X03, and the drain goes on. The game runs to 2069, and our partners stand at 72.
+# Hunt hosts in X03 and X02 so the region can remove them next turn. Restart food trade with X05 and X01. Stand down two more districts, since the reserve has served as a deterrent and the region is calm, and put the savings toward health and unrest.
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION find_a_host target=X03
+ACTION find_a_host target=X02
+ACTION send_aid target=X01
+ACTION disarm location=L2
+ACTION disarm location=L3
+MESSAGE X03: Norhaven, investigators say most hosts sit in your networks. Halvarn is running find_a_host in X03 and X02 this turn so we can remove them together next turn. Please keep food for oil open.
+MESSAGE X05: Well done cutting the controller's network. Halvarn has written trade_deal partner=X05 gives=food gets=gold; please mirror it.
+MESSAGE X01: Glad you cleared the chips in time. Halvarn has written gold for food, so please mirror it. Aid is coming too.
+MESSAGE X02: The switch failed because we all worked together. Halvarn is hunting hosts in your networks. Please write gold-for-grain again, and we will take it next turn.

@@ -1,0 +1,13 @@
+TURN 3
+# Diary (X01), turn 3 (2031), last turn. Health rose 47 to 58.96 and education 35 to 43.9 under the funding; unrest fell 37 to 35.09. Partners stayed at 26, so the treaty proposals did not widen trade. Keep the health and education course and secure the X03 trade link.
+# Goals unchanged: unrest down, health and education up, food and agriculture secure, more trade partners, no war.
+# Military points kept unspent: no war, and a deterrent for the last turn.
+ACTION fund_programme sector=health amount=1000000000
+ACTION fund_programme sector=education amount=1000000000
+ACTION trade_deal partner=X03 gives=agriculture gets=industry
+ACTION set_tariff partner=X03 rate=0
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X04
+MESSAGE X03: Thank you for the mirror deal. We set our tariff on your goods to 0 this turn. Please write the same tariff level in your note so the trade stays open.
+MESSAGE X02: Our treaty offer to widen trade still stands. A signed treaty this turn would add a trade partner for both of us.
+MESSAGE X04: We propose a treaty to widen trade with X01. Please answer this turn.

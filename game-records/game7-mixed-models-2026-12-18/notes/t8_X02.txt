@@ -1,0 +1,18 @@
+TURN 8
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION remove_host target=X08
+ACTION find_a_host target=X06
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X08
+ATTEMPT military 2: extend the armed forces' free network-security service for schools and councils to the whole country, with open public reports, to keep unrest falling
+MESSAGE X08: Our investigators found a hidden host in your networks. We try to remove it this turn at our own cost, and sent aid. We wrote propose_treaty X08; mirror with propose_treaty X02 if you wish.
+MESSAGE X04: We found the host in Moravel (X08) and try to remove it this turn. X06 showed nothing; we search again. What did your X08 search find?
+MESSAGE X01: Thank you for the aid. Plainly: no economic points for our oil renewal to you this turn; it returns on turn 9. The treaty holds.
+MESSAGE X03: Oil for food mirrored this turn. Thank you for opening your networks. We agree the rumour and the unsigned letter came from the same hand.
+MESSAGE X07: Kept: oil for food to X07 is in our note on turn 8 as promised.
+MESSAGE X05: Oil for food renewed this turn. Our treaty holds.
+# Host found in Moravel (X08): remove it and offer a treaty. Unrest down to 36; the cyber-service attempt landed strongly, repeat it.
+# Owed: oil to X01 on turn 9. The hidden hand plants rumours and unsigned letters; answer every one in the open.

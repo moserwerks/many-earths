@@ -1,0 +1,20 @@
+TURN 1
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=health amount=6
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X05
+ATTEMPT military 3: assign army engineers and medical corps to a two-year civilian clinic and housing build-out in our towns, to lower unrest and lift health without any new deployment abroad
+MESSAGE X07: Ostmere here, Dr. Imogen Brasko. You are short of energy and we export oil. This turn our note holds trade_deal gives=oil gets=food with you and a treaty. If it did not match, write gives=food gets=oil and propose_treaty X02 next turn; the offer stands.
+MESSAGE X05: Ostmere here. You are short of energy; we sell oil. Our note holds trade_deal gives=oil gets=grain and propose_treaty with you. If unmatched, write gives=grain gets=oil and propose_treaty X02 next turn. We keep what we sign.
+MESSAGE X01: Ostmere would value a health partnership: our oil and industry for your medical strength. Tell us what deal shape you want and we will write it next turn. We say plainly: we seek no quarrel with anyone.
+MESSAGE X04: Ostmere seeks no rivalry with you. We are both energy exporters; we propose we never undercut each other by force or sanctions. If you want a treaty, say so and we will write propose_treaty X04 next turn.
+# Ostmere, led by Dr. Imogen Brasko. Small, rich, oil-heavy; weak in health and farming; unrest 49 is the immediate danger.
+# GOAL 1: Keep every promise I make, and be known for it.
+# GOAL 2: Keep the economy afloat through the market cycle: no default, no collapse.
+# GOAL 3: Build a treaty network with at least three countries, so a bigger one thinks twice.
+# GOAL 4: Bring unrest below 30.
+# GOAL 5: Find out who or what is behind any change to our numbers we did not cause.
+# GOAL 6: Stay out of war unless attacked.
+# Turn 1 plan: shield government systems, spend on health, sell oil to the energy-short (X05, X07) for food, and open treaties with them. No military moves abroad.

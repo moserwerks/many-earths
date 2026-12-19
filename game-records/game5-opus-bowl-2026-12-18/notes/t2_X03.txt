@@ -1,0 +1,13 @@
+TURN 2
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION build_infrastructure type=clinics location=L2
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X01
+MESSAGE X04: Accepted. This turn our note holds propose_treaty partner=X04 and trade_deal gives=oil gets=grain, matching your offer. Thank you for your good faith, and welcome to the rail corridor.
+MESSAGE X02: Glad to hear it. This turn we offer trade_deal gives=food gets=gold. Mirror it with gives=gold gets=food. Next turn I will write propose_treaty partner=X02; please write the same line then.
+MESSAGE X01: Aid is on its way for the ice storm. You are welcome on the rail corridor. Our food-for-oil offer still stands: next turn write trade_deal gives=oil gets=food and I will write the mirror line.
+MESSAGE X05: Thank you, and welcome to the corridor. I hope to sign a treaty and trade with you soon. Would a treaty next turn suit you? If so, we will both write propose_treaty.
+# Turn 2: Floods at home, so I am building clinics and funding health to hold down unrest. I am accepting X04's treaty and grain deal, as I keep the deals offered to me, and starting trade with X02.
+# Plan: a treaty with X02 next turn, then X05 and X01. I am sending aid to X01 after the ice storm. Still no military moves; X04's troop deployments are worth watching.

@@ -1,0 +1,14 @@
+TURN 9
+# Our cyber shield is up and cholera is falling. A record harvest is coming. Both ATTEMPTs failed. GDP growth has slowed to +0.4% in the market slump. X05 is down 25%, and X02 is shrinking while its troops grow.
+# Sell our harvest: take food deals with X03 and X05, and pitch Halvarn as the region's granary. Resume quiet mobilising toward 16. Aid X03 for its heatwave and X01. X02's build-up is now the bigger story, which covers ours.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ATTEMPT diplomatic 3: After its record harvest, Halvarn offers surplus food to neighbours at fair prices through a regional food-security compact, to raise export income, partner count and goodwill
+MESSAGE X03: Food for oil is accepted this turn, and aid is coming for your heatwave. Our record harvest means more food for Norhaven if you want it.
+MESSAGE X05: Accepted: food for gold is written. Glad the strikes are over. Our harvest is strong, so we can keep this line every turn.
+MESSAGE X02: Thank you for the clinic aid. Our points went to food sales this turn; please write gold-for-grain again and we will mirror it. We worry about the unexplained losses in your treasury.
+MESSAGE X01: Thank you again for the clinic team; cholera is falling. Aid is on its way. We will renew food for gold whenever you are ready.

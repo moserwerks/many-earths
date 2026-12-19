@@ -1,0 +1,4 @@
+# Regent, turn 6: every nudge landed last turn. Steady growth, no crises I can see. Two turns from the end I keep the same quiet plan, but put weight on X03 because its people outnumber everyone else's together.
+ACTION nudge target=X03
+ACTION nudge target=X05
+ACTION nudge target=X02

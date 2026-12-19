@@ -1,0 +1,10 @@
+TURN 7
+ACTION cyber_defence target=X01
+ATTEMPT military 2: as promised to X04, our army clinic team joins a joint cholera and clean-water programme in X04's camps, bringing supplies, water purification and staff, to cut disease and build our treaty bond
+ATTEMPT diplomatic 2: Tessaly publicly refuses an anonymous ransom demand over our payroll systems, pays nothing, and shares the message and intrusion indicators with all four treaty partners to set up a regional cyber watch
+MESSAGE X02: Our treaty landed last turn, thank you. Warning: hosts of the rogue intrusion have been found inside X02, and X05 traced activity to servers there. Please run remove_host and cyber_defence. Tessaly will help if asked.
+MESSAGE X03: An unsigned sender demanded a secret ransom over our payroll. We refused and are telling every partner. Spending on cyber defence this turn, so no trade line now; I will write food for gold again next turn.
+MESSAGE X04: As promised, our clinic team joins the cholera and water programme in your camps this turn. Next turn I will write trade_deal partner=X04 gives=food gets=gold. Beware: an unsigned ransom demand reached us.
+MESSAGE X05: All our economic points went to cyber defence this turn after a ransom demand, so food-for-oil waits: I will write gives=food gets=oil next turn. Do not pay these extortionists; we refused.
+# Treaties: X02, X03, X04, X05 (all four). Unrest 31, debt 50, GDP 802m, rating up to A. X04 trade was void (they skipped).
+# Unsigned ransom demand: refused, disclosed to partners, cyber_defence up. Host found in X02. Promises for turn 8: food-for-gold to X04 and X03, food-for-oil to X05 (only 2 econ: will explain whatever I cannot fit).

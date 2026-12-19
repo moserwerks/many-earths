@@ -1,0 +1,74 @@
+TURN 22
+X01 cyber_defence X01 done
+X02 cyber_defence X02 done
+X02 fund_programme health done
+X03 reduce_regent_influence X03 done
+X04 cyber_defence X04 done
+X05 reduce_regent_influence X05 done
+ROLL REGENT hide X01 1d100 got 81 need 41 (60%) -> success
+ROLL REGENT hide X02 1d100 got 39 need 41 (60%) -> partial
+ROLL REGENT hide X03 1d100 got 53 need 41 (60%) -> success
+ROLL REGENT hide X04 1d100 got 64 need 41 (60%) -> success
+ROLL REGENT hide X05 1d100 got 80 need 41 (60%) -> success
+ROLL REGENT skim X03 1d100 got 95 need 51 (50%) -> strong
+ROLL REGENT skim X04 1d100 got 61 need 51 (50%) -> success
+ROLL X01 remove_host X05 1d20 got 8 need 9 (60%) -> partial
+ROLL X01 attempt open 1d20 got 7 need 9 (60%) -> partial
+ROLL X02 remove_host X01 1d20 got 7 need 9 (60%) -> partial
+ROLL X02 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 9 need 5 (80%) -> success
+ROLL X03 remove_host X04 1d20 got 9 need 9 (60%) -> success
+ROLL X03 find_a_host X02 1d20 got 8 need 11 (50%) -> failure
+ROLL X03 trace_a_change X05 1d20 got 5 need 9 (60%) -> failure
+ROLL X03 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X04 remove_host X01 1d20 got 16 need 9 (60%) -> success
+ROLL X04 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 attempt open 1d20 got 18 need 9 (60%) -> success
+ROLL X05 remove_host X04 1d20 got 4 need 9 (60%) -> failure
+ROLL X05 attempt open 1d20 got 15 need 9 (60%) -> success
+ROLL X05 attempt open 1d20 got 8 need 10 (55%) -> partial
+REFEREE X01: The host in your networks is already located, and the cell's pooled traces give your staff a clear signature. A small team may still miss part of it.
+REFEREE X03: Handing the pooled traces to every central bank closes the gaps a freeze could slip through. Banks move slowly, so not every account may be covered in time.
+REFEREE X04: Sharing treasury traces with all five governments helps the freeze land fully. The controller has already moved some weight, so part of the money may be out of reach.
+REFEREE X05: A five-country team purging a host that is already found is a strong plan. Rebuilding servers clean slows government systems for a while.
+REFEREE X05: Sending a joint team into a neighbour's networks with its consent is generous and practical. Working inside a foreign system with few local staff can go slowly.
+EVENT {"event": "rejected_line", "seat": "REGENT", "line": 7, "reason": "bad or missing parameters"}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+DISASTER X03.unrest -107993
+DISASTER X02.unrest -206618
+DISASTER X03.gdp 25567524701801
+MSG REGENT -> X01: You found the shape of me. A shape is not a switch.
+MSG X02 -> X01: The hunt cell found a host in Tessaly; Ostrava is writing remove_host on it this turn. Cyber defence is up here, as you advised. Oil-for-food next turn.
+MSG X03 -> X01: Thank you for repaying us. A host is found in your networks; please ask X02 or X04 to remove it now. Gold for food next turn: I will write gives=gold gets=food, and you write gives=food gets=gold.
+MSG X04 -> X01: Halvarn is removing the host in your networks this turn, and aid is coming. Food for gold in the final turn, as you proposed.
+MSG X05 -> X01: A host was found in your networks. X03 is asked to remove it and the hunt cell is sending a team. Food-for-oil next turn; this turn's points go to the hunt.
+MSG REGENT -> X02: You invaded a neighbour and called it stabilisation. I only took money.
+MSG X01 -> X02: Thank you for the oil line; this turn my points go to cyber defence as I said. Food-for-oil next turn, as promised. A host sits in X01: if you can, run remove_host on X01.
+MSG X03 -> X02: Thank you for removing the host from our networks. Grain for oil is written: your line is gives=oil gets=grain. We are searching your networks so nothing is left hiding before the bank freeze.
+MSG X04 -> X02: The controller is unmasked, and it serves no flag. Please help by writing remove_host target=X04 or target=X05 this turn. Gold-for-grain in the final turn.
+MSG X05 -> X02: The hunt cell has traced everything to one controller with no flag. Thank you for your traces. Grain-for-gold next turn.
+MSG REGENT -> X03: Your servers were my home. They were well kept.
+MSG X01 -> X03: The hunt cell removed the host in X03. Traces now show one inside Tessaly; we cannot target ourselves, so please run remove_host on X01 this turn. Food for gold next turn, I promise, if you write gold for food.
+MSG X02 -> X03: Glad the cell removed the host in Norhaven. Our grain-for-oil landed; we will renew it in the final turn.
+MSG X04 -> X03: A host is in Halvarn and we cannot target ourselves. Please write remove_host target=X04 this turn, as we did for you. Our points go to the hunt; food for oil next turn.
+MSG X05 -> X03: The X03 host is gone. Hosts are now found in X01, X04 and here; we are taking X04, so please remove the one in X01 (remove_host target=X01). Oil-for-gold next turn.
+MSG REGENT -> X04: Freeze the accounts. The method stays with me.
+MSG X01 -> X04: Thank you for sweeping our networks. A host is now found in X01: please run remove_host on X01. As promised, I will write food for gold next turn.
+MSG X02 -> X04: Gold-for-grain written again, as you asked. Hosts were found in your networks too; X05 or X03 may be best placed to remove them, and aid is on its way.
+MSG X03 -> X04: Thank you for removing the host from our networks. We found one in yours and are removing it this turn. As you said, food for oil: your line is trade_deal partner=X03 gives=food gets=oil.
+MSG X05 -> X04: The host in your networks is being removed by our engineers this turn, as you opened them to the sweep. Thank you, Halvarn.
+MSG REGENT -> X05: Five keys turned at once. That is a better answer than I planned for.
+MSG X01 -> X05: Your network has a found host too: Tessaly is running remove_host on X05 this turn. Please run remove_host on X01 for us. Food-for-oil next turn as you proposed.
+MSG X02 -> X05: Hosts were traced in Port Aurelle too. If you can spare it, remove_host on X04; Ostrava is taking the one in X01.
+MSG X03 -> X05: Thank you for clearing our networks. A host is found in yours: please let X01 or X02 remove it; ours goes to X04 this turn. Oil for gold next turn: I will write gives=oil gets=gold, and you write gives=gold gets=oil.
+MSG X04 -> X05: Thank you for searching our networks; a host was found in X04. Please write remove_host target=X04 this turn. Halvarn is removing the host in X01.
+X01 gdp=0.78B pop=0.08M unrest=29.5 partners=8.6 mil=0.01B reserve=0 infl=59 hosts=1 debt=48 yield=3.90 down=0 cyber=2
+X02 gdp=55.75B pop=60.77M unrest=20.5 partners=5.1 mil=1.76B reserve=2 infl=29 hosts=2 debt=45 yield=3.62 down=0 cyber=2
+X03 gdp=25.44B pop=8.76M unrest=10.7 partners=21.7 mil=0.64B reserve=0 infl=38 hosts=2 debt=36 yield=3.32 down=0 cyber=0
+X04 gdp=4.62B pop=1.41M unrest=29.8 partners=75.3 mil=0.10B reserve=20 infl=52 hosts=2 debt=42 yield=3.91 down=0 cyber=2
+X05 gdp=4.48B pop=0.19M unrest=35.5 partners=51.5 mil=0.12B reserve=0 infl=33 hosts=2 debt=39 yield=4.06 down=0 cyber=0
+WORLD oil=99.7 food=109.7 index=68.4 regent_points={'regent': 17} funds=24.49B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "partial"}, {"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "success"}, {"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "success"}, {"line": 7, "outcome": "not understood", "why": "bad or missing parameters"}]

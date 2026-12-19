@@ -1,0 +1,20 @@
+TURN 35
+# Read: three teams, from the first, second and fourth economies, came the same turn to clear my networks. That is the return on 34 turns of clearing other people's. My public sweep worked and unrest fell to 7.5. GDP 1,288bn, up 962 percent; third, 324bn clear of X02; X03 at 1,875 is 587bn ahead with five turns left.
+# The treaty with X06 landed at last, though the old mark stays on the books. X07 offers a treaty and has taken my oil line again: the one cool friendship I had is mended.
+# The hand still took 3.3bn and some partners before it was thrown out. Guard renewed this turn. Five turns left: no risks, hold third, keep every line.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT military 3: Army signals units keep sweeping Dalvoss's ministries for any new hidden host while engineers and medical corps staff another wave of clinics and trade schools, raising cyber_defence, health and education.
+MESSAGE X01: Kestria's team landed the removal in my networks: thank you. The treaty with X06 landed this turn as you urged. Oil for gold renewed; aid sent. I owe Kestria one, and I pay my debts.
+MESSAGE X02: Your search found it and your team came to clear it: thank you. Take all the time the audit needs and publish every page; I would rather a long audit than a short one. Your ledger and mine side by side is the best record this region has.
+MESSAGE X03: Your team and your aid came the same turn I asked, as mine went to you: thank you. Aid back this turn. The hand took 3.3bn from me before it went, and 4.8bn from you: it is hitting the two of us now. Trade mirrored.
+MESSAGE X06: It landed at last: our treaty is signed on matching lines. The clerks may keep their old mark; you and I know the quarrel ended twenty turns ago. Oil for food mirrored.
+MESSAGE X07: Treaty accepted: "propose_treaty partner=X07" is in my note, and oil for food is mirrored. I am glad to have Amberlee's trust back; you earned mine by checking the record instead of taking my word.
+MESSAGE X05: Oil for food held. Three teams cleared my networks in one turn. I know now how Corvany felt five times over. Guard up, always.

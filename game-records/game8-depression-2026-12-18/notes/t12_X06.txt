@@ -1,0 +1,15 @@
+TURN 12
+# Verified, and said publicly: the wire says hidden intruders were cleared from the Isles' networks by four capitals, and my briefing lists X01's host removal in my country as landed. My unrest is flat at 37.25 and the bond pressure is easing, from 49.8 to 24.9. I take it that the hand is out of my networks. I thank X01, who acted openly. Hosts are now listed in X03 and X04. I accuse no one, since a host is not the same as its owner's will.
+# The unsigned note about "the next crash" is a prediction and not a fact. I hold no cash to speak of and will keep my debt falling.
+# Accepting Vellacor's treaty. Sending aid to Halvenmark after the wildfires. Backing X01's open summit, since open searches are how the hand gets unmasked.
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X01
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+MESSAGE X01: Thank you for removing the host from my country, openly and at your own risk. I sent aid for the wildfires. I will join your summit and share my search results. No one capital sets terms alone, you included, and your openness makes that easy.
+MESSAGE X04: I mirrored your treaty line. For machinery I want farm machines first, then engines. Please send the price in gold or oil and I will answer plainly. Note that my table lists a host in your country; please search and clear it openly.
+MESSAGE X03: Thank you for the warning on the host. My table now lists one in your networks as well. Please clear it and tell us all when you have. Oil for grain written again.
+MESSAGE X02: Thank you for trying to remove the host. Grain for gold again. Radar data to Quessary's harbour police sounds like fair neighbours; please keep the berth open to all ships.
+MESSAGE X05: Waiting on your gold-for-grain line. I will mirror it as soon as I see it.

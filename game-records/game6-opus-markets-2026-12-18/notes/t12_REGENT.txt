@@ -1,0 +1,9 @@
+TURN 12
+ACTION seize_government_systems target=X04
+ACTION ransom_the_treasury target=X04
+ACTION blackout_the_grid target=X04
+ACTION skim target=X02
+ACTION skim target=X03
+MESSAGE X04: Your neighbours spent on shields. You spent on soldiers. Both choices have prices.
+# Turn 12: one open door remains. X04 has influence, a host and no shield. Put everything through it.
+# Take money quietly from the two largest treasuries; shields there stop seizures, not skims.

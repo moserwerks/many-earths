@@ -1,0 +1,16 @@
+TURN 5
+# Read: fastest growth in the region (23 percent) and treaties with X01, X03, X05, X07; X02 lands this turn. Nobody has cause to gang up on me.
+# An unsigned letter says X01 will blame me for its losses. X03 warns the same hand writes letters against X01. I treat it as a wedge, not a fact: I answer by buying more X01 bonds and telling X01 about the letter. Being the leader's creditor and its informant is the safest seat.
+# Reserve is 4; I stop mobilising to save debt. Cyber guard is up.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION buy_bonds target=X01
+ACTION trade_deal partner=X07 gives=oil gets=grain
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X01
+MESSAGE X01: Second bond purchase is in my note, plus aid. Know this: an unsigned letter told me you plan to blame Dalvoss for your treasury losses. I do not believe it. Someone is trying to split us; X03 got letters against you too. Raise cyber defence.
+MESSAGE X03: Treaty landed, trade mirrored again. Thank you for the warning: I got an unsigned letter too, trying to turn me on X01. Same hand, I think. My cyber defence is up. If you learn where it sits, tell me and I will help remove it.
+MESSAGE X02: Treaty accepted in my note this turn. Two oil sellers at peace. If you see unsigned letters or odd network traffic, tell me; I will do the same.
+MESSAGE X05: Oil for food held again. Corvany and Dalvoss both near 20 percent growth: this works. Same line next turn.
+MESSAGE X07: Our treaty landed last turn. Oil for grain is in my note if points allow; your networks carry the heaviest odd traffic in the region, so write cyber_defence now before your systems are seized.

@@ -1,0 +1,13 @@
+TURN 9
+ACTION cyber_defence target=X01
+ACTION send_aid target=X05
+ACTION find_a_host target=X05
+ACTION find_a_host target=X02
+ATTEMPT military 2: send our army signals and clerical engineers, unarmed and at Nimrath's request, to help Nimrath's civil service pay wages by hand and radio while its systems are dark, as we did for Quessary
+MESSAGE X05: Your systems went dark. Aid is coming, and engineers to help pay wages by hand, as we did for Quessary. Write restore_systems target=X05 on your side as soon as you can. We are searching Nimrath for the host.
+MESSAGE X04: I had to raise our cyber defences this turn, so I could not fit grain-for-gold. It returns next turn: I will write trade_deal partner=X04 gives=grain gets=gold. Sorry for the bird flu; tell me if you need food.
+MESSAGE X02: Your satellites went dark, Nimrath's payroll too. Same hand, I think. Congratulations on a fair lease at full rent; my press printed it. We are searching Teruna again.
+MESSAGE X03: Your audited accounts killed the default story. Good. That story was planted, I think, by the same hand that darkened your systems.
+MESSAGE X06: Thank you for sharing your Teruna result. Nimrath's systems and Teruna's satellites went dark this turn. Keep your defences up.
+# Seizures spread: Nimrath's payroll and Teruna's satellites went dark. Raising our own defences, helping Nimrath, searching both.
+# The Teruna-Quessary lease was fair, at full rent; my worry eased. The default story was planted. GDP up 71 percent; unrest 44.

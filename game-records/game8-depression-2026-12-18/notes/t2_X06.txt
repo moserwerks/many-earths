@@ -1,0 +1,13 @@
+TURN 2
+# Verified the unsigned rumour about my bonds against my own briefing: nobody holds any Calloway bonds, so the "who holds your bonds" warning is not borne out. I am saying so openly.
+# Accepting Teruna's open offer (grain for gold) and answering Vellacor-X03's oil-for-grain offer. Funding energy and industry again.
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION trace_a_change target=X02
+MESSAGE X02: Accepted: I wrote gives=grain gets=gold. Thank you for the good-faith aid. I am tracing the unrest change you made to my numbers and will say publicly what I find.
+MESSAGE X03: Oil for grain: I wrote gives=grain gets=oil. Please write gives=oil gets=grain. Thank you for waiving the port tolls.
+MESSAGE X04: My grain-for-gold offer to you stays open. I would rather not stack two grain deals this turn, so this turn I took Teruna's. Your industry is what we lack; tell me what you would trade.
+MESSAGE X01: Thank you for the grain reserve offer. We will ask openly if we need it. We will not accept terms with strings attached.
+MESSAGE X05: Friendly trade welcome. Tell me what you can offer in oil or gold and I will answer plainly.

@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X03.industry", "percent": 5}, {"parameter": "X03.unrest", "percent": -3}],
+  "reason": "Temporary barriers and clearing silt are quick army engineering work and let factories reopen while the dam is rebuilt."}]}

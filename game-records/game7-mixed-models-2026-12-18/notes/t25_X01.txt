@@ -1,0 +1,22 @@
+TURN 25
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L2
+ACTION fund_programme sector=food amount=2
+ACTION remove_host target=X06
+ACTION remove_host target=X07
+ACTION send_aid target=X06
+ACTION send_aid target=X07
+ACTION send_aid target=X08
+ACTION send_aid target=X03
+MESSAGE X03: Hosts are now confirmed in X07 and X06. Kestria sends removal teams to both this turn. Grain for gold renewed, aid sent.
+MESSAGE X06: A host was found in your networks; Kestria's team moves to remove it this turn. Food for gold renewed, aid sent.
+MESSAGE X07: Varunel and Dalvoss found a host in your networks again; our team goes in this turn. Food for oil renewed, aid sent.
+MESSAGE X04: Our treasury is steady; no drain since. Oil for gold renewed. Congratulations on closing on third place.
+MESSAGE X02: Oil for gold renewed. Thank you for finding the host in X06.
+MESSAGE X08: Aid sent. Peace holds.
+# Turn 25: 9,618bn, unrest 27, farming rising. Hidden hand nests in X06 and X07; clearing both keeps me the region's helper, and puts my teams in X06's networks.

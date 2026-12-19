@@ -1,0 +1,17 @@
+TURN 7
+# Read: my team failed in Kestria; Ostmere's cleared both hosts and took the credit. X03 moved troops at X07's border under cover of "securing sites": the first sign of a strong state leaning on a weak one. I stay friends with both and commit to neither.
+# Index fell to 85 and X07's yield jumped. My guard is at 0, so cyber defence comes first. Idle soldiers go to building an oil terminal: more barrels is my road past X02.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION find_a_host target=X08
+ACTION send_aid target=X07
+ACTION trace_a_change target=X01
+ATTEMPT military 3: Army engineers build a new pipeline and deep-water oil export terminal at L2, raising Dalvoss oil export volume and GDP.
+MESSAGE X01: Oil for gold renewed. Glad your host is cleared; my team got there second. Traffic is still seen in four countries, so I am searching X08 this turn and will tell you what I find. Thank you for the aid.
+MESSAGE X03: Trade mirrored. X02's team has already cleared the host in X07 and Amberlee has its ministries back, so troops on its border are no longer needed. I am searching X08 next. Where are you looking?
+MESSAGE X02: Well done clearing both hosts. I search X08 this turn. Suggest you take X06, then we swap results. Two oil sellers with clean networks set the price for the rest.
+MESSAGE X07: Glad you are back up. Aid from Dalvoss again this turn. When you have a point free, write gives=food gets=oil and I will mirror it next turn. If X03 presses you at the border, tell me first.
+MESSAGE X05: Oil for food held. Markets fell to 85; our trade is what keeps us both growing. Same line next turn.
+MESSAGE X06: My treaty offer still stands this turn: write "propose_treaty partner=X04" and it lands at no cost to you. Oil is on offer too: "trade_deal partner=X04 gives=food gets=oil".

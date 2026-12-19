@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.4", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X03.partners", "percent": 3}], "reason": "Opening your own networks to neighbours' engineers is a bold way to map the controller and earns trust. The hosts were hidden again last turn, so the inspection may find little."}]}

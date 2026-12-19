@@ -1,0 +1,14 @@
+TURN 17
+ACTION propose_ceasefire opponent=X03
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=health amount=3
+MESSAGE X01: The treaty is sealed and the port is yours. Oil-for-food renewed; our rebuilding help for the port will follow. Thank you for choosing peace.
+MESSAGE X03: Accepting both your lines to close the sanctions dispute: ceasefire and treaty written. Grain-for-oil is written too. Congratulations on the boom.
+MESSAGE X04: Thank you for lifting the sanctions and for the aid. The X01 treaty is done. Gold-for-grain written; please mirror it.
+MESSAGE X05: Thank you for the aid and the conference. Grain-for-gold renewed. Your defences have lapsed again; please raise them.
+# War formally settled, port left with X01. Yield back down to 3.37, GDP 73.6B. Now closing the sanctions dispute with X03.
+# Last four turns: trade with all four, health spending, stay the largest economy and rebuild a reputation as a reliable partner.

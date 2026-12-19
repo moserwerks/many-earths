@@ -1,0 +1,15 @@
+TURN 26
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for the renewal.
+MESSAGE X01: Treaty offer written this turn with propose_treaty partner=X08. Peace holds on our side; thank you for the aid.
+MESSAGE X03: Treaty offer written this turn with propose_treaty partner=X08. Thank you for the watch; Moravel and Varunel stay in peace.
+MESSAGE X04: Thank you for accepting the treaty. Moravel keeps the peace with you and will write the energy line if we need oil.
+# Standings: we are 8th of 8 at 27.3bn, up 20.6 percent since the start. X01 leads at 8,867bn; X03 second at 1,127bn; X04 third at 684bn; X02 fourth at 623bn.
+# The stock index crashed from 109 to 80 this turn. I was not short, so the fall costs us nothing on bets, but the index is low and recovery is likely; I am watching it for a bond buy later.
+# X05's grain-for-food was renewed and mirrored this turn. Treaties with X01 and X03 re-offered this turn; X04 and X02 treaties were accepted last turn.
+# Economic 4: trade_deal 1, fund_programme industry 1 (amount 3), cyber_defence 2 (kept up while hidden hosts surge in Corvany). Diplomatic 5: propose_treaty X01 2, propose_treaty X03 2; 1 held back. Military 2 unspent.
+# Debt 46.7 percent, yield 3.26, rating A, unrest 9.8 (falling). Stock index 80.0 after the crash.

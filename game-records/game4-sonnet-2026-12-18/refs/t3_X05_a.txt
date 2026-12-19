@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.9", "possible": true, "desk": "security", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X05.unrest", "percent": -2}, {"parameter": "X05.partners", "percent": -1}], "reason": "A second show of force still steadies the home front, but repeated warnings make trading partners uneasy."}]}

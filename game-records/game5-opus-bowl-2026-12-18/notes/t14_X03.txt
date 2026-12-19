@@ -1,0 +1,15 @@
+TURN 14
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=food amount=5
+ATTEMPT economic 2: Inspect and reinforce every major dam in X03 and rebuild the failed one with spillways and early warning, so the industrial valley can restart safely and quickly.
+ATTEMPT military 3: Army engineers and transport units go to the flooded industrial valley to rescue and shelter the displaced, pump out factories, and restore roads, rail and power.
+ACTION find_a_host target=X04
+ACTION send_aid target=X05
+MESSAGE X05: Thank you for signing. That took courage. As promised, aid is on its way for the famine. Please now write propose_treaty partner=X01 to settle the war for good; I am asking X01 to write it too. The border commission is ready.
+MESSAGE X01: Well done on holding firm and making peace. To settle it, write propose_treaty partner=X05 next turn; X05 is being asked to do the same. Food-for-oil is written again, and our food can help with the famine warnings.
+MESSAGE X04: You lost a satellite, as we and X05 did before our hosts were found. We are searching X04 this turn; if we find a host, we will tell you before we act. Oil-for-grain is renewed. With the ceasefire signed, please consider resuming grain to X05.
+MESSAGE X02: The ceasefire held; thank you for the food pause and the support. Gold-for-food renewed. With the war over, please consider lifting the pause on X05 and backing a treaty between X01 and X05.
+# Turn 14: X05 signed the ceasefire, so the pressure worked without sanctions. I am keeping my word with famine aid to X05 and pushing an X01-X05 treaty to settle it for good.
+# A dam failure has flooded our industrial valley, so engineers and dam repairs are under way. X04 lost a satellite, a Regent sign, so I am searching X04 for a host.

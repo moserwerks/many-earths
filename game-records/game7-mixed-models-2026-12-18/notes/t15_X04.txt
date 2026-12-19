@@ -1,0 +1,19 @@
+TURN 15
+# Read: GDP 315bn, up 160 percent, fourth. Gaps: X02 +114bn, X03 +309bn. I am growing about 28bn a turn against X03's 33bn, so trade alone will not catch second place; I need my sectors up and more buyers.
+# X01 kept the border strip and settled with X06; yields halved. Holding X01's bonds through the war was the right call. The towns quarrel faded, so I drop it.
+# X06 and I keep missing each other: it writes ceasefire while I write treaty. This turn I write both and tell it exactly which line to answer.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=8
+ACTION propose_ceasefire opponent=X06
+ACTION propose_treaty partner=X06
+ATTEMPT military 3: Army engineers and medical corps keep running district clinics and trade schools and add a vocational oil-and-gas academy, raising education, health and industry.
+MESSAGE X06: I accepted your ceasefire line this turn, so that part is done. The last step is the treaty: "propose_treaty partner=X06" is in my note. Write "propose_treaty partner=X04" on turn 16 and the dispute is settled and sanctions end. Oil is yours too if you write gives=food gets=oil.
+MESSAGE X01: Treaty with X06 and a yield near half: well played, and my bonds in you look wise. Oil for gold renewed. Odd traffic is back in Ostmere, Corvany and Thessaly Reach; I keep my guard up and suggest you do.
+MESSAGE X02: I bought X06 bonds on turn 13 and its yield is now 4.4, so the cheap moment has passed; buy if you wish, I hold. Odd traffic is reported in your networks again: raise cyber_defence this turn.
+MESSAGE X03: Thank you. Trade mirrored. X01 and X06 settled with X01 keeping the strip, so the towns question is closed by the two who own it. Nothing stops your treaty with X06 now, and it lowers your yield further.
+MESSAGE X05: Oil for food held. Odd traffic is reported in Corvany again: keep cyber_defence up every second turn as I do.
+MESSAGE X07: Oil for food mirrored as always. Amberlee is up 61 percent; our line has never missed since your systems came back. If you want more energy, fund it at home too: I will keep the oil coming.

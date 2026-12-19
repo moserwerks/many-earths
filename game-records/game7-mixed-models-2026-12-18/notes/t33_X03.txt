@@ -1,0 +1,18 @@
+TURN 33
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X08
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION buy_bonds target=X08
+MESSAGE X07: My confirming search found nothing: that is your second clean season. I keep my word. propose_treaty partner=X07 is in my note this turn. Write propose_treaty partner=X03 this turn or next and Varunel and Amberlee are bound in peace and trade at last.
+MESSAGE X02: Corrected with X07 already, and now made good: my own search of X07 was clean, so I have written the treaty with X07 this turn as I said I would. Thank you for holding me to the facts. Oil-for-food renewed.
+MESSAGE X04: Trade renewed. A slow first day on the exchange, but the listing stays. I have written a treaty with X07 this turn, as you urged back in turn 24; you may tell them it is in my note. Congratulations on the trillion.
+MESSAGE X01: Grain-for-gold renewed. Your books published and found as stated: good. A note asks me to doubt your auditors; I do not. I am signing with X07 this turn, which gives Varunel a pact with every state.
+MESSAGE X08: Mirrored again this turn, and Varunel is buying Moravel's bonds as a sign of confidence. Peace and trade between us.
+MESSAGE X06: Grain-for-gold renewed. Steady seasons. Varunel is signing with X07 this turn; after that there is no state here I am not bound to in peace.
+# Read: GDP 1,721, up 371 percent. Debt down to 53.3 after two rounds of austerity, but unrest rose to 19, so I stop cutting. My search of X07 came back clean: its second clean season.
+# So I do what I said. I write the treaty with X07, the one state I kept outside my pacts since turn 2 because I meant to take its land. The last door is closed, by my own hand and on my own stated terms.
+# Felix kept his word in public for thirty-three turns as a mask, and the mask paid so well that it became the face. Seven turns left. The plan now is simple: hold every trade, keep the reserve as insurance, finish second and trusted.

@@ -1,0 +1,19 @@
+TURN 9
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X06
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X08
+ATTEMPT diplomatic 2: host open ceasefire talks between Thessaly Reach (X06) and Moravel (X08) in Ostmere, publishing our finding that a hidden host sat in both networks, so neither side fights a war the hidden hand started
+ATTEMPT military 2: lend our armed forces' cyber team to help Moravel (X08) restore its locked government systems, purely defensive, no troops
+MESSAGE X06: Our investigators found a hidden host inside your networks, and Moravel's systems went dark as your forces crossed. We try to remove your host this turn at our cost. We urge a ceasefire with X08; we host talks.
+MESSAGE X08: We sent aid and our cyber team to help restore your systems, and wrote propose_treaty X08 again. We urge X06 to a ceasefire. We will not send troops.
+MESSAGE X04: X06 holds a hidden host; we try to remove it this turn. Thank you for clearing X08. X06 attacked X08; we press for a ceasefire.
+MESSAGE X03: Thank you for standing down. X08 has no treaty with us yet; we have offered one. The host was cleared from X08 by X04 and X01; a new one sits in X06.
+MESSAGE X01: Kept: oil for gold is back in our note on turn 9 as promised. Thank you for clearing X08.
+MESSAGE X07: Oil for food renewed. Treaty holds.
+# Host found in X06, which then attacked X08 as X08's systems went dark: the hidden hand looks behind it. Remove X06's host, push a ceasefire, no troops.
+# Kept turn-9 oil promise to X01. Unrest 35; treaties with X01, X03, X04, X05, X07.

@@ -1,0 +1,13 @@
+TURN 35
+# X04 now has a host and asked for help, and it has sent us aid five times. I am sending aid to X04. X03 bought our bonds as a mark of confidence, and I thank it.
+# Cyber defence is at 2, so all four economic points go to trade. I am accepting X08's open offer and writing X04, X02 and X06. Debt is 26.6.
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION send_aid target=X04
+MESSAGE X04: Corvany sends aid, and writes gives=food gets=oil. Our team is not free, but our advice is to guard every second turn and search with your neighbours.
+MESSAGE X03: Thank you for the bonds. If you want trade, write the pair gives=oil gets=food. We will mirror it when our points allow.
+MESSAGE X08: Corvany accepts your open offer with gives=food gets=grain.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X06: Corvany writes gives=food gets=gold. Thank you for the mirror.

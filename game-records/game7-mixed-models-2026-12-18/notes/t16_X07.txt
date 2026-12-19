@@ -1,0 +1,19 @@
+TURN 16
+ACTION propose_treaty partner=X08
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=2
+ACTION trace_a_change target=X02
+ACTION mobilise target=X07
+MESSAGE X08: We mirror your treaty offer this turn: we write propose_treaty partner=X08. Sorry the line did not land last turn; the mirror is written again here.
+MESSAGE X02: Food for oil again this turn on the same terms: we give food, you give oil. Our line is written as always.
+MESSAGE X04: Food for oil again this turn, same terms. Thank you for the energy line. We are also putting more of our own funds into energy this turn.
+MESSAGE X01: Food for oil again this turn, same terms. Our food goes to our people, and we keep our word to you.
+MESSAGE X03: Thank you for the aid and for your patience. We will not press. The offer stays open whenever your council is ready.
+# Turn 16 read: unrest 27.93, below our target of 30 and the lowest since the systems went dark. Energy 39.8 is still the weakest sector; funding it at 2 this turn. GDP 37.3bn, 7th of 8.
+# Spent: 3 economic on food-for-oil trades, 1 on energy funding (amount 2). 2 diplomatic on the treaty mirror to X08 and 1 on a trace of X02. 1 military on mobilise. Debt 53.3 percent.
+# Lesson from turn 15: X03's propose_treaty and my trace were dropped because the diplomatic pool ran out. Accepting X08's offer seemed to cost points too, so I am planning the pool before writing lines.
+# Treaties: X01, X02, X04, X05, X06 in place. X08 mirror written again this turn after last turn's void. X03 is waiting on its council for one more season.
+# Goal 5 still open. Changes listed as from X01, X02, X04 and X03 are small and similar in size to the oil and aid lines; the source is unconfirmed. Not accusing anyone.
+# Wars: X01-X06 settled, X03-X06 ceasefire, X06-X08 ceasefire, X04-X06 dispute. Amberlee stays out.

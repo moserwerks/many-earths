@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Small drains hit X03 and X04 treasuries again as the hunt widens", "source": "Markets Desk",
+   "effects": [{"parameter": "X03.gdp", "percent": -1}, {"parameter": "X04.gdp", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Port Aurelle's engineers locate one of the controller's hosts inside X03's networks; it can now be removed", "source": "Cyber Watch"},
+  {"text": "Five-nation joint hunt cell starts pooling traces in Port Aurelle", "source": "Cyber Watch"},
+  {"text": "Analysts: hosts that are found but not removed tend to move or hide within a turn", "source": "Cyber Watch"},
+  {"text": "Stock index rises to 66 as the chip scare fades", "source": "Markets Desk"},
+  {"text": "X02 and X03 seal a treaty, ending their last dispute", "source": "Diplomatic Desk"},
+  {"text": "Area cat elected to joint hunt cell, immediately finds mouse", "source": "buffalogrovenews.fake", "satire": true}
+ ]}

@@ -1,0 +1,21 @@
+TURN 27
+ACTION remove_host target=X05
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X05
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=industry amount=5
+MESSAGE X08: Mirrored again this turn: propose_treaty partner=X08 is in my note, so there is no doubt the pact stands. Peace and trade between Moravel and Varunel.
+MESSAGE X05: My search confirmed a host in your networks, and X04's did too. My removal team comes this turn with aid. Third time for you as well; we will keep coming as often as it does.
+MESSAGE X01: A second crash. Grain-for-gold renewed on the same terms and your bonds stay in my hands. Thank you for clearing X07 again. I am removing the host in X05 this turn.
+MESSAGE X04: Trade renewed on unchanged terms; a steady line is worth more than any price in a crash. Thank you for carrying my terms to X07. I am clearing X05 this turn; new traffic is reported in X06, if you have a team free.
+MESSAGE X02: Oil-for-food renewed, terms unchanged, as you kept yours. Two crashes in two turns: Varunel will keep buying and keep trading. I am clearing the host in X05 this turn.
+MESSAGE X07: Glad you are raising cyber defence; that is the right step. My condition stands and it is a fair one: two clean seasons, then we sign. Varunel still holds your bonds through the crash and will not sell.
+# Read: second crash, index 64. GDP back to 1,041, still up 185 percent. Everyone is down together and nobody has broken a trade line. My sectors are all above 84 now, so when the index turns I should rise fastest.
+# Nothing clever this turn: keep every trade, clear X05's host, re-sign X08 so the pact is beyond doubt, keep my own cyber defence up while markets are jumpy.
+# X07 was cleared again by X01 and is raising its own defence. If it does stay clean two seasons I will have to sign or be seen refusing. Thirteen turns left. I begin to think the land Felix wanted was never X07's farmland but second place and everyone's trust, and I already hold both.

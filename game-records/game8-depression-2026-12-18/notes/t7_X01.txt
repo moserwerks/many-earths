@@ -1,0 +1,14 @@
+TURN 7
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION send_aid target=X05
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 2: open Halvenmark's grain reserve to Nimrath without being asked: free seed grain and food shipments for the drought-hit valleys, announced in our press, no conditions
+ATTEMPT military 2: army transport crews, unarmed, carry the grain and seed to Nimrath's drought valleys and help dig irrigation channels for the spring sowing
+MESSAGE X05: The drought warning reached us. Grain, seed and aid are on the way, unasked and with no conditions. That is what friends are for. Tell me what else the valleys need.
+MESSAGE X03: As promised: trade_deal partner=X03 gives=grain gets=oil is in this note. Our search found nothing inside Quessary. A word as a friend: a century-long berth lease is a long time to trade for one payroll. Our grain and help come without leases.
+MESSAGE X04: Accepted your grain-for-gold offer this turn. Thank you, a steady partner.
+MESSAGE X02: Teruna offers Quessary wages for a century-long berth lease. I take you at your word on borders; I ask that any lease be freely chosen, with no pressure. My press will report it either way.
+MESSAGE X06: Thank you for searching Teruna yourself. Please share what you find; I will do the same. Our last strong result there was a few turns ago.
+# Nimrath (X05) faces drought: feeding it now, unasked, as I promised myself. Quessary recovered its systems.
+# Teruna wants a century lease on Quessary's berths in exchange for wages; not land seizure, but I am watching it. Searching Teruna for the host again.

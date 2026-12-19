@@ -1,0 +1,19 @@
+TURN 13
+# Read: I am fourth. GDP 260bn, up 115 percent, and X06 has slid under me. X02 at 370 is next, then X03 at 556. Only X01 still fights X06, and X01 took a strip of its border; X01 says it signs this turn.
+# X01's yield is near 8 and X06's near 10. Wars ending is when a yield is highest and about to fall: I buy X06's bonds now. It pays me well, mends the sanctions, and makes me a creditor to both sides of the war.
+# The unsigned hand now gives me friendly advice about X06. I do what suits me anyway and note that it wants to be liked.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION buy_bonds target=X06
+ACTION propose_ceasefire opponent=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+ATTEMPT military 2: Army medical corps and engineers staff and run field clinics and trade schools in the poorest districts of Dalvoss, raising health and education.
+MESSAGE X06: Dalvoss keeps its word. My ceasefire line is in again this turn (write "propose_ceasefire opponent=X04" to close our dispute), aid is sent, and I am buying your bonds to bring your yield down. X01 tells me it signs this turn: keep your X01 line in.
+MESSAGE X01: You said ceasefire on turn 13, and X06's line is waiting. Your yield is near 8; peace brings it down faster than anything I can buy. I hold your bonds and send aid again. Oil for gold renewed.
+MESSAGE X03: Well done signing. Trade mirrored. Agreed, sanctions go to the settlement talks; I am closing my own dispute with X06 by ceasefire now. Your yield is at 6.5: a treaty with X06 during the ceasefire settles it and calms your lenders.
+MESSAGE X02: Two ceasefires down, one to go: X01 says it signs this turn. You passed X06 and so did I; the two oil sellers did best by staying out. Shall we both buy a little X06 debt to steady it once the fighting stops?
+MESSAGE X05: Glad your host is cleared. My oil-for-food line is in this turn and my last one is still open: write gives=food gets=oil and it lands.
+MESSAGE X08: Your yield is back under 4 and your economy is growing again. Dalvoss is glad to have stood with you. If you want oil, write "trade_deal partner=X04 gives=food gets=oil".

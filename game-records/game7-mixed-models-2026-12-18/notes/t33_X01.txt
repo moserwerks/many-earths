@@ -1,0 +1,21 @@
+TURN 33
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ATTEMPT military 3: put idle army engineer units to work building irrigation, farm roads and food storage across Kestria's farm belt, lifting agriculture without new borrowing
+ACTION send_aid target=X02
+ACTION send_aid target=X07
+ACTION send_aid target=X08
+ACTION send_aid target=X03
+MESSAGE X02: Thank you for the audit and for publishing it in full. Aid sent for your greenhouses. Oil for gold renewed.
+MESSAGE X03: Good luck with X07; its networks look clean now. Grain for gold renewed, aid sent.
+MESSAGE X04: Congratulations on the clinics and the exchange. Oil for gold renewed.
+MESSAGE X07: Food for oil renewed, aid sent.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X08: Aid sent. Our treaty holds.
+# Turn 33: 12,500bn, books audited clean. Following Dalvoss, I turn idle soldiers into farm builders: the reserve stays, the army looks peaceful.

@@ -1,0 +1,26 @@
+TURN 28
+ACTION frame_a_country target=X06 blame=X04
+ACTION frame_a_country target=X04 blame=X06
+ACTION frame_a_country target=X03 blame=X01
+ACTION frame_a_country target=X02 blame=X01
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION plant_a_rumour target=X08 kind=partners
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X06 story=secret_weapons
+ACTION hijack_the_news target=X03 story=scandal
+ACTION hide target=X06
+ACTION hide target=X05
+ACTION spread target=X05
+ACTION spread target=X07
+ACTION go_quiet target=X06
+MESSAGE X04: X06's ministry has been routing orders through shell accounts to push your yield up. Check who bought the bonds you sold at the last auction.
+MESSAGE X06: X04 is withholding its treaty line on purpose. They plan to isolate you in the next trade round.
+MESSAGE X03: X01 sold part of your bonds this turn and is arranging more sales. Ask your treasury before the next auction.
+MESSAGE X01: X03 and X04 together hold fifteen percent of your debt and have agreed to dump it the day your yield passes five.
+MESSAGE X02: X01 holds your bonds and is lobbying X05 and X08 to cut their trade deals with you.
+MESSAGE X08: X06's ministry has drawn up a list of debts it plans to call in through X07 once the ceasefire papers expire.
+# New instruction: sow discord, frame, and control them all. The index is at 71 after two crashes and the countries are tired. Tired countries are easy to turn.
+# Four frames, three rumours, three false headlines. I cannot take any government, since cyber defence is at least one everywhere, so I take the trust between them: the bonds, the dispute at X04 and X06, the treaties.
+# X04 and X06 have an open dispute: frame each against the other. X01, X03 and X04 hold each other's bonds: three false stories there. X02 and X08 get the quiet kind.
+# Hosts: X05, X06, X07 are marked. I hide two and spread two. No population is touched; only trust and ledgers.

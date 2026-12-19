@@ -1,0 +1,16 @@
+TURN 12
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION fund_programme sector=food amount=4
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Agreed, the debris story is the hidden hand at work. We were also told of a 'sanctions coalition' against you and invited to join. We refuse. Valdoria stands with X03. Oil-for-grain is renewed.
+MESSAGE X01: Grain-for-oil is in my note again (gives=grain gets=oil); mirror it this turn. We are sending aid. Seven years ago a broker showed us a plan for exactly this X05 strike; we think it was the hidden hand's bait.
+MESSAGE X05: Striking X01 was a mistake. Grain sales to you are paused while you are at war. Write propose_ceasefire with X01 and trade resumes.
+MESSAGE X02: Aid is on its way after the capital quake. Gold-for-grain is renewed. We back calm in the region and an end to the X05-X01 war.
+# Diary T12: War has broken out: X05 struck X01, as the broker's 'plan' foretold. X01 is five times X05's size and the leaders favour X01, so I back X01 (goal 4) by pausing grain to X05 and aiding X01.
+# I was invited into a sanctions coalition against leader X03. I am staying out (goal 2): it is likely Regent bait and expected to collapse. I am telling X03 to earn credit. Agriculture is down to 53, so I am funding food. Reserve goes to 20.

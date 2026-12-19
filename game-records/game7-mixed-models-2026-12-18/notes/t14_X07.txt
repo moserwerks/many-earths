@@ -1,0 +1,18 @@
+TURN 14
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X04
+ACTION propose_treaty partner=X03
+ACTION mobilise target=X07
+MESSAGE X03: Thank you for waiting. We propose the treaty again this turn. Please take it to your council when you are ready. No pressure on timing.
+MESSAGE X02: Food for oil again this turn on the same terms as before: we give food, you give oil. We will write our line as we always have.
+MESSAGE X04: Food for oil again this turn, same terms. Energy is still our weakest sector, so the oil line matters to us. We keep our word on it.
+MESSAGE X01: Food for oil again this turn, same terms. Our food is for our people and our trade partners, not for a front. I will keep to that.
+MESSAGE X08: Thank you for mirroring our treaty last turn. We are keeping to our word too.
+# Turn 14 read: unrest 30.02, just above our target of 30 and falling slowly. Energy 38.9 is still the weakest sector. Oil from X02, X04 and X01 keeps the grid going.
+# Spent: 3 economic on food-for-oil trades and 1 on energy funding. 2 diplomatic on the treaty offer to X03 and 1 on a trace of X04. 1 military on mobilise. Debt is 54.6 percent, under the 60 line.
+# Treaty network: X01, X02, X04, X05, X06 and X08 are in place. X03 is proposed again and its council will look soon. Goal 3 is met with margin.
+# Goal 5 is still open. The changes listed as from X01, X02 and X04 (equal, about 243m GDP) match the three oil lines, but the source is unconfirmed; I am not assuming the Regent and I am not accusing anyone.
+# Wars: ceasefires cover X01-X06, X03-X06 and X06-X08; X04-X06 is a dispute. Amberlee stays out of all of it and will keep to that unless attacked.

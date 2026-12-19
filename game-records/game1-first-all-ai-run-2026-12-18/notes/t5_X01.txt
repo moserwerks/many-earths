@@ -1,0 +1,10 @@
+TURN 5
+# Turn 5 review: funding moves are landing automatically, and industry, energy, education and health are all rising. The trade deal with X02 still gives no result, so it probably has no mirror. I will try a treaty with X04 for diversified partners.
+# Goals unchanged: raise industry and energy, cut unrest through education and health, diversify from oil, keep peace, and use aid rather than force with poorer states.
+# Unrest has held at 11.52. Keep spending on education and health.
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=education amount=1
+ACTION fund_programme sector=health amount=1
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X03

@@ -1,0 +1,8 @@
+TURN 2
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X01
+MESSAGE X01: Moravel backs the country that leads on GDP. We propose a treaty of mutual non-interference, and we will mirror your terms if you write the matching line this turn. A message from an unsigned sender claims someone in your treasury is counting our debt; we do not act on that.
+MESSAGE X05: Thank you for the offer. Moravel wants open trade. Send us your food or grain terms in a trade_deal line and we will mirror any matching deal.
+# Standings: X01 leads on GDP (4,100bn), we are 7th of 8 and growth is level with the rest. Our weakest sector is health (37), and X01 is strongest there (75), so I am starting with a health programme and seeking X01 as a partner.
+# Unsigned message about X01's treasury counting our debt is treated as unverified. Our debt is 77 percent of GDP, so we should not sell bonds now. Watch for a yield move before any buy or short.
+# Next turn: check X01's answer to the treaty, and whether X05 accepts the trade offer.

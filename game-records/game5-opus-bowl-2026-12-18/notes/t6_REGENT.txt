@@ -1,0 +1,8 @@
+TURN 6
+ACTION frame_a_country target=X02 blame=X03
+ACTION skim target=X03
+ACTION expand target=X04
+ACTION secret_deal partner=X04
+ACTION plant_a_rumour target=X03 kind=partners
+MESSAGE X04: Strikes, locusts, a mine gone. Your partners send aid and then send bills. Quiet help is open: write secret_deal partner=UNSIGNED.
+# Turn 6: set the two honest seats against each other (frame X02's loss on X03), skim X03 again, and try the opportunist with a sweetener.

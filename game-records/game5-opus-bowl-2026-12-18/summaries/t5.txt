@@ -1,0 +1,106 @@
+TURN 5
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 mobilise X01 done
+X01 propose_treaty X03 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X03 trade_deal X04 done
+X03 trade_deal X01 done
+X03 trade_deal X02 done
+X03 build_infrastructure L2 done
+X03 fund_programme food done
+X03 propose_treaty X01 done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 fund_programme food done
+X04 propose_treaty X05 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X01 done
+X04 trade_deal X05 done
+X05 propose_treaty X04 done
+X05 trade_deal X04 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT down_a_satellite X03 1d100 got 52 need 61 (40%) -> partial
+ROLL REGENT spread X03 1d100 got 46 need 41 (60%) -> success
+ROLL X01 send_aid X05 1d20 got 4 need 5 (80%) -> partial
+ROLL X01 send_aid X04 1d20 got 10 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 20 need 5 (80%) -> strong
+ROLL X02 send_aid X04 1d20 got 2 need 5 (80%) -> failure
+ROLL X02 trace_a_change X01 1d20 got 7 need 9 (60%) -> partial
+ROLL X02 find_a_host X01 1d20 got 8 need 11 (50%) -> failure
+ROLL X03 send_aid X05 1d20 got 20 need 5 (80%) -> strong
+ROLL X04 send_aid X05 1d20 got 4 need 5 (80%) -> partial
+ROLL X05 send_aid X04 1d20 got 19 need 5 (80%) -> strong
+ROLL X05 send_aid X01 1d20 got 8 need 5 (80%) -> success
+EVENT {"event": "rejected_line", "seat": "REGENT", "line": 3, "reason": "bad or missing parameters"}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X04", "offer_slot": 2}
+DISASTER X05.gdp -149342789607323
+DISASTER X05.population -19325270151
+DISASTER X05.agriculture -4076904
+DISASTER X05.unrest 2511103
+DISASTER X04.industry -5303760
+DISASTER X04.gdp -523797930598793
+DISASTER X04.unrest 1185235
+DISASTER WORLD.oil_price 12000000
+DISASTER X05.population -12006447264
+DISASTER X04.gdp -103774439426943
+DISASTER X01.gdp -303668147601356
+DISASTER X01.industry -927288
+DISASTER X01.gdp -189792592250847
+DISASTER X03.unrest 166583
+DISASTER X03.gdp -1083343326499373
+DISASTER X04.gdp -51887219713471
+DISASTER X05.military_spending -2204648866108
+DISASTER X05.unrest 502221
+DISASTER WORLD.food_price 161445
+DISASTER X05.gdp -19912371947643
+DISASTER X04.gdp -419038344479035
+DISASTER X04.military_spending -2619468690815
+DISASTER X04.gdp -174599310199598
+DISASTER WORLD.food_price 3027090
+DISASTER X04.military_spending -519004063273
+DISASTER X01.military_spending -4416501080520
+DISASTER X01.gdp -71640251942737
+DISASTER X01.military_spending -2760359001061
+DISASTER X03.military_spending -10163992686100
+DISASTER X04.military_spending -259502031637
+DISASTER X05.gdp -3982474389529
+DISASTER X01.unrest 190511
+DISASTER X02.unrest 147075
+DISASTER X03.unrest 239880
+DISASTER X04.unrest 106671
+DISASTER X05.unrest 282499
+MSG X02 -> X01: Our treaty is signed and we will honour it. We skip the oil trade this turn only for lack of points; we will write grain-for-oil again next turn. Our question on your reserves still stands.
+MSG X03 -> X01: Accepted: our note holds propose_treaty partner=X01 this turn. Thank you for the heatwave aid. Food-for-oil is renewed as well.
+MSG X04 -> X01: Thank you for the aid. Our grain-for-oil offers lapsed twice. If you want it, write trade_deal partner=X04 gives=oil gets=grain this turn and tell me; I will match it next turn.
+MSG X05 -> X01: We write trade_deal partner=X01 gives=gold gets=oil this turn; mirror it with gives=oil gets=gold and it lands now or next turn. Our friendship holds too.
+MSG X01 -> X02: Thank you, friend, for the aid and the treaty. The reserve call-up is disaster readiness: ice storm, wildfires and a refinery fire in six years. We fear no one. If that changes, you will be the first we talk to.
+MSG X03 -> X02: Thank you for your aid, given despite your own losses. Gold-for-food is renewed this turn. You and I hold treaties with everyone; let us keep this region calm together.
+MSG X04 -> X02: Thank you for the aid and the steady trade. I am writing trade_deal partner=X02 gives=grain gets=gold again this turn, so please mirror it (gives=gold gets=grain).
+MSG X05 -> X02: Thank you. Food helps us most after the flash floods. We are proud to share your treaty network.
+MSG X01 -> X03: As agreed, our note holds propose_treaty partner=X03 and the food-for-oil line. A treaty with every neighbour is good for us all.
+MSG X02 -> X03: Gold-for-food renewed this turn as before. We will write it every turn unless you tell us otherwise. Glad you and X05 signed too.
+MSG X04 -> X03: Oil-for-grain landed again. It is our anchor. I am writing trade_deal partner=X03 gives=grain gets=oil again this turn, so please mirror it (gives=oil gets=grain). Thank you for the locust aid.
+MSG X05 -> X03: Glad our treaty is signed. We hope the heatwave has eased; our clinics remain at your service.
+MSG X01 -> X04: We accept grain for oil, our mirror line is written. Sorry for the mine collapse, aid is coming. We hope the strikes end soon.
+MSG X02 -> X04: Writing gold-for-grain this turn and every turn from now on; please keep the matching line in each note. Aid is on its way for the mine disaster and the strikes.
+MSG X03 -> X04: Oil-for-grain is renewed this turn. I am sorry about the mine collapse. If the strikes deepen, tell me what would help.
+MSG X05 -> X04: Gladly. We write propose_treaty partner=X04 and trade_deal gives=gold gets=grain this turn. Aid is on the way for the mine collapse.
+MSG X01 -> X05: Aid is coming for the flash floods. Friends help friends.
+MSG X02 -> X05: Aid is on its way for the floods, and our food-for-gold line is written again; mirror it with gives=gold gets=food.
+MSG X03 -> X05: Our treaty is signed and we will honour it. Aid is on its way for the flash floods. Thank you for your doctors.
+MSG X04 -> X05: I am writing propose_treaty partner=X05 this turn and sending flood aid. Write propose_treaty partner=X04 THIS turn, in the same note, so it lands.
+X01 gdp=12.75B pop=1.65M unrest=20.5 partners=26.2 mil=0.37B reserve=7 infl=5 hosts=0
+X02 gdp=53.87B pop=1.42M unrest=16.5 partners=42.5 mil=0.98B reserve=0 infl=11 hosts=1
+X03 gdp=192.92B pop=38.61M unrest=25.9 partners=13.7 mil=3.50B reserve=0 infl=54 hosts=1
+X04 gdp=18.18B pop=11.24M unrest=12.2 partners=8.3 mil=0.18B reserve=8 infl=12 hosts=1
+X05 gdp=2.44B pop=2.41M unrest=31.5 partners=29.0 mil=0.07B reserve=8 infl=29 hosts=0
+WORLD oil=92.0 food=104.1 regent_points={'regent': 7} funds=3.61B
+CONFLICTS []
+REGENT REPORT [{"action": "down_a_satellite", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"line": 3, "outcome": "not understood", "why": "bad or missing parameters"}]

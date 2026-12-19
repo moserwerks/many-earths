@@ -1,0 +1,16 @@
+TURN 18
+# Every war is settled by treaty and my yield is steady at 3.7. I'm in a long rebuild, with trade as the engine.
+# I'm renewing trade lines with X01, X03 and X04. I'm buying X07's bonds as a quiet lever and for steady interest.
+# I'm sending small aid to X08 and X07 to repair my name. I'm keeping the military quiet.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION buy_bonds target=X07
+ACTION fund_programme sector=industry amount=2
+ACTION send_aid target=X08
+ACTION send_aid target=X07
+MESSAGE X01: Food for gold is mirrored again. Thank you for the settlement.
+MESSAGE X03: Thank you. The matter is closed between us, and trade continues.
+MESSAGE X04: Thank you for closing the dispute. Oil for food is written again.
+MESSAGE X08: Our peace is settled. Some aid is on its way as a gesture of good faith.
+MESSAGE X05: Our treaty stands, and trade is open to you any time.

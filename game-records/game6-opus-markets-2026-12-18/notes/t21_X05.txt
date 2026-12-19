@@ -1,0 +1,12 @@
+TURN 21
+ACTION remove_host target=X03
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION find_a_host target=X04
+ATTEMPT diplomatic 3: the joint hunt cell in Port Aurelle pools every country's trace of the controller and runs coordinated sweeps of all five networks on the same day, so hosts cannot hop between them
+MESSAGE X03: We found a controller host in your networks and are removing it now, with your consent and your engineers. My trade points went to standing lines; I will take your oil-for-gold next turn.
+MESSAGE X02: Grain-for-gold accepted. Congratulations on the treaty with X03; a calm region suits us all.
+MESSAGE X04: Food-for-gold accepted. We are searching your networks for the controller's hosts too, to help, not to accuse.
+MESSAGE X01: Food-for-oil next turn: write gives=food gets=oil and I will mirror it.
+# The organisers extended the game to 23 turns (the referee confirmed it, the same for every seat). Removing the host found in X03 before it moves, and searching X04 next.
+# GDP is up 11.4%. X02 and X03 made peace. Port Aurelle trades with everyone and hosts the hunt cell.

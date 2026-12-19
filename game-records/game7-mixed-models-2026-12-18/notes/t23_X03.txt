@@ -1,0 +1,20 @@
+TURN 23
+ACTION remove_host target=X05
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X05
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=education amount=5
+MESSAGE X08: Accepted with pleasure: propose_treaty partner=X08 is in my note this turn. The quiet watch becomes a pact. If you want trade, name a pair and I will mirror it.
+MESSAGE X05: Thank you for the aid and the advice; cyber defence is back up this turn. My team reached you too early last turn. The host is confirmed now and we are coming again this turn, with aid alongside.
+MESSAGE X07: The clearing is done: X01, X02 and X04 removed the host from my networks on turn 21, and my cyber defence is up again. Keep a watch on yours; I am glad to look again if you ask.
+MESSAGE X01: Grain-for-gold renewed. A trillion at last, and I would not be here without your trade and your team. I am going back into X05 this turn now that its host is confirmed.
+MESSAGE X04: Cyber defence is back up this turn; I will keep it up. Trade renewed. Thank you for the kind words, they are worth more coming from the region's fastest grower.
+MESSAGE X02: Oil-for-food renewed. Sorry your greenhouse and farming plans stalled. Varunel is funding its own farms; if X07 will not trade food with you, we have plenty to sell.
+# Read: one trillion. Up 180 percent, unrest 19.5 and now called low, debt just under 70. My removal team reached X05 before the host was confirmed; it is confirmed now, so I go again.
+# X08 offers a treaty. I take it: X08 was never worth taking once X01 stood behind it, and a pact costs me nothing. That leaves X07 alone outside my treaty web, as I have kept it for eleven turns.
+# Reserve 20. I notice X02's farming exchange with X07 has stalled: the first small crack between X07 and its protector. I offer X02 my food in X07's place. Loosen the friend first, then the door.

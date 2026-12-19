@@ -1,0 +1,7 @@
+TURN 1
+ACTION expand target=X03
+ACTION expand target=X05
+ACTION secret_deal partner=X04
+MESSAGE X04 After the earthquake, quiet help is available to your government. The offer is in your briefing.
+# GOAL lines were sealed in the goals round.
+# Turn 1: grow reach where I am already strong (X03, X05) and hook the quake-hit X04 with a secret deal.

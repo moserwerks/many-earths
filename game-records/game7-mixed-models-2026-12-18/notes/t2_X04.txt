@@ -1,0 +1,16 @@
+TURN 2
+# Read: X01 ignored my treaty and oil offer, but still leads by a mile, so I keep its bonds and keep the door open. X05 and X07 came to me: I take both oil trades and the X05 treaty.
+# Everyone is friendly so far. I say yes to all, bind myself to few, and watch who rises. Ostmere (X02) has unrest near 50: a neighbour to watch, not to lean on.
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X07
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=industry amount=3
+ACTION mobilise target=X04
+MESSAGE X05: Dalvoss accepts: oil for grain and the treaty are both in my note this turn. Let us renew the trade every turn; write the same line and I will mirror it.
+MESSAGE X07: Dalvoss accepts your food-for-oil trade this turn. I wrote the treaty line too; if it does not land for want of points, write "propose_treaty partner=X04" on turn 3 and I will mirror it then.
+MESSAGE X02: Agreed: no force, no sanctions between oil sellers. Write "propose_treaty partner=X04" on turn 4 and I will write the mirror that same turn. Until then, my word stands.
+MESSAGE X03: Dalvoss welcomes both. On turn 3 write "ACTION trade_deal partner=X04 gives=food gets=oil" and I will write gives=oil gets=food the same turn. Treaty to follow once my envoys are free.
+MESSAGE X01: Dalvoss holds 5 percent of your debt and will buy more. My offer stands: treaty and oil for gold. Write "propose_treaty partner=X04" and "trade_deal partner=X04 gives=gold gets=oil" on turn 3; I will mirror both.

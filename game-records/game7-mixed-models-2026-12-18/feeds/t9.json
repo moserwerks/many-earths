@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Thessaly Reach forces cross into Moravel; the first war of the season begins", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X08.unrest", "percent": 2}, {"parameter": "X06.partners", "percent": -2}]}
+ ],
+ "headlines": [
+  {"text": "Moravel's government systems go dark in the same turn the attack begins", "source": "Cyber Watch"},
+  {"text": "Dalvoss and Kestria teams clear the hidden host from Moravel's networks", "source": "Cyber Watch"},
+  {"text": "Ostmere's investigators report a hidden host inside Thessaly Reach's networks", "source": "Cyber Watch"},
+  {"text": "Stock index climbs back to 98", "source": "Markets Desk"},
+  {"text": "Kestria's debt eases after austerity, but unrest there climbs to the highest in the world", "source": "Markets Desk"},
+  {"text": "Moravel's defence ministry asks attackers to please wait while it finds the login for its own website", "source": "comedysite.fake", "satire": true}
+ ]}

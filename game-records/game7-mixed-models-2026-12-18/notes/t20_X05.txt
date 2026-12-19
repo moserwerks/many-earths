@@ -1,0 +1,11 @@
+TURN 20
+# X01, X03 and X04 are removing another host from our networks, and cyber defence is at 1. I am renewing it with 2 economic points.
+# That leaves two trade lines. I am writing X04 and X02 and skipping X08 this turn, since it has not been skipped in a while. Debt is 36.1.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X05
+MESSAGE X01: Thank you for removing the host and for the aid.
+MESSAGE X03: Thank you for the team. Corvany would take up a trade later. For now our points go to cyber defence.
+MESSAGE X04: Thank you for removing the host. Corvany writes gives=food gets=oil.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany skips the grain line this turn for cyber defence, and will write it again next turn.

@@ -1,0 +1,21 @@
+TURN 14
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION austerity target=X01
+ATTEMPT economic 2: rebuild the border towns taken from Thessaly Reach with civilian investment, local self-government and open trade across the line, to win residents over and reassure neighbours
+ACTION disarm location=L1
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X02
+MESSAGE X06: The ceasefire holds. I have written propose_treaty partner=X06 to settle it for good, and food for gold to restart trade. Mirror both and we are partners again. Aid sent.
+MESSAGE X02: Kestria has signed and pulled forces back from both fronts. The border towns will get self-government, open crossings and investment, and you are welcome to monitor them. Oil for gold renewed.
+MESSAGE X03: Signed, as you urged. Thank you for the friendly push. Grain for gold renewed; let us both get our yields down.
+MESSAGE X04: Ceasefire landed and a treaty with X06 is written. Thank you for the bonds and the aid; Kestria remembers its friends.
+MESSAGE X07: Food for oil matched. Your food fed people, not soldiers; the war is over.
+MESSAGE X08: The war is over and your border is guarded. Thank you for standing with us.
+# Turn 14: ceasefire landed; treaty this turn settles it and keeps the strip. Disarm L1 and invite monitors to answer Ostmere's call without giving land back.
+# Yield 8.1 is now the main threat: austerity, no mobilising, trade everywhere. Rebuild the calm image for the next ten turns.

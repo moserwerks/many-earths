@@ -1,0 +1,27 @@
+TURN 16
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION buy_bonds target=X03
+ACTION fund_programme sector=industry amount=2
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X02
+MESSAGE X03: Returning the favour: Kestria buys Varunel's bonds this turn. On the towns: they now have self-government and Ostmere's monitors. Let us see how that settles before anything more. Grain for gold renewed.
+MESSAGE X02: Your monitors are welcome. Oil for gold written again for turn 16. Aid sent.
+MESSAGE X07: Traffic in your networks is growing again; Kestria searches for a host there this turn, and sends aid. Food for oil renewed.
+MESSAGE X04: Guard up, as you advise. Oil for gold renewed; your bonds in us have paid you well, and will keep doing so.
+MESSAGE X06: Trade restored; food for gold renewed.
+MESSAGE X08: Our treaty stands. Thank you, Moravel.
+# Turn 16: calm and growing (6,568bn). Buy X03's bonds: repays its gesture and gives me a lever on my nearest rival. Refill reserve to 20 quietly.
+# Keep the towns; the monitor commission dulls the pressure. Next aim: largest economy at the end, with a ready reserve if X03 overreaches.

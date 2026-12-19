@@ -1,0 +1,8 @@
+# TURN 8 (final) diary for X05: unrest is at 32.86, down from 46 at the start. Energy (59.08), health (57.62) and industry (40.1) all rose over the game. Education (66) and agriculture (75) are unchanged. Partners are stuck at 11.66; my trade and treaty offers never showed results, so I am repeating them one last time. This is the last turn. Goals were: unrest first, then energy, health and industry, and wider trade.
+TURN 8
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X04 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X02
+ACTION deploy_forces location=domestic

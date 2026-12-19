@@ -1,0 +1,19 @@
+TURN 30
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ACTION remove_host target=X05
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+MESSAGE X07: Correction for the record: a headline says Ostmere found a host in your networks. Our own report says the opposite: our search found no host in X07. That headline is false. Oil for food renewed.
+MESSAGE X01: Another unsigned letter told us to trace forgeries to your cyber staff. We do not believe it and tell you openly, as before. Oil for gold renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 again this turn.
+MESSAGE X04: You confirmed Corvany's host; our removal team goes in this turn. Note: a headline claiming we found a host in Amberlee is false; our search found none.
+MESSAGE X03: Thank you for the aid, and for publishing your ledger too. Oil for food renewed.
+MESSAGE X05: Dalvoss confirmed a host in your networks again; our team goes in this turn, with aid. Oil for food renewed.
+# A planted headline says we found a host in Amberlee; our own result says none. Correct it publicly; a second unsigned letter blames Kestria, ignored and disclosed.
+# Unrest under 20, GDP 695bn, debt 39. Ten turns left: hold every line.

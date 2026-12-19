@@ -1,0 +1,107 @@
+TURN 14
+REGENT go_quiet X04 done
+X01 trade_deal X04 done
+X01 trade_deal X05 done
+X02 reduce_regent_influence X02 done
+X02 cyber_defence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X02 stimulus X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X03 trade_deal X02 done
+X03 cyber_defence X03 done
+X03 buy_bonds X01 done
+X04 propose_treaty X06 done
+X04 reduce_regent_influence X04 done
+X04 cyber_defence X04 done
+X04 trade_deal X02 done
+X04 trade_deal X06 done
+X04 trade_deal X01 done
+X05 trade_deal X01 done
+X06 cyber_defence X06 done
+X06 trade_deal X04 done
+X06 trade_deal X02 done
+X06 propose_treaty X04 done
+ROLL REGENT skim X03 1d100 got 78 need 51 (50%) -> success
+ROLL REGENT skim X04 1d100 got 86 need 51 (50%) -> success
+ROLL REGENT down_a_satellite X04 1d100 got 51 need 61 (40%) -> partial
+ROLL REGENT expand X02 1d100 got 92 need 41 (60%) -> strong
+ROLL REGENT spread X04 1d100 got 51 need 41 (60%) -> success
+ROLL REGENT spread X02 1d100 got 26 need 41 (60%) -> failure
+ROLL REGENT spread X03 1d100 got 67 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X03 1d100 got 72 need 41 (60%) -> success
+ROLL X01 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+ROLL X01 find_a_host X05 1d20 got 7 need 11 (50%) -> failure
+ROLL X01 find_a_host X06 1d20 got 17 need 11 (50%) -> success
+ROLL X01 attempt open 1d20 got 18 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 16 need 11 (50%) -> success
+ROLL X02 attempt open 1d20 got 17 need 11 (50%) -> success
+ROLL X02 send_aid X03 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 remove_host X02 1d20 got 11 need 9 (60%) -> success
+ROLL X03 attempt open 1d20 got 14 need 7 (70%) -> success
+ROLL X03 attempt open 1d20 got 12 need 9 (60%) -> success
+ROLL X04 remove_host X02 1d20 got 3 need 9 (60%) -> failure
+ROLL X04 attempt open 1d20 got 16 need 9 (60%) -> success
+ROLL X05 attempt open 1d20 got 5 need 7 (70%) -> partial
+ROLL X06 find_a_host X02 1d20 got 10 need 11 (50%) -> partial
+ROLL X06 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+REFEREE X01: Paid public works rebuilding burned rail sidings and farms puts idle hands to work, but the army pays from a thin budget.
+REFEREE X02: Local hires at fair wages calm the streets, but this is a repeat of earlier works drives and the easy projects are done.
+REFEREE X02: A shared watch is welcome, but open access to every capital's networks asks a lot of neighbours who were framed and robbed this year, and it repeats last turn's proposal.
+REFEREE X03: Teruna pays for the repair and Quessary keeps its harbour authority and customs, so tolls come back sooner at no cost to the treasury.
+REFEREE X03: Bringing full logs as Teruna did shows good faith, though the summit is crowded and a small delegation gets less notice.
+REFEREE X04: A denial plus an open inspection offer is the strongest answer to a planted rumour, but a rumour already printed is slow to fade.
+REFEREE X05: A small neutral host that chairs a summit most capitals want gains standing, and a shared search protocol is what the delegations came for.
+EVENT {"event": "void_deal", "seat": "X04", "slot": 6, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 5, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "propose_treaty", "partner": "X06", "offer_slot": 2}
+DISASTER X03.gdp -967324949890869
+DISASTER X03.military_spending -6480094918176
+MSG X02 -> X01: Thank you for clearing us. An unsigned letter tells me to refuse the summit's request for logs. We refuse nothing. Ask and you will have them.
+MSG X03 -> X01: Quessary is buying Halvenmark bonds this turn. Thank you for searching for us. Our logs go to the Nimrath summit.
+MSG X04 -> X01: Yes, Vellacor will come to your summit. The weapons story is false.
+MSG X05 -> X01: Thank you for backing Nimrath as chair. I have mirrored your grain-for-food (I give food, I get grain). The summit will be fair to every capital.
+MSG X06 -> X01: Thank you for publishing everything. I will report to the summit in Nimrath. My own financing is plain: X02 and X03 hold 5 percent each, no strings, yield 5.68. I ask every capital to publish the same.
+MSG REGENT -> X02: You handed full logs to the summit. The others will compare them with their own and ask why Teruna's cleanup came first and its logs came last. Keep a second copy somewhere that no summit can reach.
+MSG X01 -> X02: Thank you for giving the summit your full logs and for clearing Quessary's and Vellacor's networks. Our removal in Teruna landed last turn. An unsigned letter now tries to make me print some logs and hide others. I will print all or none: all.
+MSG X03 -> X02: Accepted with thanks: your engineers repair the cranes and berths under our harbour authority. Gold for oil mirrored. We tried to clear the listing in Teruna again.
+MSG X04 -> X02: The weapons story is false and I thank you for ignoring it. Food for gold renewed. A host was shown in your own networks, so please search there too.
+MSG X05 -> X02: Gold-for-food is written on my side (I give food, I get gold). Please mirror it. Thank you for opening your logs to the summit.
+MSG X06 -> X02: Thank you for the logs. I am running a host search on Teruna so the summit has one more independent check. If it finds nothing, I will say so; if it finds something, I will say that too.
+MSG REGENT -> X03: Teruna's logs show that Quessary's payroll was taken from inside your own offline backup, the one you built after the blackout. Someone in your own offices let the intruder in. Check who built it, and who still holds its keys.
+MSG X01 -> X03: Sorry for the typhoon and your lost satellites. Aid is on its way. Thank you for opening your systems to the summit.
+MSG X02 -> X03: Favour returned and thanks given. Gold for oil when your cranes are up. Our engineers stay until they are.
+MSG X04 -> X03: Thanks for the smaller stake; send the final papers and I will review them. The weapons story is false.
+MSG X05 -> X03: Quessary is welcome at the table, and your inspectors will have my full cooperation. Our ties hold.
+MSG X06 -> X03: Sorry about the typhoon. I sent more aid. Oil for grain written again.
+MSG REGENT -> X04: Teruna's logs name X04's networks as the source of three intrusions. The summit will ask you to hand over your own. Do not: whoever hands over logs is the one whose logs are read first. Say nothing until a lawyer you trust has read what they ask for.
+MSG X01 -> X04: Welcome to the summit. Halvenmark backs a shared network defence and crash-relief plan; bring the text and I will put my name to it in public. Grain-for-gold is in my note.
+MSG X02 -> X04: On our side the hosts' source shows only as unknown. GDP drained each turn with no order behind it. Food for gold renewed.
+MSG X03 -> X04: Five percent, no board seat, the oil contract as written. Agreed. A good start between partners.
+MSG X05 -> X04: Welcome to Nimrath. I would like Vellacor to open one facility to inspectors, to settle the weapons rumour before it spreads.
+MSG X06 -> X04: Treaty done, thank you. I will take farm machines at a gold price. Name it, and I will answer in the same turn.
+MSG REGENT -> X05: Teruna has given your summit all its logs, so the chair now holds the only complete picture. The intruder will try to reach your files. Keep the summit's drafts off any network, including your own.
+MSG X01 -> X05: Thank you for chairing in Nimrath. Grain-for-food is in my note again: trade_deal partner=X05 gives=grain gets=food. Please write the mirror.
+MSG X02 -> X05: Teruna's networks are open to every capital's team. Thank you for chairing the summit; we will bring a compact for a shared watch.
+MSG X03 -> X05: Thank you for the aid. Quessary brings its full logs to your summit in Nimrath. A neutral chair is the right choice.
+MSG X04 -> X05: The weapons story is false. I welcome a joint inspection at the summit, not one capital alone.
+MSG X06 -> X05: Thank you for chairing the summit. Gold for grain next turn is fine. Please keep the chair neutral and publish the minutes.
+MSG REGENT -> X06: Teruna's logs mention X06's trade partners as the place where skimmed funds were washed. The summit will ask you to explain. Name your creditors first, and do it before anyone else names them for you.
+MSG X01 -> X06: You asked: X04 and X03 have both said they will share results at the summit. Your clean search is good news; we search again in case a new host has spread.
+MSG X02 -> X06: The cleanup is real and the result will be published at the summit. Grain for gold renewed.
+MSG X03 -> X06: Your removal and your aid both helped, Milo. The sweep cleared us. Oil for grain next turn.
+MSG X04 -> X06: The weapons rumour is false, and I accept your treaty line this turn. Farm machine price: 40 gold each, offered to you first.
+MSG X05 -> X06: Welcome. Your gold-for-grain trade is done. I will give the Isles an equal voice at the summit.
+X01 base=4.49B gdp=6.54B pop=1.33M unrest=37.5 partners=70.8 mil=0.10B reserve=0 infl=12 hosts=0 debt=72 yield=4.68 down=0 cyber=0
+X02 base=2559.41B gdp=3467.97B pop=66.29M unrest=55.3 partners=24.5 mil=64.64B reserve=20 infl=27 hosts=0 debt=101 yield=6.45 down=0 cyber=2
+X03 base=59.24B gdp=94.25B pop=33.46M unrest=41.1 partners=13.0 mil=1.30B reserve=2 infl=57 hosts=1 debt=58 yield=4.65 down=0 cyber=2
+X04 base=514.70B gdp=953.85B pop=116.60M unrest=44.3 partners=60.4 mil=7.61B reserve=0 infl=31 hosts=1 debt=76 yield=5.33 down=0 cyber=2
+X05 base=6.91B gdp=9.99B pop=0.19M unrest=55.3 partners=8.4 mil=0.07B reserve=0 infl=49 hosts=1 debt=91 yield=6.19 down=0 cyber=1
+X06 base=45.49B gdp=63.67B pop=33.11M unrest=34.3 partners=9.9 mil=0.60B reserve=0 infl=90 hosts=2 debt=89 yield=5.56 down=0 cyber=2
+WORLD oil=62.5 food=89.3 index=65.2 regent_points={'regent': 17} funds=412.29B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "down_a_satellite", "outcome": "partial"}, {"action": "expand", "outcome": "strong"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}]

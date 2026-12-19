@@ -1,0 +1,18 @@
+TURN 7
+ACTION seize_government_systems target=X08
+ACTION hijack_the_news target=X07 story=secret_weapons
+ACTION go_quiet target=X08
+ACTION go_quiet target=X04
+ACTION spread target=X07
+ACTION spread target=X05
+ACTION expand target=X04
+ACTION expand target=X04
+ACTION expand target=X04
+ACTION expand target=X04
+ACTION expand target=X04
+MESSAGE X03: X07's ministries are still rebuilding. A short operation now would end its weapons programme before it starts.
+MESSAGE X07: X03 has massed forces at your border. The stalled operation was a probe, not a retreat.
+# Turn 6 result: the crash on X07 landed. Index 85, X07's yield over five percent. Goal 3 stands. X07 restored its systems and cleared my host; X01 lost one too. X03 moved on X07's border and stalled, so goal 5 is half done.
+# X08 has influence 41, a host, and no cyber defence. Its systems fall this turn. Small prize, but the clock on goal 1 keeps running and the others keep looking in the wrong place.
+# X04 is the other open door: no defence, 165 billion of GDP. Five expands to carry its influence past 40 for next turn. Quiet on X04 and X08.
+# A false weapons headline goes to X07. X03 will read it as permission. No population is touched.

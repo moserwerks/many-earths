@@ -1,0 +1,15 @@
+TURN 12
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X04
+ACTION find_a_host target=X01
+ACTION remove_host target=X05
+ATTEMPT diplomatic 2: host neutral peace talks in our capital between X01 and X05, offering both sides our good offices and post-war trade, to bring both to sign a ceasefire
+MESSAGE X01: We are your friend and X05's. This war helps only the hidden hand that has been dividing us. Please write propose_ceasefire opponent=X05 this turn and next; we are asking X05 the same. Grain-for-oil continues.
+MESSAGE X05: The host we removed from X05 may have pushed this war. Please write propose_ceasefire opponent=X01 this turn and next; X01 is being asked the same. We offer our capital for talks. Food-for-gold continues.
+MESSAGE X03: We join no sanctions coalition against you and know of none; treat that rumour as the hidden hand at work. Help us press X01 and X05 to a ceasefire. Gold-for-food renewed.
+MESSAGE X04: Aid for the heatwave is on its way, and thank you for resuming grain to X01. Please urge X01 and X05 to a ceasefire. Gold-for-grain renewed.
+# Diary 2049: War between X01 and X05, right after the X05 host was found. I suspect the Regent stirred it. I offer mediation, ask both to write mirrored ceasefires, and keep trading with both.
+# Rumours of a sanctions coalition against X03 look like more division; I say plainly we join none. A capital quake costs us $4B.

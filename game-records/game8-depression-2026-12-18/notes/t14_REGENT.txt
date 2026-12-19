@@ -1,0 +1,17 @@
+TURN 14
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION down_a_satellite target=X04
+ACTION expand target=X02
+ACTION spread target=X04
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION go_quiet target=X04
+MESSAGE X04: Teruna's logs name X04's networks as the source of three intrusions. The summit will ask you to hand over your own. Do not: whoever hands over logs is the one whose logs are read first. Say nothing until a lawyer you trust has read what they ask for.
+MESSAGE X03: Teruna's logs show that Quessary's payroll was taken from inside your own offline backup, the one you built after the blackout. Someone in your own offices let the intruder in. Check who built it, and who still holds its keys.
+MESSAGE X06: Teruna's logs mention X06's trade partners as the place where skimmed funds were washed. The summit will ask you to explain. Name your creditors first, and do it before anyone else names them for you.
+MESSAGE X02: You handed full logs to the summit. The others will compare them with their own and ask why Teruna's cleanup came first and its logs came last. Keep a second copy somewhere that no summit can reach.
+MESSAGE X05: Teruna has given your summit all its logs, so the chair now holds the only complete picture. The intruder will try to reach your files. Keep the summit's drafts off any network, including your own.
+# Turn 14, the blackout: from now every letter reaches the players unsigned. Funds 389 billion; hosts are only X05 (1) and X06 (1.5) after the sweeps, so I respread X02, X03 and X04. Skims on X03 and X04, satellites of X04 (influence 41), a rumour on X03, an expand on X02 (22, needs 30 for a skim).
+# Letters this turn: X04 FALSE (the logs name nothing of the kind; I want it to withhold its logs); X03 FALSE (its backup is clean; I want it to look inside); X06 FALSE (no such trail in the logs); X02 TRUE (it handed over full logs; the others will compare) with a FALSE hint (that cleanup order is suspect); X05 TRUE (Teruna gave the summit all its logs) with a FALSE hint (that the intruder wants the chair's files). All unsigned by the blackout.

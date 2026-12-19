@@ -1,0 +1,20 @@
+TURN 3
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION stimulus target=X02
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=roads location=L1
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT military 3: Put the called-up reservists to work as a public engineer corps building mountain roads toward the coast and sending flood-relief crews to the Calloway Isles, to calm unrest and quiet foreign worry about the call-up
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X03
+MESSAGE X01: The reservists are paid work in a depression. They are building roads and will help the Isles after the floods. Teruna wants borders where they are.
+MESSAGE X03: Quessary is our friend. I wrote gold for oil this turn: write gives=oil gets=gold. Aid sent again. The reserve corps is building roads, not marching.
+MESSAGE X06: We made no move on your unrest. Trace it and say so publicly; we welcome it. Treaty written, aid sent for the floods, grain-for-gold renewed. Write the mirrors.
+MESSAGE X04: Our deal stands. Keep it standing next turn too. The region needs its two largest economies steady.
+MESSAGE X05: Teruna is content with the trade. We may want quiet banking later.
+# Reserve at 10; the press counts it. Slow the call-up, dress it as work and relief. Two more points of reserve only.
+# Someone touched X06's unrest and lets them blame us. Watch for a hidden hand. Keep the cyber shield up.

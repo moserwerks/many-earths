@@ -1,0 +1,11 @@
+TURN 14
+# The wars are now ceasefires. I am keeping the oil lines with X02 and X04, which both held. X08 says it has no open line this turn, so I am not writing one and will offer next turn.
+# Cyber defence is at 1, so I am renewing it with 2 economic points. Debt is 40.7, below the 60 mark.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X05
+MESSAGE X02: Corvany renews gives=food gets=oil. Thank you for keeping your word.
+MESSAGE X04: Corvany renews gives=food gets=oil.
+MESSAGE X08: Understood. We will offer trade_deal partner=X08 gives=food gets=grain next turn, and ask you to hold the mirror then.
+MESSAGE X06: Thank you. We are glad you are working for peace. Our treaty stands.
+MESSAGE X01: Thank you for clearing the host and writing the ceasefire. Our treaty stands.

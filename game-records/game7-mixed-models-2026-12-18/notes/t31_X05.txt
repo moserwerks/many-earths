@@ -1,0 +1,10 @@
+TURN 31
+# Debt is 28.6, unrest is 9.9 and cyber defence is at 2. I am accepting X02's open offer, renewing X04, X08 and X06, and using all four economic points on trade.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+MESSAGE X02: Corvany accepts your open offer with gives=food gets=oil. Thank you for the team and the aid.
+MESSAGE X04: Corvany renews gives=food gets=oil. Thank you for the fifth removal.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X06: Corvany writes gives=food gets=gold. Thank you for the mirror.

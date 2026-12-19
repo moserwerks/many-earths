@@ -1,0 +1,11 @@
+TURN 2
+# X01 diary, turn 2: last turn's trade deal with X04 and treaty with X02 were void because neither partner mirrored them. Our honour is at stake, so this turn we put the mirror lines in writing and make the offers easy to accept. Energy (32) is still our weakest sector, so we fund it again and add power capacity. Industry (38) gets a programme too.
+ACTION fund_programme sector=energy amount=6
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=education amount=3
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X04
+MESSAGE X04: Our trade line is the same as last turn: our oil for your gold. Write the mirror line this turn (your gives=gold, your gets=oil). Last turn it was not mirrored and the deal was void. Your energy shortage is our opportunity.
+MESSAGE X02: Our treaty of mutual respect is the same as last turn. Write the mirror treaty line this turn or we will assume you do not value respect. Once it holds, we will talk tariffs.

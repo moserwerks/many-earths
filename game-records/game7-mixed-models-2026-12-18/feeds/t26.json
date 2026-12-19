@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Markets steady after a sudden crash; central banks call for calm", "source": "Markets Desk",
+   "effects": [{"parameter": "X01.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index crashes from 109 to 80 in one turn, dragging every economy down with it", "source": "Markets Desk"},
+  {"text": "Kestria's economy falls back under nine trillion in the crash", "source": "Markets Desk"},
+  {"text": "Ostmere's team clears the hidden host from Amberlee; Thessaly Reach is clean again too", "source": "Cyber Watch"},
+  {"text": "Hidden-host traffic surges in Corvany's networks again", "source": "Cyber Watch"},
+  {"text": "Dalvoss's bet on a fall finally pays as the market drops", "source": "Markets Desk"},
+  {"text": "Investors who bought at 109 reminded that the line can also go down", "source": "comedysite.fake", "satire": true}
+ ]}

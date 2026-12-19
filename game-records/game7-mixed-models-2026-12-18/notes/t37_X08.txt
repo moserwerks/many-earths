@@ -1,0 +1,12 @@
+TURN 37
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirrored your trade_deal line this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X02: Mirroring your treaty line this turn: propose_treaty partner=X02. Thank you for the aid.
+MESSAGE X03: Mirroring your pact line this turn: propose_treaty partner=X03. The pact stands.
+# Turn 37, 2099. We are 8th of 8 at 43.9bn, up 94.1 percent since the start. X01 leads at 16,080bn; X03 second at 2,401bn; X04 third at 1,665bn; X02 fourth at 1,184bn.
+# The index hit 92.5, the highest of the era. Economic 4 spent on trade 1, industry 1 and cyber_defence 2; no bond buy, since buy_bonds needs 2 economic we do not have spare. No hosts in us.
+# Diplomatic 6: propose_treaty X02 and X03 (4), 2 held back. Military 2 unspent.

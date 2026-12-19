@@ -1,0 +1,11 @@
+TURN 11
+ACTION restore_systems target=X01
+ACTION trace_a_change target=X02
+ATTEMPT diplomatic 1: Tessaly publishes the second unsigned letter in full, states we will never pay, and shares the outage logs with all four treaty partners and the public
+ATTEMPT military 2: army logistics units pay public workers by hand from reserve accounts and keep clinics, water and ports running while payroll systems are restored, to limit unrest
+MESSAGE X02: I must break my word to you this turn and I say so plainly: our payroll was seized, and both economic points go to restore_systems. Your oil-for-food will be my first trade line next turn, without fail.
+MESSAGE X03: Our payroll was partly seized while our shield was down; we are restoring it and publishing the extortion letter. No trade line this turn, sorry. We believe your audit will clear you.
+MESSAGE X05: Payroll seizure here: both trade points go to restoring systems, so food-for-oil waits. Do not let your cyber defence lapse; ours did for one turn and they struck.
+MESSAGE X04: Food-for-gold landed, thank you. Warning: our payroll was hit the very turn our cyber defence lapsed. Keep yours up.
+# Payroll partly seized (systems_down 0.5), unrest jumped to 33, GDP hit 15m by unknown hand. The second letter came from the unsigned sender: refused again, published.
+# Broke my promise to X02 (trade) to restore systems; told them openly. Turn 12: X02 trade first, then cyber_defence the turn after; never let the shield lapse again.

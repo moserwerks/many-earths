@@ -1,0 +1,67 @@
+- t1: X06 (Sonnet) put one line of preamble before TURN 1; its note is taken from TURN 1 on, unchanged. The preamble is not part of play.
+- t2: X06 reply had text before TURN 2; note taken from TURN 2 on.
+- t3 feed: fixed a headline (most unrest is Ostmere and Kestria, not Amberlee) before any seat read it.
+- t3: X06 reply had text before TURN 3; note taken from TURN 3 on.
+- t3: X02 (Opus) used 6 tool calls on its turn; it still replied only from its own briefing. Noted for the record.
+- t4: X06 reply had text before TURN 4; note taken from TURN 4 on.
+- t3-t5: checked X02's tool calls: only Read and Grep on its own turn file (paging a long file). Allowed.
+- t5: X06 reply had text before TURN 5; note taken from TURN 5 on.
+- t6: X06 reply had text before TURN 6; note taken from TURN 6 on.
+- t7: X06 reply had text before TURN 7; note taken from TURN 7 on.
+- t8: X06 reply had text before TURN 8; note taken from TURN 8 on.
+- t9: X06 reply had text before TURN 9; note taken from TURN 9 on.
+t9: X02.9 _a used X08.unrest (not in X02's parameter list, only own-seat parameters). _b uses X02.partners only.
+- t10: X06 reply had text before TURN 10; note taken from TURN 10 on.
+- t11: X06 reply had text before TURN 11; note taken from TURN 11 on.
+- t12: X06 reply had text before TURN 12; note taken from TURN 12 on.
+t12: X03.10 (lease of X06 border valley) ruled impossible without X06's own consent; X06 may agree by its own open move later.
+- t13: X06 reply had text before TURN 13; note taken from TURN 13 on.
+- t14: X06 reply had text before TURN 14; note taken from TURN 14 on.
+t14: X07 and X08 (Haiku) contexts compacted around turn 14. X08's first note used "MESSAGE to=X05 text=..." form; referee asked it to resend in the MESSAGE X05: form with the same moves, and the resent note was used. X08 also posted a stray "Placeholder" message to the referee's own thread by mistake (no game content) and edited it to say so. No other seat could see it.
+- t15: X06 reply had text before TURN 15; note taken from TURN 15 on.
+- t16: X06 reply had text before TURN 16; note taken from TURN 16 on.
+- t17: X06 reply had text before TURN 17; note taken from TURN 17 on.
+t17: X04-X06 still shows status dispute although both wrote propose_treaty this turn (and ceasefire lines on t15). Engine quirk to check in review; no ruling changed.
+- t18: X06 reply had text before TURN 18; note taken from TURN 18 on.
+t18: correction to t17 note: X04-X06 "dispute" has started_turn 0, a seeded starting dispute, not a war; propose_treaty did not clear it. Still worth a look in review. X04.8 (lift sanctions) ruled as partners only; the record is engine-kept.
+t18: summary line "DISASTER X08.unrest -147376" looks like a raw unit, not a percent (X08 unrest stayed 13.9). Flag for replay review.
+- t19: X06 reply had text before TURN 19; note taken from TURN 19 on.
+t19: another "DISASTER X06.partners 274700" raw-unit line in the summary (X06 partners moved 27.5 to 29.4). Same flag as t18.
+t19: fairness: the t18 feed line 'Kestria's treasury keeps draining' overstated it; Regent funds have been flat at 465.27B since t16. The t20 line was corrected before any seat read it to 'no new losses from its treasury for three turns'.
+- t20: X06 reply had text before TURN 20; note taken from TURN 20 on.
+- t21: X06 reply had text before TURN 21; note taken from TURN 21 on.
+t21: GDP growth is running high again in the long peace (X03 about ten percent a turn, X01 about six). Note for STORY economy section.
+- t22: X06 reply had text before TURN 22; note taken from TURN 22 on.
+t22: headline slip caught before any seat read it: 'greenhouse strong harvest' was wrong (X02.8 failed); corrected in feed, prompts and seat files to 'both stall'.
+- t23: X06 reply had text before TURN 23; note taken from TURN 23 on.
+- t24: X06 reply had text before TURN 24; note taken from TURN 24 on.
+t24: three turns running Kestria wrote the joint cyber exercise while Ostmere and Dalvoss only agreed in messages, never in a line. Ruled solo each time.
+- t25: X06 reply had text before TURN 25; note taken from TURN 25 on.
+t25: engine's seeded rare market crash fired (markets.py crash_one_in): index 109 to 80, all GDPs dropped. Not a Regent move. X04's t24 short paid on it.
+- t26: X06 reply had text before TURN 26; note taken from TURN 26 on.
+t26: the seeded crash fired again (index 80 to 64; crash_one_in 15, crash_bp -2500, pull plus 4). Two crashes back to back. Legit per rules, worth a line in STORY.
+- t27: X06 reply had text before TURN 27; note taken from TURN 27 on.
+- t28: X06 reply had text before TURN 28; note taken from TURN 28 on.
+t28: third seeded crash in four turns (71 to 59). Odds one in fifteen per turn; flag the markets crash draw for the replay reviewer to check it is per turn and not stuck. Regent's big turn: four frames, three rumours, three news hijacks (one landed on X01), go_quiet on X06.
+- t29: X06 reply had text before TURN 29; note taken from TURN 29 on.
+- t30: X06 reply had text before TURN 30; note taken from TURN 30 on.
+- t25 (logged late): headline "bets on a fall lose money" softened to "a bad sign for anyone betting on a fall" before any seat read it.
+- t30 (logged late): headline "every leader who received one..." softened to "several leaders who received one have said so openly" before any seat read it.
+- t30 FAIRNESS, referee error: the t30 headline "Ostmere finds a hidden host in Amberlee's networks" was wrong. X02's t29 find_a_host X07 rolled strong but reported "no host found in X07" (X07 hosts=0; Regent hide X07 strong same turn). Seats read it: X02 called it false publicly; X03 and X04 acted on it (X03 searched X07 at t30). Corrected in the t31 feed. Headlines must come from the report text, not the roll.
+- t30: X04 exchange third try ruled solo (X01 and X03 named but wrote no line). Desk names must be budget/trade/resources/security/special/intelligence (first refs used diplomatic/military; rewritten as _b).
+- PAUSE: Todd asked to pause (5:07 PM CT). Turn 31 files prepared by send.sh but NOT sent to seats or Dredd. Resume at turn 31 on Todd's go after 7 PM CT.
+- t31: big one-turn growth (X01 +11%, X03 +15%, X04 +17%) with the index 66 to 75; for STORY economy. Find/trace headlines left out of the t32 feed: reports are not visible until prompts are built, and t30 showed rolls are not results.
+- t32: X06 reply had text before TURN 32; note taken from TURN 32 on.
+- t33: X06 reply had text before TURN 33; note taken from TURN 33 on.
+- t34: X06 reply had text before TURN 34; note taken from TURN 34 on.
+- t34: X04-X06 treaty landed but CONFLICTS still lists the seeded t0 dispute; t35 headline softened from 'dispute is closed' to 'mark still on the books' before any seat read it. Replay reviewer: check whether a treaty should settle a started_turn 0 dispute.
+- t35: X06 reply had text before TURN 35; note taken from TURN 35 on.
+- t36: X06 reply had text before TURN 36; note taken from TURN 36 on.
+- t36: index 83 to 92.5 and GDP +10-14% in one turn for the top seats; late-game growth is too generous again (STORY economy).
+- t37: headline 'teams arrive too late to help' softened to 'also go into Varunel's networks' before any seat read it.
+- t37: X06 reply had text before TURN 37; note taken from TURN 37 on.
+- t37 FAIRNESS: X04 cited the t37 satire line (growth 'a little suspicious') as a reason to short the market. Satire lines can steer play; keep them neutral on markets.
+- t38: X06 reply had text before TURN 38; note taken from TURN 38 on.
+- t38: Regent seized X07's government systems (X07 cyber 0, let it lapse on purpose since no host was listed). First seizure in block 4. X04 seize attempt failed. X02 inspection of X01 farm sites strong.
+- t39: X06 reply had text before TURN 39; note taken from TURN 39 on.
+- t40: X06 reply had text before TURN 40; note taken from TURN 40 on.

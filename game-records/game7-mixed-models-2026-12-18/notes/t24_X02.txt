@@ -1,0 +1,18 @@
+TURN 24
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION find_a_host target=X07
+ACTION find_a_host target=X06
+ACTION send_aid target=X07
+ATTEMPT military 2: army engineers retry heated greenhouses and irrigation on unused state land, now staffed from the new Amberlee agronomy school, run by local cooperatives
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X07: Thank you. The exchange has no menu line to mirror: our part is paid by us through the agronomy school. Our treaty and oil-for-food line are what you mirror. Our search of your networks did not get through; we try once more, openly.
+MESSAGE X03: Thank you for the offer of food; our line with you stays as it is. Oil for food renewed.
+MESSAGE X04: Thank you for publishing it. Traffic is moving again; we search X07 and X06 this turn and will share results.
+MESSAGE X01: Thank you for the aid. Glad the exchange helps you too. Oil for gold renewed.
+MESSAGE X05: Glad your host is cleared by four teams. Oil for food renewed.
+# The agronomy school with Amberlee opened; agriculture up to 25. Corvany's host cleared by four teams.
+# Unrest 22.8, GDP 657bn, debt 34 percent. Searching X07 and X06 as traffic moves again.

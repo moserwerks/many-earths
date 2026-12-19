@@ -1,0 +1,21 @@
+TURN 22
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ATTEMPT military 2: run the joint cyber-defence exercise with Ostmere and Dalvoss, both now willing, sharing tools to harden every partner's government networks
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X06
+MESSAGE X02: Thank you for joining. We run the cyber exercise with you and Dalvoss this turn. Oil for gold renewed.
+MESSAGE X04: You were willing, so we try the joint exercise again this turn, with Ostmere. Oil for gold renewed. Holding each other's paper suits us well.
+MESSAGE X03: Your host is cleared: our team landed alongside Ostmere and Dalvoss. Glad to help my oldest friend here. Grain for gold renewed.
+MESSAGE X05: A new host was spread into your networks. Kestria searches this turn and sends aid; raise your cyber defence.
+MESSAGE X07: Food for oil renewed.
+MESSAGE X06: Food for gold renewed; aid sent.
+# Turn 22: 8,066bn, unrest under 30, debt 73. X03 calls me its oldest friend; it nears 1,000bn. Keep it close and keep my 20 reserve.
+# Corvany is the hidden hand's playground; chase it there.

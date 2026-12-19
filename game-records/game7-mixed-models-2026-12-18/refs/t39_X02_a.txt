@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.11", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X02.partners", "percent": 2}], "reason": "Amberlee wrote no line asking for the team, so this is ruled as Ostmere's own offer of help. Goodwill only; it cannot restore another country's systems."}]}

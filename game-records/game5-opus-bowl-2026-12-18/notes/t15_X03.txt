@@ -1,0 +1,16 @@
+TURN 15
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=power location=L2
+ACTION fund_programme sector=industry amount=6
+ATTEMPT military 3: Army engineers rebuild temporary flood barriers and clear silt and debris from the shut industrial valley so its factories can reopen while the dam is repaired.
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+MESSAGE X01: Congratulations on the treaty and on pulling back your forces. That is how a region should work. Aid is on its way for the floods. Food-for-oil is renewed.
+MESSAGE X05: Congratulations on the treaty. You chose peace, and we will remember it. The border commission is yours and X01's to use whenever you need it.
+MESSAGE X02: Our sympathy for the property crash; aid is on its way, as you helped us. Gold-for-food renewed. Thank you for lifting the pause on X05. The commission can be set up whenever both sides ask.
+MESSAGE X04: Aid is on its way after the southern earthquake. Oil-for-grain is renewed. Thank you for resuming grain to X05. Your unexplained hit fits the Regent pattern; our search found nothing, but keep watching.
+# Turn 15: The X01-X05 war is formally settled by treaty, the main peace goal achieved. Dam repairs failed and the industrial valley is still shut, so I am trying again with engineers and putting sure-thing funding into power and industry.
+# Aid goes to X02 (crash), X04 (quake) and X01 (floods). GDP is $228B and unrest is low at 20.

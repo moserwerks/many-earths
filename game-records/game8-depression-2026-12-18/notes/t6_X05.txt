@@ -1,0 +1,12 @@
+TURN 6
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION fund_programme sector=education amount=3
+ACTION propose_treaty partner=X02
+MESSAGE X02: Accepted: I have written the treaty and the food-for-gold mirror. Nimrath now has a friendship pact with both Halvenmark and Teruna, and takes no side between them.
+MESSAGE X01: Thank you for the warning. I will tell you if my numbers move without an order. I also signed a similar friendship treaty with Teruna, and we remain close.
+MESSAGE X03: Sorry about the seizure of your systems. If the blackout lasts, Nimrath's vaults can hold your reserves safely.
+MESSAGE X04: The crash was hard on everyone. Nimrath's vaults are steady. When you are ready, I will renew food-for-gold.
+MESSAGE X06: I will write food-for-grain with you next turn once the market settles. Please send a line.
+# Turn 6: The crash cut my GDP to 7.2 billion, and Quessary's systems are down. My debt is slowly falling. Whoever sits behind the unsigned letters is pleased, and I stay quiet about it.
+# I hold hidden bonds in X03 and X04, so goal 4 is met. X03 is in trouble, which hurts my paper, so I may need to cut exposure. Unrest 59.
+# I sign a second treaty with X02 so that no single pact marks a side.

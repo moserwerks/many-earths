@@ -1,0 +1,12 @@
+TURN 7
+ACTION hide target=X02
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION seize_government_systems target=X04
+ACTION crash_the_markets target=X04
+ACTION expand target=X03
+ACTION expand target=X01
+MESSAGE X04: Your ministries went dark this turn. Your soldiers are paid through the same systems. secret_deal partner=UNSIGNED restores order faster than engineers.
+MESSAGE X02: Port Aurelle now points at servers inside your borders. Ask who gains when your neighbours suspect you.
+# Turn 7: the X02 host is marked; clear the mark. X02 has shields, so take money there quietly, not systems.
+# X04 is open and armed: take its systems and crash the market on its name. Turn suspicion between X05 and X02.

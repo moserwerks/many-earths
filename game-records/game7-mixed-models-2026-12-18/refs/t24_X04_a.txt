@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.9", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.health", "percent": 1}, {"parameter": "X04.education", "percent": 1}], "reason": "This is the fourth round of the same clinics and schools plan. It still helps a little; each round adds less."}]}

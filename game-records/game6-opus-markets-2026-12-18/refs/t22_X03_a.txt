@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X03.partners", "percent": 3}], "reason": "Handing the pooled traces to every central bank closes the gaps a freeze could slip through. Banks move slowly, so not every account may be covered in time."}]}

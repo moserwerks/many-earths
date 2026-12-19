@@ -1,0 +1,6 @@
+# Turn 8 (final) diary: the food programme worked, and agriculture rose to 44.8. Unrest is falling again (26.35). Energy (53.3), industry (93.4) and education (98.7) are all up. Final turn: I keep funding every sector that is moving. Goals for the record: lower unrest (now 26.35, down from 32), fix energy (27 to 53), lift industry (44 to 93), and agriculture (40 to 45). The military stays in reserve.
+ACTION fund_programme sector=food amount=300000000
+ACTION fund_programme sector=education amount=200000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000
+ACTION fund_programme sector=energy amount=200000000

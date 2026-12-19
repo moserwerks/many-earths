@@ -1,0 +1,13 @@
+TURN 22
+# GDP is 399 billion and I'm still climbing. X05 took my trade line, so I'm renewing it with the three standing deals.
+# X03 reports a host in its networks. I'm sympathetic and I'm keeping my cyber defence up.
+# Steady, boring, reliable.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+MESSAGE X03: Sorry to hear about the host. I hope your friends clear it quickly. Grain for gold is mirrored again.
+MESSAGE X05: Thank you for taking the trade. I have written gives=gold gets=food again.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X04: Food for oil is written again.

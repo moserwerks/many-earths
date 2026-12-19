@@ -1,0 +1,14 @@
+TURN 5
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION build_infrastructure type=power location=L2
+ACTION fund_programme sector=food amount=4
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X05
+MESSAGE X01: Accepted: our note holds propose_treaty partner=X01 this turn. Thank you for the heatwave aid. Food-for-oil is renewed as well.
+MESSAGE X05: Our treaty is signed and we will honour it. Aid is on its way for the flash floods. Thank you for your doctors.
+MESSAGE X04: Oil-for-grain is renewed this turn. I am sorry about the mine collapse. If the strikes deepen, tell me what would help.
+MESSAGE X02: Thank you for your aid, given despite your own losses. Gold-for-food is renewed this turn. You and I hold treaties with everyone; let us keep this region calm together.
+# Turn 5: Last turn an unknown hand took $3.6B off our GDP. I am watching for the Regent but not spending on it yet. The treaty with X01 completes treaties with every neighbour.
+# I am building power and funding food, our two weakest sectors. All three trades renewed and aid sent to X05. Still at peace.

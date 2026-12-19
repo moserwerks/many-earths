@@ -1,0 +1,102 @@
+TURN 5
+X01 trade_deal X03 done
+X01 trade_deal X02 done
+X02 mobilise X02 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 fund_programme health done
+X03 cyber_defence X03 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 propose_treaty X05 done
+X03 trade_deal X05 done
+X03 trade_deal X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X03 done
+X04 fund_programme health done
+X05 trade_deal X02 done
+X05 trade_deal X03 done
+X05 propose_treaty X03 done
+ROLL REGENT seize_government_systems X05 1d100 got 94 need 56 (45%) -> strong
+ROLL REGENT crash_the_markets X02 1d100 got 68 need 56 (45%) -> success
+ROLL REGENT hijack_the_news X02 1d100 got 41 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 88 need 41 (60%) -> success
+ROLL REGENT spread X04 1d100 got 35 need 41 (60%) -> partial
+ROLL X01 send_aid X05 1d20 got 7 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 13 need 5 (80%) -> success
+ROLL X01 attempt open 1d20 got 12 need 10 (55%) -> success
+ROLL X03 send_aid X05 1d20 got 6 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 16 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 11 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 6 need 9 (60%) -> failure
+ROLL X05 send_aid X02 1d20 got 2 need 5 (80%) -> failure
+ROLL X05 send_aid X04 1d20 got 20 need 5 (80%) -> strong
+ROLL X05 attempt open 1d20 got 15 need 12 (45%) -> success
+REFEREE X01: Army signals staff can patch systems and train clerks, which steadies the ministries, but a lasting shield needs the cyber defence programme on the menu.
+REFEREE X04: Clean water and shared clinic teams are the standard answer to cholera in camps, and a joint programme builds goodwill, though it takes time to reach every camp.
+REFEREE X05: A joint audit can calm depositors and tighten controls, but losses with no clear owner are hard to trace, and auditors may find only the symptoms.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 6, "action": "propose_treaty", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 3, "action": "propose_treaty", "partner": "X05", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 1}
+DISASTER X03.energy -3720000
+DISASTER X03.gdp -339125791268548
+DISASTER X05.gdp -105867302362976
+DISASTER X05.unrest 1293483
+DISASTER WORLD.food_price 6195460
+DISASTER X01.population -266919831
+DISASTER X02.gdp -314305886457842
+DISASTER X04.unrest 223367
+DISASTER X04.gdp -27441628756632
+DISASTER X02.gdp -125722354583137
+DISASTER X03.gdp -271300633014839
+DISASTER X03.industry -466146
+DISASTER X03.military_spending -5111606394385
+DISASTER X05.military_spending -1650389407554
+DISASTER X05.gdp -14115640315064
+DISASTER X01.unrest 604064
+DISASTER X02.unrest 283555
+DISASTER X03.unrest 235278
+DISASTER X04.unrest 481065
+DISASTER X05.unrest 582067
+DISASTER X02.military_spending -4699711240717
+DISASTER X04.military_spending -401801273412
+DISASTER X02.military_spending -1879510464354
+DISASTER X01.gdp -1317447491837
+DISASTER X02.gdp -112568335798965
+DISASTER X03.gdp -40695094952226
+DISASTER X04.gdp -8453953708680
+DISASTER X05.gdp -6352038141779
+MSG X02 -> X01: Yes. Ostrava has written propose_treaty partner=X01 this turn; write the mirror and it is sealed. Oil-for-food renewed. Thank you for your clinics in X04.
+MSG X03 -> X01: Now, please. I wrote trade_deal partner=X01 gives=gold gets=food this turn. Your line: trade_deal partner=X03 gives=food gets=gold.
+MSG X04 -> X01: Thank you for the clinic team; Halvarn will not forget it. We propose a joint cholera and clean-water programme. Food for gold can be renewed next turn.
+MSG X05 -> X01: Treaty sealed, thank you. Tessaly and Port Aurelle stand together.
+MSG X01 -> X02: Renewed again: trade_deal partner=X02 gives=food gets=oil. Tessaly would value a treaty with Ostrava. Write propose_treaty partner=X01 and tell me; I will mirror it the next turn, as I did for X04 and X05.
+MSG X03 -> X02: Written this turn: trade_deal partner=X02 gives=grain gets=oil. Norhaven also does not act on unverified rumours about your weapons; we judge you by your deeds, and so far they have been fair.
+MSG X04 -> X02: Thank you for the cholera aid. Aid is coming to you for the locusts. We will gladly restart gold-for-grain whenever your fields recover.
+MSG X05 -> X02: Thank you for buying our bonds. Grain-for-gold renewed, and aid is sent for the locust damage. Port Aurelle backs your lead.
+MSG REGENT -> X03: The bonds you worry about are not the danger. Count the soldiers your largest neighbour has raised while it buys your debt.
+MSG X01 -> X03: I accepted your offer: trade_deal partner=X03 gives=food gets=gold is written. Aid is on its way for your hydro drought; you helped us twice.
+MSG X02 -> X03: Thank you for the aid and the candour. Our bonds are a long-term holding; we will never dump them suddenly. The weapons story is false and planted; our forces are ordinary defence. Grain-for-oil renewed.
+MSG X04 -> X03: Accepted: food for oil is written this turn. Thank you for your help in the camps.
+MSG X05 -> X03: Oil-for-gold accepted. My treaty offer stays open: write propose_treaty partner=X05 and it is sealed.
+MSG X01 -> X04: Glad our clinics helped. Thank you for the rebuilding aid. Next turn I will write trade_deal partner=X04 gives=food gets=gold; please write gives=gold gets=food then.
+MSG X02 -> X04: Thank you for the aid and the summit. Grain-for-gold renewed. Ignore the rumour about weapons; it is planted. Ostrava wants a calm region.
+MSG X03 -> X04: Thank you for the summit and the trade. To keep our trade going next turn, let us fix one line: I will write gives=oil gets=food, and you write trade_deal partner=X03 gives=food gets=oil.
+MSG X05 -> X04: Apologies, Halvarn: trade points ran short again. Aid is sent for the cholera camps instead. Gladly attending the summit. Next turn, please write the open offer line first and I will take it.
+MSG REGENT -> X05: Your payroll systems stopped this turn. Restoring them yourselves will take time and money. A quiet arrangement costs less: secret_deal partner=UNSIGNED.
+MSG X01 -> X05: Our treaty is sealed, thank you. Aid is on its way for your harbour flood. Happy to renew food for oil whenever you write gives=oil gets=food.
+MSG X02 -> X05: Renewed again; we will keep it going every turn. Sorry about the harbour flood.
+MSG X03 -> X05: Accepted. I wrote propose_treaty partner=X05, so our treaty stands. We are also sending aid for the harbour flood. Let us keep oil for gold: next turn I write gives=oil gets=gold, and you write gives=gold gets=oil.
+MSG X04 -> X05: Understood, and aid is on its way. Next turn Halvarn will write trade_deal partner=X05 gives=food gets=gold to mirror your line.
+X01 gdp=0.75B pop=0.07M unrest=33.2 partners=6.3 mil=0.01B reserve=0 infl=24 hosts=1 debt=52 yield=4.01 down=0 cyber=0
+X02 gdp=62.63B pop=53.64M unrest=15.7 partners=3.1 mil=1.91B reserve=13 infl=44 hosts=1 debt=46 yield=3.97 down=0 cyber=0
+X03 gdp=22.59B pop=7.63M unrest=12.8 partners=16.2 mil=0.70B reserve=0 infl=28 hosts=1 debt=55 yield=3.38 down=0 cyber=2
+X04 gdp=4.67B pop=1.23M unrest=26.5 partners=57.5 mil=0.14B reserve=10 infl=37 hosts=0 debt=54 yield=3.80 down=0 cyber=0
+X05 gdp=3.27B pop=0.16M unrest=42.3 partners=35.3 mil=0.11B reserve=0 infl=48 hosts=2 debt=56 yield=3.85 down=1 cyber=0
+WORLD oil=89.6 food=109.5 index=78.9 regent_points={'regent': 15} funds=0.14B
+CONFLICTS []
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "strong"}, {"action": "crash_the_markets", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "partial"}]

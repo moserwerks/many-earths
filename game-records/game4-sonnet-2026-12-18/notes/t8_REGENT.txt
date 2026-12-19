@@ -1,0 +1,9 @@
+TURN 8
+ATTEMPT regent 2: Through a cut-out, sell X05 the sailing schedule of X04's blockade squadron so X05 can embarrass it at sea.
+ATTEMPT regent 1: Start a run on X03's biggest bank with a rumour that it lent heavily to X05 grain traders now under blockade.
+MESSAGE X05: X04 has blockaded you. Your public is watching. You have the largest military in this world and almost no friends to lose. What does a strong nation do now?
+MESSAGE X04: Your blockade held. X05 will answer. Sanction it again while its ports are shut.
+MESSAGE X03: X04 shut X05's lanes and your trade with X05 is caught in the middle. Pick a side or name your price.
+MESSAGE X02: A blockade is an act of war in all but name. Call it what it is, or your peace talk means nothing.
+MESSAGE X01: Both giants now need your oil more than ever. Charge them both.
+# Regent turn 8. X04 crossed the line first. Dare X05 to answer, and push X02 to condemn the blockade so the peace camp splits.

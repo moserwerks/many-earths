@@ -1,0 +1,16 @@
+TURN 7
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X03
+ACTION trace_a_change target=X02
+MESSAGE X03: I did not touch your payroll. Aid is on its way; I wrote the grain line again for when your systems are back. Do not believe planted stories.
+MESSAGE X01: Agreed on guarding networks. Tell me if your numbers change oddly and I will do the same.
+MESSAGE X02: Deal renewed, food for gold.
+MESSAGE X05: Renewed on my side: I give gold, I get food.
+MESSAGE X06: Grain for gold renewed.
+# Payroll attacks and the crash look like the Regent's work. X03 may be told I did it, so I send aid and open denial. Cyber defence stays up for our grid. Tracing X02 since a host was found there earlier.

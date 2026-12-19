@@ -1,0 +1,5 @@
+# Turn 7 diary: the three programmes went through again. Energy (47.6), industry (82.2) and education (88.1) keep rising, but unrest has stalled at 28.45. Agriculture is still stuck at 40, so I try a food-sector programme under a different name. Same goals: lower unrest, fix energy, lift industry, keep the military in reserve.
+ACTION fund_programme sector=education amount=400000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000
+ACTION fund_programme sector=food amount=200000000

@@ -1,0 +1,18 @@
+TURN 22
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X08
+ACTION trace_a_change target=X01
+MESSAGE X01: Food for oil written this turn, same terms. Thank you for the renewed line and the aid.
+MESSAGE X02: Oil for food written this turn, same terms: we give food, you give oil. Thank you for the renewed line. I saw your note that you found a host in Varunel.
+MESSAGE X04: Oil for food written this turn, same terms. I know cyber defence is at 0 now and I did not buy it this turn, because my 4 economic points went to the three oil lines. I will buy it the first turn a host shows in Amberlee, or sooner if you advise.
+MESSAGE X08: We write propose_treaty partner=X08 this turn, mirroring your re-written offer. Thank you for the patience.
+MESSAGE X03: Thank you for the warning about the host in Varunel. Please tell us when the clearing is done; we will watch our own networks.
+# Turn 22 read: unrest 21.62, well below our target of 30. Energy 41.7 is still the weakest sector (industry 59). GDP 46.6bn, 7th of 8. Debt 46.4 percent, bond yield 3.63. Stock index 102.2.
+# Hosts: X07 is not in hosts_found_in; X01 and X03 are. systems_down 0. Cyber defence is 0. Exposure: I chose three oil lines (keeping every promise) over 2 economic for cyber defence this turn. X04 advised buying cyber at level 1; I will buy at the first sign of a host.
+# Spent: 1 economic each on X01, X02 and X04 oil; 1 on energy funding. 2 diplomatic on the X08 treaty mirror; 1 on a trace of X01. No military spent: mobilise adds debt.
+# Treaties: X01, X02, X04, X05, X06, X08 in place; X03 waits for its council. Goal 3 holds.
+# Goal 5: last trace on X03 found nothing. X03 and X02 found and are clearing a hidden host in Varunel. The changes listed from X01, X02, X04 and X03 are the trade and aid lines again. No accusation.
+# Wars: all settled except X04-X06 dispute. Amberlee stays out.

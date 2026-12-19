@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.6", "possible": true, "desk": "security", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X05.gdp", "percent": 3}], "reason": "Convoys can slip a blockade, but X05 has few allied ports to use, so only part of the grain gets through."}]}

@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Dalvoss and Ostmere pledge steady oil terms and no bond dumping through the crash", "source": "Trade Desk",
+   "effects": [{"parameter": "X04.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index rebounds from 64 to 71", "source": "Markets Desk"},
+  {"text": "Four nations' teams clear the hidden host from Corvany again", "source": "Cyber Watch"},
+  {"text": "Dalvoss confirms a hidden host in Thessaly Reach's networks", "source": "Cyber Watch"},
+  {"text": "Dalvoss passes 740 billion, its best yet, as the rebound lifts every economy", "source": "Markets Desk"},
+  {"text": "Amberlee's trace of Ostmere's dealings fails to get through", "source": "Cyber Watch"},
+  {"text": "Corvany's hidden host evicted for the fourth time, says it will appeal", "source": "buffalocorvanynews.fake", "satire": true}
+ ]}

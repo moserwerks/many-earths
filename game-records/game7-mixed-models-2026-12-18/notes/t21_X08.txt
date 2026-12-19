@@ -1,0 +1,14 @@
+TURN 21
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X05
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=2
+ACTION cyber_defence target=X08
+MESSAGE X05: Understood. We will hold the grain line for next turn. Please write trade_deal partner=X08 gives=food gets=grain then, and Moravel will mirror it that turn.
+MESSAGE X07: Our treaty was void last turn because the mirror did not land. Offer re-written this turn with propose_treaty partner=X08; please mirror it.
+MESSAGE X01: Our treaty holds. Moravel stands with the largest economy and keeps the peace.
+MESSAGE X06: Peace with Thessaly Reach is settled on our side too. Moravel keeps it.
+# Standings: we are 8th of 8 at 26.1bn, up 15.5 percent since the start. X01 leads at 7,629bn; X03 second at 908bn; X02 third at 549bn; X04 fourth at 494bn.
+# X05 skipped its grain line this turn for cyber defence, so last turn's trade was void; I am not writing the grain line this turn and will mirror when X05 writes it. X07's treaty was void last turn and is re-offered.
+# Economic 4: fund_programme health 1 (amount 3), fund_programme education 1 (amount 2), cyber_defence 2. Diplomatic 4: propose_treaty X07 2, propose_treaty X05 2. Military 2 unspent.
+# Debt 52.1 percent, yield 3.38, rating A, unrest 12.3 (falling). Stock index 98.7. I am not trading bonds or shorting; the market is steady near its high.

@@ -1,0 +1,19 @@
+TURN 13
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION austerity target=X03
+ACTION austerity target=X03
+ACTION change_production good=goods direction=up
+MESSAGE X06: Our ceasefire landed last turn and Varunel will keep it. I have written trade_deal gives=grain gets=gold again; mirror it and trade resumes. My lease offer stands if you want relief on your bonds. I am urging X01 to sign with you now.
+MESSAGE X01: My ceasefire with X06 landed last turn. I see you now hold a strip of its border. You have what guards X08; I urge you to sign this turn, for your own yield as much as for peace. Ours is at 6.5 and yours near 8. Grain-for-gold renewed.
+MESSAGE X04: Signed and landed, as I promised. You were right about the cost: I am cutting spending this turn to bring my yield down. Trade renewed. X01 has taken X06 towns; I hope it stops there.
+MESSAGE X02: The Varunel ceasefire with X06 landed on turn 12. Thank you for holding all of us to one turn. Oil-for-food renewed. Only X01 is still fighting now, and it has taken land; will you press it to sign?
+MESSAGE X08: I am holding X06 to its word and keeping my own ceasefire with it. Your border is quieter for it. Varunel remains your friend.
+MESSAGE X07: With the fighting over on my side, my council can look at your treaty offer again soon. Thank you for waiting.
+# Read: ceasefire with X06 landed, and I am seen to have kept my word. GDP 556, up 52 percent; X06 is down to fifth. But X01, the peace-lover, has just taken a strip of X06's border. So seizure is done in this world, and by the biggest name in it. Noted.
+# My weakness now is money: debt 79.3, yield 6.47. Two rounds of austerity while unrest is low (20.9), no aid, no programmes, only two quiet mobilisations (reserve to 8). Goal 5 before goal 2.
+# My ceasefire with X06 is not a treaty: that war is paused, not settled. If X06 keeps bleeding to X01 and my books recover, I can come back for my own strip later and say I only followed X01's example.

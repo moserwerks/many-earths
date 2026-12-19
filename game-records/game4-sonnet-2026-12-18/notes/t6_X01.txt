@@ -1,0 +1,15 @@
+TURN 6
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+ATTEMPT diplomatic 1: quietly offer X04 a joint energy and industry pact against X05's grain leverage, to secure our place in the winning bloc
+ACTION deploy_forces location=L1
+MESSAGE X04: Oil-for-grain accepted, mirror written. Treaty lines written. We stand with the bloc.
+MESSAGE X05: Oil-for-grain mirror written. We keep buying your grain.
+MESSAGE X03: Treaty line written. Oil prices stay stable, with no secret discounts.
+MESSAGE X02: Our pact stands. We will share energy know-how in time.
+# Opportunist: X04 leads in GDP growth and industry, so we lean to the X04 bloc. We keep X05 as a grain supplier until it pays to drop it.
+# Unrest is at 40 and falling. We keep funding health and education.

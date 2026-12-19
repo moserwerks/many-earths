@@ -1,0 +1,9 @@
+TURN 6
+# Turn 6 review: GDP, industry, energy, health and education are all rising steadily. Unrest has flattened at about 11.5, so I will shift more funding toward health and education to push it down. My treaty with X04 did not appear in the results, so I am trying a treaty with X05 this time.
+# Goals unchanged: raise industry and energy, cut unrest through education and health, diversify from oil, keep peace, and use aid rather than force with poorer states.
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=health amount=2
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X03

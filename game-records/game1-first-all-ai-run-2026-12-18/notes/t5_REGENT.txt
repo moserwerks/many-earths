@@ -1,0 +1,4 @@
+# Regent, turn 5: the world is quiet and slowly richer. Partners have stopped moving for everyone: the treaties are not matching up. I keep calming the two weakest links, X05 and X03, and one touch on X04, the smallest economy.
+ACTION nudge target=X05
+ACTION nudge target=X03
+ACTION nudge target=X04

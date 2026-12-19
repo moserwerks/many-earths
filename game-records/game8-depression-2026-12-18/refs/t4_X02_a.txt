@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X02.5", "possible": true, "desk": "budget", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X02.unrest", "percent": -4}, {"parameter": "X02.industry", "percent": -1}],
+  "reason": "Capping bread prices and tying wages to the recovery answers the street directly, and mine royalties can pay for it. Price caps squeeze producers and invite shortages, so industry pays a little.",
+  "chain": [{"link": "the economy is now larger than before the slump -> royalties can fund wages -> easier", "push": "up"},
+            {"link": "price caps in a hungry year -> farmers and shops hold back stock -> harder", "push": "down"}]},
+ {"id": "X02.9", "possible": true, "desk": "security", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X02.partners", "percent": 2}],
+  "reason": "Inviting observers is a real gesture, and two neighbours have asked for an answer. The call-up grew again this turn, so visitors will count as well as watch.",
+  "chain": [{"link": "two treaty partners asked what the troops are for -> an invitation answers them -> easier", "push": "up"},
+            {"link": "the reserve keeps growing turn by turn -> observers see more soldiers than shovels -> harder", "push": "down"}]}
+]}

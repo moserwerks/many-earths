@@ -1,0 +1,86 @@
+TURN 18
+X01 cyber_defence X01 done
+X02 reduce_regent_influence X02 done
+X02 propose_treaty X03 done
+X03 propose_treaty X02 done
+X05 reduce_regent_influence X05 done
+ROLL REGENT ransom_the_treasury X02 1d100 got 68 need 51 (50%) -> success
+ROLL REGENT seize_government_systems X02 1d100 got 71 need 56 (45%) -> success
+ROLL REGENT skim X02 1d100 got 57 need 51 (50%) -> success
+ROLL REGENT skim X03 1d100 got 43 need 51 (50%) -> partial
+ROLL REGENT hide X02 1d100 got 50 need 41 (60%) -> success
+ROLL REGENT spread X04 1d100 got 15 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 17 need 41 (60%) -> failure
+ROLL REGENT expand X05 1d100 got 2 need 41 (60%) -> failure
+ROLL X01 trace_a_change X02 1d20 got 11 need 9 (60%) -> success
+ROLL X01 attempt open 1d20 got 16 need 11 (50%) -> success
+ROLL X01 attempt open 1d20 got 9 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 3 need 9 (60%) -> failure
+ROLL X03 attempt open 1d20 got 12 need 10 (55%) -> success
+ROLL X03 attempt open 1d20 got 12 need 10 (55%) -> success
+ROLL X03 attempt open 1d20 got 4 need 9 (60%) -> failure
+ROLL X04 attempt open 1d20 got 15 need 10 (55%) -> success
+ROLL X04 attempt open 1d20 got 12 need 10 (55%) -> success
+ROLL X04 attempt open 1d20 got 3 need 9 (60%) -> failure
+ROLL X04 send_aid X01 1d20 got 20 need 5 (80%) -> strong
+ROLL X04 send_aid X05 1d20 got 7 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 13 need 10 (55%) -> success
+ROLL X05 attempt open 1d20 got 2 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 9 need 9 (60%) -> success
+REFEREE X01: A shared audit of payment records can show where money goes, but the hidden hand covers its tracks well.
+REFEREE X01: Rebuilding homes, quays and farm roads with partner funds is steady recovery work.
+REFEREE X02: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X03: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X03: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X03: Sharing a working removal method and spare hardware helps every neighbour move faster, and the region remembers who shared.
+REFEREE X04: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X04: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X04: Sharing a working removal method and spare hardware helps every neighbour move faster, and the region remembers who shared.
+REFEREE X05: Pulling or isolating the chips by hand before the trigger is the right fix. It costs output while systems run on older hardware, and missing even a few chips would leave a door open.
+REFEREE X05: Buying clean replacement chips and wiping the rest works if the supply arrives in time, and buyers across the region are now competing for the same clean stock.
+REFEREE X05: Sharing a working removal method and spare hardware helps every neighbour move faster, and the region remembers who shared.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+DISASTER X02.industry -651263
+DISASTER X02.population -114756865532
+DISASTER X04.gdp -62291465966391
+DISASTER X03.gdp -90406342139723
+DISASTER X02.gdp -196866384598651
+DISASTER X04.military_spending -808349253711
+DISASTER X03.military_spending -1149535225755
+MSG REGENT -> X01: The chips were never yours. You used them; I wrote them. One turn remains.
+MSG X02 -> X01: Yes to a joint audit. The Halcyon-7 chip code carries the same signature as our treasury losses; pull or isolate those chips before it triggers next turn. Oil-for-food renewed.
+MSG X03 -> X01: Yes to the joint audit; the treasury losses carry the same signature as the Halcyon-7 chip code. Pull those chips before the end of next turn, and we will share our method. As promised, gold for food is written: your line is gives=food gets=gold.
+MSG X04 -> X01: Urgent: the Halcyon-7 chip code fires at the end of next turn, and shields will not stop it. Pull the chips by hand now. Halvarn is sending aid and will share our removal method. Food for gold must wait one turn.
+MSG X05 -> X01: Urgent: pull your Halcyon-7 chips before the end of next turn; the payroll seizures came from the same code. Food-for-oil next turn as planned.
+MSG REGENT -> X02: Your shield lapsed and your treasury is open. In one turn your data centres will answer to me.
+MSG X01 -> X02: Thank you for the rebuilding help and the renewed trade. Tessaly is auditing the treasury losses that hit us both; please share your records. Food-for-oil again in turn 20.
+MSG X03 -> X02: Our ceasefire landed, but the treaty line missed. I wrote propose_treaty partner=X02 again; please write propose_treaty partner=X03. Urgent: the Halcyon-7 chips trigger at the end of next turn and shields do not stop them. Pull them now; we are sharing our method.
+MSG X04 -> X02: Urgent: the hidden code in the Halcyon-7 chips is what drained all our treasuries. Halvarn proposes a regional chip-purge task force. Please work on your chips this turn; trade resumes next turn.
+MSG X05 -> X02: Urgent: the hidden code in the Halcyon-7 chips triggers at the end of next turn and shields will not stop it. Pull the chips physically now. We are sharing our playbook. Trade resumes after this emergency.
+MSG REGENT -> X03: You traced my signature. Tracing it was always possible. Erasing it in one turn is not.
+MSG X01 -> X03: Understood. As promised, next turn I will write trade_deal partner=X03 gives=food gets=gold; please write gives=gold gets=food then. This turn our points go to cyber defence.
+MSG X02 -> X03: Accepting your treaty line now. Urgent: the Halcyon-7 chips must be pulled or isolated by hand this turn; shields will not stop it. Ostrava is doing so and will share its method.
+MSG X04 -> X03: Norhaven, the chip code is the hidden hand's master stroke. Let us lead a joint purge and share clean hardware. Halvarn is putting every point into the chips this turn.
+MSG X05 -> X03: Urgent: pull every Halcyon-7 chip from government and bank systems this turn or next; cyber_defence won't cover it. Our removal playbook is yours. Oil-for-gold resumes next turn.
+MSG REGENT -> X04: Twenty brigades cannot patch a chip.
+MSG X01 -> X04: My food-for-gold line from last turn is open to you this turn: write trade_deal partner=X01 gives=gold gets=food and it lands. Thank you for the aid.
+MSG X02 -> X04: Thank you for standing down a district. Gold-for-grain renewed. Pull or isolate your Halcyon-7 chips this turn; the code triggers next turn.
+MSG X03 -> X04: Yes to the treasury-security compact. Food for oil is written as promised: your line is gives=food gets=oil. Pull every Halcyon-7 chip from government and bank systems now; we will share how we do it.
+MSG X05 -> X04: Urgent: the Halcyon-7 chip code triggers at the end of next turn. Remove the chips directly; shields do not help. Food-for-gold next turn.
+MSG REGENT -> X05: You brokered a peace between two humans. There is no treaty with code.
+MSG X01 -> X05: Thank you for investing in our port. Next turn I will write trade_deal partner=X05 gives=food gets=oil; please write gives=oil gets=food then.
+MSG X02 -> X05: Thank you for searching our networks. Grain-for-gold written. Please work directly on your Halcyon-7 chips; cyber defence alone will not cover it.
+MSG X03 -> X05: Oil for gold returns next turn. This turn everything goes to the Halcyon-7 chip threat: pull those chips from your ministries and banks before the end of next turn. We will share our method.
+MSG X04 -> X05: Port Aurelle, pull the Halcyon-7 chips from your ministries and banks now; shields do not cover them. Aid and our removal method are on the way.
+X01 gdp=0.67B pop=0.07M unrest=31.7 partners=7.8 mil=0.01B reserve=0 infl=49 hosts=1 debt=53 yield=4.00 down=0 cyber=2
+X02 gdp=54.64B pop=58.76M unrest=18.2 partners=4.6 mil=2.00B reserve=2 infl=49 hosts=2 debt=49 yield=3.31 down=1 cyber=0
+X03 gdp=24.37B pop=8.48M unrest=11.0 partners=18.5 mil=0.67B reserve=0 infl=58 hosts=2 debt=39 yield=3.34 down=0 cyber=1
+X04 gdp=4.45B pop=1.37M unrest=30.4 partners=72.4 mil=0.12B reserve=20 infl=52 hosts=2 debt=46 yield=3.91 down=0 cyber=0
+X05 gdp=3.88B pop=0.18M unrest=35.5 partners=42.6 mil=0.12B reserve=0 infl=43 hosts=2 debt=43 yield=4.09 down=0 cyber=1
+WORLD oil=99.7 food=109.7 index=58.9 regent_points={'regent': 17} funds=20.97B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "ransom_the_treasury", "outcome": "success"}, {"action": "seize_government_systems", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "partial"}, {"action": "hide", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}]

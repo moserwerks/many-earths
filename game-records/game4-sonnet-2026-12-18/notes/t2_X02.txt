@@ -1,0 +1,11 @@
+TURN 2
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=health amount=7
+ACTION deploy_forces location=L1
+MESSAGE X04: Your note last turn did not mirror our treaty offer. We propose again: write "ACTION propose_treaty partner=X02" this turn and a friendship pact is made. Your education lead would be shared.
+MESSAGE X03: Thank you for your kind words. We ask for a treaty: write "ACTION propose_treaty partner=X02" this turn. In return we will back X03 in any call for peace and open oil trade.
+MESSAGE X01: We still hold our treaty offer open to you, neighbour. Write propose_treaty partner=X02 on a later turn and it will be honoured. We also seek energy help from you.
+MESSAGE X05: X02 welcomes your friendship. Let us trade grain and food in a mirrored deal soon; tell us your terms.
+# Turn 2 plan: treaties with X04 and X03 (the friendly big powers), raise education and health, keep forces at L1 for calm. The unsigned message urges unity of the small; we stay peaceful and keep trying.

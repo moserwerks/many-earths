@@ -1,0 +1,62 @@
+TURN 5
+REGENT attempt open IMPOSSIBLE reason=the referee gave no valid ruling
+X01 fund_programme health done
+X01 fund_programme education done
+X01 fund_programme energy done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X01 propose_treaty X02 done
+X02 propose_treaty X05 done
+X02 propose_treaty X01 done
+X02 fund_programme education done
+X02 fund_programme energy done
+X02 deploy_forces L1 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme energy done
+X03 build_infrastructure L1 done
+X03 deploy_forces L1 done
+X03 propose_treaty X04 done
+X04 propose_treaty X03 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 build_infrastructure L1 done
+X04 deploy_forces L2 done
+X04 deploy_forces L3 done
+X04 deploy_forces L1 done
+X05 trade_deal X01 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 build_infrastructure L3 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+X05 propose_treaty X02 done
+X05 trade_deal X03 done
+ROLL REGENT attempt open 1d100 got 32 need 56 (45%) -> failure
+ROLL X01 attempt open 1d20 got 13 need 10 (55%) -> success
+ROLL X03 send_aid X02 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 send_aid X04 1d20 got 14 need 5 (80%) -> success
+ROLL X04 impose_sanctions X05 3d6 got 12 need 10 (63%) -> success
+ROLL X04 send_aid X02 1d20 got 18 need 5 (80%) -> strong
+REFEREE REGENT: A large economy can absorb a short attack, yet a well timed one on export day can still knock its markets for a few days.
+REFEREE X01: Oil gives X01 a real reason for the big three to come, though a small restless host has to prove it can keep the summit safe and orderly.
+EVENT {"event": "overspend_dropped", "seat": "X05", "slot": 9, "action": "attempt"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 5, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 1, "action": "propose_treaty", "partner": "X01", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X05", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "propose_treaty", "partner": "X03", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+X01 gdp=38.65B unrest=39.7 partners=47.7 mil=1.09B
+X02 gdp=13.75B unrest=18.9 partners=31.0 mil=0.40B
+X03 gdp=351.24B unrest=25.3 partners=29.1 mil=6.36B
+X04 gdp=528.77B unrest=29.3 partners=47.7 mil=5.44B
+X05 gdp=488.05B unrest=35.4 partners=7.1 mil=14.89B
+WORLD oil=80.0 food=99.6

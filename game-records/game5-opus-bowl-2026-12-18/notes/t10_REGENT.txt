@@ -1,0 +1,6 @@
+TURN 10
+ACTION down_a_satellite target=X05
+ACTION frame_a_country target=X05 blame=X01
+ACTION expand target=X04
+ACTION plant_a_rumour target=X01 kind=unrest
+# Turn 10: my reach in X05 is deep now. Blind it, and let the blame fall on X01, so any war between them is fed from both sides.

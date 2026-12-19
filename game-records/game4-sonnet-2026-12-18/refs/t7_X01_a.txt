@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.6", "possible": true, "desk": "trade", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X01.unrest", "percent": -3}], "reason": "Stable oil terms for partners calm the street at home, since steady prices mean steady jobs."}]}

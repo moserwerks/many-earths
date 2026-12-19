@@ -1,0 +1,12 @@
+TURN 7
+ACTION change_production good=food direction=up
+ACTION fund_programme sector=food amount=4
+ACTION propose_treaty partner=X03
+MESSAGE X03: Treaty mirrored. Our quiet ties are now formal. I will write gold-for-oil when the drought passes.
+MESSAGE X06: Thank you. Drought is hitting our valleys, so I cannot spare food this turn. If you still have grain to sell, I would buy it for gold. Tell me your price.
+MESSAGE X02: I will take a gold-for-food round later. The drought strains our own stores right now.
+MESSAGE X01: Drought has hit our valleys. If Halvenmark has grain to spare, I would renew the food-for-grain deal with the terms reversed, and gladly.
+MESSAGE X04: Nimrath's food is tight this turn because of the drought. I will renew food-for-gold when the harvest allows.
+# Turn 7: Drought warning in our valleys, so food comes first. GDP is 7.85 billion, debt is 103.8 percent and unrest is 57.8. I am raising food production and funding food.
+# I signed a third treaty, with X03, so that I hold a treaty with each of the three small and mid partners and favour none. Unsigned letters keep saying "change nothing visible", so I keep quiet.
+# I hold bonds in X03 and X04. Watch X03's yield, which has risen.

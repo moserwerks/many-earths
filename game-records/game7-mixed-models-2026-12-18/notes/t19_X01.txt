@@ -1,0 +1,21 @@
+TURN 19
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=education amount=2
+ACTION remove_host target=X05
+ACTION send_aid target=X05
+ACTION find_a_host target=X04
+ACTION send_aid target=X08
+MESSAGE X05: Our search found a host in Corvany's networks. Kestria is removing it this turn and sends aid.
+MESSAGE X04: Thank you. We cut the hidden hand's reach at home every turn. We search your networks this turn as a courtesy; tell me alone anything you find.
+MESSAGE X03: Thank you for the aid; unrest is easing. We are checking our treasury staff as you suggest. Grain for gold renewed.
+MESSAGE X02: Thank you for the trace. Oil for gold renewed.
+MESSAGE X07: Food for oil is in our note again; mirror when you can.
+MESSAGE X06: Food for gold renewed. Peace and trade suit us both.
+# Turn 19: steady growth, 6,730bn. Clear X05's host, keep the rescuer image.
+# Searches of X03's networks keep failing to get through: X03 guards itself well. Noted. Reserve full; hold.

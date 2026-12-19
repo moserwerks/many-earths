@@ -1,0 +1,17 @@
+TURN 20
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X01
+MESSAGE X01: Food for oil again this turn, same terms: we give food, you give oil. I have waited three turns for my points to allow it, and I keep my word. Thank you for clearing our host last turn.
+MESSAGE X02: Oil for food again this turn, same terms. Thank you for the renewed line.
+MESSAGE X04: Oil for food written again this turn, as you said it would be back on turn 20. I am not buying cyber defence this turn: our networks are clear and the level is 2 for now. If a host returns, I will buy it the next turn; you were right to press on it.
+MESSAGE X03: Thank you for your note on the bond purchases. We will keep the trace and share what we find, without accusing anyone.
+# Turn 20 read: unrest 23.46, well below our target of 30. Energy 40.8 is still the weakest sector. GDP 41.6bn, 7th of 8. Debt 48.3 percent, bond yield 3.53. Stock index 96.6.
+# Hosts: X07 is not in hosts_found_in; X01 and X05 are. systems_down 0. Cyber defence is 2 now and decays to 1 next turn.
+# Spent: 1 economic each on X01, X02 and X04 oil lines (X01 kept a promise I had deferred for three turns); 1 economic on energy funding. Skipped cyber defence this turn: the host has cleared and the level is up. Risk: at level 1 next turn if a host returns, so I will buy cyber next turn if the Cyber Watch shows one.
+# Diplomatic: 1 spent on a trace of X01; 2 not used (no treaty needs mirroring this turn; X08 mirrored on turn 19). No military spent: mobilise adds debt.
+# Goal 5: last trace on X06 found nothing. X03 confirmed its bond purchases and aid. Changes listed from X02, X06 and X08 are small; still no named hidden hand.
+# Treaties: X01, X02, X04, X05, X06, X08 in place; X03 waits for its council. Goal 3 holds.
+# Wars: all settled except X04-X06 dispute. Amberlee stays out.

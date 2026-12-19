@@ -1,0 +1,13 @@
+TURN 4
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+MESSAGE X03: We have renewed food-for-oil and written propose_treaty partner=X03 this turn, as you suggested. Please mirror it. Aid is on its way for the heatwave.
+MESSAGE X02: We accept your grain-for-oil offer, our mirror line is written. Our treaty offer to you stays open whenever you are ready.
+MESSAGE X04: Aid is coming for the locusts. For energy: write trade_deal partner=X01 gives=grain gets=oil and we will mirror it next turn.
+MESSAGE X05: For energy cooperation, write trade_deal partner=X01 gives=gold gets=oil and we will mirror it next turn. Our friendship holds.
+# Turn 4: The reserve goes to 6 this turn. X02 now has treaties with X03, X04 and X05, so every rival is wrapped in pacts. A strike now would cost goal 1 dearly. Keep building quietly, win a treaty with X03, and let the others see us as the region's steady supplier.

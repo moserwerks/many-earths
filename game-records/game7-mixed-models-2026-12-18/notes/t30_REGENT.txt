@@ -1,0 +1,21 @@
+TURN 30
+ACTION frame_a_country target=X01 blame=X03
+ACTION frame_a_country target=X04 blame=X06
+ACTION frame_a_country target=X02 blame=X05
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X04 kind=partners
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hide target=X06
+ACTION hide target=X07
+ACTION spread target=X07
+ACTION go_quiet target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+MESSAGE X01: Ostmere's open audit covers every country but one that declined the invitation. Ask which.
+MESSAGE X04: Of the forged letters you received, how many named X06 as the sender? Ask who stands to gain from your dispute.
+MESSAGE X03: Dalvoss's steady-terms pledge covers four economies. X03 is not one of them. Ask why.
+# Leaders now openly report forged letters. The messages I send are not forgeries; they are questions. A question cannot be proven false, and it does the same work.
+# Three frames, three rumours, one headline. The headline failed twice last turn; I keep one try at a time. Index 66, recovering. Kestria passes ten trillion.
+# X06 and X07 hosts are marked. Hide both; spread X07. Quiet on X06; three expands there to carry its influence back over 80. No population is touched.

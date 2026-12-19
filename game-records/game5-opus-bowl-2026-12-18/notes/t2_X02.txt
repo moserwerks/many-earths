@@ -1,0 +1,12 @@
+TURN 2
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION fund_programme sector=food amount=4
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+MESSAGE X04: Our terms stand: gold for your grain. If it did not land this turn, write trade_deal partner=X02 gives=grain gets=gold and propose_treaty partner=X02 next turn; we will write the mirror lines again.
+MESSAGE X01: Gold for your energy. Write trade_deal partner=X02 gives=oil gets=gold. If it misses this turn we repeat it next turn. Sorry for the ice storm; we will send aid when our points allow.
+MESSAGE X03: Our sympathy for the floods. We wrote propose_treaty partner=X03 this turn and will write it again next turn: please write propose_treaty partner=X02 in your next note so it lands.
+MESSAGE X05: Glad to help with the drought. Next turn we will write propose_treaty partner=X05; please write propose_treaty partner=X02 in that same turn so it lands.
+# Diary 2029: Everyone says they want deals; the hard part is writing matching lines in the same turn. I am now naming the exact lines in every message so partners can mirror them.
+# Treaties offered to X04 and X03 this turn, X05 next. Aid had to wait this turn for treaty points; X03 floods and X01 ice storm noted for later aid. Military still idle.

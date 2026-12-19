@@ -1,0 +1,14 @@
+TURN 23
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION find_a_host target=X01
+ACTION find_a_host target=X04
+ACTION remove_host target=X01
+MESSAGE X01: As promised, gold for food is written: your line is gives=food gets=gold. We are searching your networks and writing remove_host on X01. The host list was cleared, so it may need a fresh find first, but we are trying.
+MESSAGE X05: As promised, oil for gold is written: your line is gives=gold gets=oil. Thank you for taking X04's host. Port Aurelle's hunt cell turned this region's luck.
+MESSAGE X02: Grain for oil is written for the final turn, as you said: your line is gives=oil gets=grain. Thank you for keeping the peace and the treaty.
+MESSAGE X04: Food for oil is written: your line is gives=food gets=oil. We are searching your networks again so whoever comes next can remove what is left. Thank you for removing ours.
+# Final turn: Norhaven ends at peace, with debt at 35.5% (from 74%), unrest at 11, GDP up about 12% since the start, and every treaty and trade promise kept or openly rescheduled.
+# I am keeping the last trade promises to all four neighbours and spending the last points hunting the controller's hosts in X01 and X04. Our servers housed the hidden hand; it was found and removed by neighbours working together.

@@ -1,0 +1,86 @@
+TURN 17
+X01 trade_deal X02 done
+X02 propose_ceasefire X03 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 fund_programme health done
+X03 cyber_defence X03 done
+X03 trade_deal X02 done
+X03 propose_ceasefire X02 done
+X03 trade_deal X04 done
+X04 trade_deal X02 done
+X04 trade_deal X03 done
+X04 disarm L1 done
+X05 cyber_defence X05 done
+ROLL REGENT skim X02 1d100 got 100 need 51 (50%) -> strong
+ROLL REGENT skim X03 1d100 got 95 need 51 (50%) -> strong
+ROLL REGENT skim X04 1d100 got 70 need 51 (50%) -> success
+ROLL REGENT skim X01 1d100 got 6 need 51 (50%) -> failure
+ROLL REGENT skim X05 1d100 got 60 need 51 (50%) -> success
+ROLL REGENT ransom_the_treasury X05 1d100 got 9 need 51 (50%) -> failure
+ROLL REGENT spread X01 1d100 got 40 need 41 (60%) -> partial
+ROLL REGENT spread X02 1d100 got 43 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 75 need 41 (60%) -> success
+ROLL X01 trace_a_change X02 1d20 got 14 need 9 (60%) -> success
+ROLL X01 send_aid X04 1d20 got 19 need 5 (80%) -> strong
+ROLL X01 attempt open 1d20 got 9 need 9 (60%) -> success
+ROLL X04 attempt open 1d20 got 9 need 8 (65%) -> success
+ROLL X04 send_aid X01 1d20 got 13 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 18 need 5 (80%) -> strong
+ROLL X04 attempt open 1d20 got 1 need 12 (45%) -> failure
+ROLL X05 find_a_host X02 1d20 got 4 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 19 need 13 (40%) -> success
+REFEREE X01: Engineers from a small army can help clear rubble and shore up factories, and returning a partner's kindness is remembered.
+REFEREE X04: Soldiers rebuilding factories at home is quick, visible work that eases both the damage and the public mood.
+REFEREE X04: Pooling payment records across treasuries can expose a shared leak, but the hand behind it hides well and several audits are already running.
+REFEREE X05: A neutral arbitration and bond-listing centre can earn fees after a war, but such centres take years to win trust.
+EVENT {"event": "overspend_dropped", "seat": "X01", "slot": 4, "action": "attempt"}
+EVENT {"event": "overspend_dropped", "seat": "X02", "slot": 1, "action": "propose_treaty"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 4, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 1}
+DISASTER X04.industry -1151554
+DISASTER X04.gdp -77864332457989
+DISASTER X03.gdp -301354473799077
+DISASTER X03.unrest 362730
+DISASTER X01.population -108559372
+DISASTER X03.gdp -83367168502146
+DISASTER X02.unrest 48984
+DISASTER X02.gdp -203363880383023
+DISASTER X04.gdp -62291465966391
+DISASTER X04.military_spending -995410350198
+DISASTER X03.military_spending -3595827287251
+DISASTER X03.gdp -90406342139723
+DISASTER X03.military_spending -994605827654
+DISASTER X02.military_spending -3040619240381
+MSG X02 -> X01: The treaty is sealed and the port is yours. Oil-for-food renewed; our rebuilding help for the port will follow. Thank you for choosing peace.
+MSG X03 -> X01: Congratulations on the settlement, and on keeping the port. This turn our trade points go to cyber defence and to X02 and X05; gold for food comes back next turn, and I will write gives=gold gets=food then.
+MSG X04 -> X01: Congratulations on the treaty and on keeping your port. Aid is on its way. Halvarn will write gold for food next turn to match your line.
+MSG X05 -> X01: Congratulations on keeping your port. Port Aurelle will invest in its rebuilding through our new arbitration and finance centre.
+MSG X01 -> X02: The treaty is sealed and the war settled; thank you for keeping your word on withdrawal and the port. I wrote trade_deal partner=X02 gives=food gets=oil. Let us jointly audit the treasury losses hitting us both.
+MSG X04 -> X02: Gold-for-grain is accepted; our sanctions are over and trade is back. Congratulations on the treaty with X01. Halvarn is standing down a district too, as a sign of peace.
+MSG X05 -> X02: Congratulations on the settlement. Unexplained losses continue in your treasury, so we are searching your networks again and will clear what we find. Trade resumes next turn after our cyber renewal.
+MSG X01 -> X03: Peace is sealed; your counsel helped. Our treasuries both bleed unexplained money: join a joint audit this turn? I will renew food for gold the turn after next.
+MSG X02 -> X03: Accepting both your lines to close the sanctions dispute: ceasefire and treaty written. Grain-for-oil is written too. Congratulations on the boom.
+MSG X04 -> X03: Food for oil is accepted. Yes to comparing notes: we propose a joint treasury-security compact against the hidden hand. Thank you for leading the peace talks.
+MSG X05 -> X03: Your boom leads the region. Cyber defence takes our trade points this turn; write oil-for-gold next turn and I will take it.
+MSG X01 -> X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Aid and our engineers are coming for the aftershocks. Thank you for guarding the peace terms.
+MSG X02 -> X04: Thank you for lifting the sanctions and for the aid. The X01 treaty is done. Gold-for-grain written; please mirror it.
+MSG X03 -> X04: Food for oil stays open: next turn I will write gives=oil gets=food again. Sympathy for the aftershocks. Thank you for sending monitors to the port.
+MSG X05 -> X04: Shield renewal this turn, sorry. Next turn I will write trade_deal partner=X04 gives=gold gets=food first.
+MSG REGENT -> X05: Your shield lapsed a third time. The pattern is the weakness, not the shield.
+MSG X01 -> X05: Cyber Watch says your shield has lapsed: raise cyber_defence now, it struck us the turn ours lapsed. Food-for-oil: I will write it in turn 19 if you write the mirror then.
+MSG X02 -> X05: Thank you for the aid and the conference. Grain-for-gold renewed. Your defences have lapsed again; please raise them.
+MSG X03 -> X05: Glad to deepen ties. Oil for gold is written: your line is gives=gold gets=oil. Cyber Watch says your defences have lapsed, so raise them before anything else.
+MSG X04 -> X05: Cyber Watch says your defences have lapsed; please raise them now. Aid is on its way. Halvarn will write food for gold next turn.
+X01 gdp=0.70B pop=0.07M unrest=33.4 partners=7.6 mil=0.01B reserve=0 infl=49 hosts=1 debt=55 yield=4.02 down=0 cyber=0
+X02 gdp=65.62B pop=58.40M unrest=10.4 partners=4.3 mil=2.09B reserve=2 infl=59 hosts=2 debt=50 yield=3.35 down=0 cyber=0
+X03 gdp=26.39B pop=8.41M unrest=11.2 partners=17.5 mil=0.67B reserve=0 infl=58 hosts=2 debt=40 yield=3.36 down=0 cyber=2
+X04 gdp=4.71B pop=1.36M unrest=30.4 partners=72.4 mil=0.12B reserve=20 infl=52 hosts=2 debt=47 yield=3.96 down=0 cyber=1
+X05 gdp=4.13B pop=0.18M unrest=36.2 partners=41.0 mil=0.12B reserve=0 infl=53 hosts=2 debt=44 yield=4.12 down=0 cyber=2
+WORLD oil=99.7 food=109.7 index=70.8 regent_points={'regent': 17} funds=17.42B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "success"}, {"action": "ransom_the_treasury", "outcome": "failure"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "success"}]

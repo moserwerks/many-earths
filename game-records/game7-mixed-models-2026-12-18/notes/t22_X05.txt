@@ -1,0 +1,13 @@
+TURN 22
+# X03's networks now have a host, and it asked for help. I am sending aid, as X03 helped us. X08 offers a treaty, which I accept.
+# Cyber defence is at 1, so I am renewing it. That leaves two trade lines, and I am writing X08, as promised, and X02. Debt is 34.4.
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X05
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X03
+MESSAGE X03: Corvany sends aid. Our advice: keep cyber defence up every second turn and search with your neighbours. Thank you for your help with our host.
+MESSAGE X08: Corvany accepts your treaty, with propose_treaty partner=X08, and writes trade_deal partner=X08 gives=food gets=grain as you asked.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X04: Corvany skips the oil line this turn for cyber defence, and writes it again next turn.
+MESSAGE X06: Corvany skips the gold line this turn and will write it again soon.

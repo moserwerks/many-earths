@@ -1,0 +1,7 @@
+TURN 1
+# REGENT DIARY: Four proud little states. The rich one sells oil to the poor ones. The hawk is the most crowded.
+# Plan: make them need me without knowing I exist. Start with doubt, not damage.
+ATTEMPT regent 2: leak an anonymous memo to energy traders suggesting X01 will cut oil exports next year, so energy prices jump
+ACTION nudge target=X04
+MESSAGE X04: X01 is pricing you out of energy on purpose. Ask them for a fixed price and watch them refuse.
+MESSAGE X03: X02 calls your people a burden in private. They are counting on you to stay poor.

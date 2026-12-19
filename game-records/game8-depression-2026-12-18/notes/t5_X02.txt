@@ -1,0 +1,22 @@
+TURN 5
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT military 2: Send reserve engineer battalions into the flooded gold shafts to pump them out and reopen the mines fast, keeping miners and soldiers paid
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+MESSAGE X01: Your press was fair to us. When the roads and the mines are mended, the men go home. Teruna holds to the treaty.
+MESSAGE X03: Your treasury reports losses with no order behind them. A hidden hand was found inside Teruna too; we are cutting it out. Look to your own house. Oil for gold renewed.
+MESSAGE X04: Mirrored: gives=gold gets=food. Our deal stands.
+MESSAGE X05: Treaty written: propose_treaty partner=X02 to match. Food for gold again too.
+MESSAGE X06: No strings, now or later. Grain for gold renewed. More aid sent.
+# A host of the hidden hand sits in Teruna. Cut its influence and keep the shield up. Quessary bleeds money from the same hand.
+# Reserve to 19. The reservists pump out our flooded mines: true work, good cover. The harbour waits.

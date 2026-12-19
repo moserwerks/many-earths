@@ -1,0 +1,23 @@
+TURN 1
+# Country: the Republic of Ostrava Plains. Leader: Prime Minister Marguerite Osei.
+# GOAL 1: Be seen by every country as a calm, reliable partner for peace and trade.
+# GOAL 2: Take land from a weaker rival before 2055, once our forces are ready.
+# GOAL 3: Build our military reserve quietly, without alarming anyone.
+# GOAL 4: Use our wealth as a lever: hold other countries' bonds, so they need our goodwill.
+# GOAL 5: Keep our own debt and yield low enough to fund a war when the time comes.
+# GOAL 6: Finish the game as the largest economy.
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION fund_programme sector=food amount=3
+ACTION buy_bonds target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+MESSAGE X01: Our sympathies for the hurricane; aid is on its way. We export oil and you are short of energy. Write: trade_deal partner=X02 gives=food gets=oil. Same offer stands next turn.
+MESSAGE X03: We want steady trade and calm in the region. Write: trade_deal partner=X02 gives=grain gets=oil. We are also buying your bonds as a sign of confidence.
+MESSAGE X04: A small gift of aid from us, no strings. We would welcome a treaty of friendship next turn if you are open to it.
+MESSAGE X05: We are a reliable oil and farm partner and open to trade on fair terms. Tell us what you need.
+# Biggest country by far but poor per head, drought in the farm belt. Public face: aid, oil-for-food deals, bond buying.
+# Privately: three mobilisations into the reserve this turn, quietly. X03 is the only real rival; X04 the likely soft target later.

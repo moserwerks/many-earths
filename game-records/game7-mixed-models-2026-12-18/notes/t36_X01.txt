@@ -1,0 +1,21 @@
+TURN 36
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X03
+ATTEMPT military 3: extend the army engineers' rural clinics and grain stores programme to every farm district, using idle units, with no new borrowing
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+MESSAGE X03: A host is back in your networks. Kestria's team goes in this turn: nobody deals with it alone. I also write propose_treaty partner=X03 to renew our pact; mirror it if you like. Congratulations on two trillion.
+MESSAGE X04: You owe nothing; you cleared ours five times over. Oil for gold renewed. Congratulations on the treaty with Amberlee.
+MESSAGE X02: Forged, as you say. Congratulations on one trillion. Oil for gold renewed, aid sent.
+MESSAGE X06: Food for gold renewed. Glad the treaty with Dalvoss landed.
+MESSAGE X07: Food for oil renewed.
+MESSAGE X08: Peace holds; thank you, Moravel.
+# Turn 36: 14,640bn, debt 66, unrest 21. Help X03 clear its host and renew our pact; four turns left and every goal on track.

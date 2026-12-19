@@ -1,0 +1,132 @@
+TURN 5
+REGENT go_quiet X07 done
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 reduce_regent_influence X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 propose_treaty X07 done
+X01 trade_deal X03 done
+X02 trade_deal X07 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 fund_programme health done
+X02 propose_treaty X04 done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 trade_deal X01 done
+X03 trade_deal X06 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 cyber_defence X03 done
+X03 fund_programme health done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 buy_bonds X01 done
+X04 propose_treaty X02 done
+X05 trade_deal X04 done
+X05 trade_deal X08 done
+X05 fund_programme energy done
+X05 propose_treaty X06 done
+X06 trade_deal X01 done
+X06 cyber_defence X06 done
+X06 fund_programme industry done
+X06 fund_programme energy done
+X06 fund_programme health done
+X06 mobilise X06 done
+X06 mobilise X06 done
+X06 mobilise X06 done
+X06 trade_deal X03 done
+X06 propose_treaty X05 done
+X07 trade_deal X02 done
+X07 cyber_defence X07 done
+X07 propose_treaty X01 done
+X07 mobilise X07 done
+X08 fund_programme health done
+X08 trade_deal X05 done
+ROLL REGENT seize_government_systems X07 1d100 got 79 need 56 (45%) -> success
+ROLL REGENT crash_the_markets X07 1d100 got 9 need 56 (45%) -> failure
+ROLL REGENT hijack_the_news X03 1d100 got 68 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 74 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 86 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 16 need 41 (60%) -> failure
+ROLL REGENT expand X08 1d100 got 65 need 41 (60%) -> success
+ROLL REGENT expand X08 1d100 got 12 need 41 (60%) -> failure
+ROLL REGENT expand X08 1d100 got 3 need 41 (60%) -> failure
+ROLL X02 find_a_host X01 1d20 got 15 need 11 (50%) -> success
+ROLL X02 send_aid X07 1d20 got 10 need 5 (80%) -> success
+ROLL X02 attempt open 1d20 got 4 need 10 (55%) -> failure
+ROLL X03 find_a_host X07 1d20 got 15 need 11 (50%) -> success
+ROLL X03 send_aid X08 1d20 got 17 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X06 send_aid X07 1d20 got 10 need 5 (80%) -> success
+REFEREE X02: A second open drill that adds cyber hygiene with banks and councils builds public trust and calms towns. A repeat draws less notice than the first.
+EVENT {"event": "overspend_dropped", "seat": "X04", "slot": 4, "action": "trade_deal"}
+EVENT {"event": "overspend_dropped", "seat": "X07", "slot": 4, "action": "propose_treaty"}
+EVENT {"event": "overspend_dropped", "seat": "X07", "slot": 5, "action": "propose_treaty"}
+EVENT {"event": "overspend_dropped", "seat": "X07", "slot": 6, "action": "trace_a_change"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 2, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 14, "action": "propose_treaty", "partner": "X06", "params": {"partner": "X06"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X07", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 5, "action": "trade_deal", "partner": "X01", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 6, "action": "trade_deal", "partner": "X06", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 4, "action": "propose_treaty", "partner": "X06", "offer_slot": 9}
+MSG REGENT -> X01: The headlines about weapons in X03 are real. Your intelligence service should check before they act.
+MSG X02 -> X01: Oil for gold renewed. Your treasury drain worries us; we are spending our own effort to look for its source in your country and will tell you what we find.
+MSG X03 -> X01: Renewed: gives=grain gets=gold is in my note. Agreed, we share rather than suspect. My trace found nothing. I am now searching for a host of this hidden hand in the smaller states, where the networks are weakest. I will tell you what turns up.
+MSG X04 -> X01: Second bond purchase is in my note, plus aid. Know this: an unsigned letter told me you plan to blame Dalvoss for your treasury losses. I do not believe it. Someone is trying to split us; X03 got letters against you too. Raise cyber defence.
+MSG X06 -> X01: Accepted. I have written trade_deal partner=X01 gives=gold gets=food.
+MSG X07 -> X01: We accept your treaty this turn. Our oil trade with you is paused this turn because we are spending the economic points on our own networks; we will talk about it next turn.
+MSG X08 -> X01: Congratulations on another year of growth; you are first at 4,434bn. Our non-interference treaty is still in force and we will keep backing you.
+MSG X03 -> X02: Oil-for-food renewed on my side again. Your civil-defence drill was well done. If you learn who is draining treasuries, tell me and I will do the same.
+MSG X04 -> X02: Treaty accepted in my note this turn. Two oil sellers at peace. If you see unsigned letters or odd network traffic, tell me; I will do the same.
+MSG X05 -> X02: Corvany writes gives=grain gets=oil, the mirror of your line. Thank you for the aid. The treaty holds on our side too.
+MSG X07 -> X02: As you asked, we write gives=food gets=oil this turn, matching your gives=oil gets=food. We renew the treaty as well.
+MSG X01 -> X03: Yes, I get the same unsigned notes, now blaming X04 and before that you. I believe none of them. Someone wants us quarrelling. Food for gold renewed: trade_deal partner=X03 gives=gold gets=food is in my note.
+MSG X02 -> X03: Oil for food renewed. Thank you for the warning; our cyber defence is up. Tell us anything you trace.
+MSG X04 -> X03: Treaty landed, trade mirrored again. Thank you for the warning: I got an unsigned letter too, trying to turn me on X01. Same hand, I think. My cyber defence is up. If you learn where it sits, tell me and I will help remove it.
+MSG X06 -> X03: Thank you for the warning. I have raised cyber defence again. Our pact stands.
+MSG X07 -> X03: We propose a treaty with you this turn. It is an offer, not a condition on any trade.
+MSG X01 -> X04: Thank you. Unsigned notes now blame you, earlier X03. I suspect no neighbour; it looks like one hidden hand stirring all of us. We are cutting its reach at home. Oil for gold renewed.
+MSG X02 -> X04: As promised, propose_treaty partner=X04 is in our note on turn 5. Our turn 4 line seems to have crossed yours; mirror this one and it lands.
+MSG X03 -> X04: Our treaty landed last turn and oil-for-food is renewed again; mirror as before. Whose hand? I do not know yet. My trace failed. I suspect a host hiding in a weakly guarded state, and I am looking. Raise your cyber defence.
+MSG X05 -> X04: Corvany renews gives=food gets=oil. Please hold the mirror line, gives=oil gets=food.
+MSG X07 -> X04: We write gives=food gets=oil this turn, your line. We were not able to fund our oil trade with you last turn without it going void, so this is the matching line. The treaty stands.
+MSG X02 -> X05: Oil for food renewed this turn. Thank you; we keep our word too.
+MSG X04 -> X05: Oil for food held again. Corvany and Dalvoss both near 20 percent growth: this works. Same line next turn.
+MSG X06 -> X05: Good to keep trading. If you write propose_treaty partner=X06 this turn, I will mirror it with propose_treaty partner=X05.
+MSG X08 -> X05: Our trade_deal line of last turn did not get your mirror. We are writing it again: trade_deal partner=X05 gives=grain gets=food. If you write trade_deal partner=X08 gives=food gets=grain this turn, the deal counts for both of us.
+MSG REGENT -> X06: X07's ministry networks have gone dark. Whoever did it will hold X07's debt next, and you own part of it.
+MSG X01 -> X06: Food for gold renewed, and I propose a treaty: write propose_treaty partner=X01 to seal it.
+MSG X03 -> X06: Written: trade_deal partner=X06 gives=grain gets=gold. Glad to trade with you. Keep an eye on your networks; the drain that hit us and X01 has not been found.
+MSG X05 -> X06: Corvany accepts your treaty of peace and trade: propose_treaty partner=X06 is in our note.
+MSG X07 -> X06: We accept your treaty this turn. The grain-for-gold deal still waits until our food stock settles.
+MSG X01 -> X07: Treaty written again this turn, and food for oil. Mirror either when you can.
+MSG X02 -> X07: Kept: gives=oil gets=food to X07 is in our note this turn, plus aid. Treaty holds.
+MSG X03 -> X07: Still friends, and no pressure on food. Cyber Watch says strange traffic is spreading; if you see it in your networks, tell me and Varunel will help you look.
+MSG X04 -> X07: Our treaty landed last turn. Oil for grain is in my note if points allow; your networks carry the heaviest odd traffic in the region, so write cyber_defence now before your systems are seized.
+MSG X06 -> X07: No rush on grain. Some aid is on its way as a friendly gesture.
+MSG X01 -> X08: Thank you. We are watching new debt and trimming where we can.
+MSG X05 -> X08: Corvany accepts your offer and writes trade_deal partner=X08 gives=food gets=grain, the mirror of yours.
+X01 gdp=4679.21B pop=72.33M unrest=37.8 partners=19.9 mil=129.85B reserve=20 infl=54 hosts=1 debt=82 yield=4.79 down=0 cyber=2
+X02 gdp=274.05B pop=3.03M unrest=39.7 partners=40.3 mil=7.25B reserve=0 infl=11 hosts=0 debt=38 yield=4.22 down=0 cyber=1
+X03 gdp=429.62B pop=124.04M unrest=25.9 partners=13.3 mil=11.81B reserve=15 infl=24 hosts=1 debt=71 yield=4.19 down=0 cyber=2
+X04 gdp=161.88B pop=40.98M unrest=13.3 partners=16.0 mil=2.66B reserve=4 infl=18 hosts=2 debt=47 yield=3.41 down=0 cyber=1
+X05 gdp=107.34B pop=3.52M unrest=17.9 partners=16.6 mil=0.94B reserve=0 infl=3 hosts=0 debt=48 yield=3.55 down=0 cyber=0
+X06 gdp=391.78B pop=36.29M unrest=9.4 partners=16.9 mil=3.52B reserve=13 infl=34 hosts=1 debt=74 yield=3.80 down=0 cyber=2
+X07 gdp=25.83B pop=43.47M unrest=36.5 partners=8.3 mil=0.23B reserve=5 infl=69 hosts=1 debt=62 yield=3.92 down=1 cyber=2
+X08 gdp=24.77B pop=7.67M unrest=14.0 partners=14.8 mil=0.23B reserve=0 infl=16 hosts=0 debt=69 yield=3.79 down=0 cyber=0
+WORLD oil=80.0 food=99.8 index=102.7 regent_points={'regent': 18} funds=175.29B
+CONFLICTS []
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "success"}, {"action": "crash_the_markets", "outcome": "failure"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}]

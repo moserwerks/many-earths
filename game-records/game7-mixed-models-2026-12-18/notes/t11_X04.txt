@@ -1,0 +1,18 @@
+TURN 11
+# Read: X03 has joined X01 against X06. Both of the top two are now on one side, and X06 has lost a quarter of its economy in two turns with a yield near 8. There is no longer a question of which side wins.
+# So I move from kind words to a deed: sanctions on X06, the mildest act that puts me on the winners' list. I tell X06 plainly that they lift the day it signs a ceasefire, so this reads as pressure for peace, not a knife. No soldiers.
+# Index fell 89 to 84 with my short open; three wars on one country says it falls again, so I bet again. Growth 79 percent. X06 at 338 is now within reach of X02, and one day of me.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION short_the_market target=X04
+ACTION impose_sanctions target=X06
+ACTION send_aid target=X08
+ACTION send_aid target=X01
+MESSAGE X03: Dalvoss says the same thing as Varunel: sanctions on X06 are in my note this turn, aid to X01 and X08. No troops from me, but I stand with you and X01. Trade mirrored.
+MESSAGE X01: Dalvoss has sanctioned X06 this turn and sent aid to you and Moravel. Oil for gold renewed. Your yield is near 6: I am holding your bonds, not selling. Press hard and short, as you say, then take the ceasefire.
+MESSAGE X06: You went deeper after calling it limited, and three states now fight you. Dalvoss has joined the sanctions. They lift the turn you sign a ceasefire with X08, X01 and X03: write all three propose_ceasefire lines every turn until they match. I will urge them to mirror.
+MESSAGE X08: Dalvoss has sanctioned X06 and sent you aid again. My treaty offer is still open this turn: write "propose_treaty partner=X04". Write propose_ceasefire opponent=X06 every turn so it lands the moment X06 writes it.
+MESSAGE X02: Co-hosting with you and X03 suits me. Ceasefires keep missing because the pairs never match: let us tell all four to write every ceasefire line every turn. I have sanctioned X06 to push it to the table.
+MESSAGE X05: Oil for food held. Odd traffic is now reported in Corvany's networks: write cyber_defence this turn, and reduce_regent_influence if you can afford it.

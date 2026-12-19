@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.9", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X05.unrest", "percent": -2}, {"parameter": "X05.partners", "percent": -2}], "reason": "Holding the lanes reassures a hawkish public again, but open threats keep pushing would-be partners away."}]}

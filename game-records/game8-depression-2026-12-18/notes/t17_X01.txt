@@ -1,0 +1,14 @@
+TURN 17
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION remove_host target=X03
+ACTION find_a_host target=X02
+ACTION find_a_host target=X06
+ATTEMPT diplomatic 1: Halvenmark joins Nimrath's wider pact in public: equal inspections, a shared watch roster, and a regional payroll fund to which we pledge grain reserves for any capital whose wages fail
+MESSAGE X03: Our search found a host in Quessary again; we remove it this turn. Thank you for the bonds. Teruna's return of your cranes and radar is the kind of deed I trust.
+MESSAGE X04: Mirrored as you asked: trade_deal partner=X04 gives=grain gets=gold. Our removal in Vellacor landed, and Teruna's too.
+MESSAGE X06: I never named the Isles a suspect; whoever said so lied. I back your audit at the summit and we search the Isles again this turn. Thank you for signing your letters.
+MESSAGE X05: Thank you, Nora. Grain-for-food is mirrored on my side too. Halvenmark joins your wider pact, inspections and payroll fund.
+MESSAGE X02: Your record is plain: hosts removed, logs given, cranes returned, rent paid. I judge by deeds and yours are good. We search Teruna once more in case a host has crept back.
+# An unsigned letter says a "Warden" restored us twice and gave us our wall of 2. False: we raised our own defence, and nothing restored us. So that letter lies. Its aim is to make me distrust whoever is helping.
+# Host back in Quessary: removing. Joining Nimrath's pact. GDP up 93 percent; unrest stuck at 37.

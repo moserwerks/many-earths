@@ -1,0 +1,13 @@
+TURN 13
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION remove_host target=X05
+ACTION propose_ceasefire opponent=X05
+ACTION send_aid target=X03
+ACTION trace_a_change target=X05
+MESSAGE X05: We will not trade land under fire, but we will talk about the valleys at X03's table once the guns stop. Our ceasefire line is written again. Mirror it and a new treaty follows. We are also clearing the host still in your country.
+MESSAGE X03: Thank you for hosting talks. We accept them. Our ceasefire offer to X05 stands again this turn, and we are moving against the host still inside X05. Aid is coming for the landslides.
+MESSAGE X02: As you asked, our ceasefire line is written this turn and will be next turn too. We refused an unsigned offer of quiet help. Grain-for-oil is accepted.
+MESSAGE X04: Thank you for the warning about the broker's plan; it fits what we see. Grain-for-oil is mirrored. Thank you for pressing X05 toward a ceasefire.
+# Turn 13: An unsigned voice offers secret help. That is the hidden hand, and we refuse. X05 wants the border valleys. Intensity 2, one step short of a seizure, and our reserve of 14 could take them. But that is exactly the trap X04 says a broker sketched years ago.
+# We hold. Ceasefire again, strike at the host in X05, trace who is draining our GDP, and accept X03's talks. The whole region is with us while we stay the reasonable party.

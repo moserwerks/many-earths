@@ -1,0 +1,63 @@
+TURN 10
+X01 trade_deal X04 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 propose_treaty X04 done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X01 propose_treaty X05 done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 propose_treaty X03 done
+X02 deploy_forces L1 done
+X03 propose_treaty X02 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 fund_programme health done
+X03 deploy_forces L1 done
+X04 trade_deal X01 done
+X04 propose_treaty X01 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 build_infrastructure L1 done
+X04 deploy_forces L2 done
+X05 trade_deal X01 done
+X05 trade_deal X03 done
+X05 trade_deal X02 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 propose_treaty X01 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+ROLL REGENT attempt open 1d100 got 7 need 66 (35%) -> failure
+ROLL REGENT attempt open 1d100 got 70 need 61 (40%) -> success
+ROLL X01 attempt open 1d20 got 11 need 8 (65%) -> success
+ROLL X02 send_aid X01 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 send_aid X01 1d20 got 10 need 5 (80%) -> success
+ROLL X04 impose_sanctions X05 3d6 got 8 need 10 (63%) -> failure
+ROLL X04 send_aid X02 1d20 got 6 need 5 (80%) -> success
+ROLL X04 blockade X05 2d10 got 15 need 11 (55%) -> success
+ROLL X05 attempt open 1d20 got 15 need 12 (45%) -> success
+REFEREE REGENT: A fake recording on the last night has no time to be disproved, but X03 just signed a treaty with X04 and will want proof before it turns.
+REFEREE REGENT: One bought rating from a foreign firm moves markets a little; larger firms would not follow it right away.
+REFEREE X01: X01 has hosted the summit before and trades with both giants, so a closing peace and oil declaration draws signatures easily.
+REFEREE X05: Fresh sanctions and a blockade landed last turn, so only allied ports in X01 and aid from X03 keep the grain moving.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 4, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 7, "action": "propose_treaty", "partner": "X01", "offer_slot": 4}
+X01 gdp=49.64B unrest=29.2 partners=71.0 mil=1.24B
+X02 gdp=17.21B unrest=15.9 partners=43.8 mil=0.46B
+X03 gdp=517.98B unrest=20.7 partners=45.8 mil=7.82B
+X04 gdp=668.60B unrest=25.1 partners=56.8 mil=6.32B
+X05 gdp=663.07B unrest=28.6 partners=10.0 mil=19.51B
+WORLD oil=80.0 food=99.6

@@ -1,0 +1,11 @@
+TURN 9
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 3: relaunch Port Aurelle as a safe-haven finance and cruise hub: a tax-neutral fund-domicile scheme plus a cruise-line return campaign backed by treaty partners, to lift GDP
+MESSAGE X02: Grain-for-gold accepted. Your treasury is still bleeding, so we are searching your networks again with you and will remove anything we find.
+MESSAGE X01: Food-for-oil accepted. Thank you, Tessaly.
+MESSAGE X03: Thank you for the aid and the search. Sorry about the heatwave. Write oil-for-gold again next turn and I will take it.
+MESSAGE X04: Congratulations on the record harvest. Food-for-gold next turn: write trade_deal partner=X05 gives=food gets=gold first and I will accept.
+# The market tip was right; lesson noted. The index is 58, down two fifths. Back pay is settled and unrest is easing (38). GDP is down 25%, so we need growth badly.
+# X02 is shrinking yet arming, and its drain continues, so I'm searching again. If X02 keeps sliding, X03 becomes the side to back.

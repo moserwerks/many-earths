@@ -1,0 +1,15 @@
+TURN 15
+ACTION reduce_regent_influence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION stimulus target=X03
+ACTION remove_host target=X06
+ATTEMPT diplomatic 2: Quessary signs the Nimrath summit's shared intruder-search protocol first and puts its harbour data hub at the protocol's service, raising trust in Quessary's banks and port
+ATTEMPT diplomatic 1: Quessary sends Vellacor (X04) the final papers for the agreed 5 percent stake in its export factories, with the published oil contract and no board seat
+MESSAGE X04: Final papers for the 5 percent stake are in this note, as agreed: oil contract attached, no board seat. Oil for grain mirrored. Glad you opened your factories to inspection.
+MESSAGE X06: A host is listed in your networks. Quessary is trying to remove it this turn. Oil for grain mirrored. All my letters this turn arrived unsigned; please sign yours.
+MESSAGE X02: Every letter I got this turn came unsigned, so I am checking: did your engineers stay to finish the cranes? A host is listed in Teruna again. Gold for oil next turn.
+MESSAGE X05: Quessary signs the Nimrath protocol this turn. Thank you for chairing. Please sign your letters; this turn's arrived unsigned.
+MESSAGE X01: Quessary's treasury was hit again, so we keep cutting the hidden hand's influence. Our bonds in Halvenmark stay. Please sign your letters; this turn's came unsigned.
+# Turn 15: every letter arrived unsigned this turn, including one blaming our own offline backup. I treat that one as likely planted. The treasury lost 1.9bn again, so I am cutting influence, and stimulus is affordable with debt the region's lowest.
+# The index is at 65, low, so no short. Removing X06's host to help a loyal friend. Finishing the X04 stake papers and signing the Nimrath protocol.

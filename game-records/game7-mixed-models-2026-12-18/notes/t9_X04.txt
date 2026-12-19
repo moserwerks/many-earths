@@ -1,0 +1,18 @@
+TURN 9
+# Read: passed 200bn, growth 67 percent, still fifth behind X02 at 323. First war: X06 crossed into X08 the same turn X08's systems went dark, and a host is now reported inside X06. The hidden hand may have set this one up.
+# X06 is the stronger side and my treaty partner; X08 never answered my treaty. I let that offer lapse quietly and do not arm either. I clear the host in X06, which helps the stronger side and offends nobody, and I offer to host talks so Dalvoss looks like the peacemaker.
+# Guard renewed. X01's unrest is the highest in the world: I watch its yield and my 10 percent of its debt.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X04
+ACTION remove_host target=X06
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: Host neutral peace talks in the Dalvoss capital between X06 and X08, with Dalvoss as broker, to raise our trade partners and standing and lower our unrest.
+MESSAGE X06: Dalvoss holds to our treaty and takes no side against you over Moravel. A hidden host is reported in your networks; my team goes in to remove it this turn. If you want talks with X08 at any point, my capital is open.
+MESSAGE X01: Oil for gold renewed; aid sent for your unrest. Your team landed the X08 removal, well done. X06 marched on X08 as X08 went dark, and a host sits in X06. I think the hidden hand lit this war. Where do you stand on it?
+MESSAGE X02: The X08 host is gone (X01's team landed it). I am removing the one you found in X06 this turn. Do you read the X06-X08 war as the hidden hand's work? I am staying out and offering talks.
+MESSAGE X03: Trade mirrored. X08's host is cleared. X06 has attacked X08 and holds a host itself; I am removing it and offering talks. You hold X06's bonds: will you stay out too? Better we two say the same thing.
+MESSAGE X08: Dalvoss helped clear your networks and offers its capital for talks with X06. Write restore_systems and cyber_defence first. I take no side in the fighting.
+MESSAGE X05: Oil for food held. War has started between X06 and X08; Dalvoss stays out and keeps trading. I suggest Corvany does the same.

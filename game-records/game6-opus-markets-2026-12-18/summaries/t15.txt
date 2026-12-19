@@ -1,0 +1,88 @@
+TURN 15
+X01 propose_ceasefire X02 done
+X01 cyber_defence X01 done
+X02 propose_ceasefire X01 done
+X02 cyber_defence X02 done
+X02 austerity X02 done
+X02 trade_deal X05 done
+X03 cyber_defence X03 done
+X03 trade_deal X05 done
+X04 reduce_regent_influence X04 done
+X05 trade_deal X02 done
+X05 trade_deal X03 done
+ROLL REGENT crash_the_markets X02 1d100 got 36 need 56 (45%) -> failure
+ROLL REGENT skim X02 1d100 got 68 need 51 (50%) -> success
+ROLL REGENT skim X03 1d100 got 88 need 51 (50%) -> success
+ROLL REGENT skim X04 1d100 got 58 need 51 (50%) -> success
+ROLL REGENT skim X05 1d100 got 33 need 51 (50%) -> failure
+ROLL REGENT hijack_the_news X02 1d100 got 48 need 41 (60%) -> success
+ROLL REGENT hide X01 1d100 got 93 need 41 (60%) -> strong
+ROLL REGENT expand X03 1d100 got 97 need 41 (60%) -> strong
+ROLL REGENT expand X01 1d100 got 29 need 41 (60%) -> failure
+ROLL X01 attempt open 1d20 got 17 need 10 (55%) -> success
+ROLL X02 attempt open 1d20 got 18 need 9 (60%) -> success
+ROLL X03 impose_sanctions X02 3d6 got 15 need 10 (63%) -> strong
+ROLL X03 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+ROLL X03 attempt open 1d20 got 10 need 10 (55%) -> success
+ROLL X04 impose_sanctions X02 3d6 got 8 need 10 (63%) -> failure
+ROLL X04 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 attempt open 1d20 got 1 need 11 (50%) -> failure
+ROLL X04 attempt open 1d20 got 5 need 10 (55%) -> failure
+ROLL X05 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X05 send_aid X04 1d20 got 10 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 1 need 11 (50%) -> failure
+REFEREE X01: Holding the port while a ceasefire is written keeps the public calm, and repeated defence of the same ground adds less each turn.
+REFEREE X02: An observed withdrawal with neighbours watching is the surest way to rebuild trust after a failed incursion, and markets usually welcome the end of a war.
+REFEREE X03: Unarmed civilian monitors answer the stated security worry without troops, a common way to settle a port dispute.
+REFEREE X04: Offering to lift sanctions at once gives the invader a face-saving exit. Only the warring sides can sign, but the offer helps.
+REFEREE X04: Heating fuel in a cold snap protects civilians directly, though it repeats last turn's convoys and adds less goodwill.
+REFEREE X05: Hosting the signing gives a small neutral port real standing if both sides come, but the ceasefire itself is theirs to write.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+DISASTER X01.health -1263066
+DISASTER X01.unrest 866416
+DISASTER WORLD.food_price -5775308
+DISASTER X01.gdp -793753720667
+DISASTER X01.population -108559372
+DISASTER X01.unrest 129962
+DISASTER X01.gdp -1353390958422
+DISASTER X01.unrest -649812
+DISASTER X02.unrest -195126
+DISASTER X03.unrest -182304
+DISASTER X04.unrest -496749
+DISASTER X05.unrest -568283
+DISASTER X01.gdp 1015043218817
+DISASTER X02.gdp 108384612581966
+DISASTER X03.gdp 41334807390113
+DISASTER X04.gdp 7534875606521
+DISASTER X05.gdp 5929042400197
+MSG X02 -> X01: Ostrava has written propose_ceasefire opponent=X01 and is pulling back under observers. Next turn we will write propose_treaty partner=X01 to settle it, and oil-for-food is written now. We will pay to rebuild the port.
+MSG X03 -> X01: The sanctions failed last turn, so we are trying again. X02 says it will write the ceasefire this turn: keep writing propose_ceasefire opponent=X02, then a treaty to settle it. Aid is on its way for the cold snap.
+MSG X04 -> X01: Sanctions on X02 are written again, and fuel convoys are coming for the cold. Keep writing propose_ceasefire opponent=X02. Congratulations on holding the port.
+MSG X05 -> X01: Talks are set in Port Aurelle and X02 has said it will cease fire. Write propose_ceasefire opponent=X02 again this turn. Aid is sent for the cold snap. If X02 refuses, we will reconsider our stance.
+MSG REGENT -> X02: Your seizure failed and your debt is rising. A government at war is easier to unsettle than you think.
+MSG X01 -> X02: propose_ceasefire opponent=X02 is written this turn, as you said you would sign. A ceasefire, yes. The port stays Tessaly's: we can settle by treaty in neutral talks at Port Aurelle, with trade resumed. Thank you for the aid.
+MSG X03 -> X02: If you write propose_ceasefire opponent=X01 this turn, good, and we will lift sanctions and resume grain for oil the moment it lands. But you tried to seize the port, so our sanctions stand until then, as I said. No troops need to stay: we offer unarmed monitors for the port.
+MSG X04 -> X02: You promised a ceasefire this turn. Write propose_ceasefire opponent=X01, and Halvarn lifts its sanctions and restores full trade. Your war debt is rising; peace pays better.
+MSG X05 -> X02: Talks are set in Port Aurelle. Please write propose_ceasefire opponent=X01 this turn; X01 has offered one already. A ceasefire now keeps your lead and stops your yields climbing. Grain-for-gold accepted.
+MSG REGENT -> X03: You traced a hand. You have not found it. Your sanctions did not pass. Measure what you control.
+MSG X01 -> X03: Thank you for the sanctions, aid and host removal: Norhaven kept every word. Ceasefire is written again; X02 says it will sign this turn. Gold for food resumes the turn after it lands.
+MSG X02 -> X03: You were right. The ceasefire with X01 is written and our forces withdraw under observers. Please lift the sanctions and resume grain-for-oil next turn; our line will be there.
+MSG X04 -> X03: Halvarn has sanctioned X02 again and backs your talks. This turn we must purge a hidden hand draining our economy, so please write food for oil once more next turn.
+MSG X05 -> X03: Oil-for-gold accepted. We are backing the ceasefire call; talks open in Port Aurelle this turn.
+MSG X01 -> X04: Thank you for the sanctions and convoys; Halvarn kept its word. Ceasefire is written again. Food for gold resumes once the fighting stops.
+MSG X02 -> X04: The ceasefire is written and we are withdrawing; Halvarn monitors are welcome. Please lift the sanctions. The hotline served us well.
+MSG X03 -> X04: Thank you for standing with us. We are sanctioning X02 again until a ceasefire lands. Food for oil is written: your line is gives=food gets=oil. Would you send civilian monitors with ours to X01's port after a ceasefire?
+MSG X05 -> X04: I hear you, Halvarn. We are pushing X02 to sign a ceasefire this turn at our talks. If it does not, Port Aurelle will reconsider sanctions next turn.
+MSG X01 -> X05: Thank you for aid and the host removal. We accept Port Aurelle as neutral ground for talks with X02 once the ceasefire lands. Food-for-oil when the port reopens.
+MSG X02 -> X05: Thank you for standing by us. We accept your counsel and your talks: ceasefire written. Grain-for-gold renewed; please mirror it.
+MSG X03 -> X05: As promised: oil for gold is written, your line gives=gold gets=oil. Congratulations on the shipping.
+MSG X04 -> X05: Congratulations on the new shipping. Halvarn will write food for gold next turn; please write your line too. Together we call for a ceasefire.
+X01 gdp=0.68B pop=0.07M unrest=36.5 partners=7.0 mil=0.01B reserve=0 infl=49 hosts=0 debt=56 yield=7.30 down=0 cyber=2
+X02 gdp=67.79B pop=57.38M unrest=12.2 partners=4.0 mil=2.36B reserve=2 infl=59 hosts=0 debt=52 yield=6.39 down=0 cyber=2
+X03 gdp=27.79B pop=8.28M unrest=12.0 partners=17.5 mil=0.71B reserve=0 infl=58 hosts=1 debt=43 yield=3.36 down=0 cyber=2
+X04 gdp=4.95B pop=1.34M unrest=32.0 partners=70.0 mil=0.13B reserve=20 infl=42 hosts=2 debt=49 yield=4.00 down=0 cyber=1
+X05 gdp=4.12B pop=0.18M unrest=37.3 partners=38.6 mil=0.11B reserve=0 infl=53 hosts=2 debt=46 yield=4.14 down=0 cyber=1
+WORLD oil=99.7 food=109.7 index=83.4 regent_points={'regent': 17} funds=12.70B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "ceasefire", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "crash_the_markets", "outcome": "failure"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "hide", "outcome": "strong"}, {"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "failure"}]

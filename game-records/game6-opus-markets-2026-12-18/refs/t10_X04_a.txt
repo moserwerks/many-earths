@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X04.partners", "percent": 4}, {"parameter": "X04.unrest", "percent": -2}], "reason": "Putting troops under a joint command with published numbers can ease fears, but neighbours will watch whether the numbers keep rising."}]}

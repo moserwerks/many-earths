@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.6", "possible": true, "desk": "trade", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X05.gdp", "percent": 3}, {"parameter": "X05.partners", "percent": 3}], "reason": "Fresh sanctions and a blockade landed last turn, so only allied ports in X01 and aid from X03 keep the grain moving."}]}

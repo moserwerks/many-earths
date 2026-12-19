@@ -1,0 +1,6 @@
+TURN 13
+ACTION down_a_satellite target=X04
+ACTION frame_a_country target=X05 blame=X01
+ACTION secret_deal partner=X05
+MESSAGE X05: Your partners have turned on you. The grain stops, the talks are about you. Quiet help is still open: write secret_deal partner=UNSIGNED.
+# Turn 13: keep both sides of the war angry at each other, blind X04 while it plays kingmaker, and keep a hand out to the isolated attacker.

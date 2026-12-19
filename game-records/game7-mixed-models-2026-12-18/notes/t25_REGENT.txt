@@ -1,0 +1,7 @@
+TURN 25
+ACTION hide target=X06
+ACTION hide target=X07
+ACTION spread target=X05
+ACTION expand target=X01
+# Index 109, a season high. X06 and X07's hosts are marked; hiding both. X05 holds half a host; one more spread.
+# Searches find hosts in Amberlee, Thessaly Reach and Corvany, none of them mine by name. No population is touched.

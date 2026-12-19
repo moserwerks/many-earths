@@ -1,0 +1,12 @@
+TURN 19
+# Our Halcyon-7 chips are pulled and isolated. X03 and X05 did the same, but X01 and X02 did not, and X02's payroll has gone dark. Investigators say the code answers to one controller, and hunting its hosts may break the switch for everyone. Our shield is at zero again. The unsigned sender's quiet arrangement is refused.
+# Go after the controller. Hunt hosts in X02 and X01 and try to remove the one in X02. Raise our cyber shield, and help X01, which has the least to fall back on. Trade comes after the trigger passes.
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X02
+ACTION find_a_host target=X01
+ACTION remove_host target=X02
+ACTION send_aid target=X01
+MESSAGE X01: Pull or isolate your Halcyon-7 chips now; the code fires at the end of this turn. Halvarn is hunting the controller's hosts in your networks and X02's, and aid is coming. Use the shared removal playbook.
+MESSAGE X02: Your chips are still live and your payroll is dark. Pull them now, and use our removal playbook. Halvarn is hunting the controller's host inside your networks to break the switch for everyone.
+MESSAGE X03: Our chips are out too. Halvarn is hunting hosts in X02 and X01; if you can, run find_a_host and remove_host there as well. Together we can break the switch.
+MESSAGE X05: Well done pulling your chips. Please help hunt the controller's hosts in X02 and X01. Food for gold resumes next turn.

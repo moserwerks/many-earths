@@ -1,0 +1,13 @@
+TURN 36
+# GDP is 669 billion. Last turn I overspent by one point and a fund line was dropped, so this turn adds up to exactly 7: four trades, cyber defence and one fund.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X05: Mirror written: gives=gold gets=food.
+MESSAGE X04: Thank you. Food for oil is written again.
+MESSAGE X01: Thank you for the congratulations. Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored again. The clerks can keep their mark.
+MESSAGE X02: Thank you for the open ledger.

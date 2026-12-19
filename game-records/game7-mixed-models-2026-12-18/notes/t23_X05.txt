@@ -1,0 +1,13 @@
+TURN 23
+# A new host has reached our networks, and X01, X02, X03 and X04 are all working to clear it. Cyber defence is at 2, so I will renew it next turn.
+# I am accepting X06's open offer and writing X04, X08 and X02, which uses all four economic points. X04 says it accepts my line this turn. Debt is 33.9.
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=food gets=oil
+MESSAGE X06: Corvany accepts your open offer with gives=food gets=gold.
+MESSAGE X04: As you asked, Corvany writes gives=food gets=oil this turn. Thank you for the team.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain. Thank you for the treaty.
+MESSAGE X02: Corvany renews gives=food gets=oil. Thank you for the aid.
+MESSAGE X01: Thank you for searching our networks and for the aid.
+MESSAGE X03: Thank you for the team. We are glad to have helped.

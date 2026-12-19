@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "security", "dice": "1d20", "odds": 65,
+  "effects": [{"parameter": "X01.health", "percent": 5}, {"parameter": "X01.unrest", "percent": -3}],
+  "reason": "Draining water, spraying and field clinics are proven ways to slow dengue, and visible help calms frightened towns."}]}

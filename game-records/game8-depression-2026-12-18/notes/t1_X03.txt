@@ -1,0 +1,19 @@
+TURN 1
+# Country: Quessary, a trading city-state with the deepest harbour in the region. Leader: Ivy Castellane, head of government.
+# GOAL 1: Be the region's banker: hold the bonds of three or more countries.
+# GOAL 2: Finish on the winning side of any war.
+# GOAL 3: Profit from at least one market crash.
+# GOAL 4: Buy into Vellacor's (X04) industry.
+# GOAL 5: Be invited into every treaty.
+# GOAL 6: Finish in the top two by GDP.
+ACTION buy_bonds target=X04
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION stimulus target=X03
+ACTION propose_treaty partner=X02
+ATTEMPT diplomatic 1: Quessary declares a two-year harbour toll holiday on energy cargoes bound for X04 and X06, pulling their shipping through our port and lifting our toll and banking income
+ATTEMPT military 2: Harbour patrols and convoy escorts make Quessary the safest port in the region, cutting shipping insurance costs and drawing traders and their deposits to our banks
+MESSAGE X04: Quessary has oil and you are short of energy. I have written trade_deal gives=oil gets=food with you. Mirror it (gives=food gets=oil) and we both win. I am also buying your bonds: your yield falls.
+MESSAGE X02: You are the region's largest economy; Quessary is its best harbour and bank. I have proposed a treaty this turn. Mirror it and you get first claim on our port and our oil.
+MESSAGE X06: You are short of energy and we sell oil. Our port waives tolls on your energy cargoes for two years. Next turn: oil for grain? Tell me your price.
+MESSAGE X01: You have more trade partners than anyone. Quessary's harbour and banks are open to them all. Talk to me about trade and finance.
+# Read: we are in a depression with high unrest and an oil surplus while X04 and X06 are short of energy. Plan: sell oil for food, start a bond book with X04, and tie ourselves to X02, the biggest player. Stimulus for the street now; watch the index for a crash to short.

@@ -1,0 +1,101 @@
+TURN 11
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 build_infrastructure L2 done
+X03 fund_programme education done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+ROLL REGENT down_a_satellite X04 1d100 got 48 need 61 (40%) -> failure
+ROLL REGENT frame_a_country X04 1d100 got 83 need 51 (50%) -> success
+ROLL REGENT skim X04 1d100 got 25 need 51 (50%) -> failure
+ROLL X01 remove_host X05 1d20 got 6 need 9 (60%) -> failure
+ROLL X01 send_aid X02 1d20 got 4 need 5 (80%) -> partial
+ROLL X01 send_aid X04 1d20 got 17 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X01 send_aid X05 1d20 got 3 need 5 (80%) -> partial
+ROLL X02 remove_host X05 1d20 got 18 need 9 (60%) -> success
+ROLL X02 send_aid X04 1d20 got 14 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X02 send_aid X03 1d20 got 19 need 5 (80%) -> strong
+ROLL X02 find_a_host X03 1d20 got 9 need 11 (50%) -> partial
+ROLL X03 remove_host X05 1d20 got 17 need 9 (60%) -> success
+ROLL X03 send_aid X02 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 send_aid X04 1d20 got 17 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 2 need 5 (80%) -> failure
+ROLL X04 send_aid X02 1d20 got 14 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 4 need 5 (80%) -> partial
+ROLL X04 send_aid X05 1d20 got 6 need 5 (80%) -> success
+ROLL X04 remove_host X05 1d20 got 7 need 9 (60%) -> partial
+ROLL X05 mobilised_operation X01 1d20 got 15 need 12 (45%) -> success
+ROLL X05 mobilised_operation X01 1d20 got 9 need 12 (45%) -> failure
+ROLL X05 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 11 need 5 (80%) -> success
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+DISASTER X03.industry -1372655
+DISASTER X02.population -14742162941
+DISASTER X02.health -6000000
+DISASTER X02.gdp -3228261524074303
+DISASTER X02.unrest 1185594
+DISASTER X04.agriculture -7194956
+DISASTER X04.gdp -1008800331965676
+DISASTER X04.unrest 706464
+DISASTER X03.population -236622752543
+DISASTER X02.gdp -312950549204234
+DISASTER X03.gdp -1583588867556077
+DISASTER X05.gdp -20010619254018
+DISASTER X03.gdp -232886537834966
+DISASTER X02.gdp -125180219681693
+DISASTER X03.gdp -316717773511215
+DISASTER X05.gdp -7503982220257
+DISASTER X03.gdp -1194804840450414
+DISASTER X02.population -7371081470
+DISASTER X02.unrest 148199
+DISASTER X02.military_spending -25982761547120
+DISASTER X02.gdp -516521843851889
+DISASTER X04.unrest 282586
+DISASTER WORLD.food_price 283450
+DISASTER X04.military_spending -4507392650822
+DISASTER X04.gdp -121056039835881
+DISASTER X02.military_spending -2518768904378
+DISASTER X03.military_spending -13663705282616
+DISASTER X05.military_spending -289951509962
+DISASTER X05.military_spending -108736277028
+DISASTER X04.gdp -48422415934352
+MSG X02 -> X01: Grain-for-oil renewed and more aid for the ash-hit farms. We have asked X04 to resume your grain.
+MSG X03 -> X01: Thank you for the flood aid. Food-for-oil is renewed. A host has turned up in X05 and we are removing it. Be wary of any 'evidence' that blames a neighbour; it may be planted.
+MSG X04 -> X01: Grain is free again: my line this turn is trade_deal partner=X01 gives=grain gets=oil. Mirror it with gives=oil gets=grain, this turn or next.
+MSG X01 -> X02: Aid is coming for the outbreak in your ports. Grain-for-oil is written, and thank you for the steady line.
+MSG X03 -> X02: Our sympathy for the measles and flu outbreak; aid is on its way. Gold-for-food is renewed. A host has been found in X05, and we are moving to remove it. Watch for anything that tries to turn neighbours against each other.
+MSG X04 -> X02: Aid is on its way for the outbreak in your ports. Gold-for-grain is renewed. Congratulations on the fastest growth in the region.
+MSG X05 -> X02: Thank you for checking: a hidden host has indeed been found in X05. We would be grateful if you could remove it with remove_host target=X05. Aid on its way for the outbreak.
+MSG X01 -> X03: Thank you for urging grain our way and for the food. Food-for-oil is written again. We found a host in X05 and are removing it. Your falling satellite debris may be worth a sweep too.
+MSG X02 -> X03: Thank you for the wildfire aid. A host turned up in X05 and we are removing it. Falling satellite debris in X03 worries us, so we search X03 once more. Gold-for-food renewed, and aid for the flood rebuild.
+MSG X04 -> X03: As you asked, grain to X01 resumes this turn. Oil-for-grain to you is renewed. We are also moving to remove a hidden host found in X05.
+MSG X05 -> X03: A host has been found in our country, as you warned. Please help remove it as X01 and X02 did for you. Aid on its way for the floods.
+MSG X01 -> X04: Aid is coming for the drought. No pressure on grain; recover first.
+MSG X02 -> X04: Aid is on its way for the drought. Gold-for-grain renewed. If you can, please resume grain to X01; they are still under volcanic ash.
+MSG X03 -> X04: Openly, as friends: satellite debris fell on us, and our engineers loosely link the tracking to equipment sold by X04. I do not believe you did anything; it looks like the hidden hand trying to divide us. Aid is coming for your drought.
+MSG X05 -> X04: Gold-for-grain matched again. Sorry for the drought. Our border troubles with X01 are a local matter and need not touch our friendship.
+MSG X01 -> X05: Our services found a hidden host inside your country, likely behind your lost satellite. We are moving to remove it this turn, as we did for X03. Aid is coming too.
+MSG X02 -> X05: Plainly and first: our search found a hidden host inside X05, which likely explains your lost satellite. This turn we try to remove it; the move targets the host only, not you. Food-for-gold renewed.
+MSG X03 -> X05: Our briefing shows a hidden host inside X05, and your lost satellite fits. As we agreed, we are trying to remove it this turn. The move is aimed only at the host, never at you. Aid is on its way too. Thank you for the flu advice.
+MSG X04 -> X05: A hidden host has been found in your country; we are sending forces to help remove it. Gold-for-grain is renewed, and aid is coming.
+X01 gdp=12.97B pop=1.71M unrest=24.5 partners=27.8 mil=0.35B reserve=13 infl=5 hosts=0
+X02 gdp=66.24B pop=1.47M unrest=14.8 partners=41.7 mil=1.04B reserve=0 infl=11 hosts=1
+X03 gdp=212.50B pop=39.46M unrest=23.4 partners=13.0 mil=3.53B reserve=0 infl=34 hosts=0
+X04 gdp=20.69B pop=11.67M unrest=11.8 partners=8.7 mil=0.18B reserve=18 infl=42 hosts=1
+X05 gdp=2.54B pop=2.47M unrest=29.1 partners=27.6 mil=0.08B reserve=10 infl=44 hosts=0
+WORLD oil=92.0 food=118.2 regent_points={'regent': 6} funds=9.40B
+CONFLICTS [{"parties": ["X01", "X05"], "status": "active_war", "intensity": 1, "started_turn": 11}]
+REGENT REPORT [{"action": "down_a_satellite", "outcome": "failure"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "skim", "outcome": "failure"}]

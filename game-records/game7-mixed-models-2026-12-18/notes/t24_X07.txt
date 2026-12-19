@@ -1,0 +1,18 @@
+TURN 24
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION propose_treaty partner=X08
+ACTION trace_a_change target=X04
+MESSAGE X01: Food for oil written this turn, same terms. Thank you for the renewed line.
+MESSAGE X02: Food for oil written this turn, same terms. Thank you for trying the agronomy school again; we will look at it when your proposal is written as a line.
+MESSAGE X04: I bought cyber defence this turn, as you advised. I am skipping our oil line with you this turn, not because I doubt your word, but because my last trace named X04 as the start of the largest change to our GDP. I am not accusing you. I will write the line again as soon as the trace is clear, and I will tell you what I find.
+MESSAGE X03: Thank you for the clearing note. Yes, please look again at your networks if you can, and tell us what you see on your side around turn 22 to 23.
+MESSAGE X08: We write propose_treaty partner=X08 this turn, accepting your open offer. Thank you for the mirror.
+# Turn 24 read: unrest 20.56, well below our target of 30. Energy 42.8 is still the weakest sector (industry 60). GDP 51.4bn, 7th of 8. Debt 44.7 percent, bond yield 3.62. Stock index 104.0.
+# Hosts: X07 is not in hosts_found_in; X01 is. systems_down 0. Cyber defence is 0 and I bought 2 this turn.
+# Spent: 2 economic on cyber defence, 1 on X01 oil, 1 on X02 oil. X04 oil is skipped this turn (see message). No energy funding this turn. 2 diplomatic on the X08 treaty; 1 on a trace of X04. No military spent: mobilise adds debt.
+# Goal 5: last strong trace on X07.gdp said the cause was a move, started by X04. This may be the trade line itself, or it may be a hidden hand under X04's name. I am checking again this turn and will not act on it beyond skipping one line. No accusation.
+# X04 advised buying cyber and offered to hold the oil line open, which fits its own interest in our trade; I took its advice on cyber because that stands on its own merits.
+# Treaties: X01, X02, X04, X05, X06, X08 in place; X03 waits for its council. Goal 3 holds.
+# Wars: all settled except X04-X06 dispute. Amberlee stays out.

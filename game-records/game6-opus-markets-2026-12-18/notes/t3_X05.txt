@@ -1,0 +1,12 @@
+TURN 3
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+MESSAGE X02: Treaty and trade landed. Port Aurelle stands with you. If you want our money behind your growth, say so; we can buy your bonds and keep your borrowing cheap.
+MESSAGE X01: Treaty written as promised: propose_treaty partner=X01. Aid is sent again for the dengue outbreak.
+MESSAGE X03: Accepted: trade_deal partner=X03 gives=gold gets=oil is in my note. Happy to renew it each turn.
+MESSAGE X04: Accepted your gold-for-food line. Our treaty offer is still open: next turn write propose_treaty partner=X05 and I will write the mirror.
+# The treaty and trade with X02 landed: we are tied to the leader. This turn I'm taking both open trade offers (X03, X04) to widen our partner base, and closing the treaty with X01.
+# GDP is down 2.5% since the start. Soon I'll start using the bond market, buying X02's bonds while it climbs.

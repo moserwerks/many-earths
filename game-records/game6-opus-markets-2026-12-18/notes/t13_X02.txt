@@ -1,0 +1,15 @@
+TURN 13
+ACTION mobilise target=X02
+ACTION mobilised_operation target=X01
+ACTION mobilised_seizure target=X01
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ATTEMPT diplomatic 2: offer all neighbours a public settlement plan for X01: Ostrava holds only the port district, pays for rebuilding, keeps oil and food flowing to Tessaly and every partner, and invites X03 and X04 observers, to limit sanctions and keep trade
+MESSAGE X03: Thank you for the aid. Grain-for-oil renewed. Your investigators found a hidden host in X01: that is exactly why we moved, to stop a failed network spreading attacks. We will hold only the ports and rebuild.
+MESSAGE X04: Sorry for the blackout; cyber defence is the cure, as you said. We support a regional cyber watch. The X01 mission is limited, and Halvarn's observers are welcome.
+MESSAGE X05: Thank you for the fuel offer and the trade. Your contracts and bonds are safe. The X01 mission ends once the ports and networks are secure.
+MESSAGE X01: Ostrava will keep oil flowing to you; we accept your food-for-oil line. Our aim is the port district only. Accept that and your government, your trade and a rebuilding fund are yours.
+# Ops: one strong, one partial, one failed; war with X01 at intensity 2. Mobilise, one more operation for intensity 3, then try seizure this turn; if order blocks it, seize next turn.
+# The "pointed at no one" quote hurts goal 1. Damage control: limited aims, observers, rebuilding money, trade kept warm.

@@ -1,0 +1,15 @@
+TURN 12
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=roads location=L3
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X05
+ACTION send_aid target=X02
+ATTEMPT diplomatic 2: X03 hosts neutral peace talks between X01 and X05 in our capital. We offer shuttle diplomacy, a shared inquiry into whether the hidden host provoked the strike, and rebuilding help for both if they sign a ceasefire.
+MESSAGE X01: I am sorry X05's forces struck you. A Regent host was active in X05 at the time, and it may have provoked this. Please write propose_ceasefire opponent=X05 next turn; I am asking X05 to do the same. Talks are open in our capital.
+MESSAGE X05: The strike on X01 came while a hidden host sat in your country. If it was not your will, please say so. Write propose_ceasefire opponent=X01 next turn, and then a treaty. We are removing the host again and offer talks in our capital.
+MESSAGE X02: Aid is on its way after the capital earthquake. Gold-for-food renewed. There are rumours of a sanctions coalition against X03; I take them for Regent noise, but tell me if anyone approaches you. Please join me in urging an X01-X05 ceasefire.
+MESSAGE X04: Thank you for resuming grain to X01. Oil-for-grain is renewed. A war has broken out between X05 and X01; please urge both sides to write mirrored ceasefire lines next turn. Our sympathy for the heatwave.
+# Turn 12: War between X05 and X01 broke out while a host was in X05, very likely Regent-provoked. I am removing the host again and using diplomacy to push mirrored ceasefires; I cannot sign one for them.
+# Rumours of a coalition against us look like Regent noise, and I will not overreact. Our GDP has passed $212B. All trades renewed.

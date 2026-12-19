@@ -1,0 +1,15 @@
+TURN 8
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X03
+ACTION mobilise target=X07
+MESSAGE X02: We write gives=food gets=oil this turn, as you asked. Treaty and trade both stand on our side.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. Cyber defence is up on our side again.
+MESSAGE X01: We would like to take your food-for-oil offer, but our economic points went to the oil trades and cyber defence this turn. We will write it next turn if the offer is still open.
+MESSAGE X03: Thank you for standing your forces down. We propose a treaty with you this turn, with no strings. We have also noted your offer to share traces; please send them.
+MESSAGE X06: Thank you for accepting the treaty and for your support. We are glad to have you as a partner, and the grain-for-gold deal still waits until our food stock settles.
+# Turn 8 read: the host is cleared and the ministries run again. Unrest is 34, still above our target of 30, and bonds have eased after the sell-off. We are not out of the woods.
+# Oil-for-food with X02 and X04 is renewed line for line; both partners have been steady. Cyber defence is up because the seizures cost us the most.
+# X03 has stood its forces down. I have proposed a treaty to test whether the border scare was a one-off, and I will treat any renewed massing as a serious matter.
+# Treaty partners now include X01, X02, X04, X06, with X03 proposed. Goal 3 is close; Goal 4 (unrest under 30) is still ahead of us.

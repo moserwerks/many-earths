@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X03.industry", "percent": 4}, {"parameter": "X03.health", "percent": 2}, {"parameter": "X03.unrest", "percent": -2}],
+  "reason": "Trained army chemical and engineering units can contain a port spill and clear berths, so shipping restarts and the danger to people nearby falls."}]}

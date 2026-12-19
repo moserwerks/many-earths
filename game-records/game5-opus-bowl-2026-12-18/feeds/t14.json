@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Dam failure floods the industrial valley of X03", "source": "Wire",
+   "effects": [{"parameter": "X03.gdp", "percent": -7}, {"parameter": "X03.population", "percent": -0.5},
+               {"parameter": "X03.energy", "percent": -8}, {"parameter": "X03.unrest", "percent": 8}]},
+  {"headline": "Heat and failed rains bring famine warnings to X01", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X01.agriculture", "percent": -12}, {"parameter": "X01.population", "percent": -0.5},
+               {"parameter": "X01.gdp", "percent": -4}, {"parameter": "X01.unrest", "percent": 8}]},
+  {"headline": "Famine warnings spread to X05's war-scarred border valleys", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X05.agriculture", "percent": -12}, {"parameter": "X05.population", "percent": -0.8},
+               {"parameter": "X05.gdp", "percent": -5}, {"parameter": "X05.unrest", "percent": 8}]}
+ ],
+ "headlines": [
+  {"text": "X01 and X05 sign a ceasefire after two years of fighting", "source": "Wire"},
+  {"text": "X05 says the war was ordered while a hidden foreign host sat in its networks", "source": "Wire"},
+  {"text": "X04 loses a communications satellite; cause unknown", "source": "Wire"},
+  {"text": "X02 and X03 propose a border valley commission for X01 and X05", "source": "Wire"},
+  {"text": "Oil falls to 81 dollars a barrel on a supply glut abroad", "source": "Markets Desk"},
+  {"text": "Ceasefire signed on the first try, a regional record", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

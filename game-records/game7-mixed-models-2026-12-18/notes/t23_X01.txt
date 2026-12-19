@@ -1,0 +1,21 @@
+TURN 23
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION build_infrastructure type=farms location=L3
+ACTION remove_host target=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+MESSAGE X05: The host in your networks is confirmed; Kestria's team moves to remove it this turn. Aid sent.
+MESSAGE X03: You are welcome. Your team was turned back from Corvany only for timing; ours goes in now that the host is confirmed. Congratulations on a trillion. Grain for gold renewed, aid sent.
+MESSAGE X02: Sorry your greenhouse plan stalled. Aid sent; oil for gold renewed. The exchange is lifting our industry already.
+MESSAGE X04: We will list on your oil exchange if you try again; you have my word. Oil for gold renewed.
+MESSAGE X07: Food for oil renewed.
+MESSAGE X06: Food for gold renewed.
+# Turn 23: 8,317bn and still climbing; farming is my weakest sector, so build farms at home.
+# X03 passes a trillion. Peace pays me more than war now; the strip is held. I keep the reserve full as insurance and play the rescuer.

@@ -1,0 +1,13 @@
+TURN 30
+# GDP is recovering at 427 billion and my yield is 3.22. Forged letters are circulating, so I'm ignoring unsigned claims and keeping my record clean.
+# X05 wrote the food-for-gold line, so I'm mirroring it. That is four trades plus cyber defence, 6 points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+MESSAGE X04: I read no unsigned letters as truth. Food for oil is written again, and thank you for the aid.
+MESSAGE X05: Mirror written: gives=gold gets=food.
+MESSAGE X03: Thank you for the aid. Grain for gold is mirrored again.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X02: Thank you for the open ledger. It helps every state.

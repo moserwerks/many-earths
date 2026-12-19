@@ -1,0 +1,125 @@
+TURN 18
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X02 trade_deal X05 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 reduce_regent_influence X03 done
+X03 fund_programme food done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+ROLL REGENT down_a_satellite X05 1d100 got 24 need 61 (40%) -> failure
+ROLL REGENT skim X04 1d100 got 5 need 51 (50%) -> failure
+ROLL REGENT hide X04 1d100 got 55 need 41 (60%) -> success
+ROLL REGENT spread X05 1d100 got 44 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 100 need 41 (60%) -> strong
+ROLL X01 remove_host X03 1d20 got 5 need 9 (60%) -> failure
+ROLL X01 send_aid X02 1d20 got 17 need 5 (80%) -> success
+ROLL X01 send_aid X05 1d20 got 15 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 20 need 5 (80%) -> strong
+ROLL X01 send_aid X04 1d20 got 5 need 5 (80%) -> success
+ROLL X02 remove_host X03 1d20 got 9 need 9 (60%) -> success
+ROLL X02 send_aid X03 1d20 got 20 need 5 (80%) -> strong
+ROLL X02 send_aid X05 1d20 got 14 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 10 need 5 (80%) -> success
+ROLL X02 find_a_host X01 1d20 got 12 need 11 (50%) -> success
+ROLL X03 attempt open 1d20 got 8 need 9 (60%) -> partial
+ROLL X03 send_aid X02 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 send_aid X05 1d20 got 4 need 5 (80%) -> partial
+ROLL X03 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 remove_host X03 1d20 got 6 need 9 (60%) -> failure
+ROLL X04 send_aid X03 1d20 got 15 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 7 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 19 need 5 (80%) -> strong
+ROLL X05 remove_host X03 1d20 got 18 need 9 (60%) -> success
+ROLL X05 send_aid X02 1d20 got 6 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+ROLL X05 send_aid X01 1d20 got 8 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 13 need 5 (80%) -> success
+REFEREE X03: Trained army chemical and engineering units can contain a port spill and clear berths, so shipping restarts and the danger to people nearby falls.
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+DISASTER X02.gdp -5115543446790531
+DISASTER X02.population -6130197252
+DISASTER X02.agriculture -3163116
+DISASTER X02.unrest 843795
+DISASTER X05.gdp -210286593116144
+DISASTER X05.population -25189571332
+DISASTER X05.agriculture -4090510
+DISASTER X05.unrest 2387423
+DISASTER X03.industry -6164451
+DISASTER X03.gdp -9300626808642729
+DISASTER X03.health -3853712
+DISASTER X03.unrest 960820
+DISASTER X05.population -12582907401
+DISASTER X01.gdp -282084072264973
+DISASTER X01.industry -720194
+DISASTER X01.gdp -84625221679492
+DISASTER X04.gdp -143817570348052
+DISASTER X05.gdp -2543229019476
+DISASTER X04.gdp -57527028139221
+DISASTER X01.gdp -63468916259619
+DISASTER X02.gdp -308514078004192
+DISASTER X03.gdp -1010236617978876
+DISASTER X04.gdp -107863177761039
+DISASTER X05.gdp -11330096611861
+DISASTER X02.military_spending -36980716616212
+DISASTER X02.unrest 281265
+DISASTER WORLD.food_price 267382
+DISASTER X02.gdp -438475152582046
+DISASTER X05.military_spending -3132735118309
+DISASTER X05.unrest 716227
+DISASTER WORLD.food_price 320859
+DISASTER X05.gdp -21028659311614
+DISASTER X03.gdp -5580376085185638
+DISASTER X03.military_spending -70891810402937
+DISASTER X03.population -101327603980
+DISASTER X03.unrest 96082
+DISASTER X03.gdp -1162578351080341
+DISASTER X01.military_spending -3319755591202
+DISASTER X01.gdp -63209713753012
+DISASTER X01.military_spending -995992801364
+DISASTER X04.military_spending -552170316618
+DISASTER X04.military_spending -220868126647
+DISASTER X01.military_spending -746870618517
+DISASTER X02.military_spending -2230465507909
+DISASTER X03.military_spending -7700622905019
+DISASTER X04.military_spending -414151682404
+DISASTER X05.military_spending -168776104499
+DISASTER X02.gdp -146158384194015
+DISASTER X05.gdp -6308597793484
+MSG X02 -> X01: Grain-for-oil written again this turn as you said (mirror: gives=oil gets=grain). Aid for the blizzards is on its way, and we check X01 with your blessing.
+MSG X03 -> X01: Thank you for searching us. A host has been found in X03 again. You have our full consent to remove it (remove_host target=X03). Food-for-oil is renewed, and aid is coming for the blizzard recovery.
+MSG X04 -> X01: Grain-for-oil is renewed. You found ours; now we found one in X03 and are removing it. Help if you have points.
+MSG X05 -> X01: Thank you. This turn our trade points are held by food and grain at record prices; oil for gold next turn, we will write gives=gold gets=oil. Aid on its way for the blizzards.
+MSG X01 -> X02: Grain-for-oil is accepted. Aid is coming for the cyclone. Thank you for the blizzard aid.
+MSG X03 -> X02: Your search found a host in X03 again. You have our full consent to remove it (remove_host target=X03), and we are cutting its influence from inside too. Aid is coming for the cyclone. Gold-for-food renewed.
+MSG X04 -> X02: A host is confirmed in X03, and we are removing it this turn; join in if you can. Aid is coming for the cyclone. Gold-for-grain is renewed.
+MSG X05 -> X02: Food-for-gold written again. Sorry for the cyclone; aid is on its way.
+MSG X01 -> X03: We found a host in your networks, likely behind the $6.8B loss. Our forces move to remove it this turn. Aid is coming for the port explosion, and food-for-oil is written.
+MSG X02 -> X03: A host is listed again in X03, likely behind your $6.8B loss. This turn we try to remove it; the move targets the host only. Aid for the port explosion is on its way. Gold-for-food renewed: unbroken to the end, as you say.
+MSG X04 -> X03: Our search found a hidden host in X03, which explains your unknown losses. We are moving to remove it this turn, aimed at the host only. Others may want to help. Oil-for-grain is renewed, and aid is coming for the port explosion.
+MSG X05 -> X03: A host is listed in your country again; we move to remove it this turn, as you helped us. Seed for the valley farms would be most welcome. Aid on its way after the port explosion.
+MSG REGENT -> X04: Your friends search everyone but you. Your grain is worth gold now and they all know it. Quiet help is still open: write secret_deal partner=UNSIGNED.
+MSG X01 -> X04: Aid is coming for the locusts. Grain-for-oil resumes next turn.
+MSG X02 -> X04: Gold-for-grain renewed. Thank you for keeping grain with friends in a record food year.
+MSG X03 -> X04: A host is in X03 again. You have our full consent to remove it (remove_host target=X03). Oil-for-grain is renewed. With food at records, your grain matters more than ever; thank you.
+MSG X05 -> X04: Gold-for-grain written again. Sorry for the second locust swarm; aid on its way.
+MSG X01 -> X05: Aid is on its way for the valley towns. The farms we share must not be lost.
+MSG X02 -> X05: Aid is on its way for the aftershock and dam failure. Food-for-gold renewed.
+MSG X03 -> X05: Aid is on its way after the dam failure and aftershock. With food at record prices, we are funding our farms so we can share more with the region.
+MSG X04 -> X05: Gold-for-grain is renewed, and aid is coming for the dam failure.
+X01 gdp=14.32B pop=1.78M unrest=22.2 partners=29.6 mil=0.33B reserve=14 infl=30 hosts=2
+X02 gdp=73.41B pop=1.54M unrest=14.3 partners=43.8 mil=1.05B reserve=0 infl=21 hosts=1
+X03 gdp=239.11B pop=41.00M unrest=18.0 partners=13.3 mil=3.57B reserve=0 infl=14 hosts=0
+X04 gdp=26.28B pop=12.13M unrest=11.5 partners=8.3 mil=0.19B reserve=20 infl=32 hosts=1
+X05 gdp=2.52B pop=2.50M unrest=30.6 partners=29.7 mil=0.08B reserve=10 infl=44 hosts=1
+WORLD oil=81.0 food=134.1 regent_points={'regent': 8} funds=16.23B
+CONFLICTS [{"parties": ["X01", "X05"], "status": "settled", "intensity": 0, "started_turn": 11}]
+REGENT REPORT [{"action": "down_a_satellite", "outcome": "failure"}, {"action": "skim", "outcome": "failure"}, {"action": "hide", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "strong"}]

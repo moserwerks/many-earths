@@ -1,0 +1,21 @@
+TURN 18
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION stimulus target=X01
+ATTEMPT military 3: stand up a military counter-intelligence cyber unit to trace the treasury drain to its source inside Kestria's payment systems and lock it out
+ACTION find_a_host target=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+MESSAGE X04: Yes please: send a team to search Kestria's networks. Ostmere found nothing, yet the drain goes on. We are hunting it with our own cyber unit too. Aid sent with thanks.
+MESSAGE X03: Thank you for clearing X07 again, and congratulations on settling with X06. Every war is now closed by treaty. Grain for gold renewed; aid sent.
+MESSAGE X02: Thank you for searching. Oil for gold written again.
+MESSAGE X07: Understood. Our offer stays open: food for oil whenever you are ready.
+MESSAGE X05: Traffic was seen in your networks before; Kestria searches again this turn at our cost.
+MESSAGE X06: Food for gold renewed.
+# Turn 18: all wars settled; I keep the strip. Growth stalled near 6,400bn and the drain persists with no host found; turn idle military into a counter-intelligence unit.
+# Unrest 35: a small stimulus. Hold the reserve at 20 in quiet.

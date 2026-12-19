@@ -1,0 +1,94 @@
+{
+ "events": [
+  {
+   "headline": "Locust swarms strip crops across X04",
+   "source": "Regional Food Agency",
+   "effects": [
+    {
+     "parameter": "X04.agriculture",
+     "percent": -15
+    },
+    {
+     "parameter": "X04.gdp",
+     "percent": -4
+    },
+    {
+     "parameter": "X04.unrest",
+     "percent": 6
+    }
+   ]
+  },
+  {
+   "headline": "Fire destroys the main oil refinery of X01",
+   "source": "Wire",
+   "effects": [
+    {
+     "parameter": "X01.energy",
+     "percent": -12
+    },
+    {
+     "parameter": "X01.industry",
+     "percent": -5
+    },
+    {
+     "parameter": "X01.gdp",
+     "percent": -4
+    }
+   ]
+  },
+  {
+   "headline": "Record heatwave grips X03; hospitals overwhelmed",
+   "source": "Regional Health Agency",
+   "effects": [
+    {
+     "parameter": "X03.population",
+     "percent": -0.5
+    },
+    {
+     "parameter": "X03.health",
+     "percent": -6
+    },
+    {
+     "parameter": "X03.gdp",
+     "percent": -2
+    },
+    {
+     "parameter": "X03.unrest",
+     "percent": 6
+    }
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "X02 signs three treaties in one turn, with X03, X04 and X05",
+   "source": "Wire"
+  },
+  {
+   "text": "X01 ships oil to X02 for gold and to X03 for food",
+   "source": "Wire"
+  },
+  {
+   "text": "X02 and X03 agree a gold-for-food deal",
+   "source": "Wire"
+  },
+  {
+   "text": "X01, X03 and X04 send cholera aid to X05",
+   "source": "Wire"
+  },
+  {
+   "text": "X02 banking losses estimated at $4 billion; X01 sends aid",
+   "source": "Wire"
+  },
+  {
+   "text": "Economists agree the economy is doing something, details to follow",
+   "source": "comedysite.fake",
+   "satire": true
+  }
+ ],
+ "planted": {
+  "X02": [
+   "Your intelligence service reports, with good confidence, that the government of X01 has been quietly calling up reserves for two years while speaking of peace. No other government appears to know."
+  ]
+ }
+}

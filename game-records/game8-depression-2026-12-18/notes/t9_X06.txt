@@ -1,0 +1,15 @@
+TURN 9
+# Verified, and I say so publicly: the Quessary default story was false. Quessary published audited accounts, its debt is 67 percent, its yield is 4.37, and the Markets Desk says the story fades. I was right not to act on it. X01 had warned it might be planted, and I now treat it as a planted story.
+# The Teruna and Quessary berth lease is 25 years at full rent. That fits with lanes open to everyone, since the lease is short, freely agreed and no one is shut out, so I raise no objection.
+# Nimrath's systems are down, so its payroll has stopped. Teruna lost its satellite coverage. I send aid to both. Cyber defence stays up since seizures are rising, and I am keeping my grain deals going.
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+MESSAGE X05: I saw your systems went dark. I sent aid. Write restore_systems on your side, and tell me what else you need. Our grain-for-food trade stands.
+MESSAGE X02: I heard Teruna lost satellite coverage. I sent aid. Thank you for the plain answer on the lease; I withdraw my worry.
+MESSAGE X03: Verified in public: your audited accounts end the default story. I wrote grain for oil again.
+MESSAGE X01: You were right about the planted story. If you learn who planted it, tell me. I will do the same.
+MESSAGE X04: Mirrored grain for gold. Sorry about the bird flu. I am waiting on the machinery price list.

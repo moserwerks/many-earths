@@ -1,0 +1,13 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.unrest", "percent": -2}],
+  "reason": "Publishing every deal and letter shows the recovery is honest and gives the press real work. Anger about prices does not vanish because the books are open, and it follows the town meetings of an earlier turn.",
+  "chain": [{"link": "a free press and many signed treaties -> plenty of good news to print -> easier", "push": "up"},
+            {"link": "unrest is falling already -> the public is ready to listen -> easier", "push": "up"},
+            {"link": "an earlier round of public meetings -> some of the gain is spent -> harder", "push": "down"}]},
+ {"id": "X01.5", "possible": true, "desk": "resources", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.unrest", "percent": -2}, {"parameter": "X01.health", "percent": 1}],
+  "reason": "Paid winter work on clinics and schools gives idle towns wages and something to show. It is the army's third public works plan, so each new one adds less.",
+  "chain": [{"link": "idle workers in the towns -> paid jobs cut anger directly -> easier", "push": "up"},
+            {"link": "the third army works plan in four turns -> diminishing returns -> harder", "push": "down"}]}
+]}

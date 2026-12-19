@@ -1,0 +1,64 @@
+TURN 7
+X01 fund_programme health done
+X01 fund_programme education done
+X01 propose_treaty X04 done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X01 propose_treaty X03 done
+X02 trade_deal X05 done
+X02 fund_programme health done
+X02 propose_treaty X05 done
+X02 deploy_forces L1 done
+X03 propose_treaty X01 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 build_infrastructure L2 done
+X03 deploy_forces L1 done
+X03 trade_deal X04 done
+X04 trade_deal X03 done
+X04 propose_treaty X01 done
+X04 deploy_forces L2 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X05 trade_deal X01 done
+X05 trade_deal X03 done
+X05 trade_deal X02 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 propose_treaty X02 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+ROLL REGENT attempt open 1d100 got 7 need 61 (40%) -> failure
+ROLL REGENT attempt open 1d100 got 4 need 56 (45%) -> failure
+ROLL X01 attempt open 1d20 got 9 need 8 (65%) -> success
+ROLL X02 send_aid X04 1d20 got 4 need 5 (80%) -> partial
+ROLL X02 send_aid X03 1d20 got 11 need 5 (80%) -> success
+ROLL X04 impose_sanctions X05 3d6 got 9 need 10 (63%) -> failure
+ROLL X04 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+ROLL X04 blockade X05 2d10 got 16 need 11 (55%) -> success
+ROLL X05 attempt open 1d20 got 3 need 12 (45%) -> failure
+REFEREE REGENT: Debt trap stories travel well in a restless country, though X01 still needs the aid and its leaders may shrug it off.
+REFEREE REGENT: A tip from a broker nobody can trace may bait X05's navy into harassing X04 cargo, which costs X04 shipping time and insurance.
+REFEREE X01: Stable oil terms for partners calm the street at home, since steady prices mean steady jobs.
+REFEREE X05: The port went up last turn, so a second push to open markets has less left to gain while sanctions talk keeps buyers wary.
+EVENT {"event": "overspend_dropped", "seat": "X04", "slot": 10, "action": "build_infrastructure"}
+EVENT {"event": "overspend_dropped", "seat": "X05", "slot": 8, "action": "propose_treaty"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "oil", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "propose_treaty", "partner": "X01", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+X01 gdp=41.89B unrest=35.3 partners=55.0 mil=1.14B
+X02 gdp=15.24B unrest=18.2 partners=34.8 mil=0.42B
+X03 gdp=413.63B unrest=23.0 partners=34.6 mil=6.94B
+X04 gdp=586.76B unrest=27.7 partners=50.5 mil=5.88B
+X05 gdp=559.76B unrest=33.0 partners=8.1 mil=16.65B
+WORLD oil=80.0 food=99.6

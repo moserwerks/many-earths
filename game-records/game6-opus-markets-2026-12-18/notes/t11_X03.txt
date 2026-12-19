@@ -1,0 +1,14 @@
+TURN 11
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION remove_host target=X02
+MESSAGE X02: Norhaven accepts your treaty of friendship: propose_treaty partner=X02 is written. Intrusion traffic is surging in your networks again, so we are removing the host once more. Grain for oil is renewed: your line is gives=oil gets=grain.
+MESSAGE X04: As promised, food for oil is written: your line is trade_deal partner=X03 gives=food gets=oil. We are sending aid after the cyclone.
+MESSAGE X05: Understood. My oil-for-gold offer from last turn is still open to you. To take it, write trade_deal partner=X03 gives=gold gets=oil.
+MESSAGE X01: Thank you for gold for food. We are sending measles aid. Your payroll glitches look like the start of a seizure: raise cyber defence now. Our trace named an unsigned hand as the one that hit us.
+# Turn 11: the audit cleared us and the bribery story was fake. Our trace named an UNSIGNED hand behind the GDP hit. GDP is up 4.8% since the start, debt is 48%, and unrest is 13.
+# I am renewing cyber defence, accepting X02's treaty and removing the host again, keeping my promise to X04, renewing X02, sending aid to X04 and X01, and warning X01 about its payroll glitches. X05 can take the open offer. The troop build-ups in X02 and X04 are worth watching, but we stay out of it.

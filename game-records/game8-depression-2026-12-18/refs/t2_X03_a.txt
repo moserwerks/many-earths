@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X03.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.partners", "percent": 3}],
+  "reason": "A harbour clearing house fits a port already moving oil and grain. Neutral Nimrath is pitching the same service and few treaties are signed yet, so trust comes slowly.",
+  "chain": [{"link": "the busiest energy port in the region -> trades already pass through -> easier", "push": "up"},
+            {"link": "a rival neutral banking hub is open next door -> deposits split -> harder", "push": "down"}]},
+ {"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.unrest", "percent": -1}],
+  "reason": "A smuggling crackdown brings some cargo back onto the books. It follows last turn's patrols, so most of the easy gains are already taken.",
+  "chain": [{"link": "a slump pushes traders toward smuggling -> a crackdown recovers lost tolls -> easier", "push": "up"},
+            {"link": "harbour patrols already ran last turn -> a second sweep finds less -> harder", "push": "down"}]}
+]}

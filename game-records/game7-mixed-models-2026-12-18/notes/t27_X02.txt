@@ -1,0 +1,20 @@
+TURN 27
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION stimulus target=X02
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X05
+ACTION find_a_host target=X06
+ACTION find_a_host target=X07
+ACTION send_aid target=X05
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest down through the second crash
+MESSAGE X04: We take X07 and X06 searches this turn, and send a removal team to Corvany since you and X03 confirmed its host.
+MESSAGE X03: Thank you for the aid. We send a removal team to Corvany this turn on your and Dalvoss's find. Oil for food renewed.
+MESSAGE X05: Your host is confirmed by Varunel and Dalvoss; our removal team goes in this turn, with aid. Oil for food renewed.
+MESSAGE X06: Traffic is seen in your networks again; we search this turn and will tell you first.
+MESSAGE X07: Thank you for raising your defence. We search once more to be sure. Oil for food renewed.
+MESSAGE X01: Agreed: trade keeps us steady. Oil for gold renewed at unchanged terms.
+# Second crash: index 64, our GDP 578bn. Debt is low, so a modest stimulus; trade held at unchanged terms.
+# Remove Corvany's host; search Thessaly Reach and Amberlee. Unrest 21.6.

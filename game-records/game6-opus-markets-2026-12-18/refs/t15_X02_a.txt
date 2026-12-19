@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.partners", "percent": 5}, {"parameter": "X02.unrest", "percent": -2}], "reason": "An observed withdrawal with neighbours watching is the surest way to rebuild trust after a failed incursion, and markets usually welcome the end of a war."}]}

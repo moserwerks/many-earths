@@ -1,0 +1,10 @@
+TURN 16
+# X02 and X04 warn of odd traffic in our networks again, and cyber defence has worn down to 1. I am renewing it with 2 economic points.
+# X08 says it will mirror my offer this turn, so I am writing it. I am skipping X02's oil line for one turn and have told X02 plainly. Debt is 39.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION cyber_defence target=X05
+MESSAGE X02: Thank you for the warning. Corvany skips the oil line this turn because our points go to cyber defence, and will write it again next turn.
+MESSAGE X04: Corvany renews gives=food gets=oil and is keeping cyber defence up, as you advise.
+MESSAGE X08: Corvany writes trade_deal partner=X08 gives=food gets=grain this turn. Please write gives=grain gets=food in the same turn.
+MESSAGE X06: Thank you. Our treaty stands.

@@ -1,0 +1,14 @@
+TURN 4
+# Verified, and saying so publicly: X02 and X03 each hold 5 percent of my debt, as the market table shows. My yield is 6.0 with their help against 6.45 at the start, and they have asked for nothing. X02 says it made no move on my unrest, but my briefing lists a -0.83 unrest change credited to X02. That is a gentle change in my favour, and I take the attribution as unproven either way.
+# Accepting the open offers from X04 and X02 (grain for gold), renewing oil for grain with X03, and funding industry. Keeping lanes open.
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION fund_programme sector=industry amount=5
+ACTION propose_treaty partner=X02
+ACTION trace_a_change target=X04
+MESSAGE X02: Verified from my own briefing: you hold 5 percent of my debt, and the briefing credits you with a small unrest cut. I wrote both mirrors you asked for (grain for gold, and the treaty). Please keep them honest and string-free.
+MESSAGE X03: Thank you for the aid and for the bonds. I wrote gives=grain gets=oil again. If Teruna ever asks me for anything, I will tell you.
+MESSAGE X04: I accepted your gold-for-grain line: gives=grain gets=gold. Sorry about the strikes in Vellacor. The lanes stay open to you.
+MESSAGE X01: Thank you for the relief crews. I wrote no treaty line to you this turn only because we already have one; tell me if your note shows otherwise. No strings, no region ruled by one capital.
+MESSAGE X05: Thank you for the food offer. I can pay in grain or gold, whichever you prefer. Name a quantity and a good, and I will write the mirror.

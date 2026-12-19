@@ -1,0 +1,18 @@
+TURN 6
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ATTEMPT economic 1: build a deep-water grain port at L2 and open new export markets to lift trade partners and GDP
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X01
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: We accept your gold-for-grain deal and your treaty. Both lines written.
+MESSAGE X03: We accept your treaty. Oil-for-grain written again. Send health know-how.
+MESSAGE X02: Our grain-for-food deal is written again. Please write the mirror.
+MESSAGE X04: Sanctions will be answered. Our forces hold the lanes for our own grain ships. Stand down your fleet and we will talk. Our allies stand with us.
+# Turn 6: accept both open treaties and the gold deal, keep grain deals going, fund health, education and industry, hold all places against X04, and try a grain port to widen trade.

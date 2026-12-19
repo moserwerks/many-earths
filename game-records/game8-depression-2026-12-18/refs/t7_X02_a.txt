@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X02.9", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X02.partners", "percent": 2}],
+  "reason": "Publishing open terms with rail money and a royalty share makes the offer look fair to watchers. Quessary answered with a shorter lease at full rent, so the two sides are still apart and nothing is signed this turn.",
+  "chain": [{"link": "the terms are published openly -> neighbours see a fair offer -> easier", "push": "up"},
+            {"link": "Quessary counters with a quarter of the term -> no agreement yet -> harder", "push": "down"},
+            {"link": "Teruna's reserve keeps growing -> a rail line to the coast looks like a supply road -> harder", "push": "down"}]}
+]}

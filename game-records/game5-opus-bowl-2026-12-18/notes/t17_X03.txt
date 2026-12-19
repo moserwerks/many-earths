@@ -1,0 +1,16 @@
+TURN 17
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=power location=L3
+ACTION fund_programme sector=education amount=6
+ATTEMPT military 3: Army engineers clear rubble in the quake-hit capital, put up temporary housing for the displaced, and restore power and transport links so shut factories can reopen.
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X02
+MESSAGE X01: Thank you for the quake aid. Aid is on its way for the blizzards. Food-for-oil is renewed; with world food prices at records, we will keep it flowing.
+MESSAGE X04: Glad the host in X04 is gone; four of us working together did it. Aid is coming for the locusts. Oil-for-grain is renewed.
+MESSAGE X02: Thank you for standing by us in your own recession. Aid is on its way. Gold-for-food renewed. Our trades have run unbroken for fifteen years, and I want that to continue to the end.
+MESSAGE X05: Thank you for your doctors and aid. With food at record prices, tell me if the valley farms need seed or grain and we will help.
+# Turn 17: The host in X04 was removed by joint effort, and there were no unknown losses this turn after reducing influence at home. The capital quake cost $22.8B, so I am rebuilding with army engineers and building power, our weakest sector.
+# Food prices are at records, so all three food and grain trades stay running. Aid goes to X01, X04 and X02.

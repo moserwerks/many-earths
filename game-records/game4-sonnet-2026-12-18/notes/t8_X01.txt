@@ -1,0 +1,15 @@
+TURN 8
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: open talks on selling oil to the highest bidder across all treaty partners, to lift our oil revenue
+ACTION deploy_forces location=L1
+MESSAGE X05: Oil-for-grain mirror written.
+MESSAGE X04: Oil-for-grain mirror and treaty lines written. The bloc holds.
+MESSAGE X03: Treaty line written. Stable prices.
+MESSAGE X02: Our pact stands. Energy talks soon.
+# Opportunist: X04 leads. We stay with its bloc, while we keep oil sales open to all.
+# Unrest 35 and falling. Two turns left: keep health and education funded and hold the treaties.

@@ -1,0 +1,13 @@
+TURN 38
+# GDP is 788 billion. X04 advised keeping budget room in case markets turn, so I'm funding modestly and keeping debt low.
+# X05 wrote its line, so I'm mirroring it. That is four trades, cyber defence and one fund, 7 economic points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X05: Mirror written: gives=gold gets=food.
+MESSAGE X04: Good advice. Food for oil is written again.
+MESSAGE X01: Thank you for the aid. Food for gold is mirrored again.
+MESSAGE X03: Thank you. Grain for gold is mirrored again.

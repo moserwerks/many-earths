@@ -1,0 +1,14 @@
+TURN 9
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: sign extended oil supply contracts at firm prices with the two giants, X04 and X05, to lock in revenue for the final turn
+ACTION deploy_forces location=L1
+MESSAGE X04: Oil-for-grain mirror and treaty lines written.
+MESSAGE X05: Gold-for-grain mirror and treaty lines written.
+MESSAGE X03: Thanks for the aid. Prices stay stable.
+MESSAGE X02: Thanks for the aid. Our pact stands.
+# Opportunist: the game ends next turn. We stay with X04 and X05, who are strongest, and we keep our unrest falling.

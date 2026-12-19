@@ -1,0 +1,5 @@
+# Turn 5 diary: the three programmes went through, and energy (37.9), industry (63.7) and education (70.3) are all rising. Unrest is flat at 29.95. The treaty proposals from last turn do not appear in the results, so I do not count on them. Same goals: lower unrest, fix energy, lift industry, keep the military in reserve. Next I keep the economic programmes running and try X02 again.
+ACTION fund_programme sector=education amount=400000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000
+ACTION propose_treaty partner=X02

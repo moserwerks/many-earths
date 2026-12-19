@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.2", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.partners", "percent": 4}], "reason": "The host in your networks is already located, and the cell's pooled traces give your staff a clear signature. A small team may still miss part of it."}]}

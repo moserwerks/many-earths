@@ -1,0 +1,13 @@
+TURN 14
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION reduce_regent_influence target=X03
+ACTION impose_sanctions target=X02
+ACTION send_aid target=X01
+ACTION trace_a_change target=X02
+MESSAGE X02: I said sanctions would follow if you did not write a ceasefire. X01 offered one and you did not sign, so Norhaven imposes sanctions this turn, as promised. The host in X01 is gone, so your reason is gone. Write propose_ceasefire opponent=X01, and sanctions and trade go back as they were.
+MESSAGE X01: As you asked: the host is removed and sanctions on X02 are in. Keep writing propose_ceasefire opponent=X02 each turn so it lands the moment they sign. Aid is on its way. Gold for food resumes when the fighting stops.
+MESSAGE X04: Yes, Norhaven calls for a ceasefire between X02 and X01, and we have sanctioned X02 until it signs. Food for oil is written again: your line is gives=food gets=oil. Keep your cyber defence up.
+MESSAGE X05: Thank you for helping clear the X01 host. Oil for gold is written: your line is gives=gold gets=oil. We ask you to back the call for X02 to sign a ceasefire.
+# Turn 14: X02 refused the ceasefire X01 offered, and the war is at intensity 3, which makes land seizure possible. I promised sanctions, so they go in, but no force: we stay out of the war. An unknown hand took 541M of our GDP again, so I am cutting Regent influence at home again.
+# The host in X01 is removed. I am keeping trade with X04 and X05, keeping X02's trade paused, sending aid to X01, and renewing cyber defence next turn. Debt is 45% and unrest is 12.

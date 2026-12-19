@@ -1,0 +1,17 @@
+TURN 8
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=energy amount=4
+ACTION build_infrastructure type=power location=L2
+ACTION impose_sanctions target=X05
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: stage a trade summit that pulls X01, X02 and X03 into joint tariffs and export deals with Ironhold, and lures X05 partners away
+ACTION blockade target=X05
+ACTION deploy_forces location=L2
+MESSAGE X01: Oil-for-grain mirrored. Keep the oil house open for us.
+MESSAGE X02: Thanks for the aid. We will keep our education reforms coming.
+MESSAGE X03: Fair. Keep your trade open, and ours stays open to you.
+MESSAGE X05: Lift nothing until your ships leave L2. The ledger stays open to the end.
+# Turn 8: we lead at 587B against X05 at 560B. Last blockade failed, so we try again. Sanctions continue. Trade summit attempt for partners. Fund health, education, industry and energy.

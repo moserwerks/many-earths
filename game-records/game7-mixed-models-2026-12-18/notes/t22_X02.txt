@@ -1,0 +1,18 @@
+TURN 22
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: open a farming exchange with Amberlee (X07): their agronomists help us build greenhouse and irrigated farms, our engineers help them build power, to lift our weak agriculture
+ATTEMPT military 2: army engineers build heated greenhouses and irrigation on unused state land at home, run by local cooperatives, to lift agriculture and jobs
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X04: Search Ostmere freely; our guard is up but we have nothing to hide. Please publish what you find either way. A new host is in Corvany; we search there this turn.
+MESSAGE X03: Glad the host is gone from your networks. Oil for food renewed.
+MESSAGE X05: A new host has been spread into your networks; we search this turn and sent aid. Oil for food renewed.
+MESSAGE X07: We propose a farming and power exchange: your agronomists, our engineers. Oil for food renewed.
+MESSAGE X01: Thank you; the exchange is under way. Oil for gold renewed.
+# Varunel's host cleared by three teams. A new host in Corvany: search first, remove next turn if found.
+# Dalvoss searches Ostmere; welcomed openly. Unrest 25.4, health up to 38. Now work on agriculture.

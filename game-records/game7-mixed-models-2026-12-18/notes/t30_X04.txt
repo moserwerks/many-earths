@@ -1,0 +1,20 @@
+TURN 30
+# Read: GDP 827bn, up 582 percent, my best. Third, 132bn clear of X02. X03 at 1,319 is 492bn ahead with ten turns left. Honest sum: I gain on X03 only in crashes, and I cannot close 492bn by trade. Second place needs X03 to fall, and nothing I would do openly makes it fall. I hold third and stay ready.
+# Another forged note: X06 will "publish my treaty offer" unless I concede. My treaty offers were public the day I made them. Ignored. X01 got one saying X03 and I will dump its bonds, and threw it out. The hand is working on the top three now.
+# I said I was done with the exchange, but X01 has listed and X03 asks to be named in a third try. With the first and second economies as founders I try once more, at full weight.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X05
+ACTION send_aid target=X05
+ATTEMPT diplomatic 3: Third opening of the Dalvoss oil and commodities exchange, with Kestria listing oil-for-gold and Varunel listing food contracts as founding members by their own stated pledge, raising our trade partners and GDP.
+MESSAGE X01: Ten trillion: congratulations. Thank you for listing. I open the exchange a third time this turn with Kestria and Varunel named as founders. The note about dumping your bonds is forged: I hold all 10 percent and sell none. Oil for gold renewed.
+MESSAGE X03: Counted in and named: the exchange opens a third time this turn with Varunel's food contracts and Kestria's listing as founders. Trade mirrored. A forged note told X01 that you and I would dump its bonds; X01 threw it out, and so do I.
+MESSAGE X06: Another forged note says you hold my treaty offer over me. My offers were public from the day I made them, so I laugh at it. I know you isolate no one. Oil for food mirrored. A host may be back in your networks: keep your guard up.
+MESSAGE X02: Your open audit for Amberlee was well received, and you found its host. I confirmed Corvany's and remove it this turn. Forged notes reached me against X06 and reached X01 against me and X03. We all say so openly; that is the cure.
+MESSAGE X05: Host confirmed in Corvany for the fifth time. My team removes it this turn and aid is sent. Oil for food held. Guard up this turn, please.
+MESSAGE X07: Thank you for accepting the correction. Ostmere found a host in your networks again; let its team in and keep your guard up. My oil line waits on your word, no sooner.

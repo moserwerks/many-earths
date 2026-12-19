@@ -1,0 +1,17 @@
+TURN 1
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=clinics location=L1
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ATTEMPT military 2: military parade and border exercises to show strength, rally the public and deter rivals
+ACTION propose_treaty partner=X04
+MESSAGE X03: We are the breadbasket of this world. Write trade_deal partner=X05 gives=oil gets=food this turn and your people eat well. We need your health know-how too.
+MESSAGE X04: Two big economies should not fight. Write propose_treaty partner=X05 and trade_deal partner=X05 gives=gold gets=grain this turn. Strength together, or we meet as rivals.
+MESSAGE X01: X05 is strong and watching. Our grain and food are for friends. Write to us if you want a deal.
+MESSAGE X02: X05 offers friendship to small neighbours who keep the peace. Tell us what you need.
+# Country: Karvalen. Leader: Marshal-President Dagra Voss. Hawkish government, trusts strength.
+# Goals: 1) Cut unrest below 30 by raising health and education, our weak sectors. 2) Grow GDP per person, now 5th, by funding industry and trading our farm surplus. 3) Stay the strongest military voice and never look weak. 4) Lock in a treaty with X04, the closest rival, and food-for-oil with X03. 5) Use ATTEMPT moves for bold plays: ports, parades, currency stunts.

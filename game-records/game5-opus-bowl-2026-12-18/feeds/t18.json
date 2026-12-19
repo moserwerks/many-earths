@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Cyclone floods X02's coastal ports and farmland", "source": "Wire",
+   "effects": [{"parameter": "X02.gdp", "percent": -7}, {"parameter": "X02.population", "percent": -0.4},
+               {"parameter": "X02.agriculture", "percent": -10}, {"parameter": "X02.unrest", "percent": 6}]},
+  {"headline": "Aftershock and dam failure hit X05's valley towns", "source": "Regional Disaster Agency",
+   "effects": [{"parameter": "X05.gdp", "percent": -8}, {"parameter": "X05.population", "percent": -1},
+               {"parameter": "X05.agriculture", "percent": -12}, {"parameter": "X05.unrest", "percent": 8}]},
+  {"headline": "Chemical plant explosion shuts X03's main industrial port", "source": "Wire",
+   "effects": [{"parameter": "X03.industry", "percent": -8}, {"parameter": "X03.gdp", "percent": -4},
+               {"parameter": "X03.health", "percent": -5}, {"parameter": "X03.unrest", "percent": 5}]}
+ ],
+ "headlines": [
+  {"text": "Blizzards kill thousands in X01 and cut power across the north", "source": "Wire"},
+  {"text": "Second locust swarm strips X04's grain plains", "source": "Regional Food Agency"},
+  {"text": "World food prices reach a new record as harvests fail", "source": "Markets Desk"},
+  {"text": "X03 army rebuilding effort after the capital quake stalls", "source": "Wire"},
+  {"text": "Aid flows between all five countries for a fifth straight year", "source": "Wire"},
+  {"text": "Experts say the region's disasters are 'frankly showing off now'", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

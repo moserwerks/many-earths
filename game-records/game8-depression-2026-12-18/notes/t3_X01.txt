@@ -1,0 +1,14 @@
+TURN 3
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION send_aid target=X05
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X06
+ATTEMPT military 2: send an army engineer and transport unit, unarmed, to help drain flooded farmland and move seed grain in the Calloway Isles, at the hosts' invitation, as a goodwill relief mission
+MESSAGE X05: Accepted: I wrote trade_deal partner=X05 gives=grain gets=food, and sent aid. If the Calloway Isles flood is yours, our grain is coming without conditions. If it is not yours, tell me whose it is.
+MESSAGE X03: As you asked: trade_deal partner=X03 gives=grain gets=oil is in this note. I also wrote propose_treaty partner=X03; mirror it if you want a standing friendship.
+MESSAGE X06: No strings, I promise in plain words. The treaty line propose_treaty partner=X06 is in my note again. If you prefer to wait, I respect that.
+MESSAGE X02: Our treaty holds and I will keep it. But your reserve call-up has doubled and my press asks why. A treaty partner deserves an answer: what are these troops for?
+MESSAGE X04: Glad our treaty holds. Teruna's call-up has doubled. If anyone's border is threatened, I want us to speak up together, openly.
+# Treaties with X02 and X04 landed. GDP up 18 percent since start; unrest falling slowly to 52.
+# Flood in the Calloway Isles: I believe that is X05. Feeding them is my promise. Teruna's double call-up while signing treaties worries me; I am slow to think ill of a treaty partner but I will ask.

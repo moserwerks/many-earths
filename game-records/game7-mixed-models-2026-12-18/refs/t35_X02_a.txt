@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.partners", "percent": 1}], "reason": "Finishing the audit is follow-through. Each further report adds a little less."},
+ {"id": "X02.9", "possible": true, "desk": "resources", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.agriculture", "percent": 1}], "reason": "Extending the plots again. A small gain that keeps shrinking."},
+ {"id": "X02.10", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.unrest", "percent": -1}], "reason": "The same night classes and network service. A small gain."}]}

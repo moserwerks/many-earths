@@ -1,0 +1,11 @@
+TURN 18
+ACTION reduce_regent_influence target=X05
+ATTEMPT military 2: army signals engineers physically pull and quarantine every Halcyon-7 accelerator chip from Port Aurelle's government and bank data centres before the trigger, running on air-gapped backup hardware
+ATTEMPT diplomatic 3: emergency chip-swap deal: buy clean replacement accelerators and run a firmware wipe on any chip that cannot be removed, coordinated with treaty partners so banks and ministries stay online
+ATTEMPT diplomatic 2: share Port Aurelle's chip-removal playbook and audit findings with X01, X02, X03 and X04 so the whole region pulls the chips before the trigger, winning goodwill as the region's coordinator
+MESSAGE X02: Urgent: the hidden code in the Halcyon-7 chips triggers at the end of next turn and shields will not stop it. Pull the chips physically now. We are sharing our playbook. Trade resumes after this emergency.
+MESSAGE X03: Urgent: pull every Halcyon-7 chip from government and bank systems this turn or next; cyber_defence won't cover it. Our removal playbook is yours. Oil-for-gold resumes next turn.
+MESSAGE X04: Urgent: the Halcyon-7 chip code triggers at the end of next turn. Remove the chips directly; shields do not help. Food-for-gold next turn.
+MESSAGE X01: Urgent: pull your Halcyon-7 chips before the end of next turn; the payroll seizures came from the same code. Food-for-oil next turn as planned.
+# The real threat is out: hidden code in Halcyon-7 chips, linked to every seizure and drain, triggers at the end of next turn. Everything goes on removal: cutting the hand's influence, physically pulling the chips, and a region-wide playbook.
+# GDP fell in the crash (+8.1% since the start). Trades wait one turn; survival first.

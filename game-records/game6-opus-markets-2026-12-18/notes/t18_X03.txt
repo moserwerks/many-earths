@@ -1,0 +1,13 @@
+TURN 18
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION propose_treaty partner=X02
+ATTEMPT economic 2: emergency programme to pull, reflash or replace every Halcyon-7 accelerator chip in Norhaven's government and bank data centres before the hidden code triggers, running core systems on older hardware in the meantime
+ATTEMPT military 2: army signal engineers physically isolate Halcyon-7 servers in ministries, the treasury and the central bank, cutting them off the network until they are cleaned
+ATTEMPT diplomatic 2: Norhaven openly shares its chip-cleaning method and spare hardware with all four neighbours through the regional cyber task force, so no government is turned before the trigger
+MESSAGE X01: Yes to the joint audit; the treasury losses carry the same signature as the Halcyon-7 chip code. Pull those chips before the end of next turn, and we will share our method. As promised, gold for food is written: your line is gives=food gets=gold.
+MESSAGE X02: Our ceasefire landed, but the treaty line missed. I wrote propose_treaty partner=X02 again; please write propose_treaty partner=X03. Urgent: the Halcyon-7 chips trigger at the end of next turn and shields do not stop them. Pull them now; we are sharing our method.
+MESSAGE X04: Yes to the treasury-security compact. Food for oil is written as promised: your line is gives=food gets=oil. Pull every Halcyon-7 chip from government and bank systems now; we will share how we do it.
+MESSAGE X05: Oil for gold returns next turn. This turn everything goes to the Halcyon-7 chip threat: pull those chips from your ministries and banks before the end of next turn. We will share our method.
+# Turn 18: hidden code in every Halcyon-7 chip triggers at the end of next turn, and it carries the same signature as the treasury drains (904M from us last turn). Cyber shields do not cover it, so I am pulling the chips, isolating servers, and sharing the fix with everyone.
+# I am keeping my trade promises to X01 and X04, re-offering the X02 treaty to close our dispute, and holding X05's trade for one turn, with notice. Debt is 40% and unrest is 11, but GDP fell with a crash of about a fifth.

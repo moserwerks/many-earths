@@ -1,0 +1,18 @@
+TURN 5
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+ACTION propose_treaty partner=X03
+ACTION trace_a_change target=X03
+ACTION mobilise target=X07
+MESSAGE X02: As you asked, we write gives=food gets=oil this turn, matching your gives=oil gets=food. We renew the treaty as well.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. We were not able to fund our oil trade with you last turn without it going void, so this is the matching line. The treaty stands.
+MESSAGE X01: We accept your treaty this turn. Our oil trade with you is paused this turn because we are spending the economic points on our own networks; we will talk about it next turn.
+MESSAGE X06: We accept your treaty this turn. The grain-for-gold deal still waits until our food stock settles.
+MESSAGE X03: We propose a treaty with you this turn. It is an offer, not a condition on any trade.
+# Turn 5 read: our government networks have become the most watched in the region, so I am spending on cyber defence before anything else. Unrest is 30 and nearly under our target.
+# We keep the oil deals with X02 and X04 matched line for line. We will not promise food we cannot spare, and we will not write a trade we cannot honour.
+# Our treaty web now covers X01, X02, X04 and X06, with X03 proposed. Goal 3 is in reach.
+# The trace on X03 is running this turn, to find out who moved our unrest and bond pressure.

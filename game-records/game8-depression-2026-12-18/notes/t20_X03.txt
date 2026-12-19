@@ -1,0 +1,14 @@
+TURN 20
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION stimulus target=X03
+ACTION buy_bonds target=X04
+ACTION remove_host target=X02
+ATTEMPT diplomatic 3: Quessary hosts a regional trade and finance fair in its rebuilt harbour for all six capitals under the Nimrath pact, drawing cargo, deposits and toll income to our port and banks
+MESSAGE X02: Gold for oil mirrored. As custodian under split keys, Quessary charges every capital the same published fee, Teruna included. No special terms, no special favours.
+MESSAGE X06: Oil for grain mirrored, Milo. Thank you for twenty years of straight dealing.
+MESSAGE X04: Quessary adds to its holding of your bonds this turn. The 5 percent stake stands as written. Good partners to the end.
+MESSAGE X05: Thank you for chairing the table, Nora. The fund is safe under five keys.
+MESSAGE X01: Thank you for every search, Halvenmark. Our harbour fair is open to you first.
+# Turn 20, the last: GDP 108.8bn, up about 130 percent from 47bn. Debt 60.7, the lowest in the region. Treaties with all five, bonds in five countries, a 5 percent stake in X04, custody of the regional payroll fund, and a short open into the first crash.
+# No war ever came, so goal 2 was never tested. Top two by GDP was out of reach. I followed the winner, X02, but made it pay full rent. In the end I kept my friends and the good price.

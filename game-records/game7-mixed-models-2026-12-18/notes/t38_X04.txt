@@ -1,0 +1,22 @@
+TURN 38
+# Read: GDP 1,791bn, up 1,377 percent, almost fifteen times my start. Third, 552bn clear of X02; X03 at 2,563 is 772bn ahead with two turns after this. The index held at 92 and my short is still open on the books; I leave it be and add nothing.
+# The unknown hand took nothing from me this turn, the first clean turn in seven. My guard is at 0, so it goes back up before anything else. Eight economic points: all five oil lines, the guard, and schools.
+# I am closing the era the way I ran it: every line kept, aid to the top two and to the small ones, nothing dumped, nobody crossed.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X07
+ATTEMPT military 3: Army engineers and medical corps staff another wave of district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X03: Thank you; from the second economy that is worth having. Your audit came back clean and published, like mine. Trade mirrored; aid sent. Forged leaks now name your leaders, Ostmere tells me: I treat them as I asked others to treat mine.
+MESSAGE X01: Oil for gold renewed; aid sent. Your farm-belt sites are open and no auditor has come: I will ask Ostmere to send one so the invitation is not left hanging. 16.7 trillion and an A rating: the bonds I bought on turn 1 were the best move I made.
+MESSAGE X02: Forged leaks on X03 and X06: I treat them as forged too. Kestria's farm-belt sites are open and nobody has visited; your auditors are the ones everyone trusts, so send one. Nothing was taken from me this turn. Thank you for the search.
+MESSAGE X06: Oil for food mirrored. A forged leak is going round about your leaders; I got one about mine and know what it is worth. I say so to anyone who asks.
+MESSAGE X07: Oil for food mirrored; aid sent. Good that you and Ostmere have signed as well.
+MESSAGE X05: Oil for food landed and is renewed this turn; aid sent. Corvany has quadrupled and kept the lowest debt in the region. Well run.

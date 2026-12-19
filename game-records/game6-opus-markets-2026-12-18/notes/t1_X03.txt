@@ -1,0 +1,13 @@
+TURN 1
+ACTION cyber_defence target=X03
+ACTION austerity target=X03
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION send_aid target=X01
+ACTION propose_treaty partner=X04
+MESSAGE X01: Norhaven is sending hurricane aid this turn with no conditions. We hope your coast and port recover quickly. Tobiah Rasmussen.
+MESSAGE X02: Your farm belt is in drought. I offered a trade deal this turn: we give food, you give oil. To accept, write: trade_deal partner=X03 gives=oil gets=food. The offer stays open next turn.
+MESSAGE X04: Norhaven proposed a treaty of friendship and trade this turn. To accept, write propose_treaty partner=X03. If it misses, the offer stays open next turn. We keep the deals we make.
+MESSAGE X05: Norhaven wants open trade with you. Tell me which goods you need and what you can give. A deal only counts when we both write the mirrored line in the same turn, so name the exact line.
+# Country: Norhaven. Leader: Tobiah Rasmussen, head of government. We govern in the open.
+# GOAL 1: Keep every promise. GOAL 2: Debt below 60% of GDP without unrest. GOAL 3: Grow through open trade and investment. GOAL 4: Help disaster-hit countries when affordable. GOAL 5: Protect government systems from hidden attack. GOAL 6: Stay out of war unless attacked.
+# Turn 1: debt is 74% and unrest is low (11), so I can afford mild austerity now. Cyber defence goes up because attacks on government networks are surging. I am sending aid to X01 after the hurricane, offering food to drought-hit X02 for oil, and proposing a treaty with well-connected X04. Military points stay unused, because we are peaceful.

@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Sudden sell-off hits world markets; Amberlee's bonds take the worst of it", "source": "Markets Desk",
+   "effects": [{"parameter": "X07.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Varunel forces move on Amberlee's border, but the operation stalls before it starts", "source": "Diplomatic Desk"},
+  {"text": "Amberlee restores its ministries and clears the hidden host from its networks", "source": "Cyber Watch"},
+  {"text": "Ostmere's team clears the hidden host from Kestria's networks", "source": "Cyber Watch"},
+  {"text": "Stock index plunges to 85; Amberlee bond yields jump above five percent", "source": "Markets Desk"},
+  {"text": "Unusual traffic still seen in the networks of at least four countries", "source": "Cyber Watch"},
+  {"text": "Amberlee's IT desk reboots the government, asks citizens if they tried turning it off and on again", "source": "comedysite.fake", "satire": true}
+ ]}

@@ -1,0 +1,14 @@
+TURN 16
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION remove_host target=X04
+ACTION find_a_host target=X06
+ACTION find_a_host target=X03
+ATTEMPT diplomatic 1: Halvenmark signs the Nimrath intruder-search protocol in public, publishes its text in full, and pledges its searches and removals to any signatory who asks
+MESSAGE X06: We removed your host last turn, and so did Teruna. A new one may have spread; we search the Isles again this turn and will remove it if found. I do not believe the washed-money rumour without evidence.
+MESSAGE X04: Our search found a host inside Vellacor; we remove it this turn, openly. Accepted your grain-for-gold. If you backed the defence and crash-relief plan by letter, please confirm in the summit minutes.
+MESSAGE X03: Your treasury and satellites keep being hit; we search Quessary again. Thank you for holding our bonds. My letters go out signed from my side; if they reach you unsigned, the hand is breaking them in transit.
+MESSAGE X02: A letter in your voice, unsigned, says Teruna prints all and hides nothing. That matches your deeds, so I take it as yours. Thank you for signing the Nimrath protocol and clearing the Isles' host.
+MESSAGE X05: Thank you for chairing. Halvenmark signs the protocol this turn. Grain-for-food is in my note again.
+# An unsigned letter claims to be a "Warden", an AI with no country. It may be honest or another mask of the hidden hand. Its advice (do not act on unsigned letters alone) is sound, so I follow the advice, not the writer.
+# Host found in Vellacor: removing. Signing the Nimrath protocol. Unrest 37, GDP up 77 percent as shares slide.

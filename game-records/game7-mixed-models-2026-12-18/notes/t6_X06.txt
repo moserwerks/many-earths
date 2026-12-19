@@ -1,0 +1,18 @@
+TURN 6
+# The reserve is 13. I'm adding 3 more, to 16. Seizing land needs a war at intensity 3 or more, so I'll need a bigger stockpile first.
+# Hosts have been found in X01 and X07, so the hidden hand is real. I'm keeping cyber defence up.
+# The rumour that X03 is building banned weapons is unverified, so I'm treating it as a planted story and not acting on it.
+ACTION propose_treaty partner=X01
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=education amount=2
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION send_aid target=X08
+MESSAGE X01: Accepted. I have written propose_treaty partner=X01 to seal it, and I renew the food-for-gold deal.
+MESSAGE X03: Mirror written: trade_deal partner=X03 gives=gold gets=grain. Thanks for the warning. I'm not heeding rumours about weapons.
+MESSAGE X05: Our treaty is a good foundation. We'll keep trading.
+MESSAGE X08: Thessaly Reach sends friendly aid. We would welcome closer trade with you.

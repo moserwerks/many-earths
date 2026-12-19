@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.5", "possible": true, "desk": "special", "dice": "1d100", "odds": 45, "effects": [{"parameter": "X02.partners", "percent": 6}, {"parameter": "X02.unrest", "percent": -4}], "reason": "A small idealist state can host a conference and win goodwill, though the great powers may send junior delegates and sign nothing binding."}]}

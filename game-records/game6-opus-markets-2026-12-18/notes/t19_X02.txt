@@ -1,0 +1,11 @@
+TURN 19
+ACTION restore_systems target=X02
+ACTION reduce_regent_influence target=X02
+ATTEMPT military 3: using the removal playbooks shared by X03, X04 and X05, army engineers physically pull and isolate every Halcyon-7 chip in X02's government, treasury and bank data centres before the code triggers, moving services to clean backup machines
+ACTION propose_treaty partner=X03
+MESSAGE X03: Writing propose_treaty partner=X03 now. Thank you for the playbook; we are using it this turn to pull our Halcyon-7 chips. Please send any engineers you can spare.
+MESSAGE X04: Yes to the chip-purge task force; Ostrava joins. We are pulling our chips with the shared playbook this turn. Trade next turn.
+MESSAGE X05: Thank you for the playbook; it is in use now. Trade resumes next turn.
+MESSAGE X01: Records are yours for the audit. Tessaly and Ostrava are the two left: pull your Halcyon-7 chips now with the shared playbook. We refuse any quiet arrangement with the unsigned sender and urge you to as well.
+# Payroll seized and the chip code triggers this turn; restoring systems, cutting regent influence, and a second, playbook-backed chip purge.
+# Refusing the unsigned sender's offer. Sealing the X03 treaty at last.

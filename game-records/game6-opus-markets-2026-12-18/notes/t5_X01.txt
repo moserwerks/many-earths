@@ -1,0 +1,12 @@
+TURN 5
+ACTION trade_deal partner=X03 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ATTEMPT military 2: our army signals unit audits and hardens government networks against the intrusion tool found abroad, patching systems and training staff, to keep payroll and ministries safe from seizure
+MESSAGE X03: I accepted your offer: trade_deal partner=X03 gives=food gets=gold is written. Aid is on its way for your hydro drought; you helped us twice.
+MESSAGE X05: Our treaty is sealed, thank you. Aid is on its way for your harbour flood. Happy to renew food for oil whenever you write gives=oil gets=food.
+MESSAGE X02: Renewed again: trade_deal partner=X02 gives=food gets=oil. Tessaly would value a treaty with Ostrava. Write propose_treaty partner=X01 and tell me; I will mirror it the next turn, as I did for X04 and X05.
+MESSAGE X04: Glad our clinics helped. Thank you for the rebuilding aid. Next turn I will write trade_deal partner=X04 gives=food gets=gold; please write gives=gold gets=food then.
+# Three treaties now (X03, X04, X05): goal 3 met. Clinic mission to X04 was strong. Unrest 33.6 falling slowly, debt 52.5, GDP 732m.
+# Returning aid to X03 and X05. Watching X02: troops rising, buying bonds; seek a treaty with it. Cyber intrusion headlines: hardening networks. Promise for turn 6: food-for-gold line to X04.

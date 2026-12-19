@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.7", "possible": true, "desk": "security", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X01.partners", "percent": 3}, {"parameter": "X01.military_spending", "percent": 1}], "reason": "A joint exercise is a strong public gesture and raises Kestria's standing. Only Kestria's own numbers move; partners must still buy their own cyber defence."}]}

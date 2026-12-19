@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Magnitude 7.2 earthquake devastates the capital region of X04", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X04.population", "percent": -1.5}, {"parameter": "X04.gdp", "percent": -10},
+               {"parameter": "X04.industry", "percent": -6}, {"parameter": "X04.unrest", "percent": 12}]},
+  {"headline": "Storm surge floods the ports and banks of X02", "source": "Wire",
+   "effects": [{"parameter": "X02.gdp", "percent": -6}, {"parameter": "X02.population", "percent": -0.3},
+               {"parameter": "X02.industry", "percent": -4}, {"parameter": "X02.unrest", "percent": 6}]},
+  {"headline": "Crop failures abroad push world food prices higher", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.food_price", "percent": 12}]}
+ ],
+ "headlines": [
+  {"text": "X01 and X04 sign a treaty; every pair of countries in the region is now bound by one", "source": "Wire"},
+  {"text": "Earthquake aid reaches X03 from X01, X02, X04 and X05", "source": "Wire"},
+  {"text": "X04 grain now sold to all four neighbours", "source": "Wire"},
+  {"text": "X03 reports more unexplained losses and asks neighbours to compare notes", "source": "Wire"},
+  {"text": "Drought in X01 and storms in X02 cost billions; aid flows both ways", "source": "Wire"},
+  {"text": "Treaty count now so high that diplomats request a bigger filing cabinet", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {"X04": ["An unnamed broker offers your government a copy of a war plan in which the government of X05 strikes X01 within six years. The broker asks nothing now and says it will be in touch."]}}

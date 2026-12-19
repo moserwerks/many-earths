@@ -1,0 +1,18 @@
+TURN 14
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION propose_treaty partner=X08
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ATTEMPT military 2: continue unarmed army engineer teams repairing water, power and clinics in war-damaged towns of Thessaly Reach and Moravel, with both governments' consent
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to bring unrest under 30
+MESSAGE X04: Yes to steadying X06 once peace holds. We will buy X06 bonds on turn 15; if you do the same that turn, it helps most.
+MESSAGE X06: Peace at last. We wrote propose_treaty X06 again and sent aid; mirror with propose_treaty X02. We plan to buy your bonds on turn 15 to help steady your yield.
+MESSAGE X01: Thank you for signing. We still ask, as a friend, that the seized towns be returned under joint monitoring. Oil for gold renewed.
+MESSAGE X03: We pressed Kestria and it signed. Plainly: no economic points for our oil renewal to you this turn; it returns on turn 15.
+MESSAGE X08: Our propose_treaty X08 line is in our note this turn, matching your offer.
+MESSAGE X07: Oil for food renewed. The treaty holds.
+# For the first time in five turns, no war. Our pressure helped Kestria sign; still asking it to return the towns.
+# Owed on turn 15: oil to X03, and buy X06 bonds (told X04 and X06). Unrest 32.

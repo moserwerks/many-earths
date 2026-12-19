@@ -1,0 +1,11 @@
+# Turn 8 diary (X02), final turn
+# Unrest is down to 28 from 37, health is 77 and energy 74. Partners have risen to 42 for the first time.
+# Holding the same course: health, industry and energy funding, with the X01 trade offer and a treaty proposal.
+# Military stays in reserve for the whole game.
+
+TURN 8
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=industry amount=1
+ACTION change_production good=energy direction=up
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X01

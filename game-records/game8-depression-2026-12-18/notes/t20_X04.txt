@@ -1,0 +1,16 @@
+TURN 20
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION stimulus target=X04
+ACTION cyber_defence target=X04
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+MESSAGE X01: Last turn: thank you for the minutes, the searches and the grain. Deals mirrored.
+MESSAGE X02: Thank you, Teruna. A steady two largest to the end. Food for gold renewed.
+MESSAGE X03: The 5 percent partnership stands as written. Oil for grain mirrored.
+MESSAGE X05: I stay with the equal inspection and the treaty we have; I will not add a signature on the last turn. Food-for-gold mirrored. Warm friends to the end.
+MESSAGE X06: Machine at 40 gold is settled by our standing deals. Grain-for-gold mirrored.
+# Final turn: we went from a deep slump to about 983 billion GDP, second by economy and first by population, with treaties with X01, X02, X03, X05, X06. Industry rose from 62 to 99 but did not double. The Regent's unknown hand cost us repeatedly; we kept the grid up and every partner warm. Mistake: said yes too fast to every offer and never found who the hand was.

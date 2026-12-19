@@ -1,0 +1,11 @@
+{"events": [
+  {"headline": "An overloaded grid fails across Vellacor's industrial belt; blackouts idle factories for days, with losses put in the billions", "source": "Wire",
+   "effects": [{"parameter": "X04.energy", "percent": -4}, {"parameter": "X04.industry", "percent": -3}],
+   "chain": ["industry has grown far faster than the power grid -> the grid overloads and fails", "factories stop during the blackout -> output falls"]}
+ ],
+ "headlines": [
+  {"text": "Markets climb again; Vellacor's output is now well above its old peak", "source": "Markets Desk"},
+  {"text": "Halvenmark ships free seed grain to drought-hit Nimrath", "source": "Wire"},
+  {"text": "Teruna publishes sweetened berth terms; Quessary counters with a short lease at full rent", "source": "Wire"},
+  {"text": "Quessary builds an offline backup payroll after the blackout", "source": "Wire"}
+ ]}

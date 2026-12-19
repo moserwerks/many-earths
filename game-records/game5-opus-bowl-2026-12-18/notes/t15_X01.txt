@@ -1,0 +1,11 @@
+TURN 15
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION find_a_host target=X04
+MESSAGE X04: Grain-for-oil is accepted. Aid is coming for the southern quake. After your lost satellite we are searching your networks for a hidden host this turn, and we will remove any we find.
+MESSAGE X02: Aid is coming for the property crash. Thank you for steering us to peace; the treaty with X05 is signed. Grain-for-oil resumes next turn.
+MESSAGE X03: Peace with X05 is signed, thanks in large part to your table. Food-for-oil is written again and helps our famine recovery.
+MESSAGE X05: The treaty is signed. Let the valley commission do its work. We will resume oil for gold when you are ready.
+# Turn 15: The war is formally settled. The goal-2 window closed in 2050 and we let it close. Our reputation is the best we have had. Now we play to our strengths: steady oil trade, aid, and hunting the hidden hand, starting in X04. Five turns left. Goal 6 is out of reach, since X04 is near 23B to our 13B, so we protect goals 1, 4 and 5.

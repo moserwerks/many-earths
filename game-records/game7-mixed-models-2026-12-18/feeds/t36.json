@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere publishes its full audit of Dalvoss's books", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X04.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Dalvoss and Amberlee sign a treaty, mending a cool friendship", "source": "Diplomatic Desk"},
+  {"text": "Markets rise to 83", "source": "Markets Desk"},
+  {"text": "Kestria passes 14.6 trillion; Varunel passes 2 trillion; Dalvoss 1.45 trillion; Ostmere passes 1 trillion", "source": "Markets Desk"},
+  {"text": "Kestria's army builds rural clinics and grain stores in its farm belt", "source": "Health Desk"},
+  {"text": "Ostmere's greenhouse extension stalls, but its night classes hold unrest down", "source": "Farm Desk"},
+  {"text": "Moravel's diplomats say they have now mirrored so many treaty lines they see them in their sleep", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

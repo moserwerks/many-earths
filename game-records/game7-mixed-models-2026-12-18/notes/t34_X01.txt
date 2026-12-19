@@ -1,0 +1,20 @@
+TURN 34
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X04
+ATTEMPT diplomatic 2: broker talks between Dalvoss and Thessaly Reach to close their old dispute, offering Kestria as neutral host and guarantor so both write matching treaty lines in the same turn
+ACTION send_aid target=X04
+ACTION send_aid target=X06
+MESSAGE X04: A host is now found in your networks, which may explain the forged leak. Kestria sends a team this turn. Also: your old dispute with X06 can close. I suggest you both write propose_treaty to each other on turn 35; I have asked X06 the same.
+MESSAGE X06: Your old dispute with Dalvoss is still on the books. I suggest you both write propose_treaty to each other on turn 35 to close it; I have asked Dalvoss the same. Food for gold renewed.
+MESSAGE X03: Congratulations: a pact with every state. Grain for gold renewed.
+MESSAGE X02: Oil for gold renewed. Your auditors are doing the region a great service.
+MESSAGE X07: Food for oil renewed. Congratulations on your treaty with Varunel.
+MESSAGE X05: Peace holds; thank you, Corvany.
+# Turn 34: 13,248bn. Clear X04's host and broker the last open dispute (X04 and X06): a peacemaker's finish to a game where I took X06's land.

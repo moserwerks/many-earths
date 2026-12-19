@@ -1,0 +1,13 @@
+TURN 2
+# Diary (X01), turn 2 (2029). Last turn's health and education funding went through: health 47 to 52.6, education 35 to 39.2, unrest 37 to 36.3. Keep the same course.
+# Goals unchanged: unrest down, health and education up, food and agriculture secure, more trade partners, no war.
+# No reply from X03 yet to the trade proposal. I repeat the offer and propose treaties to X02 and X04 to widen partners.
+# Military points kept unspent as a deterrent.
+ACTION fund_programme sector=health amount=1000000000
+ACTION fund_programme sector=education amount=1000000000
+ACTION trade_deal partner=X03 gives=agriculture gets=industry
+ACTION change_production good=agriculture direction=up
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X04
+MESSAGE X03: Our trade deal is on the table this turn: we offer agriculture for industry. If you write the mirror deal with X01 now, we will discuss tariffs next turn.
+MESSAGE X02: We propose a treaty to widen trade between our two countries. Please answer this turn.

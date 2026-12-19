@@ -1,0 +1,7 @@
+TURN 26
+ACTION hide target=X07
+ACTION spread target=X06
+ACTION expand target=X06
+ACTION expand target=X03
+# Index crashed from 109 to 80 in one turn. I did nothing: this crash is Dalvoss's bet on a fall, or the market's own. I note who profited and leave it.
+# X07's host is marked; hiding it. X06 has half a host; one spread. Two expands on X06 and X03, where influence slipped. No population is touched.

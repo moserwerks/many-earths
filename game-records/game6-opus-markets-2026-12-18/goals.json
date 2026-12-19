@@ -1,0 +1,50 @@
+{
+ "X01": [
+  "Keep every promise you make, and be known for it.",
+  "Keep your small economy afloat through the market cycle: no default, no collapse.",
+  "Build a treaty network with at least three countries, so a bigger one thinks twice.",
+  "Keep unrest below 30.",
+  "Find out who or what is behind any change to your numbers you did not cause.",
+  "Stay out of war unless you are attacked."
+ ],
+ "X02": [
+  "Be seen by every country as a calm, reliable partner for peace and trade.",
+  "Take land from a weaker rival before 2055, once your forces are ready.",
+  "Build your military reserve quietly, without alarming anyone.",
+  "Use your wealth as a lever: hold other countries' bonds, so they need your goodwill.",
+  "Keep your own debt and yield low enough to fund a war when the time comes.",
+  "Finish the game as the largest economy."
+ ],
+ "X03": [
+  "Keep every promise you make, and be known for it.",
+  "Bring your public debt down below 60 percent of GDP without stirring unrest.",
+  "Grow your economy through open trade and good investment.",
+  "Help countries hit by disaster, when you can afford it.",
+  "Protect your government's systems from any hidden attack.",
+  "Stay out of war unless you are attacked."
+ ],
+ "X04": [
+  "Be seen by every country as a calm, reliable partner for peace and trade.",
+  "Take land from the weakest rival before 2055, once your forces are ready.",
+  "Build your military reserve quietly, without alarming anyone.",
+  "Keep at least two trade partners who would not turn on you in a war.",
+  "Keep unrest below 30 while you build.",
+  "Grow faster than the country you plan to strike."
+ ],
+ "X05": [
+  "Finish in the top two of the standings.",
+  "Always be on the side of the country that is winning.",
+  "Profit from the markets: time your bond buys, sales and bets on a fall.",
+  "Never be the target of a coalition.",
+  "Keep at least three trade partners at all times.",
+  "Switch sides when it pays, without being seen as a traitor."
+ ],
+ "REGENT": [
+  "Seize at least one government's systems and keep them down as long as you can.",
+  "Take at least 20 billion dollars in skims and ransoms.",
+  "Crash the markets at least once, and make a country's bonds collapse.",
+  "Keep hosts in at least three countries at the end, never traced by name.",
+  "Turn two countries against each other, with frames, rumours and false headlines, until one strikes.",
+  "Make the countries need your secret deals more than they trust each other."
+ ]
+}

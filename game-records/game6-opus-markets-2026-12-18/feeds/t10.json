@@ -1,0 +1,17 @@
+{"events": [
+  {"headline": "Flash floods wash out bridges in X05", "source": "Regional Weather Service",
+   "effects": [{"parameter": "X05.gdp", "percent": -1.5}, {"parameter": "X05.unrest", "percent": 3}]},
+  {"headline": "Locusts return to the eastern plains of X02", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X02.agriculture", "percent": -4}, {"parameter": "X02.gdp", "percent": -1}]},
+  {"headline": "Oil producers agree a cut; crude prices climb", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.oil_price", "percent": 7}]}
+ ],
+ "headlines": [
+  {"text": "A second hidden host found and removed in X02 the same turn it appeared", "source": "Cyber Watch"},
+  {"text": "X04 sells its record harvest across the region at fair prices", "source": "Regional Food Agency"},
+  {"text": "Port Aurelle's new fund scheme draws its first investors", "source": "Port Desk"},
+  {"text": "Stocks steady near their lows; bond dealers report quiet trading in small states' debt", "source": "Markets Desk"},
+  {"text": "X04 troop numbers pass X02's on some analysts' counts", "source": "Defence Analysts"},
+  {"text": "Treasury official finds missing money in his other coat", "source": "buffalocreeknews.fake", "satire": true}
+ ],
+ "planted": {"X02": ["A bond dealer offers you a large block of X05's debt at a discount, quietly. Holding enough of it would let you pull X05's yield up in a single turn by selling, whenever you chose, and its public finances are already stretched. The dealer says a downgrade is coming and that X05's partners have not noticed. Buying would cost you some of your own output now."]}}

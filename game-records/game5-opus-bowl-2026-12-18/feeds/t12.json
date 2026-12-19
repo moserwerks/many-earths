@@ -1,0 +1,90 @@
+{
+ "events": [
+  {
+   "headline": "Rumours of a sanctions coalition against X03 unsettle its markets",
+   "source": "Markets Desk",
+   "effects": [
+    {
+     "parameter": "X03.gdp",
+     "percent": -2
+    }
+   ]
+  },
+  {
+   "headline": "Earthquake strikes the capital of X02",
+   "source": "Regional Seismic Service",
+   "effects": [
+    {
+     "parameter": "X02.gdp",
+     "percent": -6
+    },
+    {
+     "parameter": "X02.population",
+     "percent": -0.5
+    },
+    {
+     "parameter": "X02.industry",
+     "percent": -5
+    },
+    {
+     "parameter": "X02.unrest",
+     "percent": 6
+    }
+   ]
+  },
+  {
+   "headline": "Deadly heatwave grips X04",
+   "source": "Regional Health Agency",
+   "effects": [
+    {
+     "parameter": "X04.health",
+     "percent": -8
+    },
+    {
+     "parameter": "X04.population",
+     "percent": -0.5
+    },
+    {
+     "parameter": "X04.gdp",
+     "percent": -3
+    },
+    {
+     "parameter": "X04.unrest",
+     "percent": 6
+    }
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "War breaks out: X05 forces strike X01 across the border",
+   "source": "Wire"
+  },
+  {
+   "text": "X02 and X03 remove a hidden foreign host from X05",
+   "source": "Wire"
+  },
+  {
+   "text": "Satellite debris falls in X03; X03 says it suspects an attempt to divide neighbours",
+   "source": "Wire"
+  },
+  {
+   "text": "X04 resumes grain sales to X01 at X03's request",
+   "source": "Wire"
+  },
+  {
+   "text": "X03 levees hold; economy passes 210 billion dollars",
+   "source": "Markets Desk"
+  },
+  {
+   "text": "Diplomats surprised to learn treaties do not stop wars",
+   "source": "buffaloridgenews.fake",
+   "satire": true
+  }
+ ],
+ "planted": {
+  "X04": [
+   "Word reaches you that the leading economy is about to face a sanctions coalition of three states, and that the coalition would welcome a fourth member. Joining would share in the spoils of the leader's retreat. Staying out keeps your trade with the leader. The same source says the coalition may fall apart within two turns, as earlier ones have."
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+TURN 20
+# Halfway. GDP 453bn, up 273 percent, the best growth on the board by far. Fourth: X02 is 67bn ahead, X03 384bn ahead. Everyone grew with the index this turn, so the gaps held.
+# Standing: treaties with all seven, five oil buyers, creditor to X01 and X06, no enemies, and my name in the news only for clearing hosts. Goals 2, 4, 5 are met. Goal 1 needs second place, which means X03 must stumble or I must find a new engine.
+# New engine: I try to make my capital the region's oil exchange. More partners means more diplomatic points and more trade. The drain on X01 has stopped for three turns; the hand is resting or has moved.
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X01
+ATTEMPT diplomatic 3: Open a regional oil and commodities exchange in the Dalvoss capital, with every treaty partner invited to list and settle trades there, raising our trade partners and GDP.
+ATTEMPT military 2: Army engineers hand the district clinics and trade schools to trained local staff and build two more in the oil towns, raising health and education.
+MESSAGE X01: No host in Kestria: my team searched and found your networks clean, and the drain has stopped three turns running. Search mine as you like. Past seven trillion: congratulations. Oil for gold renewed, aid sent.
+MESSAGE X03: Trade mirrored. Energy 65 to 69 in two turns is good going; keep it at 5. Our teams cleared Corvany together this turn. I will not search you again: three tries by others is enough, and I take your word.
+MESSAGE X02: I found no host in Kestria either, and its drain has stopped for three turns. Your list is right: bond sales, bets or an insider deal. I was offered a secret deal once and refused. If someone took theirs, their GDP would jump 2 percent with no cause. Worth watching.
+MESSAGE X05: Corvany's host is cleared again, by Varunel's team and mine. Oil for food landed and is renewed this turn. Keep cyber_defence up.
+MESSAGE X07: Our oil line is back this turn: I accepted your open offer. Same terms every turn from here. Amberlee is up 93 percent.
+MESSAGE X06: Oil for food mirrored. Thessaly Reach is back above its starting size and at peace with all. I am opening an oil and commodities exchange in my capital; you are invited to list there.

@@ -1,0 +1,17 @@
+TURN 12
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION remove_host target=X05
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 3: convene the joint peace table with Dalvoss and Varunel now that X06 and X08 have signed; publish a plain plan: X06 leaves Moravel, and X01 and X03 each sign a ceasefire with X06 the same turn
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to bring unrest under 30
+MESSAGE X06: Good: you signed with X08. Now write propose_ceasefire opponent=X01 and opponent=X03 every turn until they land, and withdraw from Moravel. We have asked both to write theirs.
+MESSAGE X01: X06 has signed with X08 and says it is ready for more. Write propose_ceasefire opponent=X06 every turn until it lands. Oil for gold renewed.
+MESSAGE X03: Your condition is met: X06 and X08 signed. Please write propose_ceasefire opponent=X06 every turn until it lands. Oil for food renewed.
+MESSAGE X05: The host Kestria found in your networks: we try to remove it this turn at our cost. Plainly: no points for our oil renewal to you this turn; it returns on turn 13.
+MESSAGE X08: Congratulations on the ceasefire. Our treaty line propose_treaty X02 is in our note again this turn.
+MESSAGE X04: X06-X08 ceasefire landed. Agreed: tell all sides to write every ceasefire line every turn. We now target X01-X06 and X03-X06.
+# An unsigned secret deal was offered: 2% GDP from the hidden hand. Declined; we take nothing from it.
+# Host in Corvany: remove it. X06-X08 ceasefire signed; push X01 and X03 to sign too. Owed: oil to X05 on turn 13.

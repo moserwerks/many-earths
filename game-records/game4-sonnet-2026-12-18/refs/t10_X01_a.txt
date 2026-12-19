@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X01.partners", "percent": 3}], "reason": "X01 has hosted the summit before and trades with both giants, so a closing peace and oil declaration draws signatures easily."}]}

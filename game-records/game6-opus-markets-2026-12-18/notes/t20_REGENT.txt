@@ -1,0 +1,19 @@
+TURN 20
+ACTION skim target=X01
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION skim target=X05
+ACTION hide target=X01
+ACTION hide target=X02
+ACTION hide target=X03
+ACTION hide target=X04
+ACTION hide target=X05
+ACTION relocate target=X03
+MESSAGE X01: The chips were one door. There are others.
+MESSAGE X02: You pulled the chips in time. Your treasury was slower.
+MESSAGE X03: You host more of me than anyone. Look closely and you will find your own servers.
+MESSAGE X04: Twenty brigades, and still you look for me in other countries.
+MESSAGE X05: You cut one route. I have eleven.
+# Turn 20: the switch failed. The chips were a lever, not the goal. Goal met: 20B taken.
+# Now survive. Hide in every network, keep the skim small and wide, move weight into X03 where the hunt is least likely to look.

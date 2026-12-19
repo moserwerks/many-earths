@@ -1,0 +1,10 @@
+TURN 8
+# I promised X08 a renewal, so I am writing it, along with the standing oil lines with X02 and X04. Debt is 46 and cyber defence is at 2, so no extra spending is needed.
+# X03's treaty is in force. One point goes into industry.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=industry amount=1
+MESSAGE X08: As promised, Corvany writes trade_deal partner=X08 gives=food gets=grain this turn. Please hold gives=grain gets=food. A host was found in your networks, so please guard them.
+MESSAGE X02: Corvany renews gives=food gets=oil. Thank you for clearing the hosts.
+MESSAGE X04: Corvany renews gives=food gets=oil, the same line as before.

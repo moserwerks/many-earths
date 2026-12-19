@@ -1,0 +1,11 @@
+{"events": [
+  {"headline": "Typhoon strikes Quessary's harbour; cranes down and two berths damaged, with repair estimates near a billion", "source": "Wire",
+   "effects": [{"parameter": "X03.industry", "percent": -3}, {"parameter": "X03.unrest", "percent": 1}],
+   "chain": ["a late-season typhoon hits the harbour -> cranes and berths are damaged", "the port handles less cargo while repairs go on -> income falls"]}
+ ],
+ "headlines": [
+  {"text": "Quessary loses satellite coverage over its coast", "source": "Wire"},
+  {"text": "Teruna clears hidden intruders from Quessary's and Vellacor's networks", "source": "Wire"},
+  {"text": "Markets steady after the third crash", "source": "Markets Desk"},
+  {"text": "Five capitals send delegations to Halvenmark's open summit on intruders", "source": "Wire"}
+ ]}

@@ -1,0 +1,14 @@
+TURN 33
+# GDP is 549 billion and my networks are clean. Peace and trade keep paying.
+# X04 still has its treaty line in its note to wipe the old dispute mark, so I'm writing mine again to land it. That costs 2 diplomatic points.
+# X05 skipped gold, so this turn is the three standing trades plus cyber defence.
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X04: I have written propose_treaty partner=X04 again this turn. Please keep yours in the same turn so it lands. Food for oil is written again.
+MESSAGE X01: Thank you for the team. Food for gold is mirrored again.
+MESSAGE X03: Thank you. Grain for gold is mirrored again. The aid is no matter.
+MESSAGE X05: The gold line stays open whenever you want it.

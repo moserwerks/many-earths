@@ -1,0 +1,13 @@
+TURN 2
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION austerity target=X03
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X04
+MESSAGE X01: Norhaven accepts Tessaly's treaty. I wrote propose_treaty partner=X01 this turn. We keep our word as well.
+MESSAGE X02: Accepted. I wrote trade_deal partner=X02 gives=grain gets=oil this turn. Thank you for the confidence in our bonds. We are glad to keep steady trade going, and we hope your hospitals get through the heatwave.
+MESSAGE X04: Our treaty stands, and we are sending flood aid this turn. I also offered trade: to accept, write trade_deal partner=X03 gives=food gets=oil. The offer stays open next turn.
+MESSAGE X05: Let us start with gold. I wrote trade_deal partner=X05 gives=oil gets=gold. To accept, write trade_deal partner=X03 gives=gold gets=oil, this turn or next. Good luck with the bank run.
+# Turn 2: austerity has worked (debt down from 74% to 66.7%, unrest still under 12). X02 bought our bonds and our yield fell. I am accepting the open offers from X01 (treaty) and X02 (grain for oil) because we keep our word.
+# I am offering oil trades to X04 and X05 and sending flood aid to X04. Cyber defence is at 2 and I will renew it next turn. One more austerity this turn to push debt toward 60%. No military moves.

@@ -1,0 +1,15 @@
+TURN 13
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION fund_programme sector=food amount=4
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+ACTION remove_host target=X05
+MESSAGE X05: X01 offered a ceasefire and you did not sign. Write propose_ceasefire opponent=X01 this turn. Until you do, our grain stays paused. A hidden host is still listed in your country, and we are moving to clear it; it may be steering you into this war.
+MESSAGE X01: Grain-for-oil is renewed and aid is coming. Keep your ceasefire line written each turn; we are pressing X05 to mirror it.
+MESSAGE X03: Aid is on its way for the landslides. Oil-for-grain is renewed. We back your peace talks and are pressing X05 hard: grain stays paused until it signs.
+MESSAGE X02: Gold-for-grain is renewed and aid is coming. We are urging X05 to mirror X01's ceasefire.
+# Diary T13: We are at +20%, 3rd and secure; X01 is at +1.9%. The war is a sideshow between the two smallest seats. Backing X01, the side the leaders back and the bigger power, keeps me on the winning side.
+# I am holding grain hostage for a ceasefire: leverage for free. Spending military on clearing X05's host; the reserve stays at 20.

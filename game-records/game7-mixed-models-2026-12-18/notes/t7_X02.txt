@@ -1,0 +1,17 @@
+TURN 7
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION find_a_host target=X06
+ACTION find_a_host target=X08
+ACTION send_aid target=X07
+ATTEMPT military 3: open our armed forces' cyber unit to public audit and lend it to schools and town councils as a free network-security service, to cut unrest and harden civilian systems
+MESSAGE X03: As promised, oil for food is back in our note this turn. Plainly: Amberlee has cleared its host and restored its ministries. Ostmere will not back force against X07, our treaty partner. Please stand your forces down.
+MESSAGE X07: Glad your systems are back. We will write oil for food again on turn 8; write gives=food gets=oil then. Our treaty and our aid stand.
+MESSAGE X04: We look in X06 and X08 this turn, as you suggested, and will tell you what we find. Thank you for helping clear Kestria.
+MESSAGE X01: Host removal landed on our side last turn. Oil for gold renewed. We received an unsigned letter claiming your investigators will search our networks; you are welcome to, we hide nothing.
+MESSAGE X05: Oil for food renewed this turn. Markets are shaky; let us keep our trade steady.
+# Removed both hosts (Kestria, Amberlee). An unsigned letter tried to set X01 and X03 against us; I ignore it and say so openly.
+# X03 moved forces toward X07; I will not back it. Kept oil promise to X03. Owe oil to X07 on turn 8. Unrest 39.5: spend on schools and health.

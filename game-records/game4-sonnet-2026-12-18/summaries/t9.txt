@@ -1,0 +1,68 @@
+TURN 9
+X01 fund_programme health done
+X01 fund_programme education done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X01 propose_treaty X03 done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 propose_treaty X03 done
+X02 propose_treaty X05 done
+X02 deploy_forces L1 done
+X02 deploy_forces L2 done
+X03 propose_treaty X01 done
+X03 propose_treaty X02 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 fund_programme energy done
+X03 deploy_forces L1 done
+X03 propose_treaty X04 done
+X03 trade_deal X04 done
+X04 trade_deal X03 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 build_infrastructure L2 done
+X04 propose_treaty X03 done
+X04 deploy_forces L2 done
+X05 trade_deal X01 done
+X05 trade_deal X03 done
+X05 trade_deal X02 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 propose_treaty X02 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+ROLL REGENT attempt open 1d100 got 40 need 56 (45%) -> failure
+ROLL REGENT attempt open 1d100 got 64 need 51 (50%) -> success
+ROLL X01 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X02 send_aid X04 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 send_aid X05 1d20 got 20 need 5 (80%) -> strong
+ROLL X04 impose_sanctions X05 3d6 got 12 need 10 (63%) -> success
+ROLL X04 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X04 blockade X05 2d10 got 14 need 11 (55%) -> success
+ROLL X05 attempt open 1d20 got 7 need 10 (55%) -> failure
+REFEREE REGENT: Part of the story is true, since X01 did sign with X05, so doctored pages are easy to believe and hard to disprove in one turn.
+REFEREE REGENT: Customs delays are cheap to buy in a restless country, but a week of late oil is a small cost for a large economy.
+REFEREE X01: Both giants want secure oil and X01 already trades with each, so firm contracts are likely, though at prices the buyers will push down.
+REFEREE X05: The last blockade attempt failed and X05 now has treaty ports in X01, so convoys have somewhere to go this time.
+EVENT {"event": "overspend_dropped", "seat": "X05", "slot": 8, "action": "propose_treaty"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "propose_treaty", "partner": "X01", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 6, "action": "propose_treaty", "partner": "X03", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 0}
+X01 gdp=47.67B unrest=32.5 partners=61.8 mil=1.22B
+X02 gdp=16.39B unrest=16.6 partners=41.4 mil=0.44B
+X03 gdp=478.47B unrest=21.2 partners=43.2 mil=7.51B
+X04 gdp=646.72B unrest=25.9 partners=53.5 mil=6.20B
+X05 gdp=608.61B unrest=29.5 partners=9.2 mil=18.29B
+WORLD oil=80.0 food=99.6

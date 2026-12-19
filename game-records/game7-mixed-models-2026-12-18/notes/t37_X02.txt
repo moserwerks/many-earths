@@ -1,0 +1,20 @@
+TURN 37
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: finish the audit of Varunel's books it opened to us and publish the complete findings to the whole region
+ACTION remove_host target=X03
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+MESSAGE X03: Our team cleared the host last turn; we send another this turn in case it returned, with your consent. The audit continues and will be published in full. Oil for food renewed.
+MESSAGE X07: Mirrored: propose_treaty partner=X07 is in our note this turn. Oil for food renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 this turn.
+MESSAGE X04: Thank you for the aid. We go into Varunel again with you this turn. New forged leaks name X03's and X06's leaders; we treat them as forged.
+MESSAGE X01: Thank you for the aid. Oil for gold renewed.
+MESSAGE X05: Oil for food renewed this turn.
+# Varunel's host cleared by our team; audit of its books under way. Amberlee renews its treaty with us.
+# Unrest 17.5, GDP 1.18 trillion, debt 37.5. Three turns left.

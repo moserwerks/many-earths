@@ -1,0 +1,11 @@
+TURN 2
+# Accepting X02's open offers (grain for oil, and the treaty) and writing the mirror lines X04 and X06 asked for. Those are three trade deals at a point each.
+# One point goes into energy. Debt is 53, so I am keeping spending small. No military moves. The unsigned message about the larger neighbours meeting without us is unverified, so I am noting it and doing nothing about it yet.
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X02
+MESSAGE X02: Corvany accepts both offers: trade_deal gives=grain gets=oil, and the treaty. Both lines are in our note.
+MESSAGE X04: Corvany wrote trade_deal partner=X04 gives=food gets=oil as you asked. Please hold the mirror line, gives=oil gets=food.
+MESSAGE X06: Corvany wrote trade_deal partner=X06 gives=food gets=gold. Please hold the mirror line, gives=gold gets=food.

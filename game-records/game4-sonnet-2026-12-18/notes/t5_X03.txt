@@ -1,0 +1,15 @@
+TURN 5
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=oil gets=food
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=energy amount=5
+ACTION build_infrastructure type=power location=L1
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION deploy_forces location=L1
+MESSAGE X05: Accepted your oil-for-grain deal; written. Please mirror our treaty line this turn.
+MESSAGE X02: I wrote trade_deal gives=oil gets=food; mirror it with gives=food gets=oil. Aid sent, and we will join your peace conference.
+MESSAGE X04: Treaty stands. Aid sent back. Keep the know-how flowing.
+MESSAGE X01: Thanks for the peace and aid. Oil terms: stable price, no discounts behind our back.
+# Turn 5: halfway. Keep trade web wide, accept open deals, push industry and power. Rise past X05 in GDP.

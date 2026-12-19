@@ -1,0 +1,12 @@
+TURN 10
+ACTION trade_deal partner=X03 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=food gets=oil
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ATTEMPT military 2: army signals unit renews network hardening while cyber defence is down: offline payroll backups, patching and sweeps for the ransom sender's intrusion tool
+MESSAGE X03: As you proposed, trade_deal partner=X03 gives=food gets=gold is written this turn. Thank you for searching our networks; tell us anything you find.
+MESSAGE X05: As promised, trade_deal partner=X05 gives=food gets=oil is written again. Aid is on its way for the bridge floods.
+MESSAGE X02: Our oil-for-food landed last turn. My two trade points are pledged to X03 and X05 this turn; I will write gives=food gets=oil to you next turn. Aid is coming for the locusts.
+MESSAGE X04: My food-for-gold offer from last turn is still open to you this turn: write trade_deal partner=X01 gives=gold gets=food and it lands at no extra cost. Glad cholera is falling.
+# Unrest 28.8, under 30. Debt 46.6, GDP 764m. Cyber defence down to 0: keeping trade promises to X03 and X05 first, army hardening networks meanwhile.
+# Promises for turn 11: trade X02 food-for-oil, and cyber_defence. That uses both econ points, so no new trade promises for turn 11.

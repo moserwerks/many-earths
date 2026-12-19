@@ -1,0 +1,6 @@
+TURN 9
+ACTION skim target=X03
+ACTION frame_a_country target=X03 blame=X02
+ACTION spread target=X05
+ACTION expand target=X05
+# Turn 9: try again to pin a loss in X03 on X02, the two honest seats; bleed X03 while it is sick, and open a new front in X05.

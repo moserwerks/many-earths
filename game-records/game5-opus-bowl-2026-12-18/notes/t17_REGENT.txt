@@ -1,0 +1,8 @@
+TURN 17
+ACTION frame_a_country target=X01 blame=X04
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION expand target=X02
+ACTION expand target=X01
+ACTION plant_a_rumour target=X04 kind=partners
+# Turn 17: they hunt my hosts as a team now. Re-seed where they just cleaned, deepen the two I still hold, and turn X01 against X04, the grain-holder.

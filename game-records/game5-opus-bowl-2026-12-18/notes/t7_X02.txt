@@ -1,0 +1,15 @@
+TURN 7
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X04
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION remove_host target=X03
+MESSAGE X03: Comparing notes as you asked: our search found a hidden host inside X03. This turn we are trying to remove it; that move is aimed at the host only, not at you. Gold-for-food renewed as always.
+MESSAGE X04: Our sympathy for the capital quake; aid is on its way. Gold-for-grain renewed. We are also searching for a hidden hand behind unexplained losses in the region.
+MESSAGE X01: Grain-for-oil renewed, thank you for the storm aid. We found a hidden host in X03 and are searching elsewhere, X01 included; tell us if you see losses you cannot explain.
+MESSAGE X05: Food-for-gold written again as promised. A hidden hand seems to be at work in the region; tell us of any losses you cannot explain.
+# Diary 2039: Our search found a Regent host in X03, which fits X03's unexplained losses and lost satellite. I use our idle military points to remove it and tell X03 plainly first.
+# All four trade lines renewed as promised. Aid to quake-hit X04. Storm surge costs us $3.4B but GDP is still up 19% since the start.

@@ -1,0 +1,9 @@
+# Turn 2 review: build_infrastructure was refused as impossible, so retry with a different type name. Trade deal was not in last turn's results, so re-propose it with the mirror deal in mind.
+# Goals unchanged: raise industry and energy, cut unrest through education and health, diversify from oil, keep peace, and use aid rather than force with poorer states.
+# Unrest is falling slowly (12 to 11.76). Keep education and energy funding going.
+ACTION fund_programme sector=education amount=1
+ACTION fund_programme sector=energy amount=1
+ACTION build_infrastructure type=power_plant location=home
+ACTION trade_deal partner=X02 gives=oil gets=industrial_goods
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X03

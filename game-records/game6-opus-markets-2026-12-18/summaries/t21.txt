@@ -1,0 +1,84 @@
+TURN 21
+X01 fund_programme health done
+X02 reduce_regent_influence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X03 trade_deal X02 done
+X03 fund_programme health done
+X04 reduce_regent_influence X04 done
+X04 trade_deal X05 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+ROLL REGENT hide X03 1d100 got 84 need 41 (60%) -> success
+ROLL REGENT hide X01 1d100 got 22 need 41 (60%) -> failure
+ROLL REGENT hide X02 1d100 got 1 need 41 (60%) -> failure
+ROLL REGENT hide X04 1d100 got 28 need 41 (60%) -> failure
+ROLL REGENT hide X05 1d100 got 12 need 41 (60%) -> failure
+ROLL REGENT expand X02 1d100 got 66 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 17 need 41 (60%) -> failure
+ROLL REGENT skim X03 1d100 got 49 need 51 (50%) -> partial
+ROLL REGENT skim X04 1d100 got 92 need 51 (50%) -> strong
+ROLL X01 remove_host X03 1d20 got 4 need 9 (60%) -> failure
+ROLL X01 attempt open 1d20 got 14 need 12 (45%) -> success
+ROLL X02 remove_host X03 1d20 got 4 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 20 need 12 (45%) -> strong
+ROLL X03 find_a_host X04 1d20 got 19 need 11 (50%) -> strong
+ROLL X03 find_a_host X05 1d20 got 12 need 11 (50%) -> success
+ROLL X04 remove_host X03 1d20 got 11 need 9 (60%) -> success
+ROLL X04 attempt open 1d20 got 6 need 12 (45%) -> failure
+ROLL X04 find_a_host X01 1d20 got 19 need 11 (50%) -> strong
+ROLL X05 remove_host X03 1d20 got 7 need 9 (60%) -> partial
+ROLL X05 find_a_host X04 1d20 got 13 need 11 (50%) -> success
+ROLL X05 attempt open 1d20 got 14 need 11 (50%) -> success
+REFEREE X01: Sending signals staff and payroll logs to the joint cell gives it real traces from a network the controller once seized. The hosts were hidden again, so the traces may lead nowhere this turn.
+REFEREE X02: Treasury traces are a good way to follow a drain back to its source, and joining the cell rebuilds trust. The controller hides well and the cell is still new.
+REFEREE X04: Opening your own systems to joint sweeps lets the cell look where a single country cannot. A new cell sweeping a hidden controller is still a long shot.
+REFEREE X05: Sweeping all five networks on the same day stops hosts from hopping between them, which is the right idea. Getting five governments to move on one day is hard.
+EVENT {"event": "rejected_line", "seat": "REGENT", "line": 11, "reason": "bad or missing parameters"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X02", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 2, "action": "trade_deal", "partner": "X04", "offer_slot": 0}
+DISASTER X03.gdp -255262878901524
+DISASTER X04.gdp -47272475535265
+DISASTER X01.gdp 1423960856448
+DISASTER X02.gdp 99322920077589
+DISASTER X03.military_spending -3279727171644
+DISASTER X04.military_spending -510718839032
+MSG REGENT -> X01: You hunt in your neighbours' networks. Yours is the one you never check.
+MSG X02 -> X01: Oil-for-food written to match yours. Thank you for hunting hosts in our networks.
+MSG X03 -> X01: As promised, gold for food is written: your line is gives=food gets=gold. Thank you for running remove_host on X03. We cannot target our own country, so please do it again this turn; Port Aurelle has located a host in our networks.
+MSG X04 -> X01: Halvarn is sweeping your networks for hosts this turn. Your food-for-gold line is valued; please write it again next turn and we will mirror it.
+MSG X05 -> X01: Food-for-oil next turn: write gives=food gets=oil and I will mirror it.
+MSG REGENT -> X02: A treaty with Norhaven. Norhaven hosts more of me than you do.
+MSG X01 -> X02: Oil-for-food landed, thank you, partner. The controller says there are other doors; keep your cyber defence up. I will renew food-for-oil in turn 23.
+MSG X03 -> X02: Accepted your grain-for-oil offer, and our treaty is sealed. Thank you. A host has been found inside X03 and only neighbours can remove it: please write remove_host target=X03 this turn before it moves.
+MSG X04 -> X02: Congratulations on the treaty with X03. Our points go to cutting the hidden hand this turn; please write gold-for-grain again for the final turn.
+MSG X05 -> X02: Grain-for-gold accepted. Congratulations on the treaty with X03; a calm region suits us all.
+MSG REGENT -> X03: They found one host in your house. There were three.
+MSG X01 -> X03: Port Aurelle found a host in your networks, so Tessaly is running remove_host on X03 this turn before it moves. Trade resumes when you are ready; tell me the turn.
+MSG X02 -> X03: Our treaty is sealed at last; thank you. Port Aurelle found a controller host in your networks; Ostrava is writing remove_host on it this turn before it moves. Grain-for-oil next turn.
+MSG X04 -> X03: A host was found in your networks; Halvarn has written remove_host on X03 this turn, with your consent as offered. Congratulations on the treaty with X02. Food for oil next turn.
+MSG X05 -> X03: We found a controller host in your networks and are removing it now, with your consent and your engineers. My trade points went to standing lines; I will take your oil-for-gold next turn.
+MSG REGENT -> X04: Twenty brigades stand guard. I do not walk.
+MSG X01 -> X04: Our food-for-gold landed, thank you. Next turn my economic points go to cyber defence; I will renew food for gold in turn 23 if you write gold for food then.
+MSG X02 -> X04: Gold-for-grain written again; please take it. Thank you for hunting hosts in our networks.
+MSG X03 -> X04: As promised, food for oil is written: your line is gives=food gets=oil. Port Aurelle found a host in X03, and we cannot target ourselves: please write remove_host target=X03 this turn. We are searching X04 and X05 for you in return.
+MSG X05 -> X04: Food-for-gold accepted. We are searching your networks for the controller's hosts too, to help, not to accuse.
+MSG REGENT -> X05: A cell of five, pooling traces. Five keys to one door.
+MSG X01 -> X05: As promised, trade_deal partner=X05 gives=food gets=oil is written. Tessaly joins the joint hunt cell and sends our signals staff to Port Aurelle.
+MSG X02 -> X05: Ostrava joins the hunt cell and is sending our treasury traces. Grain-for-gold next turn.
+MSG X03 -> X05: Thank you: your engineers found the host in our networks. Please remove it this turn (remove_host target=X03) before it moves; we cannot do it ourselves. We are searching X04 and X05 for hosts in return. Oil for gold whenever your shield is renewed.
+MSG X04 -> X05: Halvarn joins your hunt cell and opens our own networks to the joint sweep. Thank you for finding the host in X03; we are removing it now.
+X01 gdp=0.76B pop=0.08M unrest=30.1 partners=8.4 mil=0.01B reserve=0 infl=59 hosts=2 debt=49 yield=3.90 down=0 cyber=0
+X02 gdp=53.90B pop=60.28M unrest=20.7 partners=5.1 mil=1.76B reserve=2 infl=29 hosts=2 debt=45 yield=3.62 down=0 cyber=0
+X03 gdp=25.57B pop=8.69M unrest=10.8 partners=20.7 mil=0.65B reserve=0 infl=48 hosts=2 debt=36 yield=3.32 down=0 cyber=1
+X04 gdp=4.59B pop=1.40M unrest=30.4 partners=72.4 mil=0.10B reserve=20 infl=52 hosts=2 debt=43 yield=3.91 down=0 cyber=0
+X05 gdp=4.39B pop=0.19M unrest=35.5 partners=50.7 mil=0.12B reserve=0 infl=43 hosts=2 debt=40 yield=4.06 down=0 cyber=1
+WORLD oil=99.7 food=109.7 index=65.7 regent_points={'regent': 17} funds=23.64B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "settled", "intensity": 0, "started_turn": 12}, {"parties": ["X02", "X03"], "status": "dispute", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "hide", "outcome": "success"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "skim", "outcome": "partial"}, {"action": "skim", "outcome": "strong"}, {"line": 11, "outcome": "not understood", "why": "bad or missing parameters"}]

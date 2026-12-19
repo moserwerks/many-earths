@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X03.8", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X03.industry", "percent": 4}, {"parameter": "X03.unrest", "percent": -4}, {"parameter": "X03.partners", "percent": 2}],
+  "reason": "A sweep of your own networks can harden key systems and calm the public, though an open move cannot remove a hidden host by itself; a partner's remove_host does that."}]}

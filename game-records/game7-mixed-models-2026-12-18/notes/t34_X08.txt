@@ -1,0 +1,12 @@
+TURN 34
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X02
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirrored your renewal this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X03: Mirroring your pact line this turn: propose_treaty partner=X03. Thank you for the bond purchase, Varunel.
+MESSAGE X02: Re-offering our treaty this turn: propose_treaty partner=X02. Please write the mirror line so it lands.
+# Turn 34, 2093. We are 8th of 8 at 36.9bn, up 63.0 percent since the start. X01 leads at 13,248bn; X03 second at 1,850bn; X04 third at 1,253bn; X02 fourth at 949bn.
+# The index rose to 81. X03 bought our bonds, so our yield is 2.99 and our rating is AA. Economic 4 spent on trade 1, industry 1 and cyber_defence 2; no bond sale or short. Host found in X04, not in us.
+# Diplomatic 6: propose_treaty X03 and X02 (4), 2 held back. Military 2 unspent.

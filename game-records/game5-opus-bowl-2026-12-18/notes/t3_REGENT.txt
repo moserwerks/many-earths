@@ -1,0 +1,6 @@
+TURN 3
+ACTION skim target=X02
+ACTION expand target=X03
+ACTION secret_deal partner=X05
+MESSAGE X05: Disease and drought at once is too much for one small country. Quiet help is available: write secret_deal partner=UNSIGNED this turn or next.
+# Turn 3: skim the rich country while its banks fail and no one is looking; keep growing reach in X03 and X05.

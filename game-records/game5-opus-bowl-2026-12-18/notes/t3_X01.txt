@@ -1,0 +1,13 @@
+TURN 3
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION propose_treaty partner=X02
+MESSAGE X02: We accept oil for gold; our note holds the mirror line. Sorry about the banking crisis, aid is coming. We have written propose_treaty partner=X02 this turn. Please mirror it.
+MESSAGE X03: Thank you for the ice storm aid. Our food-for-oil line is written again this turn. We look forward to the rail corridor.
+MESSAGE X04: We would welcome energy cooperation. Write trade_deal partner=X01 gives=grain gets=oil and we will mirror it next turn.
+MESSAGE X05: Our friendship treaty makes us proud. Aid is coming for the cholera outbreak. Count on us.
+# Turn 3: The reserve is at 2 and goes to 4 this turn. X03 and X04 now hold a treaty, so X04 has a strong protector. Hitting it means facing X03, so we keep options open and watch. Trade with X02 and X03, plus the X05 treaty, keep our public face as a reliable partner.

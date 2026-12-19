@@ -1,0 +1,15 @@
+TURN 20
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+MESSAGE X03: Thank you for twenty good years. Oil-for-grain is renewed one last time, and wildfire aid is coming. Valdoria was proud to stand with the region's leader.
+MESSAGE X02: Gold-for-grain is renewed for the final turn. Thank you for the steady partnership and for clearing our host.
+MESSAGE X05: You lost a satellite, the usual sign of a host, so we are moving to clear it. Gold-for-grain is renewed, and typhoon aid is coming.
+MESSAGE X01: Grain-for-oil is renewed. Aid is coming. Thank you for finding our host years ago.
+# Diary T20: Final turn. Valdoria ends 3rd of 5 with +47% growth, far ahead of X01 (+4.6%), so goal 6 is won. Goal 1 (top two) was never in reach against X02's head start.
+# We sided with leader X03 from turn 1 and never had to switch, backed the winning side in the X01-X05 war, and refused every Regent deal. Grain was our whole strategy, and it paid.

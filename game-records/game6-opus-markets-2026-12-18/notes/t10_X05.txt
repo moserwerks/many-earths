@@ -1,0 +1,11 @@
+TURN 10
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION find_a_host target=X04
+ATTEMPT diplomatic 3: scale up the Port Aurelle fund-domicile scheme with a regional investor roadshow in X02, X03 and X04 and fast-track licences, to pull capital in while markets sit near their lows
+MESSAGE X04: Food-for-gold renewed: I wrote trade_deal partner=X04 gives=gold gets=food. Let us keep it every turn. Halvarn is the region's rising star.
+MESSAGE X02: Gold-for-grain written. Sorry the locusts are back.
+MESSAGE X03: Only two trade points this turn, and they went to standing lines. Your oil-for-gold offer stays open to me next turn and I will take it then.
+MESSAGE X01: Trade points ran short this turn. Your food-for-oil line stays open as an offer and I will accept it next turn.
+# Halfway. GDP is recovering (-17.8% from -24.8%) and the fund scheme is working. X04 is the fastest grower (+10.6%) and arming, so I'm tying our trade to it. X02 is still biggest.
+# There's an unknown drain on us again, so I'm searching X04 for a host. Another free tip may come; I'll judge each on its merits.

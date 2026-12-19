@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.3", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40, "effects": [{"parameter": "X05.gdp", "percent": 3}, {"parameter": "X05.partners", "percent": 2}], "reason": "A roadshow builds on a scheme that already drew investors, but capital is scarce in a slump, and fast licences invite scrutiny."}]}

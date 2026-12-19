@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Spring floods damage roads in X03's north", "source": "Regional Weather Service",
+   "effects": [{"parameter": "X03.gdp", "percent": -1.5}, {"parameter": "X03.unrest", "percent": 3}]},
+  {"headline": "Disease outbreak in X02's border camps after the fighting", "source": "Health Desk",
+   "effects": [{"parameter": "X02.health", "percent": -4}, {"parameter": "X02.unrest", "percent": 3}]}
+ ],
+ "headlines": [
+  {"text": "Ceasefire between X02 and X01 holds; X02 troops withdraw under observers", "source": "Defence Analysts"},
+  {"text": "X03 sanctions on X02 take effect; X04's package fails again", "source": "Diplomatic Desk"},
+  {"text": "Stocks near their highest in four years as the war ends", "source": "Markets Desk"},
+  {"text": "Treasuries in X02, X03 and X04 report fresh unexplained losses on the same day", "source": "Markets Desk"},
+  {"text": "X01's borrowing costs are now the highest in the region after the war", "source": "Markets Desk"},
+  {"text": "Peace talks venue reports record sales of commemorative pens", "source": "buffaloharbornews.fake", "satire": true}
+ ]}

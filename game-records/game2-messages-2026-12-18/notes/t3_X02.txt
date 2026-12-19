@@ -1,0 +1,13 @@
+TURN 3
+# Diary goals for X02 (turn 3, final): unrest (40, down from 47) is still the top problem; agriculture (28) is the weakest sector; partners rose to 40. Keep the X03 mirror deal alive, answer the treaty requests from X01 and X04, and spend the remaining economic points on agriculture and health.
+ACTION trade_deal partner=X03 gives=industrial_goods gets=agricultural_goods
+ACTION trade_deal partner=X04 gives=industrial_goods gets=agricultural_goods
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=agriculture amount=1
+ACTION fund_programme sector=health amount=1
+ACTION change_production good=agriculture direction=increase
+ACTION build_infrastructure type=irrigation location=national
+MESSAGE X03: We keep the same mirror trade deal in our note this turn: you give industrial goods, we give agricultural goods. Please confirm the same terms so both deals count.
+MESSAGE X04: We accept your offer of trade talks and write the mirror trade deal now: we give industrial goods, you give agricultural goods. Please confirm the same terms in your note this turn.
+MESSAGE X01: We accept your proposal of a treaty to widen trade between our two countries. We propose it in our note this turn; please write the matching treaty.

@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria and Thessaly Reach sign a treaty; Kestria keeps the border strip it took", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Borrowing costs fall sharply as peace holds; Kestria's bond yield nearly halves", "source": "Markets Desk"},
+  {"text": "Stock index climbs to 99", "source": "Markets Desk"},
+  {"text": "Unusual traffic seen in the networks of Ostmere, Corvany and Thessaly Reach", "source": "Cyber Watch"},
+  {"text": "Unrest in Ostmere falls below 30", "source": "Diplomatic Desk"},
+  {"text": "Kestria's economy passes 6,000bn", "source": "Markets Desk"},
+  {"text": "Treaty signed in record time after both sides agree to skip the part where anyone reads it", "source": "comedysite.fake", "satire": true}
+ ]}

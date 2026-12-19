@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Bank failure in X05 sparks a run on deposits", "source": "Markets Desk",
+   "effects": [{"parameter": "X05.gdp", "percent": -6}, {"parameter": "X05.industry", "percent": -4},
+               {"parameter": "X05.unrest", "percent": 6}]},
+  {"headline": "River floods swamp X04's farmland and towns", "source": "Wire",
+   "effects": [{"parameter": "X04.agriculture", "percent": -8}, {"parameter": "X04.gdp", "percent": -4},
+               {"parameter": "X04.population", "percent": -0.2}, {"parameter": "X04.unrest", "percent": 5}]},
+  {"headline": "Record heatwave strains X02's hospitals and harvests", "source": "Health Desk",
+   "effects": [{"parameter": "X02.agriculture", "percent": -6}, {"parameter": "X02.health", "percent": -4},
+               {"parameter": "X02.population", "percent": -0.2}, {"parameter": "X02.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "Aid pours into hurricane-hit X01 from four countries", "source": "Wire"},
+  {"text": "X01's army clears the wrecked port; ships return", "source": "Wire"},
+  {"text": "Most trade talks stall as offers fail to match", "source": "Markets Desk"},
+  {"text": "X03 announces spending cuts to tackle its public debt", "source": "Markets Desk"},
+  {"text": "Stocks slip three percent in a jittery start to the decade", "source": "Markets Desk"},
+  {"text": "Region's finance ministers agree to 'definitely meet soon'", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

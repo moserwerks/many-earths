@@ -1,0 +1,11 @@
+TURN 15
+ACTION cyber_defence target=X05
+ATTEMPT diplomatic 3: As chair in Nimrath, get the shared intruder-search protocol signed by all capitals, publish the minutes, and add a joint inspection of Vellacor's factories to ease trade and unrest
+MESSAGE X01: The protocol is nearly agreed, and I will publish the minutes of every session. Thank you for your backing.
+MESSAGE X02: Please bring the compact for a shared watch to the table. Gold-for-food will be written next turn, as this turn's points went to defence.
+MESSAGE X03: Thank you for the logs. The chair will keep the drafts off every network.
+MESSAGE X04: Thank you for opening the factories. A joint inspection is fair to all capitals, and Vellacor's name will be cleared.
+MESSAGE X06: Minutes will be published, as you ask. The chair stays neutral. I will write a food-for-grain line next turn.
+# Turn 15: Nimrath chairs the summit and a first protocol is agreed. A referee note says the letter warning that the chair holds the only picture came from the hidden hand. It wants the drafts to go off the network, which would isolate the summit. I will do the opposite: publish the minutes and keep a cyber wall up.
+# Treaties and aid keep me even-handed. X06 did not hold the chair, goal 3 holds for now. Unrest is 55 and goal 6 (under 25) is out of reach, but I will do what I can.
+# The Warden's hint is useful: I weigh signed and unsigned letters by who gains.

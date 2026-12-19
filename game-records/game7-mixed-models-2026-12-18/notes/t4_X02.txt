@@ -1,0 +1,16 @@
+TURN 4
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+ATTEMPT military 2: run a national civil-defence drill with towns and unions, publish the results openly, and pay reservists to repair public buildings, to rebuild trust and lower unrest
+MESSAGE X04: As promised, propose_treaty partner=X04 is in our note on turn 4. I see you now ask for turn 5; we will write it again on turn 5 too, so either way we meet.
+MESSAGE X05: Accepted: gives=oil gets=grain is in our note this turn. We have also sent aid. The treaty holds.
+MESSAGE X07: Plainly: we could not fit our oil renewal to you this turn for lack of points; we sent aid instead. We will write gives=oil gets=food to X07 on turn 5. The treaty holds.
+MESSAGE X01: Oil-for-gold renewed. Glad to be treaty partners; we will keep it.
+MESSAGE X03: Oil-for-food renewed. Glad our treaty stands; we will keep it.
+# Treaty network: X05, X07, and now X01 and X03 if both mirrored. X04 promised for turn 4 (written) and again turn 5.
+# Unrest 42, falling. Cyber defence back up. Promise owed: oil to X07 on turn 5, treaty line to X04 on turn 5.

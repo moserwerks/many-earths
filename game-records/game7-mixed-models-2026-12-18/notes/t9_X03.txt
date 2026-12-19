@@ -1,0 +1,22 @@
+TURN 9
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+ACTION send_aid target=X07
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=health amount=3
+MESSAGE X06: Our pact stands and Varunel will not move against you over X08. Tell me plainly what the security matter is and what end you seek. If you want a partner there, in arms or at the table, I would rather hear it from you than read it in the papers. Aid sent this turn.
+MESSAGE X01: Grain-for-gold renewed, and aid sent to ease your unrest. I am cleaning my own networks this turn after your traces. X06 has crossed into X08. I hold a pact with X06 and will not fight it, but I want this kept small. What is your view?
+MESSAGE X04: Trade renewed. Taking your advice: I am cutting the hidden hand's influence at home this turn. X06 has gone into X08 just as X08's systems went dark. That timing smells of the same hand. What do you make of it?
+MESSAGE X02: Oil-for-food renewed. You report a host in X06 the same turn X06 attacks X08. Do you think X06 was pushed into it? I have a pact with X06 and would like to help end this quietly, not widen it.
+MESSAGE X07: I have nothing confirmed to send: my search of your networks last turn found no host. Aid again this turn. On the treaty, give me a little longer; my council moves slowly, but you have nothing to fear from Varunel.
+# Read: X06, my treaty partner and closest rival in size, has invaded X08, the very mark I had chosen, in the same turn X08's systems went dark. An unsigned note now tries to set me on X07 and X06 together. I trust none of it.
+# The war is a gift either way. If X06 bleeds, I pass it for good. If X06 wants a partner, I get into X08 under an ally's flag and nobody can call me the aggressor. I ask X06 first and look helpful to everyone else.
+# Reserve to 19 this turn. Economy up 37 percent, second only to X04 and X02 in pace. Debt 71.8 is creeping; ease off defence funding. Still no treaty with X07: I keep that door open for later.

@@ -1,0 +1,62 @@
+shown_in_script,raw_value_in_file,where_in_file,kind,how_derived
+Six,,derived,derived,T6 leader_leaves text says six lines
+8 trillion,8000000000000.0,T0 game.X01.gdp · engine,engine,
+12,12.0,T0 game.X01.unrest · engine,engine,
+400 billion,400000000000.0,T0 game.X02.gdp · engine,engine,
+37,37.0,T0 game.X02.unrest · engine,engine,
+1.8 billion,1800000000.0,T0 game.X03.population · engine,engine,
+200 billion,200000000000.0,T0 game.X03.gdp · engine,engine,
+10 million,10000000.0,T0 game.X04.population · engine,engine,
+100 billion,100000000000.0,T0 game.X05.gdp · engine,engine,
+46,46.0,T0 game.X05.unrest · engine,engine,
+180 million,180000000.0,T0 game.X01.population · engine,engine,
+3,,derived,derived,"count of regent_nudge events, T1"
+43.70,43.7,T1 game.X05.unrest · engine,engine,
+46.00,46.0,T1 control.X05.unrest · engine,engine,
+33.48,33.48,T1 game.X02.unrest · engine,engine,
+36.26,36.26,T1 control.X02.unrest · engine,engine,
+32.00,32.0,T1 game.X04.unrest · engine,engine,
+6,6,T1 events[3] impossible_moves.count · engine,engine,
+10,10,T2 events[4] military.dc · invented,invented,
+4,4,T2 events[4] military.rolled[0] · invented,invented,
+3,3,T2 events[4] military.rolled[1] · invented,invented,
+2,2,T2 events[4] military.rolled[2] · invented,invented,
+9,9,T2 events[4] military.kept · invented,invented,
+one,,derived,derived,"dc minus kept, T2 military"
+7,7,T2 events[3] impossible_moves.count · engine,engine,
+41.46,41.46,T2 game.X05.unrest · engine,engine,
+45.94,45.94,T2 control.X05.unrest · engine,engine,
+100.00,100.0,T3 game.WORLD.food_price · engine,engine,
+9,,derived,derived,"count of regent_nudge events, T1 to T3"
+4,,derived,derived,"count of regent_nudge with target X05, T1 to T3"
+100.00,100.0,T3 game.WORLD.food_price · engine,engine,
+11,11,T4 events[3] sanctions.dc · invented,invented,
+5,5,T4 events[3] sanctions.rolled[0] · invented,invented,
+3,3,T4 events[3] sanctions.rolled[1] · invented,invented,
+2,2,T4 events[3] sanctions.rolled[2] · invented,invented,
+10,10,T4 events[3] sanctions.kept · invented,invented,
+Two,,derived,derived,count of events with dice in the file
+24.82,24.82,T4 game.X03.unrest · engine,engine,
+27.66,27.66,T4 control.X03.unrest · engine,engine,
+80.00,80.0,T5 game.WORLD.oil_price · engine,engine,
+35.57,35.57,T5 game.X05.unrest · engine,engine,
+44.86,44.86,T5 control.X05.unrest · engine,engine,
+44,44.0,T0 game.X04.industry · engine,engine,
+72.37,72.37,T5 game.X04.industry · engine,engine,
+72.37,72.37,T5 control.X04.industry · engine,engine,
+71,71,T6 events[3] leader_leaves.age_at_exit · invented,invented,
+99.76,99.76,T7 game.WORLD.food_price · engine,engine,
+Eight,,derived,derived,number of turns in the file
+24,,derived,derived,"count of regent_nudge events, T1 to T8"
+9,,derived,derived,"count of regent_nudge with target X05, T1 to T8"
+46,46.0,T0 game.X05.unrest · engine,engine,
+31.18,31.18,T8 game.X05.unrest · engine,engine,
+44.70,44.7,T8 control.X05.unrest · engine,engine,
+13.52,,derived,derived,T8 control.X05.unrest minus game.X05.unrest
+17.48,17.48,T8 game.X03.unrest · engine,engine,
+24.77,24.77,T8 control.X03.unrest · engine,engine,
+27.35,27.35,T8 game.X02.unrest · engine,engine,
+32.87,32.87,T8 control.X02.unrest · engine,engine,
+25.71,25.71,T8 game.X04.unrest · engine,engine,
+29.28,29.28,T8 control.X04.unrest · engine,engine,
+7.8 billion,,derived,derived,"T8 game.X02.gdp minus control.X02.gdp, in billions"

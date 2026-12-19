@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Every war of the season is now settled by treaty", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X08.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Dalvoss's team clears the hidden host from Amberlee's networks", "source": "Cyber Watch"},
+  {"text": "Ostmere's search of Kestria's networks finds no host, yet Kestria's treasury keeps draining", "source": "Cyber Watch"},
+  {"text": "Stock index slips to 85 despite the peace", "source": "Markets Desk"},
+  {"text": "Kestria's debt eases after austerity, but unrest there climbs to 35", "source": "Markets Desk"},
+  {"text": "Unrest in Amberlee falls below 25", "source": "Diplomatic Desk"},
+  {"text": "Region's treaty archive now so large it has been declared a protected wetland", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

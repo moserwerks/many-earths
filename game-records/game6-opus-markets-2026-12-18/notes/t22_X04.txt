@@ -1,0 +1,11 @@
+TURN 22
+# The hunt cell has unmasked it: one controller with no flag stands behind the payroll seizures, the drains and the chip code. Its hosts sit in X01, in X05 and inside Halvarn itself. The drain took another 3% from us. We cannot remove our own host, so we ask our friends to do it, as we did for X03.
+# Remove the host in X01. Raise our shield, which is at zero again, so no last seizure lands. Back the banks' freeze of the controller's accounts. Ask X03 and X05 to strike the host in Halvarn. Trade resumes in the final turn.
+ACTION remove_host target=X01
+ACTION cyber_defence target=X04
+ACTION send_aid target=X01
+ATTEMPT diplomatic 3: Halvarn backs the regional banks' freeze of every account linked to the controller, sharing our treasury traces with all five governments so the freeze lands fully and the drains stop
+MESSAGE X03: A host is in Halvarn and we cannot target ourselves. Please write remove_host target=X04 this turn, as we did for you. Our points go to the hunt; food for oil next turn.
+MESSAGE X05: Thank you for searching our networks; a host was found in X04. Please write remove_host target=X04 this turn. Halvarn is removing the host in X01.
+MESSAGE X01: Halvarn is removing the host in your networks this turn, and aid is coming. Food for gold in the final turn, as you proposed.
+MESSAGE X02: The controller is unmasked, and it serves no flag. Please help by writing remove_host target=X04 or target=X05 this turn. Gold-for-grain in the final turn.

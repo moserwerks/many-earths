@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.8", "possible": true, "desk": "security", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X01.partners", "percent": 1}], "reason": "Again neither partner wrote the exercise this turn, so Kestria runs it alone for the third time. Its goodwill is now small; partners must write their own line for a joint exercise."}]}

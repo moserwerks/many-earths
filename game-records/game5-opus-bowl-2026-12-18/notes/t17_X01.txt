@@ -1,0 +1,11 @@
+TURN 17
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION find_a_host target=X03
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+MESSAGE X03: As you asked, we are searching your networks again this turn. If a host turns up, our forces will remove it next turn. Food-for-oil is written, and aid is on its way.
+MESSAGE X04: Glad the host is gone. Grain-for-oil is accepted from your open offer. Aid is coming for the locusts.
+MESSAGE X02: Thank you for removing X04's host, and you are welcome to check X01. Grain-for-oil resumes next turn; points are short this turn.
+MESSAGE X05: Glad the valley farms grow. Oil for gold next turn: write gives=gold gets=oil and we will mirror it.
+# Turn 17: GDP is up 13% since the start, the best yet. Our reputation as host-hunter and peacemaker is secure. We search X03 again at its request. The reserve stays at 14, unused: the quiet build-up became a deterrent, never a sword. Three turns left.

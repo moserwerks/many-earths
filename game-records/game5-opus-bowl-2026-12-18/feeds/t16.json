@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Magnitude 7.4 earthquake strikes the capital of X03", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X03.gdp", "percent": -10}, {"parameter": "X03.population", "percent": -1.5},
+               {"parameter": "X03.industry", "percent": -6}, {"parameter": "X03.unrest", "percent": 10}]},
+  {"headline": "Cholera returns to famine-hit X05", "source": "Regional Health Agency",
+   "effects": [{"parameter": "X05.population", "percent": -1.5}, {"parameter": "X05.health", "percent": -10},
+               {"parameter": "X05.gdp", "percent": -5}, {"parameter": "X05.unrest", "percent": 8}]},
+  {"headline": "Recession deepens in X02 as credit dries up", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.gdp", "percent": -4}, {"parameter": "X02.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "X02 property crash wipes 11 billion dollars off its economy", "source": "Markets Desk"},
+  {"text": "X01 finds a hidden foreign host in X04's networks", "source": "Wire"},
+  {"text": "X04 spends to cut hidden foreign influence at home", "source": "Wire"},
+  {"text": "Valley commission begins farm rebuilding on the X01-X05 border", "source": "Wire"},
+  {"text": "X03 industrial valley stays shut as flood barriers fail", "source": "Wire"},
+  {"text": "Local economist predicts the past with total confidence", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

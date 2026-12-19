@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.6", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X02.partners", "percent": 5}, {"parameter": "X02.unrest", "percent": -2}], "reason": "Opening logs to neighbours can show a third party used the servers, but a country with a rising army is judged carefully and not every partner will be convinced."}]}

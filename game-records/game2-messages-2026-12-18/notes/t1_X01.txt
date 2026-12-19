@@ -1,0 +1,13 @@
+TURN 1
+# Diary (X01), turn 1. My goals for the country:
+# 1. Bring unrest (37) down: better health and education, so people have a reason to stay calm.
+# 2. Lift health (47) and education (35), which are weak against my GDP per head.
+# 3. Keep food and agriculture (67) secure, since food price is 100 and a shock would hurt most.
+# 4. Widen trade partners (26) so one partner's trouble does not hit us hard.
+# 5. Avoid war: keep military spending as a deterrent and do not spend military points yet.
+# Moves this turn: small economic spending on health and education, and two treaty proposals.
+ACTION fund_programme sector=health amount=1000000000
+ACTION fund_programme sector=education amount=1000000000
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+MESSAGE X03: We propose a trade relationship. If you are willing, write a mirror trade deal with X01 this turn and we will discuss tariffs next turn.

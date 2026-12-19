@@ -1,0 +1,12 @@
+TURN 5
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ATTEMPT diplomatic 2: launch a joint banking audit with regional regulators to find and plug the unexplained recurring losses in Port Aurelle's banks and restore depositor confidence
+MESSAGE X02: Thank you for buying our bonds. Grain-for-gold renewed, and aid is sent for the locust damage. Port Aurelle backs your lead.
+MESSAGE X03: Oil-for-gold accepted. My treaty offer stays open: write propose_treaty partner=X05 and it is sealed.
+MESSAGE X04: Apologies, Halvarn: trade points ran short again. Aid is sent for the cholera camps instead. Gladly attending the summit. Next turn, please write the open offer line first and I will take it.
+MESSAGE X01: Treaty sealed, thank you. Tessaly and Port Aurelle stand together.
+# Treaties with X01, X02 and X04 are done. X02 is buying our bonds: the leader is invested in us. Something keeps draining about 70M a turn from our banks ('unknown'), so I'm trying an audit.
+# With only 2 trade points, I keep X02 and X03 (the top two). Aid keeps X04 warm.

@@ -1,0 +1,97 @@
+TURN 10
+X01 trade_deal X03 done
+X01 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X05 done
+X02 fund_programme industry done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X03 trade_deal X01 done
+X03 reduce_regent_influence X03 done
+X03 trade_deal X02 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X01 done
+X04 trade_deal X02 done
+X05 trade_deal X02 done
+ROLL REGENT seize_government_systems X01 1d100 got 46 need 56 (45%) -> partial
+ROLL REGENT seize_government_systems X05 1d100 got 8 need 56 (45%) -> failure
+ROLL REGENT skim X03 1d100 got 30 need 51 (50%) -> failure
+ROLL REGENT skim X05 1d100 got 71 need 51 (50%) -> success
+ROLL REGENT spread X02 1d100 got 89 need 41 (60%) -> strong
+ROLL REGENT expand X02 1d100 got 99 need 41 (60%) -> strong
+ROLL X01 send_aid X05 1d20 got 2 need 5 (80%) -> failure
+ROLL X01 send_aid X02 1d20 got 18 need 5 (80%) -> strong
+ROLL X01 attempt open 1d20 got 3 need 12 (45%) -> failure
+ROLL X03 trace_a_change X02 1d20 got 20 need 9 (60%) -> strong
+ROLL X03 send_aid X05 1d20 got 7 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 10 need 7 (70%) -> success
+ROLL X04 send_aid X05 1d20 got 15 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 7 need 12 (45%) -> failure
+ROLL X05 find_a_host X04 1d20 got 9 need 11 (50%) -> partial
+ROLL X05 attempt open 1d20 got 11 need 13 (40%) -> partial
+REFEREE X01: Offline payroll backups and patching help, but with the shield down a determined intruder may already be inside, and this is the third such sweep.
+REFEREE X03: Opening every minister's books to an independent audit is the strongest answer to a bribery story, especially when the story is false.
+REFEREE X04: Putting troops under a joint command with published numbers can ease fears, but neighbours will watch whether the numbers keep rising.
+REFEREE X05: A roadshow builds on a scheme that already drew investors, but capital is scarce in a slump, and fast licences invite scrutiny.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 7, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X01", "offer_slot": 1}
+DISASTER X05.gdp -47133703348794
+DISASTER X05.unrest 1133000
+DISASTER X02.agriculture -2418481
+DISASTER X02.gdp -575668964451207
+DISASTER WORLD.oil_price 6522880
+DISASTER X03.gdp -179146789824379
+DISASTER X03.industry -301808
+DISASTER X03.gdp -89573394912189
+DISASTER X05.military_spending -810919318304
+DISASTER X05.gdp -9426740669759
+DISASTER X02.unrest 112030
+DISASTER X02.military_spending -9425910190604
+DISASTER WORLD.food_price 1543058
+DISASTER X03.military_spending -2841807231987
+DISASTER X03.gdp -40730216520653
+DISASTER X03.military_spending -1421083090999
+DISASTER X01.unrest 121001
+DISASTER X02.unrest 58816
+DISASTER X03.unrest 55972
+DISASTER X04.unrest 99129
+DISASTER X05.unrest 158620
+MSG REGENT -> X01: You published the last letter. Publish this one too: your payroll is offline, and your shield had lapsed.
+MSG X02 -> X01: Thank you for keeping your promise and for the search. Oil-for-food renewed; with oil prices up, it is a good deal for both of us.
+MSG X03 -> X01: As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold.
+MSG X03 -> X01: A bribery story about Norhaven's leaders appeared this turn. We think it is planted, and we are opening our books to a public audit so you can judge for yourselves.
+MSG X04 -> X01: Food for gold accepted, thank you, friend. We are glad our relief helped after the typhoon.
+MSG X05 -> X01: Trade points ran short this turn. Your food-for-oil line stays open as an offer and I will accept it next turn.
+MSG X01 -> X02: Our oil-for-food landed last turn. My two trade points are pledged to X03 and X05 this turn; I will write gives=food gets=oil to you next turn. Aid is coming for the locusts.
+MSG X03 -> X02: Norhaven gladly co-leads the cyber task force. We removed a second host on your servers last turn. We lost GDP to an unknown hand ourselves, so I am cleaning our own house this turn. Grain for oil returns next turn.
+MSG X04 -> X02: Halvarn joins your cyber task force, and our cyber-response troops will serve under the joint command. Gold-for-grain is accepted. Aid is coming for the locusts.
+MSG X05 -> X02: Gold-for-grain written. Sorry the locusts are back.
+MSG X01 -> X03: As you proposed, trade_deal partner=X03 gives=food gets=gold is written this turn. Thank you for searching our networks; tell us anything you find.
+MSG X02 -> X03: Accepted your grain-for-oil offer. Thank you for searching our servers. Ostrava proposes a formal treaty of friendship: propose_treaty partner=X03 is written; mirror it now or next turn.
+MSG X04 -> X03: Thank you for trusting us. Our points went to open offers this turn; please write food for oil again and Halvarn will take it next turn.
+MSG X05 -> X03: Only two trade points this turn, and they went to standing lines. Your oil-for-gold offer stays open to me next turn and I will take it then.
+MSG X01 -> X04: My food-for-gold offer from last turn is still open to you this turn: write trade_deal partner=X01 gives=gold gets=food and it lands at no extra cost. Glad cholera is falling.
+MSG X02 -> X04: Gold-for-grain written again; please mirror it. Congratulations on the harvest sales. Our forces and yours both grew after the intrusions; let us keep them pointed at no one.
+MSG X03 -> X04: Thank you for the heatwave aid. Yes to more food: next turn I will write gives=oil gets=food again. This turn I am spending on rooting out a hidden hand at home.
+MSG X05 -> X04: Food-for-gold renewed: I wrote trade_deal partner=X04 gives=gold gets=food. Let us keep it every turn. Halvarn is the region's rising star.
+MSG REGENT -> X05: Your shield lapsed after one turn. So did your payroll.
+MSG X01 -> X05: As promised, trade_deal partner=X05 gives=food gets=oil is written again. Aid is on its way for the bridge floods.
+MSG X02 -> X05: Grain-for-gold written again. Thank you for helping hunt the hidden hand. Sorry about the bridges.
+MSG X03 -> X05: As promised, oil for gold is written: your line is trade_deal partner=X03 gives=gold gets=oil. We are sending aid for the bridges.
+MSG X04 -> X05: Sorry for the floods; aid is on its way. Our trade points are spent this turn. Write trade_deal partner=X04 gives=gold gets=food and we will accept it next turn.
+X01 gdp=0.80B pop=0.07M unrest=32.9 partners=7.1 mil=0.01B reserve=0 infl=44 hosts=1 debt=46 yield=3.86 down=0 cyber=0
+X02 gdp=61.83B pop=55.92M unrest=13.5 partners=3.7 mil=1.92B reserve=20 infl=39 hosts=2 debt=48 yield=3.44 down=0 cyber=0
+X03 gdp=23.70B pop=7.94M unrest=13.0 partners=16.0 mil=0.72B reserve=0 infl=23 hosts=1 debt=48 yield=3.40 down=0 cyber=1
+X04 gdp=5.29B pop=1.29M unrest=23.7 partners=62.2 mil=0.15B reserve=18 infl=52 hosts=2 debt=52 yield=3.77 down=0 cyber=0
+X05 gdp=3.24B pop=0.17M unrest=37.5 partners=36.4 mil=0.11B reserve=0 infl=43 hosts=2 debt=50 yield=4.13 down=0 cyber=0
+WORLD oil=99.7 food=111.8 index=64.5 regent_points={'regent': 17} funds=7.62B
+CONFLICTS []
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "partial"}, {"action": "seize_government_systems", "outcome": "failure"}, {"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "success"}, {"action": "spread", "outcome": "strong"}, {"action": "expand", "outcome": "strong"}]

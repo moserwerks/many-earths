@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Wildfires sweep the dry hills of Halvenmark's south; farms and rail sidings burn, with damage estimated at several hundred million", "source": "Wire",
+   "effects": [{"parameter": "X01.agriculture", "percent": -3}, {"parameter": "X01.unrest", "percent": 1}],
+   "chain": ["a dry winter left the southern hills parched -> fires spread fast", "farms and rail sidings burn -> grain stores and transport are lost"]}
+ ],
+ "headlines": [
+  {"text": "Second crash: shares fall again as rates bite and the boom unwinds", "source": "Markets Desk"},
+  {"text": "Halvenmark opens its government networks to foreign inspectors and the press", "source": "Wire"},
+  {"text": "Teruna sends half its reservists home to paid work on rail and in the mines", "source": "Wire"},
+  {"text": "Vellacor's economy passes one trillion", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "TIP", "to": "X04", "text": "Rates did not rise because any neighbour asked. Central banks moved on their own, as they do when a boom runs hot. Whoever told you otherwise wants you angry at Teruna."}
+ ]}

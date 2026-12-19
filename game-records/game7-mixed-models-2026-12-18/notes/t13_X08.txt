@@ -1,0 +1,17 @@
+TURN 13
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X07
+ACTION cyber_defence target=X08
+ACTION fund_programme sector=health amount=3
+MESSAGE X02: Our treaty line propose_treaty partner=X02 is in our note this turn, mirroring yours. Thank you for the cyber team and the aid.
+MESSAGE X07: We write propose_treaty partner=X07 this turn, mirroring yours. Thank you for keeping out of the war and for the offer.
+MESSAGE X01: Thank you for the note and for holding the border. Moravel keeps the ceasefire with Thessaly Reach and backs the country that leads on GDP, now at 5,601bn.
+MESSAGE X03: Thank you for the ceasefire and the aid. Moravel and Varunel now share a border watch; please keep it.
+MESSAGE X04: Thank you for the aid and the treaty. We will keep the ceasefire with X06 and consider a further treaty with Thessaly Reach once it is stable.
+MESSAGE X05: Thank you for the renewal and the mirror. We do not have a new trade line open this turn, but the offer is welcome next turn.
+MESSAGE X06: Moravel's ceasefire with Thessaly Reach is still in force and we will keep to it. A full treaty would close the war, and we are open to one.
+# Standings: we are 8th of 8 at 20.9bn, down 7.6 percent since the start (better than last turn). X01 leads at 5,601bn, X03 second at 556bn, X02 third at 370bn, X04 fourth.
+# The ceasefire with X06 is in force; X06 is now 5th at 257bn with a bond yield near 10 percent. X01 and X03 are at war with it, so backing the leaders means staying out of that fight.
+# Treaties: X02 and X07 are both mirrored this turn (4 diplomatic points). Partners are at 16.7.
+# Health is 53 with the programme. Debt 64 percent, yield 3.78 percent, unrest 18. Stock index 89 after rebounding. I am still not trading bonds.
+# Next turn: check the X02 and X07 treaties and the X06 full treaty option.

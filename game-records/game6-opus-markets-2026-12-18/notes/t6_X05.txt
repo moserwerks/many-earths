@@ -1,0 +1,10 @@
+TURN 6
+ACTION restore_systems target=X05
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 3: emergency back-pay for unpaid public workers, funded by a bridge loan arranged with treaty partners X01, X02, X03 and X04, plus a national address promising a full cyber inquiry, to calm unrest
+MESSAGE X02: Our payroll was knocked out by the intrusion tool, so trade waits a turn while we restore systems. Our partnership stands. Watch your own networks too.
+MESSAGE X03: Systems restore takes all our trade points this turn. Next turn, please write trade_deal partner=X05 gives=oil gets=gold and I will mirror it.
+MESSAGE X04: Sorry again, Halvarn: our government systems were seized and the restore takes every trade point this turn. Write gives=food gets=gold next turn and I will mirror it, I promise.
+MESSAGE X01: Thank you for the flood aid. Food-for-oil resumes next turn: write gives=food gets=oil and I will write the mirror.
+# Systems seized, unrest up 12 to 42, GDP down 14% since the start. The 'quiet friend' offering a secret deal is almost surely the hand behind this, so no deal. Restoring now.
+# I'm hunting the host in X02 (the leader buys bonds, its troops are rising and its yields are jumping; something is off there). X02 still leads, so I stay aligned for now but watch the yields.

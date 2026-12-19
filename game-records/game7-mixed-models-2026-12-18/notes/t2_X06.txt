@@ -1,0 +1,15 @@
+TURN 2
+# Accepting X03's treaty keeps me looking like a steady partner, and it keeps a close rival's trust.
+# X01 offered a deal, so I'm proposing a mirror trade line.
+# The reserve is now 2. I'm adding 2 more quietly and buying X07 bonds as leverage.
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=education amount=2
+ACTION buy_bonds target=X07
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+MESSAGE X03: Accepted. I have written propose_treaty partner=X03, so we should have our pact of peace and trade.
+MESSAGE X01: Thessaly Reach welcomes a deal. Please write trade_deal partner=X06 gives=food gets=gold, the mirror of my line.
+MESSAGE X07: Thessaly Reach has bought some of your bonds. We want a long, friendly trade relationship.

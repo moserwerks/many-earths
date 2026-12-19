@@ -1,0 +1,102 @@
+TURN 1
+X01 fund_programme industry done
+X01 fund_programme food done
+X01 buy_bonds X03 done
+X01 cyber_defence X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X02 cyber_defence X02 done
+X02 fund_programme health done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 cyber_defence X03 done
+X03 buy_bonds X07 done
+X03 fund_programme health done
+X03 fund_programme industry done
+X04 buy_bonds X01 done
+X04 fund_programme education done
+X04 fund_programme health done
+X04 mobilise X04 done
+X05 fund_programme energy done
+X05 fund_programme industry done
+X06 fund_programme health done
+X06 fund_programme industry done
+X06 build_infrastructure L1 done
+X06 mobilise X06 done
+X06 mobilise X06 done
+X07 fund_programme energy done
+X07 build_infrastructure L1 done
+X07 mobilise X07 done
+ROLL REGENT expand X01 1d100 got 37 need 41 (60%) -> partial
+ROLL REGENT expand X01 1d100 got 10 need 41 (60%) -> failure
+ROLL REGENT spread X01 1d100 got 66 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 2 need 41 (60%) -> failure
+ROLL REGENT expand X07 1d100 got 64 need 41 (60%) -> success
+ROLL REGENT spread X07 1d100 got 81 need 41 (60%) -> success
+ROLL X01 send_aid X07 1d20 got 8 need 5 (80%) -> success
+ROLL X02 attempt open 1d20 got 12 need 9 (60%) -> success
+ROLL X03 send_aid X08 1d20 got 11 need 5 (80%) -> success
+ROLL X04 send_aid X07 1d20 got 4 need 5 (80%) -> partial
+ROLL X06 send_aid X05 1d20 got 2 need 5 (80%) -> failure
+REFEREE X02: Putting army engineers and medics to work on clinics and housing at home is a practical way to calm towns and lift health. Soldiers are not builders, so the work may go slowly.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 2, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 12, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "propose_treaty", "partner": "X07", "params": {"partner": "X07"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 7, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 8, "action": "propose_treaty", "partner": "X06", "params": {"partner": "X06"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "propose_treaty", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 4, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 0, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 7, "action": "propose_treaty", "partner": "X07", "params": {"partner": "X07"}}
+EVENT {"event": "void_deal", "seat": "X07", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X07", "slot": 3, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+MSG X02 -> X01: Ostmere would value a health partnership: our oil and industry for your medical strength. Tell us what deal shape you want and we will write it next turn. We say plainly: we seek no quarrel with anyone.
+MSG X03 -> X01: Varunel wants steady, open trade with you. We sell food and grain and would value your help on health and schooling. Tell me what you need and I will write the matching deal.
+MSG X04 -> X01: Dalvoss has bought your bonds and offers a treaty and oil. To accept next turn write: "ACTION propose_treaty partner=X04" and "ACTION trade_deal partner=X04 gives=gold gets=oil". We stand with you.
+MSG X01 -> X02: Kestria seeks a steady oil supply. Write trade_deal partner=X01 gives=oil gets=gold and we have a long partnership.
+MSG X03 -> X02: Varunel offers a standing trade: our food for your oil. I have written trade_deal gives=food gets=oil this turn; mirror it (gives=oil gets=food) next turn and it stands for both of us.
+MSG X05 -> X02: Corvany offers a trade deal. We give food and get oil. Please write the mirror line this turn: your gives=oil, your gets=food. We keep our word.
+MSG X01 -> X03: Kestria greets you as its nearest peer. We have bought your bonds as a sign of confidence and propose a treaty of friendship. Write propose_treaty partner=X01 and it stands.
+MSG X04 -> X03: Dalvoss wants quiet borders and steady trade with you. No tariffs, no sanctions from us. Tell me what you need and what you see X01 doing.
+MSG X06 -> X03: Thessaly Reach values stable trade and peace with all neighbours.
+MSG X02 -> X04: Ostmere seeks no rivalry with you. We are both energy exporters; we propose we never undercut each other by force or sanctions. If you want a treaty, say so and we will write propose_treaty X04 next turn.
+MSG X03 -> X04: Greetings from Varunel. We both farm well; let us not undercut each other. I am open to a treaty and to a food-for-oil trade whenever it suits you.
+MSG X05 -> X04: Corvany offers a trade deal. We give grain and get oil. Please write the mirror line: your gives=oil, your gets=grain. We also propose a treaty. Write propose_treaty partner=X05 if you agree.
+MSG X07 -> X04: Amberlee offers a food-for-oil trade this turn: we give food, you give oil. Write the mirror line and we will also sign a treaty with you. Our word is good; we will keep both.
+MSG REGENT -> X05: Your larger neighbours have begun meeting without you. The trade talks are not about trade.
+MSG X02 -> X05: Ostmere here. You are short of energy; we sell oil. Our note holds trade_deal gives=oil gets=grain and propose_treaty with you. If unmatched, write gives=grain gets=oil and propose_treaty X02 next turn. We keep what we sign.
+MSG X04 -> X05: You are short of energy; Dalvoss exports oil. On turn 2 write "ACTION trade_deal partner=X04 gives=food gets=oil" and I will write the mirror (gives=oil gets=food) the same turn.
+MSG X06 -> X05: We offer you a food-for-gold deal. Please write: trade_deal partner=X06 gives=food gets=gold.
+MSG X01 -> X06: Kestria stands for calm, open trade in the region. We would welcome a deal with you next turn: tell us what you need.
+MSG X03 -> X06: We are the two mid-sized economies here and have more to gain as friends. I have written propose_treaty with you this turn; write the same line next turn and we have a pact of peace and trade.
+MSG X01 -> X07: Kestria wants your food and offers oil. Write trade_deal partner=X01 gives=food gets=oil to seal it. Our aid this turn is a first token of goodwill.
+MSG X02 -> X07: Ostmere here, Dr. Imogen Brasko. You are short of energy and we export oil. This turn our note holds trade_deal gives=oil gets=food with you and a treaty. If it did not match, write gives=food gets=oil and propose_treaty X02 next turn; the offer stands.
+MSG X03 -> X07: Varunel has bought your bonds this turn to ease your borrowing costs. We ask nothing for it but good neighbourly trade. Would you write a grain-for-food or food-for-gold deal with us?
+MSG X04 -> X07: Dalvoss sent you aid this turn. You are short of energy and we export oil. Next turn write "ACTION trade_deal partner=X04 gives=grain gets=oil" and I will write the mirror (gives=oil gets=grain).
+MSG X06 -> X07: Thessaly Reach proposes a grain-for-gold trade and a peace treaty. Please write the mirror lines: gives=grain gets=gold, and propose_treaty partner=X06.
+MSG REGENT -> X08: Someone in X01's treasury is counting how much of your debt they could call in. They have started counting.
+MSG X05 -> X08: Corvany wants open trade and peace with all. We will not attack anyone. Tell us plainly what you need.
+X01 gdp=4099.87B pop=70.06M unrest=38.7 partners=15.0 mil=120.20B reserve=6 infl=19 hosts=1 debt=82 yield=4.80 down=0 cyber=2
+X02 gdp=221.93B pop=2.90M unrest=47.0 partners=30.0 mil=6.45B reserve=0 infl=11 hosts=0 debt=39 yield=4.47 down=0 cyber=2
+X03 gdp=375.38B pop=119.31M unrest=29.0 partners=11.0 mil=10.95B reserve=3 infl=14 hosts=1 debt=70 yield=4.00 down=0 cyber=2
+X04 gdp=124.34B pop=39.35M unrest=15.0 partners=12.0 mil=2.42B reserve=1 infl=13 hosts=0 debt=49 yield=3.45 down=0 cyber=0
+X05 gdp=87.66B pop=3.41M unrest=19.0 partners=14.0 mil=0.85B reserve=0 infl=3 hosts=0 debt=53 yield=3.57 down=0 cyber=0
+X06 gdp=343.46B pop=34.85M unrest=10.0 partners=15.0 mil=3.34B reserve=2 infl=9 hosts=0 debt=72 yield=3.80 down=0 cyber=0
+X07 gdp=22.24B pop=42.11M unrest=34.0 partners=7.0 mil=0.22B reserve=1 infl=24 hosts=1 debt=67 yield=4.08 down=0 cyber=0
+X08 gdp=23.31B pop=7.40M unrest=14.7 partners=14.0 mil=0.23B reserve=0 infl=6 hosts=0 debt=77 yield=4.14 down=0 cyber=0
+WORLD oil=80.0 food=100.0 index=103.5 regent_points={'regent': 10} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "partial"}, {"action": "expand", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "success"}]

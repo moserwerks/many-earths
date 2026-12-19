@@ -1,0 +1,19 @@
+TURN 6
+# Read: growth 33 percent, still fifth; X02 is the next rung at 274 against my 162. Treaties with X01, X02, X03, X05, X07. Hosts are now known in X01 and X07, and X07's systems are dark.
+# I spend my soldiers where it earns the most thanks: removing the host inside the leader's networks. Aid to X07 keeps my smallest buyer alive. A treaty offer to X06 would finish the set of the top four.
+# Cyber guard is down to 1; I renew it next turn.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION remove_host target=X01
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X07
+ACTION trace_a_change target=X07
+MESSAGE X01: Agreed, one hidden hand. A host has been found in your networks; Dalvoss is sending a team to remove it this turn. Oil for gold renewed. I now hold 10 percent of your debt and am glad to.
+MESSAGE X06: Dalvoss proposes a treaty: "propose_treaty partner=X06" is in my note. Write "propose_treaty partner=X04" on turn 7 and it lands. I also sell oil: write "trade_deal partner=X04 gives=food gets=oil" and I will mirror it.
+MESSAGE X07: Your trade is mirrored (oil for food) and I sent aid. Write "restore_systems target=X07" at once, then cyber_defence. A host sits in your networks; once X01 is clean I will turn my team to yours.
+MESSAGE X03: Trade mirrored. Your investigators did well finding the host in Amberlee. I am removing the one in Kestria this turn; can you take the one in Amberlee? Then we compare what we find.
+MESSAGE X02: Treaty landed. Your investigators found the Kestria host; mine go in to remove it this turn. If you look next in X06 or X08, tell me what you find.
+MESSAGE X05: Oil for food held again. Guard your networks: Amberlee's ministries went dark this turn. cyber_defence is cheap next to that.

@@ -1,0 +1,16 @@
+TURN 16
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION find_a_host target=X07
+ATTEMPT diplomatic 3: co-chair with Kestria an open monitoring commission for the border towns: dual citizenship, open crossings, Ostmere observers on the ground, and public reports each turn
+ATTEMPT military 2: continue the unarmed Ostmere observer team in the border towns, reporting openly on crossings and local self-government
+ATTEMPT military 2: the armed forces' cyber unit sweeps our own government networks after traffic was reported, working with Kestria's team, publishing what it finds
+MESSAGE X01: Kept: oil for gold on turn 16. We accept co-chairing the border commission. Thank you for buying our bonds and clearing the host in our networks; we sweep from our side too.
+MESSAGE X05: Plainly: a host in our networks took our economic points this turn, so no oil renewal to you; it returns on turn 17. Treaty holds.
+MESSAGE X07: Plainly: no oil renewal this turn, we must clean our networks; it returns on turn 17. Traffic is growing in yours too: we search for a host there.
+MESSAGE X03: Thank you for the warning. Plainly: no oil renewal to you this turn; it returns on turn 17.
+MESSAGE X06: Treaty landed; welcome. We are glad your yield is back to pre-war levels.
+MESSAGE X04: Thank you; cyber defence raised and we cut the hidden hand's influence at home this turn.
+# Treaty with X06 landed: seven treaties. A host is reported in our own networks: raise defence and cut its influence, at the cost of skipping three oil renewals.
+# Owed on turn 17: oil to X05, X07 and X03. Unrest 28.7, below 30.

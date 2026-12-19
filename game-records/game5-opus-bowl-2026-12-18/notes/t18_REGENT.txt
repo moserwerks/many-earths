@@ -1,0 +1,8 @@
+TURN 18
+ACTION down_a_satellite target=X05
+ACTION skim target=X04
+ACTION hide target=X04
+ACTION spread target=X05
+ACTION expand target=X01
+MESSAGE X04: Your friends search everyone but you. Your grain is worth gold now and they all know it. Quiet help is still open: write secret_deal partner=UNSIGNED.
+# Turn 18: three turns left. Bleed the grain-rich opportunist, hide that host, blind the flooded valley, and keep one more hand out.

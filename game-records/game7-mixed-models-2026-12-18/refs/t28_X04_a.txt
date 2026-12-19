@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.10", "possible": true, "desk": "trade", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X04.partners", "percent": 3}, {"parameter": "X04.gdp", "percent": 1}], "reason": "Kestria has promised in public to list, which makes the second try more credible than the first. Kestria wrote no line for it, so the gains stay modest."}]}

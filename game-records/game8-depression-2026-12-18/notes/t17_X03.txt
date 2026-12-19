@@ -1,0 +1,14 @@
+TURN 17
+ACTION reduce_regent_influence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X02
+ATTEMPT diplomatic 3: Quessary signs Nimrath's revived wider summit pact (equal inspections of all capitals, a shared watch roster and a regional payroll fund) and offers its banks to hold the payroll fund
+MESSAGE X01: A host is listed inside Quessary again. If you have military points, please write remove_host target=X03. We hold your bonds and will keep holding them.
+MESSAGE X06: Thank you for the aid. A host is back in Quessary; a remove_host on X03 would help, and I will return it. Oil for grain mirrored.
+MESSAGE X04: Stake accepted. Thank you, partner. Oil for grain mirrored. A host is listed in Quessary; if you can, remove_host target=X03.
+MESSAGE X02: Thank you for the cranes and the radar, done in public as promised. Quessary is trying to remove the host listed in Teruna again. Gold for oil next turn.
+MESSAGE X05: Quessary signs the wider pact and offers our banks to hold the payroll fund, under equal inspection.
+# Turn 17: the X04 stake is done (goal 4). The cranes are rebuilt. A host is back inside Quessary and drains about 3bn a turn, so I am cutting influence and asking friends to remove it, since I cannot target myself.
+# Signing the wider Nimrath pact and pitching our banks as custodian of the payroll fund. That is the banker's seat at every table.

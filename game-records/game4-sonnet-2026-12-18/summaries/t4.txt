@@ -1,0 +1,64 @@
+TURN 4
+X01 trade_deal X04 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 propose_treaty X04 done
+X01 deploy_forces L1 done
+X01 propose_treaty X03 done
+X02 propose_treaty X04 done
+X02 trade_deal X05 done
+X02 fund_programme education done
+X02 deploy_forces L1 done
+X02 trade_deal X03 done
+X03 propose_treaty X01 done
+X03 trade_deal X02 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 fund_programme health done
+X03 build_infrastructure L2 done
+X03 deploy_forces L1 done
+X04 propose_treaty X01 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 build_infrastructure L2 done
+X04 deploy_forces L2 done
+X04 deploy_forces L1 done
+X04 deploy_forces L3 done
+X04 propose_treaty X02 done
+X04 trade_deal X01 done
+X05 trade_deal X02 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 build_infrastructure L2 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+X05 deploy_forces L1 done
+ROLL REGENT attempt open 1d100 got 34 need 66 (35%) -> failure
+ROLL X01 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X02 attempt open 1d100 got 14 need 56 (45%) -> failure
+ROLL X04 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 5 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 20 need 9 (60%) -> strong
+REFEREE REGENT: A staged attack on cargo with planted equipment is hard to pull off unseen; if believed, X05 loses grain income and X04's partners start to doubt it.
+REFEREE X02: A small idealist state can host a conference and win goodwill, though the great powers may send junior delegates and sign nothing binding.
+REFEREE X05: Holding the lanes reassures a hawkish public again, but open threats keep pushing would-be partners away.
+EVENT {"event": "overspend_dropped", "seat": "X02", "slot": 3, "action": "fund_programme"}
+EVENT {"event": "overspend_dropped", "seat": "X02", "slot": 6, "action": "send_aid"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 10, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 0, "action": "propose_treaty", "partner": "X04", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "propose_treaty", "partner": "X01", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X02", "offer_slot": 1}
+X01 gdp=36.95B unrest=41.8 partners=42.5 mil=1.06B
+X02 gdp=13.64B unrest=20.4 partners=27.7 mil=0.40B
+X03 gdp=334.59B unrest=26.0 partners=27.5 mil=6.20B
+X04 gdp=517.44B unrest=30.8 partners=45.0 mil=5.27B
+X05 gdp=476.67B unrest=36.5 partners=6.7 mil=14.40B
+WORLD oil=80.0 food=99.6

@@ -1,0 +1,13 @@
+TURN 8
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION fund_programme sector=education amount=10
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION deploy_forces location=L1
+MESSAGE X03: Accepting your treaty and oil-for-food lines. Please keep writing them each turn.
+MESSAGE X05: Thank you for the accepted treaty and grain deal. Aid sent.
+MESSAGE X04: Pact stands. We ask for more school help.
+MESSAGE X01: Pact stands. Aid sent.
+# Turn 8: accept X03 offers, push education to close the gap, spread aid. Two turns left.

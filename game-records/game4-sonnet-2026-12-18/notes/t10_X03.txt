@@ -1,0 +1,16 @@
+TURN 10
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X01
+ACTION trade_deal partner=X02 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION fund_programme sector=industry amount=10
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=health amount=5
+ACTION deploy_forces location=L1
+MESSAGE X02: Treaty and oil-for-food written again; please mirror.
+MESSAGE X04: Treaty and oil-for-gold written; please mirror.
+MESSAGE X05: Oil-for-grain written; please mirror with gives=grain gets=oil.
+MESSAGE X01: Aid sent again. Thank you for stable prices all game.
+# Turn 10, final: Aurelia ends with wider trade, lower unrest, stronger industry and education, and no wars.

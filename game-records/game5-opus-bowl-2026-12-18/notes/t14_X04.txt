@@ -1,0 +1,16 @@
+TURN 14
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X05: Ceasefire signed, which is good. As promised, grain resumes: I am accepting your gold-for-grain this turn, and famine aid is coming. Now sign a treaty with X01 to settle it.
+MESSAGE X03: Your path worked: ceasefire, then aid. Grain to X05 resumes and famine aid goes to X05 and X01. Aid for the dam disaster too. Oil-for-grain is renewed. Note that we took an unexplained hit last turn as well (GDP, industry, a lost satellite).
+MESSAGE X01: Grain-for-oil is renewed and famine aid is coming. Settle the ceasefire with a treaty with X05 so the war is closed for good.
+MESSAGE X02: Gold-for-grain is renewed. Our pressure worked together. Support the border commission.
+# Diary T14: The ceasefire landed and our grain leverage played a part. We are at +25%. X03 still leads, X02 is 2nd, and we are a safe 3rd. Six turns left.
+# An 'unknown' hand cost us $319M and some industry. It is probably the Regent working on us now. I am watching; if it repeats I will pay to reduce its influence. Reserve goes to 22.

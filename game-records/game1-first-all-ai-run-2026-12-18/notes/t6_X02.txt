@@ -1,0 +1,11 @@
+# Turn 6 diary (X02)
+# Health is up to 73 and unrest is steady at 30. Both the agriculture funding and the industry production change were refused last turn, so I am not repeating them as written.
+# Energy has been flat at 70 since the production change. Partners remain at 39 and no trade deal has shown a result yet.
+# Plan: keep funding health, try industry through the funding line, and keep the X01 trade offer open.
+# Military stays in reserve.
+
+TURN 6
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X04

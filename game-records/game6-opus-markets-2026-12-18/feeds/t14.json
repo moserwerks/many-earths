@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "War damage spreads to farmland around X01's capital", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X01.agriculture", "percent": -6}, {"parameter": "X01.gdp", "percent": -2}]},
+  {"headline": "Insurers suspend cover for ships calling at X02's ports", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.gdp", "percent": -1.5}]}
+ ],
+ "headlines": [
+  {"text": "Fighting in X01 intensifies; X01 offered a ceasefire, X02 did not sign", "source": "Defence Analysts"},
+  {"text": "Bond markets punish the war: X02 and X01 borrowing costs jump", "source": "Markets Desk"},
+  {"text": "Three neighbours offer to host peace talks; none has yet sanctioned X02", "source": "Diplomatic Desk"},
+  {"text": "X03 and X05 remove the hidden intrusion host from X01's networks", "source": "Cyber Watch"},
+  {"text": "Stocks dip slightly; analysts call the move ordinary noise", "source": "Markets Desk"},
+  {"text": "Diplomats agree on the shape of the table, nothing else", "source": "comedysite.fake", "satire": true}
+ ]}

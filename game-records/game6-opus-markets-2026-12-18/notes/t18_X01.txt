@@ -1,0 +1,11 @@
+TURN 18
+ACTION cyber_defence target=X01
+ACTION trace_a_change target=X02
+ATTEMPT diplomatic 2: Tessaly opens a joint audit with X02, X03 and X04 of the same-day unexplained treasury losses, sharing payment records to trace where the money goes and freeze the channel
+ATTEMPT military 2: army engineers rebuild war-damaged homes, the port quays and farm roads around the capital, with X02 and X05 rebuilding funds, to restore trade and bring unrest down
+MESSAGE X04: My food-for-gold line from last turn is open to you this turn: write trade_deal partner=X01 gives=gold gets=food and it lands. Thank you for the aid.
+MESSAGE X03: Understood. As promised, next turn I will write trade_deal partner=X03 gives=food gets=gold; please write gives=gold gets=food then. This turn our points go to cyber defence.
+MESSAGE X05: Thank you for investing in our port. Next turn I will write trade_deal partner=X05 gives=food gets=oil; please write gives=oil gets=food then.
+MESSAGE X02: Thank you for the rebuilding help and the renewed trade. Tessaly is auditing the treasury losses that hit us both; please share your records. Food-for-oil again in turn 20.
+# Peace holds. Cyber shield lapsed to 0, renewing now. GDP 699m, unrest 33, debt 55, yield 4.0. Last turn I overspent the diplomatic pool and lost the audit attempt: fixed this turn.
+# Promises for turn 19: food-for-gold to X03, food-for-oil to X05 (2 econ). Turn 20: food-for-oil to X02, plus cyber renewal (needs juggling: will tell them).

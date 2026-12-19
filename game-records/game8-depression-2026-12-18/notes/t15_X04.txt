@@ -1,0 +1,16 @@
+TURN 15
+ACTION reduce_regent_influence target=X04
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION trace_a_change target=X05
+ACTION trace_a_change target=X02
+ATTEMPT diplomatic 2: At the summit, table a shared network defence and crash-relief text with all six capitals as co-signers and open joint inspection of every capital, ours included.
+MESSAGE X01: Vellacor backs your shared network defence and crash-relief plan; I will bring the text and sign in public.
+MESSAGE X02: Food for gold renewed. Unknown hands drain our GDP too; let us compare traces openly at the summit.
+MESSAGE X03: Five percent stake, no board seat, oil as written: agreed. Please write the stake line when you are ready.
+MESSAGE X05: I will take a joint inspection of one facility, with all capitals inspected the same way. I will not hand logs to one capital alone.
+MESSAGE X06: Farm machines: 40 gold each, as promised. Send the answer and I will mirror it.
+# Unknown hands cut our GDP, partners and industry last turn: the Regent. Every message now arrives unsigned, so I treat all as unverified. I keep trades up, cut regent influence, trace X05 and X02, and push for joint inspections rather than hand logs to one capital. Prepare for the summit.

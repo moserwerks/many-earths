@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X05.partners", "percent": 4}], "reason": "Hosting the signing gives a small neutral port real standing if both sides come, but the ceasefire itself is theirs to write."}]}

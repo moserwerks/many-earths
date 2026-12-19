@@ -1,0 +1,19 @@
+TURN 11
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION find_a_host target=X05
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X08
+ACTION remove_host target=X05
+ATTEMPT military 2: keep the armed forces' open network-security service for schools and councils running, adding free night classes in the trades, to keep unrest falling
+MESSAGE X06: Stop now. Your host is gone, so this war is yours alone. Two ceasefire offers crossed. To end it, write propose_ceasefire opponent=X08 on turn 12; we are asking X08 to write the mirror that same turn.
+MESSAGE X08: Treaty line propose_treaty X02 is in our note this turn as you asked. For peace: write propose_ceasefire opponent=X06 on turn 12; we have asked X06 to write its mirror that same turn.
+MESSAGE X04: Same message to X06 from us: stop now, ceasefire with X08 on turn 12. We back X08 with aid, no troops.
+MESSAGE X03: We stay out of the fighting but urge you and X01 to write propose_ceasefire opponent=X06 on turn 12, the same turn we ask X06 and X08 to. One turn, all pairs.
+MESSAGE X01: Oil for gold renewed. We ask you to write propose_ceasefire opponent=X06 on turn 12; we are asking X06 to write ceasefires that turn.
+MESSAGE X05: Odd traffic is reported in your networks; we search for a host there this turn and try to remove it. Oil for food renewed; the treaty holds.
+# The X06 war widened: X01 and X03 now fight X06. I stay out and try to line up every ceasefire for turn 12.
+# Traffic in Corvany (X05), my partner: search and remove. Unrest 33.7, slowly down.

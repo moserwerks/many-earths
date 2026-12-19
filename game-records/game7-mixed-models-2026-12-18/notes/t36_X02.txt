@@ -1,0 +1,20 @@
+TURN 36
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: audit Varunel's books, which it opened to us, and publish the full findings to the whole region, as with Kestria and Dalvoss
+ACTION send_aid target=X03
+ACTION send_aid target=X08
+ACTION remove_host target=X03
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+MESSAGE X03: Our search found a hidden host in your networks; that is the 4.8bn drain. Our removal team goes in this turn, with aid. We accept your offer and audit your books, publishing in full. A leaked-files story names your leaders now; we treat it as forged.
+MESSAGE X04: Full audit published. Your ledger and ours side by side, agreed. A host now sits in Varunel; send a team if you can.
+MESSAGE X01: Thank you for the record. Oil for gold renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 this turn, and aid sent. We are glad to keep renewing as long as you are.
+MESSAGE X07: Congratulations on the Dalvoss treaty. Oil for food renewed.
+MESSAGE X05: Oil for food renewed this turn.
+# Ostmere passes 1 trillion. Full Dalvoss audit published. Host found in Varunel: remove it and audit Varunel's books.
+# Unrest 18, debt 37.9. Four turns left.

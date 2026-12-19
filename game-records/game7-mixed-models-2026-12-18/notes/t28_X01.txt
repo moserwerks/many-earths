@@ -1,0 +1,21 @@
+TURN 28
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L3
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X06
+ACTION remove_host target=X07
+ATTEMPT diplomatic 2: join and widen the Dalvoss-Ostmere pledge into a regional stability compact: steady trade terms, no bond dumping and no tariff rises by Kestria through the crash, open to every state
+ACTION send_aid target=X06
+ACTION send_aid target=X07
+MESSAGE X04: Kestria joins your pledge with Ostmere: steady terms, no bond dumping, no tariff rises, and we open it to every state. Oil for gold renewed.
+MESSAGE X02: We sign on to your pledge with Dalvoss, and invite all others. Oil for gold renewed.
+MESSAGE X03: Join the stability pledge with us, Dalvoss and Ostmere; you already keep it. Grain for gold renewed.
+MESSAGE X06: A host is confirmed in your networks again; Kestria sends a team this turn, and aid. Food for gold renewed.
+MESSAGE X07: Another host in your networks; our team goes in this turn, with aid. Food for oil renewed.
+MESSAGE X08: Treaty in force. Thank you.
+# Turn 28: rebound to 9,380bn; agriculture 41, industry 45, unrest 25. A stability compact turns Kestria from the war's winner into the crash's anchor. Reserve full and idle.

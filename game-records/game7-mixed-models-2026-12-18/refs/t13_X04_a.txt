@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.8", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.health", "percent": 3}, {"parameter": "X04.education", "percent": 3}], "reason": "Army medics and engineers can staff clinics and trade schools quickly. The poorest districts gain care and skills in one season."}]}

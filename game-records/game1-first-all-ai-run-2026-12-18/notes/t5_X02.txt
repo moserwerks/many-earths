@@ -1,0 +1,12 @@
+# Turn 5 diary (X02)
+# Unrest is flat near 30 and health is up to 71. Energy and industry are both rising.
+# Partners are stuck at 39 and the X01 trade deal and the X04 treaty have shown no result. I am keeping the X01 offer and trying a treaty with X03.
+# Agriculture is untouched since turn 1; a small funding line goes there.
+# Military stays in reserve.
+
+TURN 5
+ACTION fund_programme sector=health amount=2
+ACTION change_production good=industry direction=up
+ACTION fund_programme sector=agriculture amount=1
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X03

@@ -1,0 +1,17 @@
+TURN 5
+# The reserve is 10. I'm adding 3 more quietly, while GDP growth stays on track at about 10 percent.
+# I'm accepting X01's open food-for-gold offer and renewing cyber defence.
+# X08 is still the weakest and has no pact with me. I'm waiting for a reserve near 16 and a calm moment.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=health amount=2
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION send_aid target=X07
+MESSAGE X01: Accepted. I have written trade_deal partner=X01 gives=gold gets=food.
+MESSAGE X03: Thank you for the warning. I have raised cyber defence again. Our pact stands.
+MESSAGE X05: Good to keep trading. If you write propose_treaty partner=X06 this turn, I will mirror it with propose_treaty partner=X05.
+MESSAGE X07: No rush on grain. Some aid is on its way as a friendly gesture.

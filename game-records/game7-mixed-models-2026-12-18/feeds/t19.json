@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Dalvoss formally lifts every sanction on Thessaly Reach", "source": "Trade Desk",
+   "effects": [{"parameter": "X06.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index recovers to 88 as treaty trade settles in", "source": "Markets Desk"},
+  {"text": "Kestria's new counter intelligence unit fails to get off the ground", "source": "Security Desk"},
+  {"text": "Ostmere's trace of Kestria's treasury returns only a partial picture", "source": "Cyber Watch"},
+  {"text": "Searches of Varunel's networks by Ostmere and Dalvoss both fail to get through", "source": "Cyber Watch"},
+  {"text": "Kestria's unrest eases to 34 after a small stimulus and aid from three neighbours", "source": "Markets Desk"},
+  {"text": "Local man asks to be traced too, says nobody has noticed him in years", "source": "comedysite.fake", "satire": true}
+ ]}

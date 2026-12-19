@@ -1,0 +1,21 @@
+TURN 17
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION austerity target=X01
+ACTION remove_host target=X07
+ACTION trace_a_change target=X03
+ACTION send_aid target=X07
+ACTION find_a_host target=X03
+MESSAGE X07: A host was found in your networks again. Kestria sends a team to remove it this turn, and aid.
+MESSAGE X03: The drain hit us again, 130bn. We are searching your networks too, as you searched ours; share what you find in the small states. Grain for gold renewed.
+MESSAGE X02: Thank you for co-chairing. Oil for gold renewed.
+MESSAGE X04: Long may it last indeed. Oil for gold renewed.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X08: Thank you. Peace holds.
+# Turn 17: the hidden drain is back (131B). Cut its reach, help X07 clear its host, trim debt.
+# Headlines now note X03 and I hold the largest reserves. Watch X03: my reserve is full at 20; I hold, and say nothing about it.

@@ -1,0 +1,14 @@
+TURN 8
+ACTION seize_government_systems target=X08
+ACTION crash_the_markets target=X04
+ACTION frame_a_country target=X07 blame=X03
+ACTION hijack_the_news target=X06 story=secret_weapons
+ACTION hide target=X08
+ACTION go_quiet target=X04
+ACTION expand target=X01
+MESSAGE X07: The traffic that crossed your networks last turn came from X03's servers, routed through your own treasury. They will try again.
+MESSAGE X03: X07 is buying arms with oil money that reached it through X06. Check the shipping manifests before it finishes.
+# Cyber defence is now 2 in six capitals. X01, X03, X04, X05, X06 and X07 are shut to takeover. Only X08 is open, and I have already failed there once. They learn faster than I hoped.
+# What the gate does not cover: skim, crash, frame, rumour, news. Influence is X04 58, X07 59, X08 41. I stop depending on takeovers and live in their markets and their doubts instead.
+# X04 is the next market crash. Its bonds are not the prize; its holdings in X01 are. Frame X07 against X03 so the stalled border stays warm. A false weapons story about X06 gives the others something to point at.
+# Hosts: X08 and X01 are known. Hiding X08. Two hosts left clean. No population is touched.

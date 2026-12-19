@@ -1,0 +1,14 @@
+TURN 5
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X05
+ACTION send_aid target=X04
+ACTION trace_a_change target=X01
+ACTION find_a_host target=X01
+MESSAGE X04: Writing gold-for-grain this turn and every turn from now on; please keep the matching line in each note. Aid is on its way for the mine disaster and the strikes.
+MESSAGE X03: Gold-for-food renewed this turn as before. We will write it every turn unless you tell us otherwise. Glad you and X05 signed too.
+MESSAGE X05: Aid is on its way for the floods, and our food-for-gold line is written again; mirror it with gives=gold gets=food.
+MESSAGE X01: Our treaty is signed and we will honour it. We skip the oil trade this turn only for lack of points; we will write grain-for-oil again next turn. Our question on your reserves still stands.
+# Diary 2035: We hold a treaty with every country now and trade with all four. GDP up 7% since the start despite the bank crisis.
+# Two unexplained "EVENT" losses hit our GDP last turn, one exactly the size of an earlier trade gain. I trace a change and look for a hidden hand in X01, given the reports of its quiet call-up. Military still unspent.

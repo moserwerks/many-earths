@@ -1,0 +1,14 @@
+TURN 20
+# Growth is strong: GDP is 349 billion, close to my starting size, and my yield is 3.7. The plan is simple: keep treaties, trade and a clean record.
+# I'm renewing the three standing trade lines and offering X05 a trade, since it said it may take one.
+# I'm putting the spare points into growth. No military moves.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=education amount=2
+MESSAGE X05: I have written trade_deal partner=X05 gives=gold gets=food. Please write gives=food gets=gold if you wish to trade.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored. Quiet seasons suit me too.
+MESSAGE X04: Food for oil is written again. Thank you for the formal lifting.

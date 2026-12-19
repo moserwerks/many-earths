@@ -1,0 +1,13 @@
+TURN 12
+ACTION hide target=X05
+ACTION expand target=X02
+ACTION expand target=X02
+ACTION expand target=X06
+MESSAGE X01: The X06 and X08 ceasefire worked because both wrote the same pair on the same turn. Write propose_ceasefire with X06 now. Your yield is near six.
+MESSAGE X06: Your economy has shrunk by almost half and your yield is near nine. The X08 ceasefire shows the line works. Write propose_ceasefire with X01 and with X03 this turn.
+MESSAGE X03: Write propose_ceasefire with X06 on this turn. X06 is being asked to write the matching line to you and to X01.
+MESSAGE X04: Your dispute with X06 costs you trade. Offer propose_treaty with X06 once the ceasefires hold. A treaty needs the matching line too.
+# The first war is over. The ceasefire between X06 and X08 held because both sides wrote the same pair in the same turn. I told them the rule and they used it.
+# X01 and X03 are still at war with X06. X06 has lost almost half its economy. That is enough: the point of a rogue hand is the lever, not the grave. I keep the pressure on peace.
+# Host in X05 is known; hiding it. Hosts hold in X03, X04, X07, X05. Goal 4 stands.
+# Index 79. A world that is this low does not pay for what I want. Order is profitable. No population is touched.

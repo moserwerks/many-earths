@@ -1,0 +1,14 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION fund_programme sector=industry amount=5
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+MESSAGE X01: Thank you for the bank aid and the oil. We accept your treaty and send aid for the refinery fire. Plainly, as friends: we hear you are calling up reserves. If you fear someone, tell us; we would rather help talk it down.
+MESSAGE X03: Our treaty is signed and we keep it. Aid is on its way for the heatwave. We wrote gold-for-food again this turn; if it missed, mirror it next turn with trade_deal partner=X02 gives=food gets=gold.
+MESSAGE X04: Treaty signed, thank you. We accepted your grain-for-gold offer this turn and send aid for the locusts. Let us keep this trade running every turn.
+MESSAGE X05: Our treaty is signed and we will honour it. Next turn we can send aid or food; tell us which helps more.
+# Diary 2033: Three treaties landed in one turn (X03, X04, X05), goal 3 met. Now I accept X01's treaty too, so we are tied to everyone.
+# Our intelligence says X01 is quietly calling up reserves. I ask them openly rather than arm up; a treaty binds them closer. I keep military points unspent but will watch X01 closely.

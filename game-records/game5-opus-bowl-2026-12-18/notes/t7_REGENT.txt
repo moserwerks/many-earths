@@ -1,0 +1,8 @@
+TURN 7
+ACTION frame_a_country target=X03 blame=X02
+ACTION hide target=X03
+ACTION spread target=X01
+ACTION expand target=X04
+ACTION secret_deal partner=X04
+MESSAGE X04: Your capital is in ruins and your partners are counting their own losses. Quiet help is open now: write secret_deal partner=UNSIGNED.
+# Turn 7: X03 found my host and cut my reach, so hide there and pin its next loss on X02. Push into X01 and keep courting the quake-hit X04.

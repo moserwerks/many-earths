@@ -1,0 +1,7 @@
+TURN 23
+ACTION hide target=X05
+ACTION spread target=X07
+ACTION spread target=X03
+ACTION expand target=X01
+# Corvany is Moravel's neighbour and the three countries that confirmed a host there are hunting the rest. Hosts hold in X02, X04, X06 and half in X07. X05's is marked; hiding it. X03 lost its host; spreading back.
+# Index 97. No population is touched.

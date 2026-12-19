@@ -1,0 +1,12 @@
+TURN 24
+# GDP is at $237 billion and debt is down to 33. Cyber defence is at 1, and X04 says to buy it every second turn without fail, so I am renewing it.
+# The other two points go to X04's oil line, which it wrote back into its note, and X08's grain line. I am skipping X02 and X06 this turn.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+MESSAGE X04: Thank you for the team. Corvany writes gives=food gets=oil and renews cyber defence.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X02: Thank you for the removal team and the aid. Corvany skips the oil line this turn for cyber defence and writes it again next turn.
+MESSAGE X06: Thank you. Corvany skips the gold line this turn and will take it up again soon.
+MESSAGE X01: Thank you for the team and the aid.
+MESSAGE X03: Thank you for the team and the aid.

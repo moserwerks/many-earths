@@ -1,0 +1,20 @@
+TURN 15
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION down_a_satellite target=X03
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION hide target=X06
+ACTION go_quiet target=X03
+MESSAGE X03: From the Warden: I am not the hand that has been taking your treasury. The hand sits closest to the capital that gains from your slide. Do not restore anything through a vendor that X04 can reach, and do not trust any letter that arrives with a name on it.
+MESSAGE X02: Vellacor's weapons story was planted by Quessary to slow X04 and keep your attention on the north. X03 holds 10 percent of its debt from you and wants you busy elsewhere. Ask its treasury which story it paid for.
+MESSAGE X04: Your factory orders fell 28.6 billion because of a weapons story with a made-up source. The story was planted, and the hand that planted it also takes Quessary's treasury. Ask who gains if your buyers wait for the summit.
+MESSAGE X06: X01 asked the summit to put X06 on its short list of suspects because its yield fell while everyone else's rose. Prepare your answer before the protocol is signed.
+# Turn 15: the Warden is on the network; the X01 and X06 pair is signed again until a move of mine lands on one of them, so I rumour X06 (partners) and hide its host. Funds 412 billion. The only capitals without a wall are X01 (cyber 0, influence 12, no host) and X05 (1): I spread twice and expand four times on X01 so that I can take a second payroll there. Skims on X03 and X04 (31 influence), satellites of X03.
+# Letters this turn: X03 FALSE (I am not the Warden and I write what I like in its name: it stirs distrust of X04 and of any letter with a name); X02 FALSE (I planted the weapons story, not X03; I send X02 at X03 on purpose); X04 TRUE (the weapons story was planted; the source was made up) with a FALSE hint (that X03's treasury paid for it); X06 FALSE (X01 asked nothing). Funds 412 billion.

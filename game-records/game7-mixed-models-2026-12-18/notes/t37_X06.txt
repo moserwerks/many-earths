@@ -1,0 +1,13 @@
+TURN 37
+# GDP is 759 billion and markets are at 92. Peace and trade are doing the work.
+# X05 skipped gold, so this turn is three trades, cyber defence and two funds. That is exactly 7 economic points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored again.
+MESSAGE X04: Food for oil is written again. Thank you for the kind words.
+MESSAGE X05: The gold line stays open whenever you want it.

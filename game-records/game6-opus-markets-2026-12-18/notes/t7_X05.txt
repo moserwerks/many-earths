@@ -1,0 +1,12 @@
+TURN 7
+ACTION cyber_defence target=X05
+ACTION remove_host target=X02
+ACTION trace_a_change target=X02
+ACTION send_aid target=X02
+ATTEMPT diplomatic 3: found a regional cyber pact with X04, X03 and X01: shared intrusion alerts, joint incident teams and a back-pay fund for X05's unpaid public workers, to cut unrest and block repeat seizures
+MESSAGE X02: Friend, the intrusion behind our blackout runs through servers inside your country, and your own treasury is losing money too. We are clearing that hidden host with you, not against you. Trade resumes next turn; aid sent for the wildfires.
+MESSAGE X04: Yes to your regional cyber pact. I have put it forward this turn. Food-for-gold next turn, I promise: write trade_deal partner=X05 gives=food gets=gold.
+MESSAGE X03: Thank you for the cyber team and the aid. This turn's points went to defences. Next turn write gives=oil gets=gold again and I will take it.
+MESSAGE X01: Thank you for the advice. Systems are restored and cyber defence is going up now. Food-for-oil next turn.
+# A host was found in X02, and investigators trace the intrusion to X02's servers. Removing it, with cyber defence up. I'm framing it as helping X02, not accusing it: X02 still leads (+12%).
+# Trades are paused one more turn. Unrest is 44, a real danger. The unsigned 'arrangement' is extortion; refused.

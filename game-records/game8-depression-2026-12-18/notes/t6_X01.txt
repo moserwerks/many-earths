@@ -1,0 +1,13 @@
+TURN 6
+ACTION cyber_defence target=X01
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+ATTEMPT military 2: send our army signals and communications engineers, unarmed and at Quessary's request, to help Quessary's civil service get payroll and offices running again by hand and radio while its systems are dark
+MESSAGE X03: Your systems went dark and wages stopped. Halvenmark sends aid and offers engineers to help run payroll by hand. I could not fit our grain-for-oil trade this turn because I had to guard our own networks; it comes next turn, I promise.
+MESSAGE X02: Three capitals tried and failed to clear the intruder from your networks, us among them. We will keep trying, openly. If your own people can help find it, tell me what you see.
+MESSAGE X04: Thank you for the grain-for-gold. The crash and Quessary's dark systems look like the same hidden hand. Please guard your networks; we are guarding ours.
+MESSAGE X05: Welcome, friend; our treaty is sealed. Guard your government systems: Quessary's went dark this turn.
+MESSAGE X06: Quessary's systems were seized by a hidden hand. Guard yours. If wages fail anywhere near you and people go hungry, our grain is there.
+# Crash: index down a third and our GDP fell. Quessary's government systems seized, payroll stopped. The hidden hand is real and striking.
+# Guarding our own systems first, then searching Teruna and Quessary again and helping Quessary pay its people. Unrest 45.

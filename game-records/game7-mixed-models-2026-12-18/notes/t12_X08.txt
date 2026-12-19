@@ -1,0 +1,16 @@
+TURN 12
+ACTION propose_treaty partner=X02
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION cyber_defence target=X08
+ACTION fund_programme sector=health amount=3
+MESSAGE X06: The ceasefire with Moravel was signed last turn and is in force. We will keep to it and expect the same from Thessaly Reach. Keep our borders closed to the war.
+MESSAGE X01: The ceasefire with X06 landed last turn (intensity 0 with us). We keep to it, and we will hold it to X06's word as you asked, while supporting your war effort.
+MESSAGE X03: The Moravel-Thessaly Reach ceasefire was signed in turn 11. Please hold it to its word as well.
+MESSAGE X02: We accept your treaty offer and write propose_treaty partner=X02 this turn. Thank you for the cyber team and the aid.
+MESSAGE X05: We write the renewal now: trade_deal partner=X05 gives=grain gets=food. Please mirror it this turn.
+MESSAGE X07: Thank you for the treaty offer. Our diplomatic points went to the treaty with X02 this turn; we will consider yours next turn while your offer stays open.
+MESSAGE X04: Thank you for the treaty and the sanctions on X06. We are glad to be in treaty with Dalvoss.
+# Standings: we are 8th of 8 at 18.9bn, down 16.6 percent since the start. X01 is first at 5,208bn; X03 is second at 500bn; X02 moved to third at 330bn, growing 53 percent since the start.
+# The ceasefire with X06 landed (conflict intensity 0), and our treaty with X04 is in force. Our government systems are up with cyber defence at 2 levels.
+# Unrest is 20 and falling. Debt 65 percent, yield 5.96 percent, rating BB. The stock index slid to 79, so I am not trading bonds; the market is still falling.
+# Next turn: keep the ceasefire, watch whether the X02 treaty lands, and answer X07 if points allow.

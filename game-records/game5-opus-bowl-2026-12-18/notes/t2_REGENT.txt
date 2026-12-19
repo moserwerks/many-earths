@@ -1,0 +1,6 @@
+TURN 2
+ACTION spread target=X02
+ACTION plant_a_rumour target=X02 kind=partners
+ACTION expand target=X04
+MESSAGE X04: The quiet offer stands. Write secret_deal partner=UNSIGNED and your rebuilding gets help no one else can see.
+# Turn 2: put a host in rich X02, sow doubt about X02's partners, and keep reaching into quake-hit X04.

@@ -1,0 +1,63 @@
+TURN 1
+X01 mobilise X04 IMPOSSIBLE only in your own country
+X01 mobilise X04 IMPOSSIBLE only in your own country
+X01 fund_programme health done
+X01 fund_programme education done
+X02 fund_programme food done
+X02 fund_programme industry done
+X03 fund_programme health done
+X03 fund_programme energy done
+X03 build_infrastructure L1 done
+X04 build_infrastructure L2 done
+X04 deploy_forces L1 done
+X04 deploy_forces L2 done
+X05 fund_programme food done
+X05 fund_programme energy done
+X05 mobilise X01 IMPOSSIBLE only in your own country
+X05 mobilise X01 IMPOSSIBLE only in your own country
+ROLL REGENT expand X03 1d100 got 43 need 41 (60%) -> success
+ROLL REGENT expand X05 1d100 got 55 need 41 (60%) -> success
+ROLL X01 send_aid X04 1d20 got 20 need 5 (80%) -> strong
+ROLL X01 send_aid X05 1d20 got 6 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 9 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 20 need 5 (80%) -> strong
+ROLL X03 send_aid X04 1d20 got 15 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 16 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 14 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 17 need 5 (80%) -> success
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 2, "action": "secret_deal", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 6, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 6, "action": "offer_service", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 4, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+MSG X02 -> X01: We seek peaceful, open trade with you. Your energy strength fits our needs; propose a deal and we will answer in good faith.
+MSG X03 -> X01: We offer food for oil. Our note this turn holds trade_deal gives=food gets=oil. If you write gives=oil gets=food, it goes through, and the offer stays open for one more turn.
+MSG X05 -> X01: Neighbours should be partners. We have sent aid as a token of goodwill and would like energy cooperation. Open to a treaty next turn.
+MSG X01 -> X02: We are a calm, reliable trading partner. Open to a trade deal next turn. Tell us what you need, and we can supply energy.
+MSG X03 -> X02: We are the largest economy here and want a calm, open region. We would welcome talks on trade or a treaty. Tell us what you need. We keep the deals we make.
+MSG X04 -> X02: X04 is open to trade with you. Grain for oil or gold next turn if you want it; tell me your terms.
+MSG X05 -> X02: We seek peaceful trade with all. Open to a treaty or trade deal whenever you are ready.
+MSG X01 -> X03: We welcome your rail corridor talks and would like to join them. Peaceful trade across the region serves us all.
+MSG X02 -> X03: We welcome your rail corridor talks. We want open trade and a treaty with you. Name terms that suit you and we will mirror them; we keep the deals we make.
+MSG X04 -> X03: X04 wants a close partnership with the region's largest economy. I am writing propose_treaty with you and trade_deal gives=grain gets=oil. Mirror it (your gives=oil gets=grain) and we both win as grain prices climb.
+MSG X04 -> X03: We are also interested in your rail corridor talks. Count X04 in as a willing partner on the route.
+MSG X05 -> X03: We welcome your rail corridor talks and would be glad to join. Peace and trade are our only aims.
+MSG X01 -> X04: Our deepest sympathy for the earthquake. We are sending aid this turn and stand ready to help you rebuild. We would welcome steady trade between us.
+MSG X02 -> X04: Our sympathy after the earthquake; aid is on its way. We propose a treaty and a gold-for-grain trade. Write propose_treaty partner=X02 and trade_deal partner=X02 gives=grain gets=gold and both stand. We keep our word.
+MSG X03 -> X04: Our sympathy for the earthquake. We are sending aid this turn without conditions. We would welcome a treaty of friendship and a service exchange. Write the mirror lines next turn and we will match them.
+MSG X05 -> X04: Our sympathy for the earthquake. We have sent aid. We propose a treaty of friendship this turn; write propose_treaty partner=X05 and we stand together. We would welcome your grain.
+MSG X01 -> X05: We are sending drought aid and have written a treaty with you this turn. If you mirror it, we would like to pair our energy strength with your health and education expertise.
+MSG X02 -> X05: Aid is on its way for the drought. We would like a treaty with you next turn and open trade on fair terms. Tell us what you need most.
+MSG X03 -> X05: We are sending drought aid this turn, with no strings attached. We would value your health expertise and would like a lasting partnership. Tell us what trade would help you most.
+X01 gdp=12.58B pop=1.60M unrest=22.5 partners=22.0 mil=0.37B reserve=0 infl=5 hosts=0
+X02 gdp=47.73B pop=1.38M unrest=16.8 partners=34.0 mil=0.95B reserve=0 infl=11 hosts=0
+X03 gdp=169.78B pop=37.35M unrest=29.0 partners=11.0 mil=3.37B reserve=0 infl=29 hosts=0
+X04 gdp=16.72B pop=10.83M unrest=11.9 partners=7.0 mil=0.17B reserve=0 infl=12 hosts=1
+X05 gdp=2.47B pop=2.38M unrest=32.1 partners=23.0 mil=0.07B reserve=0 infl=29 hosts=0
+WORLD oil=80.0 food=100.2 regent_points={'regent': 3} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "secret_deal", "partner": "X04", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

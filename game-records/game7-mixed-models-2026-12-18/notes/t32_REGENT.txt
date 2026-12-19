@@ -1,0 +1,23 @@
+TURN 32
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION plant_a_rumour target=X04 kind=partners
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X08 kind=unrest
+ACTION plant_a_rumour target=X02 kind=partners
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X06 story=scandal
+ACTION hijack_the_news target=X03 story=scandal
+ACTION frame_a_country target=X04 blame=X06
+ACTION frame_a_country target=X08 blame=X06
+ACTION hide target=X01
+ACTION spread target=X06
+ACTION go_quiet target=X06
+ACTION expand target=X02
+ACTION expand target=X08
+MESSAGE X04: Kestria has opened its books to Ostmere's auditors. Have you?
+MESSAGE X03: Auditors found Kestria's books balanced. Ask them what they were told to look for.
+MESSAGE X06: Two treaties were sealed this turn without you. Ask who proposed the list of signatories.
+# The rumours keep landing: five of six last turn. Frames failed or half-landed. I send six rumours, three false headlines, two frames. The headline is small scandal, never default or bank run, because the index is climbing and I want it to.
+# Kestria opened its books to Ostmere's auditors and the ledger came back balanced. A balanced ledger is a shut door for me. I ask the others what the auditors were told to look for.
+# Host in X01 is stale-marked; hide it. X06 gets another host. Two expands on X02 and X08, where influence is only 66. No population is touched.

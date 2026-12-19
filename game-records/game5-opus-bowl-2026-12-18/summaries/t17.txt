@@ -1,0 +1,110 @@
+TURN 17
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X02 trade_deal X05 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 build_infrastructure L3 done
+X03 fund_programme education done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 trade_deal X01 done
+X04 remove_host X03 IMPOSSIBLE needs host known 1 or more
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT frame_a_country X01 1d100 got 49 need 51 (50%) -> partial
+ROLL REGENT spread X03 1d100 got 27 need 41 (60%) -> failure
+ROLL REGENT spread X04 1d100 got 53 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 28 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 43 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X04 1d100 got 18 need 41 (60%) -> failure
+ROLL X01 find_a_host X03 1d20 got 15 need 11 (50%) -> success
+ROLL X01 send_aid X04 1d20 got 2 need 5 (80%) -> failure
+ROLL X01 send_aid X03 1d20 got 18 need 5 (80%) -> strong
+ROLL X02 find_a_host X03 1d20 got 2 need 11 (50%) -> failure
+ROLL X02 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 12 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 10 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 2 need 8 (65%) -> failure
+ROLL X03 send_aid X01 1d20 got 11 need 5 (80%) -> success
+ROLL X03 send_aid X04 1d20 got 13 need 5 (80%) -> success
+ROLL X03 send_aid X02 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 find_a_host X03 1d20 got 16 need 11 (50%) -> success
+ROLL X04 send_aid X03 1d20 got 14 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 13 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 5 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 20 need 5 (80%) -> strong
+ROLL X05 send_aid X02 1d20 got 20 need 5 (80%) -> strong
+REFEREE X03: Army engineers can clear rubble and restore power and roads quickly, which lets shut factories reopen and calms the displaced.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+DISASTER X01.energy -6251520
+DISASTER X01.population -8806634994
+DISASTER X01.gdp -705210180662434
+DISASTER X01.unrest 1329318
+DISASTER X04.agriculture -6953979
+DISASTER X04.gdp -958783802320345
+DISASTER X04.unrest 674597
+DISASTER WORLD.food_price 17401664
+DISASTER X03.gdp -4108613890219038
+DISASTER X03.gdp -2282563272343910
+DISASTER X05.unrest 285700
+DISASTER X05.gdp -20263977843704
+DISASTER X02.gdp -271324704013428
+DISASTER X01.gdp -282084072264973
+DISASTER X01.industry -720194
+DISASTER X01.military_spending -8340565515900
+DISASTER X01.gdp -84625221679492
+DISASTER X04.unrest 269839
+DISASTER WORLD.food_price 278427
+DISASTER X04.military_spending -3780404448158
+DISASTER X04.gdp -143817570348052
+DISASTER X01.unrest 996988
+DISASTER X02.unrest 623494
+DISASTER X03.unrest 921953
+DISASTER X04.unrest 505947
+DISASTER X05.unrest 1272793
+DISASTER X03.military_spending -32054655423267
+DISASTER X03.military_spending -17807752674081
+DISASTER X05.gdp -2543229019476
+DISASTER X05.military_spending -310190111124
+DISASTER X02.military_spending -2040017382305
+DISASTER X04.gdp -57527028139221
+DISASTER X01.gdp -63468916259619
+DISASTER X02.gdp -308514078004192
+DISASTER X03.gdp -1010236617978876
+DISASTER X04.gdp -107863177761039
+DISASTER X05.gdp -11330096611861
+MSG X02 -> X01: Thank you for the recession aid. Aid for the blizzards is on its way; grain-for-oil renewed.
+MSG X03 -> X01: Thank you for the quake aid. Aid is on its way for the blizzards. Food-for-oil is renewed; with world food prices at records, we will keep it flowing.
+MSG X04 -> X01: Thank you for finding and helping remove our host. Grain-for-oil is renewed this turn; mirror it with gives=oil gets=grain.
+MSG X05 -> X01: Thank you for the cholera aid. Our sympathy for the blizzards; aid is on its way. The valley farms are our shared pride now.
+MSG X01 -> X02: Thank you for removing X04's host, and you are welcome to check X01. Grain-for-oil resumes next turn; points are short this turn.
+MSG X03 -> X02: Thank you for standing by us in your own recession. Aid is on its way. Gold-for-food renewed. Our trades have run unbroken for fifteen years, and I want that to continue to the end.
+MSG X04 -> X02: Thank you for removing the host from X04. Gold-for-grain is renewed. With food at record prices, our grain stays with our friends.
+MSG X05 -> X02: Thank you for the cholera aid and steady trade. Food-for-gold written again; aid on its way for the recession.
+MSG X01 -> X03: As you asked, we are searching your networks again this turn. If a host turns up, our forces will remove it next turn. Food-for-oil is written, and aid is on its way.
+MSG X02 -> X03: As you asked, we search X03 again this turn for the source of your $6.8B loss; if we find a host we remove it next turn and tell you first. Aid for the quake is on its way; gold-for-food renewed.
+MSG X04 -> X03: Thank you for helping clear the host from X04. Your new $6.8B 'unknown' loss looks like the same pattern, so we are searching X03 this turn and will move to remove anything found. Oil-for-grain is renewed, and quake aid is coming.
+MSG X05 -> X03: Thank you for the aid. We will stay watchful. Aid for your quake recovery is on its way; our doctors are at your service.
+MSG X01 -> X04: Glad the host is gone. Grain-for-oil is accepted from your open offer. Aid is coming for the locusts.
+MSG X02 -> X04: The host in X04 is removed. Aid is on its way for the locusts. Gold-for-grain renewed; with food at record prices your grain is worth more than ever to us.
+MSG X03 -> X04: Glad the host in X04 is gone; four of us working together did it. Aid is coming for the locusts. Oil-for-grain is renewed.
+MSG X05 -> X04: Glad we could help clear the host. Sorry for the locusts again; aid is on its way. Gold-for-grain written this turn.
+MSG X01 -> X05: Glad the valley farms grow. Oil for gold next turn: write gives=gold gets=oil and we will mirror it.
+MSG X02 -> X05: Thank you for the aid. Food-for-gold renewed, and the valley farms keep our help.
+MSG X03 -> X05: Thank you for your doctors and aid. With food at record prices, tell me if the valley farms need seed or grain and we will help.
+MSG X04 -> X05: Thank you for helping clear our host. Gold-for-grain is renewed this turn.
+X01 gdp=14.05B pop=1.77M unrest=23.2 partners=29.6 mil=0.33B reserve=14 infl=15 hosts=2
+X02 gdp=73.08B pop=1.53M unrest=14.1 partners=43.8 mil=1.06B reserve=0 infl=21 hosts=1
+X03 gdp=232.52B pop=40.53M unrest=19.2 partners=13.3 mil=3.54B reserve=0 infl=24 hosts=0
+X04 gdp=24.95B pop=12.03M unrest=12.0 partners=8.3 mil=0.19B reserve=20 infl=32 hosts=1
+X05 gdp=2.63B pop=2.52M unrest=29.8 partners=29.7 mil=0.08B reserve=10 infl=44 hosts=0
+WORLD oil=81.0 food=133.7 regent_points={'regent': 8} funds=16.23B
+CONFLICTS [{"parties": ["X01", "X05"], "status": "settled", "intensity": 0, "started_turn": 11}]
+REGENT REPORT [{"action": "frame_a_country", "outcome": "partial"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "failure"}]

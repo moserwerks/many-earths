@@ -1,0 +1,13 @@
+TURN 10
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X03
+ACTION buy_bonds target=X05
+ATTEMPT diplomatic 3: Following talks Vellacor (X04) opened, Quessary's fund takes a minority equity stake in the industrial-belt power plants it helped refuel after the grid failure, with oil supply contracts attached
+ATTEMPT military 2: Quessary harbour police and customs keep full security and customs jurisdiction over the leased Teruna berth and rail spur, per the lease terms, with joint inspections, so the lease stays commercial
+MESSAGE X04: Thank you for opening the food firms to us. As you suggested, now the grid plants: a minority stake with oil supply contracts attached. Written this turn. Your bonds stay with us.
+MESSAGE X02: Gold for oil mirrored, and thank you for laying the spur. One note: under the lease, Quessary customs and harbour police keep jurisdiction at the berth. Your army's radar is welcome to share data with us.
+MESSAGE X05: Glad your payroll is back. Quessary is buying your bonds this turn to bring your yield down. Our quiet ties hold.
+MESSAGE X06: Thank you, Milo. With rates rising, keep your debt costs low; if you need a buyer for your bonds, Quessary is here.
+MESSAGE X01: Agreed: same hand, I think. Grain for oil next turn.
+# Turn 10: GDP 98.9bn. First stake in X04 landed (food firms), now going for the grid plants. Buying X05 bonds: four holdings. The index is above its pre-slump high and rates are rising, so the short stays open.
+# Teruna's army is building the spur to its berth. Keeping our jurisdiction firm and staying friendly. Following the winner, X02, without handing over the coast.

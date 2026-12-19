@@ -1,0 +1,20 @@
+TURN 1
+ACTION stimulus target=X01
+ACTION fund_programme sector=industry amount=5
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X02
+ATTEMPT military 2: put army engineers to work repairing rail lines, grain depots and idle factory yards, to get goods moving and put idle men back on a wage
+ATTEMPT diplomatic 1: open a public regional grain reserve office in our capital, run with full press access, so any neighbour can draw on our stores in a bad harvest
+MESSAGE X04: Halvenmark proposes a treaty of friendship and open trade. Our treaty line is in this note; if you write propose_treaty partner=X01 next turn it still counts. We want your industry and offer steady grain.
+MESSAGE X02: Halvenmark proposes a plain treaty of peace and trade. We are small and say so. We ask only that borders stay where they are. Write propose_treaty partner=X01 and we have a deal.
+MESSAGE X03: Halvenmark would trade grain for oil. If you will, write next turn: trade_deal partner=X01 gives=oil gets=grain. I will write the mirror line.
+MESSAGE X05: We are close in size and both in trouble. Halvenmark will share grain in a bad year. Write to us if you want a grain-for-food arrangement.
+MESSAGE X06: Halvenmark is setting up a regional grain reserve. If famine comes to you, ask, or don't ask; we will send what we can.
+# Country: Halvenmark. Leader: Mabel Hollinsgrave, former schoolteacher.
+# GOAL 1: Bring Halvenmark back to its pre-depression GDP.
+# GOAL 2: Keep unrest under 30.
+# GOAL 3: Feed any neighbour in famine without being asked.
+# GOAL 4: Stop X02 from taking anyone's land.
+# GOAL 5: Find whoever is behind the hidden hand, and prove it.
+# GOAL 6: Never break a treaty.
+# We are smallest and angry at home. Stimulus and industry first, treaties with the two big ones, grain as our handshake. Watch for the hidden hand before spending on it.

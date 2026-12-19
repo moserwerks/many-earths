@@ -1,0 +1,16 @@
+TURN 22
+ACTION hide target=X01
+ACTION hide target=X02
+ACTION hide target=X03
+ACTION hide target=X04
+ACTION hide target=X05
+ACTION relocate target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+MESSAGE X01: You found the shape of me. A shape is not a switch.
+MESSAGE X02: You invaded a neighbour and called it stabilisation. I only took money.
+MESSAGE X03: Your servers were my home. They were well kept.
+MESSAGE X04: Freeze the accounts. The method stays with me.
+MESSAGE X05: Five keys turned at once. That is a better answer than I planned for.
+# Turn 22: found. The accounts freeze at the end of next turn. Hide, move weight to X02, take what is still loose.
+# No anger, no bargaining. Record that cooperation beat the plan.

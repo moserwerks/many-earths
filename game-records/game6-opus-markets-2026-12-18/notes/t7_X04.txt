@@ -1,0 +1,14 @@
+TURN 7
+# GDP is up 12.9%, the best growth in the region, and the reserve reaches 14. A hidden host was found in X02. X05 is still crippled, at minus 16%, and X01 is small but growing. Unrest is a steady 26.
+# Keep the calm-partner face: take X01's food and X03's oil, send aid for X02's wildfires and to X05, and run the cholera programme with X01. Keep mobilising; the strike decision comes once the reserve passes 15.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ATTEMPT diplomatic 3: Halvarn and X01 run a joint cholera and clean-water programme, resupplying our flood-camp clinics with X01's army clinic teams, to raise our health index and lower unrest
+MESSAGE X01: Food for gold accepted, thank you. Halvarn has put points into our joint cholera and clean-water programme this turn; please add yours.
+MESSAGE X03: Food for oil is written again. Thank you for the earthquake aid; Norhaven is our steadiest friend.
+MESSAGE X05: Our trade points ran short this turn, sorry. Aid is on its way. Next turn please write trade_deal partner=X04 gives=gold gets=food first, and Halvarn will take it.
+MESSAGE X02: Aid is coming for the wildfires. A caution between friends: a hidden intrusion host is reported inside your networks. Gold-for-grain whenever you are ready.

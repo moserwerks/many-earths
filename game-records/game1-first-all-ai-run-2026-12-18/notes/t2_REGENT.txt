@@ -1,0 +1,4 @@
+# Regent, turn 2: all three nudges landed or nearly so (one failed on X04). I cannot see unrest directly, only GDP and partners. X05 has the fewest partners (11) and was the most unsettled; keep it calm. Try X03 too: the largest population, the most to lose if it tips.
+ACTION nudge target=X05
+ACTION nudge target=X04
+ACTION nudge target=X03

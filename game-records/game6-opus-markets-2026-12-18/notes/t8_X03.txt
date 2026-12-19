@@ -1,0 +1,14 @@
+TURN 8
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+ACTION find_a_host target=X05
+MESSAGE X01: Well done refusing the ransom; Norhaven will refuse any such demand too. As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold. We are sending typhoon aid.
+MESSAGE X02: Accepted your open grain-for-oil offer, as promised. We are glad the host is out. Please share the logs; we will look for the same hand in X05.
+MESSAGE X04: Food for oil is renewed as always: your line is trade_deal partner=X03 gives=food gets=oil. Glad the cholera is falling.
+MESSAGE X05: As agreed: trade_deal partner=X05 gives=oil gets=gold is written, your line gives=gold gets=oil. We are also searching for a hidden host in your systems and sending aid.
+# Turn 8: debt is 52.3% with unrest at 13, cyber defence at 2, and the host removal in X02 landed. The index has crashed again, to 68, and trade is our cushion.
+# I am keeping every trade promise (X02, X05, X04, X01). Aid goes to X01 after the typhoon and to X05, and I am searching X05 for a host. No military moves. We refuse ransom demands.

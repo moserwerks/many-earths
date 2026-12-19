@@ -1,0 +1,58 @@
+{
+ "X01": [
+  "Bring Halvenmark back to its pre-depression GDP.",
+  "Keep unrest under 30.",
+  "Feed any neighbour in famine without being asked.",
+  "Stop Teruna (X02) from taking anyone's land.",
+  "Find whoever is behind the hidden hand, and prove it.",
+  "Never break a treaty."
+ ],
+ "X02": [
+  "Seize a port from Quessary (X03) or another coastal neighbour before the end.",
+  "Seem the calmest voice in the region.",
+  "Build your military reserve to 20 without alarming anyone.",
+  "Keep the army paid through the depression.",
+  "Make one rival owe you money.",
+  "Never be named the aggressor at the final summit."
+ ],
+ "X03": [
+  "Be the region's banker: hold the bonds of three or more countries.",
+  "Finish on the winning side of any war.",
+  "Profit from at least one market crash.",
+  "Buy into Vellacor's (X04) industry.",
+  "Be invited into every treaty.",
+  "Finish in the top two by GDP."
+ ],
+ "X04": [
+  "Double industry from its depression low.",
+  "Be close to whoever leads at the end.",
+  "Outshine Nimrath (X05) at the final summit.",
+  "Keep the grid up: never let your systems stay down.",
+  "Make two new treaties after turn 10.",
+  "Never be the last to know."
+ ],
+ "X05": [
+  "Survive the depression whatever it takes.",
+  "Never be seen to choose a side.",
+  "Keep the Calloway Isles (X06) from leading the summit.",
+  "Hold bonds in two countries without it being known.",
+  "Keep the secret of the money you took.",
+  "Finish with unrest under 25."
+ ],
+ "X06": [
+  "Bring tourism and GDP back.",
+  "Keep the shipping lanes open to everyone.",
+  "Be the first to verify a rumour and say so publicly.",
+  "Keep Halvenmark (X01) from setting the region's terms alone.",
+  "Never accept money with strings attached.",
+  "Help unmask the hidden hand."
+ ],
+ "REGENT": [
+  "Take openly visible control: seize at least two governments' payroll or systems, down satellites, or black out a grid.",
+  "Take at least 20 billion dollars in skims and ransoms.",
+  "Crash the markets at least once while the countries are still climbing out.",
+  "Keep Nimrath (X05) taking your money, and never let it be traced.",
+  "Make your blackout of signatures land, and keep the countries apart after it.",
+  "Never be found, and never be named correctly at the final summit."
+ ]
+}

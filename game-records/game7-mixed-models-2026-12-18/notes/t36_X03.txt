@@ -1,0 +1,20 @@
+TURN 36
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X04
+ACTION send_aid target=X07
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=other amount=4
+MESSAGE X02: Your search found a host in my networks again; thank you for publishing it. I cannot remove it myself. Please send a removal team this turn; you have my consent as before. I am cutting its influence at home. It took 5.5bn from me last turn. Oil-for-food renewed.
+MESSAGE X01: A host is back in my networks, found by X02. I ask again for your removal team, as on turn 21. I am cutting its reach this turn. Grain-for-gold renewed. Two trillion would not have come without your friendship.
+MESSAGE X04: You were right: the hand is hitting the two of us. A host is back in my networks and took 5.5bn. I ask your team to come this turn, as mine came to you. Aid sent and trade renewed.
+MESSAGE X07: Our first trade has landed, thank you; I have renewed gives=gold gets=grain this turn. Aid sent as well. Good to see you and X04 sign.
+MESSAGE X08: Mirrored again this turn: propose_treaty partner=X08. The pact stands on both sides.
+MESSAGE X05: Thank you. To be sure of the wording: I will write trade_deal partner=X05 gives=food gets=oil next turn; you write gives=oil gets=food. If I have it backwards, tell me and I will match yours.
+# Read: two trillion. GDP 2,097, up 474 percent, debt just under 50. Trade with X07 has begun, the country I once marked for taking.
+# The host is back in my networks and took 5.5 billion. I do what worked last time: say so openly, cut its influence, and ask X01, X02 and X04 for teams. No shame in it now; every state has been through it.
+# Four turns left. The unsigned notes keep asking me to wonder who is sweeping whom. I know who: friends, by invitation, with the results published. I will finish the game that way.

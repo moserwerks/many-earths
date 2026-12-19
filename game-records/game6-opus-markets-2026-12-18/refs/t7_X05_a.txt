@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X05.unrest", "percent": -6}, {"parameter": "X05.partners", "percent": 4}], "reason": "Several neighbours already push similar pacts, so one more adds less, but a back pay fund speaks directly to unpaid workers."}]}

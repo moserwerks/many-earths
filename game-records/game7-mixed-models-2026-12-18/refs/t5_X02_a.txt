@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.8", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X02.unrest", "percent": -3}, {"parameter": "X02.cyber_defence", "percent": 5}], "reason": "A second open drill that adds cyber hygiene with banks and councils hardens networks as well as calming towns. A repeat draws less notice than the first."}]}

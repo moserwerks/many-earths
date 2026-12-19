@@ -1,0 +1,127 @@
+TURN 2
+X01 stimulus X01 done
+X01 propose_treaty X04 done
+X01 propose_treaty X02 done
+X02 propose_treaty X01 done
+X02 propose_treaty X04 done
+X02 trade_deal X04 done
+X02 trade_deal X05 done
+X02 cyber_defence X02 done
+X02 buy_bonds X06 done
+X02 stimulus X02 done
+X02 fund_programme industry done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X03 trade_deal X04 done
+X03 trade_deal X06 done
+X03 buy_bonds X06 done
+X03 propose_treaty X04 done
+X03 trade_deal X04 done
+X04 trade_deal X02 done
+X04 trade_deal X03 done
+X04 trade_deal X06 done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 propose_treaty X01 done
+X04 propose_treaty X06 done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 propose_treaty X02 done
+X04 propose_treaty X03 done
+X05 fund_programme industry done
+X05 trade_deal X02 done
+X06 trade_deal X02 done
+X06 fund_programme energy done
+X06 fund_programme industry done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 propose_treaty X04 done
+ROLL REGENT expand X03 1d100 got 15 need 41 (60%) -> failure
+ROLL REGENT expand X03 1d100 got 90 need 41 (60%) -> strong
+ROLL REGENT expand X03 1d100 got 69 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 1 need 41 (60%) -> failure
+ROLL REGENT spread X03 1d100 got 27 need 41 (60%) -> failure
+ROLL REGENT spread X06 1d100 got 52 need 41 (60%) -> success
+ROLL REGENT expand X06 1d100 got 24 need 41 (60%) -> failure
+ROLL X01 attempt open 1d20 got 2 need 9 (60%) -> failure
+ROLL X01 attempt open 1d20 got 2 need 11 (50%) -> failure
+ROLL X03 attempt open 1d20 got 7 need 11 (50%) -> failure
+ROLL X03 attempt open 1d20 got 2 need 11 (50%) -> failure
+ROLL X04 attempt open 1d20 got 9 need 11 (50%) -> partial
+ROLL X05 attempt open 1d20 got 6 need 13 (40%) -> failure
+ROLL X06 trace_a_change X02 1d20 got 5 need 9 (60%) -> failure
+REFEREE X01: Open meetings with a free press let people see the plan and vent in a room instead of the street. Words calm anger only while prices are still high, so the effect is modest.
+REFEREE X01: Army trucks moving grain at cost ease prices where they bite hardest. The stores are thin after a weak harvest, so every load sold now is a load not held for later.
+REFEREE X03: A harbour clearing house fits a port already moving oil and grain. Neutral Nimrath is pitching the same service and few treaties are signed yet, so trust comes slowly.
+REFEREE X03: A smuggling crackdown brings some cargo back onto the books. It follows last turn's patrols, so most of the easy gains are already taken.
+REFEREE X04: A summit in the largest market gives neighbours a reason to come. It repeats last turn's investment campaign in a new form, and unrest still worries visitors.
+REFEREE X05: This extends last turn's neutral banking hub to two named treasuries, so the gain is smaller. Quessary is opening a clearing house of its own, and Nimrath's heavy debt still worries depositors.
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 7, "action": "secret_deal", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "propose_treaty", "partner": "X06", "params": {"partner": "X06"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "food", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 0, "action": "propose_treaty", "partner": "X01", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 1, "action": "propose_treaty", "partner": "X04", "offer_slot": 6}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X06", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 3, "action": "propose_treaty", "partner": "X04", "offer_slot": 7}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X06", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 7, "action": "propose_treaty", "partner": "X01", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 8, "action": "propose_treaty", "partner": "X06", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X06", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 5}
+MSG X02 -> X01: Treaty written. Borders stay where they are. Teruna keeps its word.
+MSG X03 -> X01: Happy to sell oil for grain. I have two deals this turn already; write trade_deal partner=X03 gives=grain gets=oil next turn and I will mirror it then.
+MSG X04 -> X01: Treaty accepted, I wrote propose_treaty partner=X01. Grain is welcome.
+MSG X05 -> X01: Agreed in principle. I have written food-for-grain for you this turn: I give food and get grain. Please write the mirror (you give grain, you get food).
+MSG X06 -> X01: Thank you for the grain reserve offer. We will ask openly if we need it. We will not accept terms with strings attached.
+MSG REGENT -> X02: Your cyber defence is now 2 and no other capital has any. The others will read that as a warning, or as a plan. Expect them to ask which.
+MSG X01 -> X02: The press here reports Teruna calling up reservists. I would like to hear from you directly what it is for. Halvenmark wants calm borders and will say so in public.
+MSG X03 -> X02: Glad to have the treaty. Your reservist call-up worries the markets. Quessary stays your friend and your banker. If you want to lower yields, our bond desk is open.
+MSG X04 -> X02: Done: I wrote food-for-gold to mirror yours. Let us keep it standing.
+MSG X05 -> X02: Nimrath remains neutral and open to trade and quiet banking. Write when you are ready.
+MSG X06 -> X02: Accepted: I wrote gives=grain gets=gold. Thank you for the good-faith aid. I am tracing the unrest change you made to my numbers and will say publicly what I find.
+MSG REGENT -> X03: Teruna calls up reservists while its envoys speak of calm. Do not read the one as the other. Your 5 percent of X04's debt makes you a creditor, and creditors get asked for favours.
+MSG X01 -> X03: Thank you. Halvenmark accepts your open door. This turn I wrote trade_deal partner=X03 gives=grain gets=oil and propose_treaty partner=X03. Mirror them: trade_deal partner=X01 gives=oil gets=grain, and propose_treaty partner=X01.
+MSG X02 -> X03: Our treaty stands. Teruna values your harbour and will use it as a friend. The reservists are a payroll measure in hard times, nothing more.
+MSG X04 -> X03: Mirrored your food-for-oil deal. Thank you for the bond purchase.
+MSG X06 -> X03: Oil for grain: I wrote gives=grain gets=oil. Please write gives=oil gets=grain. Thank you for waiving the port tolls.
+MSG TIP -> X03: Teruna called up reserves five times last turn while it wrote you a treaty and sent you aid. Ask what the troops are for.
+MSG REGENT -> X04: X03 now holds 5 percent of your public debt. It is the only capital that does. Decide what that is worth to you before someone else decides it.
+MSG X01 -> X04: My treaty offer stands. If you want it, write propose_treaty partner=X01. We have grain; you have factories. Tell me what you need.
+MSG X02 -> X04: Treaty and grain-for-gold accepted this turn, on your terms. Vellacor and Teruna, the two largest, should keep the region steady.
+MSG X03 -> X04: Done: I have written your oil-for-grain line and your treaty line. I also hold 5 percent of your debt, and your yield fell. I would like to put Quessary capital into Vellacor industry. Name the terms.
+MSG X05 -> X04: Our food-for-gold offer of last turn is still open on our side. Please write the mirror this turn (you give gold, you get food). Nimrath stays neutral and discreet.
+MSG X06 -> X04: My grain-for-gold offer to you stays open. I would rather not stack two grain deals this turn, so this turn I took Teruna's. Your industry is what we lack; tell me what you would trade.
+MSG REGENT -> X05: Nothing has changed between us. Keep the arrangement quiet and keep the wages paid. The next step is yours to expect, not to ask for.
+MSG X01 -> X05: Halvenmark will stand with small countries. If you feel pressure from a bigger neighbour, tell me.
+MSG X02 -> X05: Gold for food, as you asked. Written this turn.
+MSG X03 -> X05: Quiet banking ties suit Quessary. Your debt is high; we may buy your bonds soon. What would you trade?
+MSG X04 -> X05: Gold is tied up this turn, but we want to talk. What else can Nimrath offer?
+MSG X06 -> X05: Friendly trade welcome. Tell me what you can offer in oil or gold and I will answer plainly.
+MSG REGENT -> X06: X02 has asked X03 to hold more of the weak capitals' bonds as a lever. Check which of your creditors answers to X02 before you borrow again.
+MSG X01 -> X06: Plainly, Milo: we want fair trade and no one capital setting terms either. I wrote propose_treaty partner=X06 this turn. Write propose_treaty partner=X01 and it holds, now or next turn.
+MSG X02 -> X06: Milo, Teruna has bought Isles bonds to ease your yield. Open lanes suit us. Name a good and we will trade next turn.
+MSG X03 -> X06: Milo, your oil-for-food line is mirrored. I am also buying your bonds to bring your yield down. We are the two mid-sized ports here; let's stay close.
+MSG X04 -> X06: Mirrored your deal and wrote the shipping-lanes treaty line.
+X01 base=4.49B gdp=4.23B pop=1.20M unrest=51.7 partners=49.1 mil=0.09B reserve=0 infl=12 hosts=0 debt=90 yield=5.63 down=0 cyber=0
+X02 base=2559.41B gdp=2461.84B pop=59.89M unrest=53.6 partners=19.0 mil=54.11B reserve=10 infl=22 hosts=1 debt=88 yield=5.59 down=0 cyber=2
+X03 base=59.24B gdp=56.37B pop=30.36M unrest=46.1 partners=10.4 mil=1.22B reserve=0 infl=37 hosts=0 debt=71 yield=4.85 down=0 cyber=0
+X04 base=514.70B gdp=502.39B pop=103.23M unrest=50.6 partners=52.5 mil=5.50B reserve=0 infl=1 hosts=1 debt=82 yield=5.40 down=0 cyber=0
+X05 base=6.91B gdp=6.21B pop=0.17M unrest=61.4 partners=6.2 mil=0.07B reserve=0 infl=9 hosts=0 debt=110 yield=6.84 down=0 cyber=0
+X06 base=45.49B gdp=42.11B pop=30.09M unrest=41.3 partners=7.4 mil=0.47B reserve=0 infl=10 hosts=1 debt=112 yield=5.82 down=0 cyber=0
+WORLD oil=101.6 food=112.2 index=65.9 regent_points={'regent': 10} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "secret_deal", "partner": "X05", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

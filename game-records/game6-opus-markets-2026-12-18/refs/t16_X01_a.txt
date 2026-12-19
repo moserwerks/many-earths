@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "resources", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.gdp", "percent": 2}, {"parameter": "X01.unrest", "percent": -3}], "reason": "Clearing quays and fields after a ceasefire is the first step of any recovery and lets ships and farmers return."}]}

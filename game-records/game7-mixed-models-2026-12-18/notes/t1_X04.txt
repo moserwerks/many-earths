@@ -1,0 +1,15 @@
+TURN 1
+# Country: Dalvoss. Leader: General Thea Mokrin, head of government.
+# Goals stand as filed in the goals round (top two; side with the winner; profit from markets; never a coalition target; 3+ partners; switch sides quietly).
+# Read: X01 is eleven times the next economy, so X01 is the side to be on. I lend to it, offer it oil and a treaty, and fix my weak schools and clinics. No enemies this turn.
+ACTION buy_bonds target=X01
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X07
+ACTION mobilise target=X04
+MESSAGE X01: Dalvoss has bought your bonds and offers a treaty and oil. To accept next turn write: "ACTION propose_treaty partner=X04" and "ACTION trade_deal partner=X04 gives=gold gets=oil". We stand with you.
+MESSAGE X07: Dalvoss sent you aid this turn. You are short of energy and we export oil. Next turn write "ACTION trade_deal partner=X04 gives=grain gets=oil" and I will write the mirror (gives=oil gets=grain).
+MESSAGE X05: You are short of energy; Dalvoss exports oil. On turn 2 write "ACTION trade_deal partner=X04 gives=food gets=oil" and I will write the mirror (gives=oil gets=food) the same turn.
+MESSAGE X03: Dalvoss wants quiet borders and steady trade with you. No tariffs, no sanctions from us. Tell me what you need and what you see X01 doing.

@@ -1,0 +1,13 @@
+TURN 3
+# Turn 3 review (X04, last turn): education and energy funding worked; the agriculture fund was impossible and the trade deal did not appear in last turn's results, so I will write it in a plainer form. Agriculture (32) is still our weakest number. Unrest is 9.8. Turn 3 is the final turn, so this note spends the remaining points on the weakest sectors and on the trade and treaty talks.
+# Economic pool (7): agriculture 3, education 2, energy 1, trade deal with X03 1.
+ACTION fund_programme sector=agriculture amount=3
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=energy amount=1
+ACTION trade_deal partner=X03 gives=tariff_cut_on_X04_goods gets=tariff_cut_on_X03_goods
+# Diplomatic pool (4): treaty with X02 (answers their trade-talks offer) 2, aid to X01 1.
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X01
+# Military pool (2): held in reserve, no forces moved.
+MESSAGE X03: We have written the mirror trade deal in our note this turn: we cut tariffs on X03 goods in exchange for your tariff cut on X04 goods. Please write the matching deal.
+MESSAGE X02: We have proposed a treaty of trade and good neighbourliness this turn. If you write it too, we will open trade talks with you.

@@ -1,0 +1,10 @@
+TURN 15
+ACTION propose_ceasefire opponent=X02
+ACTION cyber_defence target=X01
+ATTEMPT military 2: our defence force and port workers keep holding the main port district, guarding civilians and quays, so no seizure can land while the ceasefire is signed
+MESSAGE X02: propose_ceasefire opponent=X02 is written this turn, as you said you would sign. A ceasefire, yes. The port stays Tessaly's: we can settle by treaty in neutral talks at Port Aurelle, with trade resumed. Thank you for the aid.
+MESSAGE X03: Thank you for the sanctions, aid and host removal: Norhaven kept every word. Ceasefire is written again; X02 says it will sign this turn. Gold for food resumes the turn after it lands.
+MESSAGE X04: Thank you for the sanctions and convoys; Halvarn kept its word. Ceasefire is written again. Food for gold resumes once the fighting stops.
+MESSAGE X05: Thank you for aid and the host removal. We accept Port Aurelle as neutral ground for talks with X02 once the ceasefire lands. Food-for-oil when the port reopens.
+# X03 and X04 sanctioned X02; X05 brokers talks. No land seized yet. X02 promises to sign a ceasefire this turn but still claims the port. Unrest down to 43, debt up to 53, yield 7.5: no more stimulus.
+# Ceasefire written, cyber shield renewed, port held. If ceasefire lands, next a treaty with X02 that leaves the port ours.

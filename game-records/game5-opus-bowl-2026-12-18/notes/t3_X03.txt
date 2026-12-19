@@ -1,0 +1,13 @@
+TURN 3
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X05
+ACTION build_infrastructure type=schools location=L1
+ACTION fund_programme sector=education amount=5
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+MESSAGE X02: Accepted: our note holds propose_treaty partner=X02 this turn. Our sympathy over the bank failures. We are offering trade_deal gives=food gets=gold again; to match it, write trade_deal partner=X03 gives=gold gets=food.
+MESSAGE X05: Aid is coming for the cholera outbreak. Next turn I will write propose_treaty partner=X05; please write propose_treaty partner=X03 in the same turn so it lands. Your place on the corridor is assured.
+MESSAGE X01: Thank you for the flood aid and the oil. We are renewing food-for-oil this turn (our line: gives=food gets=oil). Sympathy for the wildfires. I would welcome a treaty with you after X05's.
+MESSAGE X04: Our treaty and trade are working well. Thank you for the flood aid. We will keep oil-for-grain going whenever you want it; write it and tell me, and I will mirror it.
+# Turn 3: Deals with X04 and X01 landed. I am accepting X02's treaty and sending aid to X05 for the cholera. Education is now our weakest sector, so I am building schools and funding education.
+# Note: offer_service and secret_deal now point only to an unsigned party, so I will not touch them. Treaty with X05 next turn, then X01. Still no military moves.

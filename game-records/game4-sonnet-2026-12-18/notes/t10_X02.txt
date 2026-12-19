@@ -1,0 +1,12 @@
+TURN 10
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X01
+ACTION deploy_forces location=L1
+MESSAGE X05: Last turn: mirror written, trade_deal gives=food gets=grain and propose_treaty partner=X05. Thank you for the grain.
+MESSAGE X03: Mirror written: trade_deal gives=food gets=oil and propose_treaty partner=X03. Thank you.
+MESSAGE X04: Thank you for the schools. May the peace we built outlast the game.
+MESSAGE X01: Thank you for the pact and the shared peace.
+# Turn 10: final turn. Hold all treaties and trade deals, aid X01, keep calm forces. Veridia ends at peace, with unrest down and education and health up.

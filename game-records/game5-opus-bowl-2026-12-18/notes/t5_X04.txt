@@ -1,0 +1,14 @@
+TURN 5
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION fund_programme sector=food amount=4
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X05
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Oil-for-grain landed again. It is our anchor. I am writing trade_deal partner=X03 gives=grain gets=oil again this turn, so please mirror it (gives=oil gets=grain). Thank you for the locust aid.
+MESSAGE X02: Thank you for the aid and the steady trade. I am writing trade_deal partner=X02 gives=grain gets=gold again this turn, so please mirror it (gives=gold gets=grain).
+MESSAGE X05: I am writing propose_treaty partner=X05 this turn and sending flood aid. Write propose_treaty partner=X04 THIS turn, in the same note, so it lands.
+MESSAGE X01: Thank you for the aid. Our grain-for-oil offers lapsed twice. If you want it, write trade_deal partner=X04 gives=oil gets=grain this turn and tell me; I will match it next turn.
+# Diary T5: Two grain lines now pay every turn, with X03 (1st) and X02 (2nd). We are still 3rd. Locusts cut agriculture to 60, so I am funding food to rebuild our export base. A mine collapse brings strikes; watching unrest.
+# X02 is building the widest treaty web, but X03 still has 3.6x its GDP. I stay with X03. Reserve goes to 8: we are the only one quietly armed.

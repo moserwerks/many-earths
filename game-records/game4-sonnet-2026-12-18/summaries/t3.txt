@@ -1,0 +1,59 @@
+TURN 3
+X01 trade_deal X05 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 fund_programme industry done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X02 propose_treaty X03 done
+X02 fund_programme education done
+X02 deploy_forces L1 done
+X03 propose_treaty X05 done
+X03 propose_treaty X02 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 fund_programme food done
+X03 fund_programme other done
+X03 build_infrastructure L2 done
+X03 deploy_forces L1 done
+X03 propose_treaty X04 done
+X04 propose_treaty X03 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 build_infrastructure L1 done
+X04 fund_programme industry done
+X04 deploy_forces L2 done
+X04 deploy_forces L1 done
+X05 trade_deal X01 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 build_infrastructure L2 done
+X05 deploy_forces L2 done
+X05 deploy_forces L1 done
+X05 deploy_forces L3 done
+X05 propose_treaty X03 done
+X05 trade_deal X01 done
+ROLL REGENT attempt open 1d100 got 96 need 71 (30%) -> strong
+ROLL REGENT attempt open 1d100 got 1 need 51 (50%) -> failure
+ROLL X01 send_aid X02 1d20 got 3 need 5 (80%) -> partial
+ROLL X04 send_aid X02 1d20 got 11 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 19 need 8 (65%) -> strong
+REFEREE REGENT: Hacking a government hotline and forging two memos is hard and risky; if it lands, both capitals grow suspicious and other partners hesitate.
+REFEREE REGENT: Front-running oil sales through one bribed trader can shave export earnings for a short while before regulators notice.
+REFEREE X05: A second show of force still steadies the home front, but repeated warnings make trading partners uneasy.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 1, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "food"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "propose_treaty", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 5}
+X01 gdp=35.62B unrest=45.0 partners=38.0 mil=1.04B
+X02 gdp=13.04B unrest=20.8 partners=26.1 mil=0.39B
+X03 gdp=311.21B unrest=27.6 partners=25.9 mil=5.97B
+X04 gdp=503.56B unrest=32.7 partners=40.1 mil=5.07B
+X05 gdp=459.43B unrest=38.4 partners=6.9 mil=13.83B
+WORLD oil=80.0 food=99.6

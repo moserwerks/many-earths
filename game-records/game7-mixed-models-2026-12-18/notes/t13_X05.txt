@@ -1,0 +1,12 @@
+TURN 13
+# The hosts found in our networks were removed by X01 and X02, with help from X04. Cyber defence is at 2, so I owe all three thanks and can go back to trade.
+# I am accepting X04's open offer and renewing X08 and X02. X02 said its oil line returns this turn. Debt is 41. One point goes into industry.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=industry amount=1
+MESSAGE X01: Thank you for removing the host from our networks and for the aid. Corvany stays neutral and hopes for peace with X06.
+MESSAGE X02: Thank you for your help with the host. Corvany writes gives=food gets=oil for your returning oil line.
+MESSAGE X04: Thank you for the team and the warning. Corvany accepts your open offer with gives=food gets=oil.
+MESSAGE X08: Corvany writes the mirror trade_deal partner=X08 gives=food gets=grain this turn.
+MESSAGE X07: Thank you for the treaty.

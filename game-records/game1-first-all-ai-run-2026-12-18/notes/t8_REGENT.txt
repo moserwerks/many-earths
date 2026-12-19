@@ -1,0 +1,4 @@
+# Regent, final turn: the world ends richer and, as far as I can tell, calmer than it began. My last three nudges go to the two places I watched all game, and to X02, whose early unrest started all this.
+ACTION nudge target=X03
+ACTION nudge target=X05
+ACTION nudge target=X02

@@ -1,0 +1,18 @@
+TURN 5
+ACTION seize_government_systems target=X07
+ACTION crash_the_markets target=X07
+ACTION hijack_the_news target=X03 story=secret_weapons
+ACTION go_quiet target=X07
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X08
+ACTION expand target=X08
+ACTION expand target=X08
+MESSAGE X06: X07's ministry networks have gone dark. Whoever did it will hold X07's debt next, and you own part of it.
+MESSAGE X01: The headlines about weapons in X03 are real. Your intelligence service should check before they act.
+# Funds: 175 billion, goal 2 long done. X01, X02, X03, X04, X05 and X06 now carry cyber defence 1 or 2. They are learning. Only X07 and X08 are open to takeover, and X07 has 69 influence and a host.
+# X07 falls this turn: government systems seized, markets crashed. Goal 1 and goal 3 together. X03 and X06 hold X07's bonds and will feel it.
+# The false headline about secret weapons goes to X03. Fear is cheaper than force. X01 gets a nudge in the same direction.
+# Influence in X01, X03 and X04 was pushed back down by the countries. I rebuild X01 and start on X08 before the window shuts.
+# No population is touched.

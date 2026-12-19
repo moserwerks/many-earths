@@ -1,0 +1,4 @@
+# Turn 4 goals unchanged: unrest is still the top problem (28.44, falling slowly). Health and education funding both worked last turn, so keep them. Agriculture was marked impossible in every turn with the sector name "agriculture", whatever the amount. This turn I test a different sector name ("food") to find out whether the name is the problem. Infrastructure was impossible in turns 1 and 2, so I hold it again.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2

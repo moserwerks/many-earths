@@ -1,0 +1,16 @@
+TURN 16
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X04
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION trace_a_change target=X04
+MESSAGE X04: As you asked, we are moving to remove the host found in X04 this turn; the move is aimed only at the host. Oil-for-grain is renewed. A major earthquake has hit our capital.
+MESSAGE X01: Thank you for finding the host in X04. We are removing it this turn. We also took a $6.8B unexplained hit, so the hidden hand may be back in X03. Could you search us again? Food-for-oil is renewed.
+MESSAGE X02: Our sympathy for the recession; aid is on its way. Gold-for-food renewed. We took a $6.8B unexplained hit, so please search X03 again if you can. We are removing the host in X04 this turn.
+MESSAGE X05: Aid is coming for the cholera. The irrigation scheme is a fine first act for the commission; X03 supports it fully. The hidden hand has struck us again, so stay watchful.
+# Turn 16: A magnitude 7.4 quake has hit our capital, and a $6.8B unknown loss suggests the Regent is back in X03. I am cutting its influence and asking neighbours to search us, while removing the host X01 found in X04, at X04's request.
+# Aid goes to X05 and X02, and health gets funding to protect people after the quake. Trades renewed.

@@ -1,0 +1,26 @@
+TURN 10
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=health amount=2
+ACTION mobilised_operation target=X06
+ACTION mobilised_operation target=X06
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION send_aid target=X08
+ACTION trace_a_change target=X06
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+MESSAGE X03: My view: X06 invaded a partner of mine while it was blind. I will press X06 until it stops, then sign a ceasefire and keep it small, as you wish. I ask nothing of your pact with X06. Thank you for the aid.
+MESSAGE X04: I agree the hidden hand lit it. Still, X06 crossed the line. Kestria will press X06 hard and short, then offer a ceasefire with terms that keep Moravel safe. Oil for gold renewed.
+MESSAGE X06: Kestria will write a ceasefire with you once your forces have left Moravel and the frontier is secured for good. Until then we cannot trade with an invader.
+MESSAGE X08: Hold on; Kestria is pressing Thessaly Reach. More aid sent. When this ends we will make sure the border is never open to them again.
+MESSAGE X05: Welcome as treaty partners. Kestria wants this war short and the region calm.
+MESSAGE X07: Food for oil matched this turn. Thank you.
+# Turn 10: first strike failed, second landed; intensity 1. Two more mobilised operations now to reach 3, refill reserve to 12 for the seizure next turn.
+# 'Frontier secured for good' is my cover for taking X06 land. Another 158B drain; cut regent influence again.

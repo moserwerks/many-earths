@@ -1,0 +1,13 @@
+TURN 16
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION skim target=X05
+ACTION skim target=X01
+ACTION crash_the_markets target=X03
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION expand target=X04
+MESSAGE X03: You ended a war with sanctions. Markets reward peace briefly. Watch yours.
+# Turn 16: shields everywhere, so take money everywhere. Five skims. The peace rally is a good moment for a crash; put it on X03, the region's new centre.
+# Keep hosts in at least three countries to the end. Spread where I am thinnest.

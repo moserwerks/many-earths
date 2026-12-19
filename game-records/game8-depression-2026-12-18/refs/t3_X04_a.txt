@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X04.7", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X04.industry", "percent": 2}],
+  "reason": "A road show to two named investors follows real growth, which helps. It is the third publicity push in three turns, so each one adds less.",
+  "chain": [{"link": "the fastest growth in the region -> investors have proof to look at -> easier", "push": "up"},
+            {"link": "Quessary already holds Vellacor debt -> it has reason to invest more -> easier", "push": "up"},
+            {"link": "a third campaign in three turns -> diminishing returns -> harder", "push": "strong_down"}]}
+]}

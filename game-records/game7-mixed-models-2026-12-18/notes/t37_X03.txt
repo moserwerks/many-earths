@@ -1,0 +1,21 @@
+TURN 37
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X02
+ACTION send_aid target=X01
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=oil
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=other amount=4
+MESSAGE X01: Mirrored: propose_treaty partner=X01 is in my note, so our pact from turn 2 is renewed. Your team came again when I asked. Thank you. Grain-for-gold renewed and aid sent.
+MESSAGE X02: Your team cleared my networks a second time, and your auditors have my full books. Publish everything. The leaked-files story about my leaders is forged; if the audit finds anything real, print that too. Aid sent, oil-for-food renewed.
+MESSAGE X04: Your team and your aid came the same turn, again. Thank you. Cyber defence is back up. Trade renewed. Thirteen times your starting size: nobody here has built more than Dalvoss.
+MESSAGE X05: As I said: trade_deal partner=X05 gives=food gets=oil is in my note this turn. Mirror with gives=oil gets=food this turn or next and it lands.
+MESSAGE X07: Gold-for-grain renewed again. Three turns of trade between us already; long may it run.
+MESSAGE X06: Grain-for-gold renewed. More than double your low point: I am glad of it, truly, and sorry for my part in that low.
+# Read: GDP 2,401, up 557 percent, debt 49.5, unrest 16.1, the lowest of my time in office. Three teams went into my networks the turn I asked, and X02 is auditing my books in public.
+# A leaked-files story now names my leaders. It is forged, but I notice the hand reaching for the one thing that was once true of me: the private plan. Everything it could have leaked ended on turn 12. I tell X02 to print whatever is real.
+# Three turns left. I renew the pact with X01, try a trade with X05, and keep the rest steady. The reserve is still 20. I will hand it to my successor unused and call that the best use of it.

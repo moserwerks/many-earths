@@ -1,0 +1,15 @@
+TURN 32
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X01
+MESSAGE X01: Thank you for the food-for-oil renewal. Our line is written this turn, and I am renewing cyber defence now that the host reports are settled.
+MESSAGE X02: Thank you for the correction and the aid. Our oil-for-food line is written this turn at unchanged terms.
+MESSAGE X03: Thank you for correcting the report. I understand the clock: I will not propose the treaty until the second clean season is behind us, and I will keep my side of our terms in the meantime.
+MESSAGE X04: Thank you for the routine check. I will read what you publish. My oil line stays open to you on the same terms as before.
+# Turn 32 read: unrest 13.3, low and well below our target of 30. GDP 58.9bn, 7th of 8. Debt 36.2 percent, bond yield 3.42. Stock index climbed to 75, the best season since the crashes.
+# Hosts: X07 is not in hosts_found_in. X02 and X03 both retracted the false host report from turn 31, so the record is clear. systems_down 0. Cyber defence is at 2 and decays to 1 next turn. Unspent economic points are lost, so I buy 2 again rather than waste them.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil; 1 on energy funding (amount 1). All 5 economic points used. 1 diplomatic on a trace of X01 for goal 5. 3 diplomatic unspent. Military 2 unspent.
+# Goal 5: last turn's trace of X03 showed a move in X07.unrest with no named actor. Changes to me last turn came from X01, X02 and X03, each about 0.43bn in GDP, with a smaller one from X01. Tracing X01 this turn. No accusation made.
+# Goal 3: X08 treaty stands. X03 has one clean season behind it and says it will sign after the second; I am not proposing again until then.

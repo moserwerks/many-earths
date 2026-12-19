@@ -1,0 +1,20 @@
+TURN 1
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=energy amount=3
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION offer_service partner=X04
+MESSAGE X04: Our sympathy for the earthquake. We are sending aid this turn without conditions. We would welcome a treaty of friendship and a service exchange. Write the mirror lines next turn and we will match them.
+MESSAGE X05: We are sending drought aid this turn, with no strings attached. We would value your health expertise and would like a lasting partnership. Tell us what trade would help you most.
+MESSAGE X01: We offer food for oil. Our note this turn holds trade_deal gives=food gets=oil. If you write gives=oil gets=food, it goes through, and the offer stays open for one more turn.
+MESSAGE X02: We are the largest economy here and want a calm, open region. We would welcome talks on trade or a treaty. Tell us what you need. We keep the deals we make.
+# Country: the Republic of Veldmark. Head of government: Zuri Brandt.
+# GOAL 1: Lead the region by example: open, fair and prosperous.
+# GOAL 2: Keep the peace among the other countries, and broker ceasefires.
+# GOAL 3: Grow our economy and keep our rank as the largest.
+# GOAL 4: Keep our people safe and unrest low through hard times.
+# GOAL 5: Answer aggression firmly, but never strike first.
+# GOAL 6: Build trust so others bring their disputes to us.
+# Turn 1: We are big but poor per person, and unrest is rising. I am funding health and energy, our weakest sectors, and building power. Aid goes to X04 and X05 after their disasters, to build goodwill. No military moves: we will not strike first.

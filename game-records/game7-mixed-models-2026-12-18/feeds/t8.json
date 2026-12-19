@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Prices surge in Dalvoss as its new oil terminal plan stalls", "source": "Markets Desk",
+   "effects": [{"parameter": "X04.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Ostmere and Dalvoss investigators both report a hidden host inside Moravel's networks", "source": "Cyber Watch"},
+  {"text": "Kestria's search of Varunel's networks finds faint traces, nothing confirmed", "source": "Cyber Watch"},
+  {"text": "Varunel pulls back from Amberlee's border; new treaties signed across the region", "source": "Diplomatic Desk"},
+  {"text": "Stock index recovers to 92 after last turn's plunge; Amberlee yields ease", "source": "Markets Desk"},
+  {"text": "Kestria's economy passes 5,000bn, still carrying the heaviest debt load in the world", "source": "Markets Desk"},
+  {"text": "Local man checks router for the hidden hand, finds only his neighbour's cat videos", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

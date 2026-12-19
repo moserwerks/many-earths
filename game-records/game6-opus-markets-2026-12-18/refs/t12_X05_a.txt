@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X05.gdp", "percent": 2.5}, {"parameter": "X05.partners", "percent": 2}], "reason": "Selling fuel to a neighbour whose refinery burned is good timing, and long-term purchase terms give a small exporter steady income."}]}

@@ -1,0 +1,8 @@
+TURN 5
+ATTEMPT regent 2: Buy a controlling stake in X05's biggest television network through shell companies and run a nightly series on how X04 is encircling Karvalen, so X05's public demands its government act.
+ATTEMPT regent 1: Quietly short X04's currency through offshore funds the day its export figures come out, so its markets wobble.
+MESSAGE X05: Six partners. Six. X04 has forty-five and is buying the world with your grain money. Encirclement is a slow war. Sanctions are the answer a strong nation gives.
+MESSAGE X04: X05's generals rehearse taking the L2 lanes every turn. Their parades are rehearsals. Act before they do.
+MESSAGE X02: Your conference failed because X05 was never going to come. Isolate them with sanctions and the peace will follow.
+MESSAGE X01: X05 pays in grain but is about to be cut off by everyone. Get your gold out while you can.
+# Regent turn 5. Everyone is too polite. Isolated X05 is the pressure point: feed its public an encirclement story and push the others to sanction it.

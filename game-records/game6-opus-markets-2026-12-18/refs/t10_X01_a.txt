@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.4", "possible": true, "desk": "security", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X01.unrest", "percent": -2}, {"parameter": "X01.education", "percent": 1}], "reason": "Offline payroll backups and patching help, but with the shield down a determined intruder may already be inside, and this is the third such sweep."}]}

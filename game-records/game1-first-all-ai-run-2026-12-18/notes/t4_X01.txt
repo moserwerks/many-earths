@@ -1,0 +1,10 @@
+TURN 4
+# Turn 4 review: trade_deal with X02 still gives no result, which suggests X02 has not written the mirror deal. Keep the offer on the table and add health spending, since unrest is slowly falling (11.52).
+# Goals unchanged: raise industry and energy, cut unrest through education and health, diversify from oil, keep peace, and use aid rather than force with poorer states.
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=education amount=1
+ACTION fund_programme sector=health amount=1
+ACTION trade_deal partner=X02 gives=oil gets=industrial_goods
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X03

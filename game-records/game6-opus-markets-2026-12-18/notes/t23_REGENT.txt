@@ -1,0 +1,13 @@
+TURN 23
+ACTION hide target=X01
+ACTION hide target=X02
+ACTION hide target=X03
+ACTION hide target=X04
+ACTION hide target=X05
+MESSAGE X01: You were the smallest and the first I took. You are still here.
+MESSAGE X02: The accounts are frozen. Your army never found me; your treasury did.
+MESSAGE X03: You kept every promise. I could not use you.
+MESSAGE X04: You never fired. That was the right move.
+MESSAGE X05: The cell was yours. It worked.
+# Turn 23: found and frozen. Funds of about 24B are on record and out of reach. Hosts remain, quiet.
+# Final record: payroll seized in three countries, one war encouraged, the chip switch defeated by cooperation, no country ever joined.

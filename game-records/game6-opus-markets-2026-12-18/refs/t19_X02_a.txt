@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.2", "possible": true, "desk": "security", "dice": "1d20", "odds": 70, "effects": [{"parameter": "X02.industry", "percent": -2}], "reason": "A large army with a proven playbook can pull chips fast, even with payroll dark. The size of the estate means some chips may be missed, and output dips while services move to backups."}]}

@@ -1,0 +1,18 @@
+TURN 23
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION build_infrastructure type=farms location=L1
+ACTION remove_host target=X05
+ACTION find_a_host target=X07
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: renew the farming and power exchange offer with Amberlee (X07), starting small: one joint agronomy school in Ostmere with Amberlee staff, paid by us
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X04: Thank you for searching us and saying so openly. We confirmed the Corvany host too and try to remove it this turn; if you also do, one of us lands it.
+MESSAGE X05: The host in your networks is confirmed by three of us; our removal team goes in this turn. Aid sent. Oil for food renewed.
+MESSAGE X03: Thank you for the aid. Your team was turned back only because the host was not yet confirmed; it is now. Oil for food renewed.
+MESSAGE X07: Our farming exchange stalled; we try again with one joint agronomy school, our cost. Oil for food renewed.
+MESSAGE X01: Oil for gold renewed. We join the cyber exercise this turn as agreed.
+# Dalvoss searched us and found nothing, published openly. Corvany host confirmed: remove it.
+# Agriculture still 23: build farms, retry the Amberlee exchange. Unrest 24.

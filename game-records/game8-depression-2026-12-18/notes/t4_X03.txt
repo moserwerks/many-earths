@@ -1,0 +1,14 @@
+TURN 4
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION short_the_market target=X03
+ATTEMPT economic 2: Quessary's sovereign fund takes minority equity stakes in Vellacor (X04) factories and rail, invited on open terms by Vellacor, giving us dividends and a share of its industry
+ACTION propose_treaty partner=X06
+ACTION trace_a_change target=X02
+ACTION mobilise target=X03
+MESSAGE X04: Details: Quessary's fund takes minority stakes in your factories and rail on open terms, as you invited. I have written the move this turn. Settle your strikers and we both earn.
+MESSAGE X02: Oil for gold mirrored. Glad the reserves are building roads. Quessary remains your harbour and your creditor.
+MESSAGE X06: Milo, I have written a treaty with you this turn: mirror propose_treaty partner=X03. I am skipping the grain renewal this turn because the oil glut is cutting prices. Back to it next turn.
+MESSAGE X05: Understood, and kept quiet. Thank you for holding our paper. Oil for gold whenever you like: write gives=gold gets=oil and I will mirror it.
+MESSAGE X01: Thanks for the relief work in the Isles. Grain renewal next turn; this turn our oil goes to gold.
+# Turn 4: the index is up nearly 50 percent in three turns and street anger is everywhere, so I am shorting for a pullback (goal 3). Buying into Vellacor's industry by invitation (goal 4). A treaty with X06 would complete my set.
+# An unknown hand took 1.1bn off our GDP. Tracing it via X02, the likeliest suspect. Reserve to 2.

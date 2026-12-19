@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X05.2", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X05.partners", "percent": 2}],
+  "reason": "This extends last turn's neutral banking hub to two named treasuries, so the gain is smaller. Quessary is opening a clearing house of its own, and Nimrath's heavy debt still worries depositors.",
+  "chain": [{"link": "the banking hub opened last turn -> a second push adds less -> harder", "push": "down"},
+            {"link": "Quessary is opening a rival clearing house -> treasuries can choose -> harder", "push": "down"},
+            {"link": "savers in a depression want discreet vaults -> some still come -> easier", "push": "up"}]}
+]}

@@ -1,0 +1,14 @@
+TURN 2
+# The treaty with X03 is sealed. The deal and treaty with X02 missed, but X02 is open to a treaty now. X01 and X05 both want trade, and the reserve stands at 2.
+# Stay the calm partner: renew the X02 treaty, sign with X01, and open food trade with X05 and X01. Mobilise quietly again. X01 is the weakest and still hurt by the hurricane, so keep it close and grateful for now.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X01
+MESSAGE X02: Thank you for the aid. Halvarn has written propose_treaty partner=X02 again this turn. Please write propose_treaty partner=X04 so it is sealed, and our grain-for-gold offer still stands.
+MESSAGE X01: Gladly. Halvarn wrote propose_treaty partner=X01 and trade_deal partner=X01 gives=gold gets=food. Mirror them with propose_treaty partner=X04 and trade_deal partner=X04 gives=food gets=gold.
+MESSAGE X05: Agreed on open sea lanes and zero tariffs. Halvarn wrote trade_deal partner=X05 gives=gold gets=food. Mirror it with trade_deal partner=X04 gives=food gets=gold. Sorry to hear of your bank troubles.
+MESSAGE X03: Our treaty is sealed, and Halvarn keeps its word too. We are open to a trade deal next turn. Name the goods and we will write the line.

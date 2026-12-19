@@ -1,0 +1,4 @@
+# REGENT DIARY: My first whisper was wrong within the hour: every country wrote to X03. Lesson: say less. X02 and X03 offered each other the same deal in mirror. Let them find that out.
+MESSAGE X02: X03 got four letters last turn. Yours was one of them. Make sure yours is the one it answers.
+ACTION nudge target=X02
+ACTION nudge target=X03

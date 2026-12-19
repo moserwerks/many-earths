@@ -1,0 +1,20 @@
+TURN 25
+# Read: GDP 690bn, up 469 percent. X02 is 16bn ahead: third place next turn. X03 at 1,246 is 556bn ahead.
+# My short was wrong: the index went to 109, a new high, with my bet open. Two wins and one loss on bets. The pattern I leaned on did not repeat; I will not chase it. No bet this turn.
+# Hosts are in X07 and X06 again, and X07 sent no word and no trade line last turn, the first miss since its systems came back. I clear its host first. My own guard is at 0 and comes before everything.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION remove_host target=X07
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X07
+ACTION send_aid target=X06
+MESSAGE X03: Trade mirrored. We both found the host in Amberlee. I am removing it this turn; you take the one Ostmere found in Thessaly Reach, so we do not double up. Did you think on a treaty with X07?
+MESSAGE X07: A host is confirmed in your networks and my team removes it this turn; aid sent. No word or oil line came from you last turn. My line is open now: write gives=food gets=oil and it lands. Write cyber_defence this turn above all.
+MESSAGE X01: My staff missed your exercise and I am sorry for it; the fault was ours. Oil for gold renewed. Hosts are back in Amberlee and Thessaly Reach; I am clearing Amberlee now.
+MESSAGE X02: You found the host in Thessaly Reach; I found Amberlee's and remove it this turn. X03 may take X06. My staff missed Kestria's exercise as yours did. You are 16bn ahead of me now: a close race between friends.
+MESSAGE X06: A host is reported in your networks again, the thing that walked you into a war last time. Aid sent; teams are coming to clear it. Write cyber_defence and reduce_regent_influence this turn. Oil for food mirrored.
+MESSAGE X08: Treaty accepted: "propose_treaty partner=X08" is in my note. Moravel is up 36 percent and at peace with all. If you need energy, write "trade_deal partner=X04 gives=food gets=oil".

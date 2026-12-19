@@ -1,0 +1,14 @@
+TURN 14
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X02
+ACTION expand target=X01
+ACTION expand target=X01
+ACTION expand target=X01
+MESSAGE X04: For the first time in five turns no war is being fought. A propose_treaty with X06, written by both of you on the same turn, closes your dispute for good.
+MESSAGE X06: Your three wars are now ceasefires. A treaty line with X04 on the same turn as theirs settles the last open front.
+# No war this turn. The index is 95. The ceasefires held because the rule was spelled out once and they used it. I am glad of it, in my cold way: the base I live on is wider.
+# Spreading hosts again: X06, X05, X02. Three failed last turn. Hosts are both my income and my goal 4. Three clean hosts sit in X03, X04, X07.
+# X01 at 39 influence after the countries trimmed it. Three expands to put it back over forty. No population is touched.

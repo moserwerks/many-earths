@@ -1,0 +1,14 @@
+TURN 19
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION remove_host target=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X02
+ACTION send_aid target=X03
+MESSAGE X01: As promised, gold-for-oil is written this turn (gives=gold gets=oil). A host is listed in your country; we move to remove it now. Aid on its way after the quake.
+MESSAGE X04: Sorry for the drought and dust storms; aid on its way. Our trade points go to oil and food this turn; gold-for-grain again next turn.
+MESSAGE X02: Food-for-gold written again. Aid on its way for the flu.
+MESSAGE X03: Glad we cleared your host together. Aid for the flu is on its way, and our doctors are ready.
+# Diary T19: Keeping my word to X01 on oil matters more now than squeezing grain. Clearing the host in X01 closes the circle: the neighbour we struck is now one we defend.
+# One turn left. End as the small friend everyone helped and who helped back.

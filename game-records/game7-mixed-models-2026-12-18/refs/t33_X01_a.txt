@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.8", "possible": true, "desk": "resources", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.agriculture", "percent": 3}], "reason": "Army engineers on irrigation, farm roads and storage is a sound and buildable plan, and the first time Kestria has tried it."}]}

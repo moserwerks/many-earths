@@ -1,0 +1,7 @@
+TURN 3
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X01
+MESSAGE X01: Our treaty offer from last turn was not mirrored, so it lapsed. We are offering it again. Moravel will back the country that leads on GDP, and we will write the matching treaty line this turn if you do. Your bond yield has reached 5 percent and your rating has dropped to BB, so we urge caution with new debt.
+# Standings: we are now 8th of 8 by GDP (22.2bn), and the stock index fell 11 percent, so every economy is weaker. X01 is still first at 4,121bn and our clear backer. The treaty did not mirror last turn, so I am re-offering it.
+# Our debt is 75 percent of GDP and our yield 4.05 percent. X03 added 45m to our GDP last turn; I will trace that change next turn if the diplomatic pool allows.
+# Plan: keep health spending going (our weakest sector, 38), hold the X01 treaty offer, and stay out of bond trades while the index is falling.

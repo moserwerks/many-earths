@@ -1,0 +1,4 @@
+# Turn 5 goals unchanged: unrest is still the top problem (24.82, falling about 1.5 points a turn). The sector name "food" worked last turn (all three programmes automatic, agriculture up to 27.65), so I keep it. Health and education keep rising, so I keep funding them too. Energy (59) is still flat; infrastructure has been impossible in every turn so far, so I hold it again this turn.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2

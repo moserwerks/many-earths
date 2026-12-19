@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.9", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X04.unrest", "percent": -2}], "reason": "A public sweep of the ministries reassures the people. Cyber defence is bought only by its own action, so this lowers unrest only; it cannot remove the host."}]}

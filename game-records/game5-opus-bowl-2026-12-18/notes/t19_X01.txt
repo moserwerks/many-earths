@@ -1,0 +1,11 @@
+TURN 19
+ACTION reduce_regent_influence target=X01
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X02
+MESSAGE X02: Thank you for checking us. Your search found a host in X01. We are cutting its influence at home this turn, at real cost. That is why our oil trade pauses this one turn.
+MESSAGE X03: Glad X02 cleared your host. One has now been found in X01, and we are cutting it out. Food-for-oil resumes next turn.
+MESSAGE X04: Aid is coming for the drought and dust storms. Grain-for-oil resumes next turn; our economic points go to clearing a host at home.
+MESSAGE X05: We are searching your networks again and acting against any host there. The valleys must stay at peace.
+# Turn 19: A host was found inside X01 itself. It is the same hand that pushed X05 to war, so we spend our trade points cutting its influence rather than risk a planted crisis in the final years. We also search and sweep X05. One turn left.

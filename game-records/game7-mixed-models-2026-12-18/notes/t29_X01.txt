@@ -1,0 +1,22 @@
+TURN 29
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION build_infrastructure type=farms location=L1
+ATTEMPT economic 1: list Kestria's state energy buyer as founding member of Dalvoss's regional oil exchange, keeping our word and giving the exchange the volume it needs
+ACTION remove_host target=X05
+ACTION remove_host target=X07
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X05
+ACTION send_aid target=X04
+MESSAGE X04: As promised, Kestria lists on your oil exchange this turn as founding member. Oil for gold renewed, aid sent. An unsigned note claims you and X03 plan to dump our bonds; I discard it, as always.
+MESSAGE X03: Thank you for joining the pledge and for clearing X06. Forged letters are going round again; I believe none of them. Grain for gold renewed.
+MESSAGE X02: Your open ledger is a fine example; Kestria will match its spirit. Oil for gold renewed.
+MESSAGE X05: Your networks show a host again; our team goes in this turn, with aid.
+MESSAGE X07: Our team goes into your networks this turn. Food for oil renewed.
+MESSAGE X08: Treaty mirrored this turn.
+# Turn 29: a third crash, but I hold 9,113bn. Another planted note against X03 and X04; ignore, and say so to them, which builds trust.
+# Keep word to X04 on the exchange. Reserve 20, untouched since the war.

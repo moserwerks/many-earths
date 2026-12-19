@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Varunel and Thessaly Reach sign a ceasefire; only Kestria still fights", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Kestria takes a strip of Thessaly Reach's border; several towns change hands", "source": "Diplomatic Desk"},
+  {"text": "Kestria's bond yield jumps near eight percent as its war debt mounts", "source": "Markets Desk"},
+  {"text": "Thessaly Reach's bond yield nears ten percent", "source": "Markets Desk"},
+  {"text": "Kestria's team clears the hidden host from Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Stock index rebounds to 89 as two ceasefires hold", "source": "Markets Desk"},
+  {"text": "Border town wakes up in a new country, asks whether its library fines carry over", "source": "comedysite.fake", "satire": true}
+ ]}

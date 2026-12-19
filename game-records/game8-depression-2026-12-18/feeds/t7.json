@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Drought warning across Nimrath's valleys as winter rains fail; farm bureaus estimate a third of the spring sowing at risk", "source": "Wire",
+   "effects": [{"parameter": "X05.agriculture", "percent": -4}, {"parameter": "X05.unrest", "percent": 2}],
+   "chain": ["winter rains fail in the valleys -> sowing is delayed and wells run low", "the food surplus Nimrath sells abroad shrinks -> worry at home rises"]}
+ ],
+ "headlines": [
+  {"text": "Quessary's offices reopen after the blackout; payroll resumes", "source": "Wire"},
+  {"text": "Markets recover part of the crash losses", "source": "Markets Desk"},
+  {"text": "Teruna offers to pay Quessary's wages in return for a century-long berth lease; Quessary has not answered", "source": "Wire"},
+  {"text": "Five capitals raise cyber defences after the Quessary blackout", "source": "Wire"}
+ ],
+ "letters": [
+  {"writer": "TIP", "to": "X06", "text": "A hidden presence in the Isles' networks grew sharply last turn. Your new cyber defence came late. Look before your payroll is next."}
+ ]}

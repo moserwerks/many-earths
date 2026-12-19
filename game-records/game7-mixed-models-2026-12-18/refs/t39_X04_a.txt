@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.12", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.unrest", "percent": -2}], "reason": "Cyber defence is bought only through its own action, so the sweep is ruled on public calm. Removal of the host is the removal action's job."}]}

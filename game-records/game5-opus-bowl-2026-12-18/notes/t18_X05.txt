@@ -1,0 +1,14 @@
+TURN 18
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION remove_host target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+MESSAGE X03: A host is listed in your country again; we move to remove it this turn, as you helped us. Seed for the valley farms would be most welcome. Aid on its way after the port explosion.
+MESSAGE X01: Thank you. This turn our trade points are held by food and grain at record prices; oil for gold next turn, we will write gives=gold gets=oil. Aid on its way for the blizzards.
+MESSAGE X02: Food-for-gold written again. Sorry for the cyclone; aid is on its way.
+MESSAGE X04: Gold-for-grain written again. Sorry for the second locust swarm; aid on its way.
+# Diary T18: Another dam failure at home, but trade and aid hold unrest near 30. Using our idle military points to clear the host in X03 repays the help we got and keeps us the trusted small neighbour.
+# Two turns left: keep the food lines open, stay friendly, end the game standing.

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.2", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X01.unrest", "percent": -4}, {"parameter": "X01.partners", "percent": 2}], "reason": "A small force dug in around its capital and port can protect civilians and steady the public, and a defender on home ground is hard to dislodge quickly."}]}

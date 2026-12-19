@@ -1,0 +1,9 @@
+{"rulings": [
+ {"id": "X03.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X03.partners", "percent": 2}],
+  "reason": "Recapitalising flu-hit food firms is a fair use of a fund, but Vellacor has said it will not sign away ownership and wrote no matching line. The offer is noticed; no stake changes hands.",
+  "chain": [{"link": "no matching line, and the partner says it will not sell ownership -> nothing is signed -> harder", "push": "down"},
+            {"link": "the flu has left the food firms short of cash -> they need capital -> easier", "push": "up"},
+            {"link": "the fourth stake offer to the same partner -> diminishing returns -> harder", "push": "down"},
+            {"link": "Quessary's harbour already handles the partner's imports -> a working tie -> easier", "push": "up"}]}
+]}

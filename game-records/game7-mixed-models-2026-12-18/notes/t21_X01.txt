@@ -1,0 +1,21 @@
+TURN 21
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X03
+ATTEMPT diplomatic 2: join Ostmere's health and schools exchange, sending Kestrian doctors and teachers in return for Ostmere's industrial engineers, to lift Kestria's industry and Ostmere's health
+ACTION send_aid target=X03
+ACTION send_aid target=X07
+MESSAGE X02: Yes to the exchange: our doctors and teachers for your engineers, starting this turn. Oil for gold renewed.
+MESSAGE X03: Ostmere found a hidden host in your networks. Kestria sends a team to remove it this turn, as friends do. Grain for gold renewed, aid sent.
+MESSAGE X04: Thank you for the clean bill. Oil for gold renewed. Sorry your oil exchange did not draw listings; we would list with you if you try again.
+MESSAGE X07: Thank you for keeping your word; food for oil renewed, and aid sent.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X08: Peace holds. Thank you, Moravel.
+# Turn 21: 7,629bn, unrest 31, every number improving. A host turned up in X03, which explains its closed networks; I help remove it, which earns trust and a look inside.
+# Industry is my weak sector; the Ostmere exchange is a cheap fix.

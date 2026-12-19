@@ -1,0 +1,9 @@
+TURN 7
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X06
+MESSAGE X05: Understood. We will hold our grain-for-food line and not re-write it this turn. The mirror you sent last turn is the one that counts.
+MESSAGE X06: Thank you for the friendly aid and the trade interest. We propose a treaty of non-interference now (propose_treaty partner=X06). If you write the matching treaty line this turn, it counts for both of us, and we are open to a trade line after that.
+# Standings: X01 leads at 4,654bn, but savers are queuing at its banks and its rating has dropped to BB-level talk. We are now 7th of 8 (24.1bn) with growth of 6.7 percent since the start, and X07 is 8th.
+# Our trade with X05 went through, so we keep 14.8 partners. Health is 44 with the programme. Debt 67 percent, yield 3.71 percent.
+# The stock index fell to 85 and X07's bond yield jumped above 5 percent. I am not shorting or buying bonds into a fall that may reverse, but I will watch X01's position closely since it is the country I back.
+# Next turn: check X06's treaty answer, and keep the X05 line on hold as requested.

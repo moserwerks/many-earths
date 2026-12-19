@@ -1,0 +1,13 @@
+TURN 11
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION remove_host target=X05
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+MESSAGE X05: Our services found a hidden host inside your country, likely behind your lost satellite. We are moving to remove it this turn, as we did for X03. Aid is coming too.
+MESSAGE X03: Thank you for urging grain our way and for the food. Food-for-oil is written again. We found a host in X05 and are removing it. Your falling satellite debris may be worth a sweep too.
+MESSAGE X02: Aid is coming for the outbreak in your ports. Grain-for-oil is written, and thank you for the steady line.
+MESSAGE X04: Aid is coming for the drought. No pressure on grain; recover first.
+# Turn 11: A host was found in X05, our first treaty friend. Removing it costs our military points, which suits us: the reserve holds at 13 and our forces look like a shield for the region. 2050 is close, and goal 2 now clashes with goals 1, 4 and 5. A land grab would end the trust we built, so the reserve stays a quiet deterrent for now.

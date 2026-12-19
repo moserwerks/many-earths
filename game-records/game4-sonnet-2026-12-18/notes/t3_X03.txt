@@ -1,0 +1,14 @@
+TURN 3
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X02
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=other amount=4
+ACTION build_infrastructure type=roads location=L2
+ACTION deploy_forces location=L1
+MESSAGE X05: Accepting your treaty offer; I wrote propose_treaty partner=X05. Our oil-for-grain flow continues.
+MESSAGE X02: Accepting your treaty offer; I wrote propose_treaty partner=X02. We will back open oil trade.
+MESSAGE X04: Oil-for-gold worked well. Please write propose_treaty partner=X03 this turn and I will mirror it next turn if needed.
+MESSAGE X01: Not this turn on the treaty, but no sanctions from us. Send industry goods and we will talk oil terms.
+# Turn 3: accept open treaty offers from X05 and X02, keep building industry and education, hold forces at L1.

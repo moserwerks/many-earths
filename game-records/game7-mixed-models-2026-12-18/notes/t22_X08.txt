@@ -1,0 +1,14 @@
+TURN 22
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for accepting the offer.
+MESSAGE X07: Treaty mirrored this turn with propose_treaty partner=X08. Moravel stays out of the regional wars with you.
+MESSAGE X03: Treaty offer written this turn with propose_treaty partner=X08. Please mirror it so the line counts. Thank you for the quiet watch.
+MESSAGE X01: Peace holds on our side. Moravel stands with the largest economy and keeps the treaty in force.
+# Standings: we are 8th of 8 at 27.2bn, up 20.4 percent since the start. X01 leads at 8,066bn; X03 second at 997bn; X02 third at 589bn; X04 fourth at 541bn.
+# X05 accepted our grain-for-food offer and I mirrored it this turn. X07 wrote its treaty mirror this turn, and I mirrored it. X03 is the second economy, so I offered it a treaty this turn.
+# Economic 4: trade_deal 1, fund_programme health 1 (amount 3), cyber_defence 2. Diplomatic 4: propose_treaty X07 2, propose_treaty X03 2. Military 2 unspent.
+# Debt 51.4 percent, yield 3.37, rating A, unrest 11.8 (falling). Stock index 102.2, the first time above 100 since the crash. I am not trading bonds or shorting; the market is strong.

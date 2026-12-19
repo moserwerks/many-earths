@@ -1,0 +1,19 @@
+TURN 13
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=other amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X04
+ATTEMPT military 2: Army engineers repair Quessary's typhoon-damaged cranes and berths at Teruna's cost, working under Quessary's harbour authority
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: Hand Teruna's full network logs to Halvenmark's open summit, publicly, and propose a standing regional intruder watch with shared alerts
+MESSAGE X01: Teruna gives the summit its full logs, not a summary. An unsigned letter urged us to hide them; that tells you who fears a shared watch. Search us freely.
+MESSAGE X03: The typhoon hit your harbour. Our engineers will mend cranes and berths at our cost, under your harbour authority. We try again to clear the hosts in Quessary. Gold for oil renewed.
+MESSAGE X04: A story says Vellacor builds banned weapons. It comes from nowhere I trust. I ignore it. We try to clear the host in Vellacor again. Food for gold renewed.
+MESSAGE X06: The berth stays open to all ships. Grain for gold renewed.
+MESSAGE X05: Ready for gold-for-food when you are.
+# Hosts return to Teruna, Quessary, Vellacor. Keep clearing; give the summit everything. Openness is the calm man's weapon.
+# Quessary's harbour is hurt. Mend it with our hands: the berth stays ours, and gratitude is a kind of debt.

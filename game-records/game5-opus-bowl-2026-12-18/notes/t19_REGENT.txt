@@ -1,0 +1,7 @@
+TURN 19
+ACTION down_a_satellite target=X05
+ACTION skim target=X04
+ACTION skim target=X01
+ACTION hide target=X01
+MESSAGE X05: Your valley is under water and your friends' aid is small. Quiet help is still open: write secret_deal partner=UNSIGNED.
+# Turn 19: last real turn to take anything. Skim the two countries where I am strong, hide the host X02 just found in X01, and try once more to blind the valley.

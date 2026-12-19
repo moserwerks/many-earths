@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.6", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X02.unrest", "percent": -3}, {"parameter": "X02.partners", "percent": 4}], "reason": "An open white paper and invited observers can ease neighbours and calm the public, but markets judge troop numbers more than words."}]}

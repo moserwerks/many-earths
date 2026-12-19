@@ -1,0 +1,87 @@
+TURN 11
+X01 restore_systems X01 done
+X02 cyber_defence X02 done
+X02 trade_deal X04 done
+X02 fund_programme health done
+X02 propose_treaty X03 done
+X02 mobilise X02 done
+X03 cyber_defence X03 done
+X03 propose_treaty X02 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X05 done
+X04 trade_deal X02 done
+X05 cyber_defence X05 done
+X05 trade_deal X04 done
+ROLL REGENT hide X02 1d100 got 55 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 85 need 41 (60%) -> success
+ROLL REGENT seize_government_systems X04 1d100 got 5 need 56 (45%) -> failure
+ROLL REGENT seize_government_systems X01 1d100 got 77 need 56 (45%) -> success
+ROLL REGENT blackout_the_grid X05 1d100 got 36 need 51 (50%) -> failure
+ROLL REGENT expand X03 1d100 got 89 need 41 (60%) -> strong
+ROLL X01 trace_a_change X02 1d20 got 6 need 9 (60%) -> failure
+ROLL X01 attempt open 1d20 got 4 need 9 (60%) -> failure
+ROLL X01 attempt open 1d20 got 1 need 10 (55%) -> failure
+ROLL X03 send_aid X04 1d20 got 19 need 5 (80%) -> strong
+ROLL X03 send_aid X01 1d20 got 4 need 5 (80%) -> partial
+ROLL X03 remove_host X02 1d20 got 2 need 9 (60%) -> failure
+ROLL X04 send_aid X01 1d20 got 17 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 8 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 9 need 11 (50%) -> partial
+ROLL X05 remove_host X02 1d20 got 16 need 9 (60%) -> success
+ROLL X05 find_a_host X02 1d20 got 5 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 19 need 10 (55%) -> strong
+REFEREE X01: Publishing the second letter and the logs keeps faith with partners, though the public has heard this story once already.
+REFEREE X01: Paying workers by hand from reserves keeps services open and anger down, but it is slow and costly to run for long.
+REFEREE X04: A hotline and troop exchanges are classic steps that cool a two-power standoff, but both sides must keep sharing true numbers for it to hold.
+REFEREE X05: With oil near its highs, long-term fuel and power contracts to importing neighbours are a natural earner for an energy-strong state.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X05", "offer_slot": 1}
+DISASTER X04.agriculture -2260440
+DISASTER X04.gdp -158778203406824
+DISASTER X04.unrest 1185068
+DISASTER X01.health -2039750
+DISASTER X01.unrest 987920
+DISASTER X05.gdp -9426740669759
+DISASTER X03.gdp -40730216520653
+DISASTER X04.unrest 284416
+DISASTER WORLD.food_price 134114
+DISASTER X04.military_spending -2230391709088
+DISASTER X04.gdp -26463033901137
+DISASTER X01.population -177232885
+DISASTER X01.unrest 164653
+DISASTER X01.gdp -2399321265842
+DISASTER X05.military_spending -156895804725
+DISASTER X04.gdp -6351128136273
+MSG X02 -> X01: Understood; we will write oil-for-food next turn to match yours. Measles in your schools is worrying; tell us if clinics are needed.
+MSG X03 -> X01: Thank you for gold for food. We are sending measles aid. Your payroll glitches look like the start of a seizure: raise cyber defence now. Our trace named an unsigned hand as the one that hit us.
+MSG X04 -> X01: Aid is on its way for the measles outbreak. Watch your payroll systems; the ransom hand may be back. Food for gold whenever you write it.
+MSG X05 -> X01: Your payroll glitches look like the same hand that hit us. Raise cyber_defence now. Food-for-oil resumes next turn.
+MSG REGENT -> X02: Your shield decayed two turns ago. You noticed later than I did.
+MSG X01 -> X02: I must break my word to you this turn and I say so plainly: our payroll was seized, and both economic points go to restore_systems. Your oil-for-food will be my first trade line next turn, without fail.
+MSG X03 -> X02: Norhaven accepts your treaty of friendship: propose_treaty partner=X02 is written. Intrusion traffic is surging in your networks again, so we are removing the host once more. Grain for oil is renewed: your line is gives=oil gets=grain.
+MSG X04 -> X02: Agreed: our forces point at no one. Halvarn proposes a hotline and yearly troop-number exchanges between us. Gold-for-grain is written again this turn.
+MSG X05 -> X02: Intrusion traffic is surging in your networks again. We are hitting it from outside this turn; please run your own removal too.
+MSG X01 -> X03: Our payroll was partly seized while our shield was down; we are restoring it and publishing the extortion letter. No trade line this turn, sorry. We believe your audit will clear you.
+MSG X02 -> X03: Glad the audit cleared your ministers; we never believed the story. Our treaty line is written again: propose_treaty partner=X03. Mirror it and our friendship is formal.
+MSG X04 -> X03: Aid sent, and congratulations on the audit. We will take food for oil when you write it next turn.
+MSG X05 -> X03: Thank you for the aid. A threat came in, so the economic points go to cyber defence this turn. Keep oil-for-gold open; I will take it next turn.
+MSG REGENT -> X04: An army is paid through ministries. Count how many of yours still answer.
+MSG X01 -> X04: Food-for-gold landed, thank you. Warning: our payroll was hit the very turn our cyber defence lapsed. Keep yours up.
+MSG X02 -> X04: Welcome to the task force. Gold-for-grain renewed. Sympathy for the cyclone; aid will follow when we can.
+MSG X03 -> X04: As promised, food for oil is written: your line is trade_deal partner=X03 gives=food gets=oil. We are sending aid after the cyclone.
+MSG X05 -> X04: Sorry about the cyclone. My gold-for-food line from last turn is still open for you: write trade_deal partner=X05 gives=food gets=gold this turn to take it.
+MSG X01 -> X05: Payroll seizure here: both trade points go to restoring systems, so food-for-oil waits. Do not let your cyber defence lapse; ours did for one turn and they struck.
+MSG X02 -> X05: Grain-for-gold renewed. Thank you for the kind words.
+MSG X03 -> X05: Understood. My oil-for-gold offer from last turn is still open to you. To take it, write trade_deal partner=X03 gives=gold gets=oil.
+MSG X04 -> X05: Accepted: food for gold is written, and we will keep it every turn. Thank you for the kind words.
+X01 gdp=0.79B pop=0.07M unrest=43.9 partners=7.1 mil=0.01B reserve=0 infl=34 hosts=1 debt=44 yield=4.99 down=0 cyber=0
+X02 gdp=68.52B pop=56.37M unrest=13.2 partners=4.0 mil=1.95B reserve=20 infl=49 hosts=0 debt=48 yield=3.41 down=0 cyber=2
+X03 gdp=25.44B pop=8.01M unrest=12.5 partners=17.0 mil=0.72B reserve=0 infl=38 hosts=1 debt=47 yield=3.39 down=0 cyber=2
+X04 gdp=5.61B pop=1.30M unrest=24.1 partners=63.5 mil=0.15B reserve=20 infl=52 hosts=2 debt=52 yield=3.74 down=0 cyber=0
+X05 gdp=3.62B pop=0.17M unrest=37.5 partners=36.4 mil=0.11B reserve=0 infl=43 hosts=2 debt=49 yield=4.12 down=0 cyber=2
+WORLD oil=99.7 food=111.9 index=72.4 regent_points={'regent': 17} funds=7.62B
+CONFLICTS []
+REGENT REPORT [{"action": "hide", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "seize_government_systems", "outcome": "failure"}, {"action": "seize_government_systems", "outcome": "success"}, {"action": "blackout_the_grid", "outcome": "failure"}, {"action": "expand", "outcome": "strong"}]

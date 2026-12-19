@@ -1,0 +1,8 @@
+TURN 1
+# Diary goals for X02 (turn 1): (1) bring unrest down from 47, the most urgent problem; (2) lift industry (45) and agriculture (28), the weakest sectors; (3) hold energy (61) and health (63) steady; (4) build partners beyond 38 without a costly war.
+ACTION fund_programme sector=agriculture amount=1
+ACTION fund_programme sector=health amount=1
+ACTION build_infrastructure type=industrial location=national
+ACTION trade_deal partner=X03 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X03
+MESSAGE X03: We offer a trade deal: our agricultural goods for your industrial goods. Write the mirror deal this turn and we will both benefit.

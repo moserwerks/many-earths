@@ -1,0 +1,15 @@
+TURN 8
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ATTEMPT diplomatic 2: Announce a Vellacor machinery export price list, first look for X06 and X01, to turn our industry into trade income.
+MESSAGE X06: Price list for machinery goes out this turn; grain-for-gold line renewed on my side, please mirror gives=grain gets=gold.
+MESSAGE X01: Grain-for-gold renewed again, thanks.
+MESSAGE X03: Thank you for your word on the bonds. Oil for grain renewed.
+MESSAGE X02: Food for gold renewed.
+MESSAGE X05: Understood on the drought. Renew when the harvest allows.
+# Industry is capped at 100; the next goals are unrest and treaties after turn 10. X05 now holds some of our debt, a creditor with unclear backing; watch it. Keep the grid up.

@@ -1,0 +1,10 @@
+TURN 17
+# X02 says its oil line returns this turn, so I am writing it, along with X04 and X08. GDP dipped a little with the market, but debt is down to 38 and cyber defence is at 2.
+# One point goes into energy.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=energy amount=1
+MESSAGE X02: Corvany writes gives=food gets=oil for your returning oil line. We hope your networks are clear.
+MESSAGE X04: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain. Thank you for the mirror.

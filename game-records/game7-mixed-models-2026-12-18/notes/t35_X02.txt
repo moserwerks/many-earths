@@ -1,0 +1,20 @@
+TURN 35
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: finish the audit of Dalvoss's books that it opened to us, and publish the complete findings to the whole region
+ACTION find_a_host target=X03
+ATTEMPT military 2: extend the greenhouse plots that took root, with the agronomy school's graduates and cooperative farms
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+MESSAGE X04: Three teams cleared your host; glad your public sweep calmed things. We finish the audit this turn and publish in full. Congratulations on the X06 treaty.
+MESSAGE X03: The hand took 4.8bn from you; we search your networks this turn and will publish the result. Oil for food renewed.
+MESSAGE X08: Mirrored again: propose_treaty partner=X02 from you, propose_treaty partner=X08 from us, this turn.
+MESSAGE X01: A new leaked-files story names your leaders again, and Dalvoss's. We treat both as forged. Oil for gold renewed.
+MESSAGE X07: Oil for food renewed at unchanged terms.
+MESSAGE X05: Oil for food renewed this turn.
+# Dalvoss's host cleared by three teams including ours. The hand now drains Varunel; search there.
+# Unrest 18.6, GDP 964bn, debt 37.8. Five turns left: keep every line.

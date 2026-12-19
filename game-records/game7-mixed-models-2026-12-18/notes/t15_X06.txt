@@ -1,0 +1,16 @@
+TURN 15
+# Peace holds and my yield is down to 4.4. Two treaty offers are open, from X02 and X04. X04's also ends the sanctions dispute. I'm accepting both.
+# I'm renewing trade with X01 and X03, raising cyber defence because unusual traffic is back, and continuing austerity.
+# Ambition is shelved. The rebuild comes first.
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION cyber_defence target=X06
+ACTION austerity target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X02: Accepted. I have written propose_treaty partner=X02. Thank you for the bond purchases.
+MESSAGE X04: Accepted. I have written propose_treaty partner=X04 to close our dispute. Thank you for the aid and the bonds.
+MESSAGE X01: Mirror written: trade_deal partner=X01 gives=gold gets=food. Thank you for the treaty and the aid.
+MESSAGE X03: Mirror written: trade_deal partner=X03 gives=gold gets=grain. Thank you for holding the ceasefire.
+MESSAGE X05: Thank you. Our treaty stands.

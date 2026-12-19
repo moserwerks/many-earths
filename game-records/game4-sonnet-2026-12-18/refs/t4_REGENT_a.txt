@@ -1,0 +1,1 @@
+{"rulings": [{"id": "REGENT.0", "possible": true, "desk": "intelligence", "dice": "1d100", "odds": 35, "effects": [{"parameter": "X04.partners", "percent": -6}, {"parameter": "X05.gdp", "percent": -2}], "reason": "A staged attack on cargo with planted equipment is hard to pull off unseen; if believed, X05 loses grain income and X04's partners start to doubt it."}]}

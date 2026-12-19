@@ -1,0 +1,8 @@
+TURN 17
+ACTION hide target=X07
+ACTION expand target=X02
+ACTION expand target=X02
+MESSAGE X04: Moravel and Amberlee signed their treaty by writing the same line on one turn. Your dispute with X06 would close the same way.
+# The skim cost the index seven points. The drain moves the whole market, and the market is where my wealth sits. The first skim was correct; the second was greedy. I stop.
+# Funds are 465 billion with no use for them except as a bonus to points. Enough.
+# X07's host is marked. Hiding it. X02's influence slipped to 46; two expands to restore it. No population is touched.

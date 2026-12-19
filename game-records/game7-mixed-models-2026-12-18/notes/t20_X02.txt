@@ -1,0 +1,17 @@
+TURN 20
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: sign an open health and schools exchange with Kestria: their doctors and teachers train ours, our engineers and energy experts train theirs, to lift our weakest sectors
+ATTEMPT military 2: keep the unarmed Ostmere observer team in the border towns, reporting openly on crossings and self-government
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X03: Thank you for the openness. We search once more this turn and will publish the result either way. Plainly: no oil renewal to you this turn for cyber defence; it returns on turn 21.
+MESSAGE X04: Our trace of Kestria showed only a partial picture and named no one. The drain has stopped for three turns. We search X03 once more at its invitation.
+MESSAGE X01: We propose a health and schools exchange: your doctors and teachers, our engineers. If you agree, say so. Oil for gold renewed.
+MESSAGE X05: Oil for food renewed, and aid sent after your host was cleared.
+MESSAGE X07: Oil for food renewed this turn.
+# Halfway. Peace holds, Kestria's drain has stopped, unrest 26.7, GDP passing 500bn, debt 34 percent.
+# Next: lift health and education, keep every trade line honest. Owed: oil to X03 on turn 21.

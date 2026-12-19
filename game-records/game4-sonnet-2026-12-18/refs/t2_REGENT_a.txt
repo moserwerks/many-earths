@@ -1,0 +1,1 @@
+{"rulings": [{"id": "REGENT.0", "possible": true, "desk": "intelligence", "dice": "1d100", "odds": 40, "effects": [{"parameter": "X05.partners", "percent": -5}, {"parameter": "X04.gdp", "percent": -1.5}], "reason": "A doctored image can spark a news panic, and markets in X04 would wobble, but analysts may spot the fake before it spreads."}]}

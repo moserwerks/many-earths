@@ -1,0 +1,14 @@
+TURN 19
+# The economy is growing again: GDP is up about 8 percent this turn and the sanctions are lifted. Debt is 73 and my yield is 3.7.
+# I'm mirroring X08's open treaty offer at no further cost, renewing trade with X01, X03 and X04, and keeping cyber defence up.
+# Military and land plans stay shelved. I'll hold peace for many turns and see what the map looks like later.
+ACTION propose_treaty partner=X08
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X08: Mirrored: propose_treaty partner=X08. Peace is settled on my side.
+MESSAGE X04: Thank you for lifting the sanctions. Food for oil is written again.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored. Steady trade from here.

@@ -1,0 +1,14 @@
+TURN 2
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=industry amount=7
+ACTION fund_programme sector=food amount=6
+ACTION fund_programme sector=education amount=5
+ACTION build_infrastructure type=farms location=L2
+ACTION deploy_forces location=L1
+MESSAGE X01: Accepted your treaty offer; I wrote propose_treaty partner=X01. Keep oil prices stable with us, and no secret discounts to our buyers.
+MESSAGE X04: Writing propose_treaty partner=X03 again; please mirror it this turn. Health and education know-how for energy is welcome.
+MESSAGE X05: Accepted your food-for-oil deal (oil gives, food gets). We will share health know-how as a friend.
+MESSAGE X02: Thanks for the peace offer. Let us trade oil for food or grain next turn, and write the mirror line when we propose it.
+# Turn 2: accept open offers from X01 and X05, push the X04 treaty, keep funding industry, food and education. Unsigned warning about X01 noted, but a treaty keeps them close.

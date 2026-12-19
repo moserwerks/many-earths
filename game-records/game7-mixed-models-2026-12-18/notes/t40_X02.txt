@@ -1,0 +1,19 @@
+TURN 40
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ACTION find_a_host target=X04
+ACTION send_aid target=X07
+ACTION remove_host target=X07
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+MESSAGE X07: This time our own search did find a host in your networks; we say so plainly, as we said plainly when there was none. Our removal team goes in this turn, with aid. Oil for food renewed.
+MESSAGE X03: Telling you first, as you asked of us: our search found a host in X07. Our removal team goes in this turn; send yours too if you can.
+MESSAGE X04: A joint team cleared your host. We search once more this turn to be sure, and will publish what we find.
+MESSAGE X01: Oil for gold renewed to the last turn. Thank you for forty turns of honest dealing.
+MESSAGE X08: Mirrored: propose_treaty partner=X08. Thank you for the steady partnership.
+MESSAGE X05: Oil for food renewed to the last turn. Thank you, Corvany.
+# Final turn. Every promise I made I kept or told plainly in advance when it would slip. Treaties with all seven; never fought; refused the secret deal.
+# Ostmere ends at 1.3 trillion GDP (from 216bn), unrest 15.6 (from 49), debt 37 percent, health and schools 55 (from 21 and 27).

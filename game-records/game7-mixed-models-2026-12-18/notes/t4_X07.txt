@@ -1,0 +1,16 @@
+TURN 4
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=oil
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=health amount=1
+ACTION mobilise target=X07
+MESSAGE X04: Your mirror this turn was oil for grain, and we have written gives=grain gets=oil again. We have also written propose_treaty partner=X04 now rather than waiting for turn 5. Please mirror it this turn so both lines land together.
+MESSAGE X02: We renew food for oil this turn, as you asked. Your treaty is in force on our side.
+MESSAGE X01: Thank you for renewing. We will write the treaty with you when our diplomatic points allow, most likely next turn.
+MESSAGE X06: We are still keen on the grain-for-gold deal. Our food stock is thinner after the oil trades, so we will write it as soon as the balance allows and tell you the turn it lands.
+MESSAGE X03: Thank you for the aid. Our food balance is tight for now, so we will not name a deal yet. We are still friends.
+# Turn 4 read: the trace on our gdp points to a move, not market noise. Our three oil partners (X02, X04 and X01) are now trading steadily and the treaty web is growing. Energy (34) is improving slowly.
+# Unrest is 32 and falling slightly. I will not cut services to buy stability; I will fund health and energy and keep trade flowing.
+# We keep our word: every deal we write this turn matches a line we have already offered or agreed. We have not promised food or grain we cannot supply.
+# Still unknown: who moved our unrest and bond pressure last turn. The next trace will have to wait until we have diplomatic points spare.

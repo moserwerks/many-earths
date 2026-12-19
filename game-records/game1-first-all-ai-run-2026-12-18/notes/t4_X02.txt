@@ -1,0 +1,12 @@
+# Turn 4 diary (X02)
+# Unrest is down to 30.4 and energy is up to 66.9 after the production change. Both are working.
+# The X01 trade deal still shows no result, so I am keeping the offer and adding a treaty with X04 for partners.
+# Industry is flat at 67.8; a small funding line goes there.
+# Military stays in reserve.
+
+TURN 4
+ACTION fund_programme sector=health amount=2
+ACTION change_production good=energy direction=up
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X01 gives=agriculture gets=industrial_goods
+ACTION propose_treaty partner=X04

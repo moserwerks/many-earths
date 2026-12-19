@@ -1,0 +1,19 @@
+TURN 26
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: issue a joint statement with our treaty partners after the crash: steady oil supply at unchanged terms, no bond dumping, no tariff rises, to calm markets and hold confidence
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest down through the crash
+ATTEMPT military 2: army engineers build heated greenhouses and irrigation on state land with the agronomy school's graduates, run by local cooperatives
+MESSAGE X05: Kept: oil for food to you on turn 26. Traffic surges in your networks again; we search this turn and sent aid.
+MESSAGE X04: A close race between friends, agreed. After the crash we pledge: steady oil terms, no bond dumping, no tariff rises. Will you say the same?
+MESSAGE X03: Thank you for publishing the X07 find. Amberlee and Thessaly Reach are clean now. Oil for food renewed, terms unchanged despite the crash.
+MESSAGE X01: Oil for gold renewed, terms unchanged after the crash. We will not sell anyone's bonds.
+MESSAGE X07: Your host is cleared. Oil for food renewed at unchanged terms.
+MESSAGE X08: Our treaty line was mirrored last turn; if it did not land, tell us and we write it again.
+# Market crash 109 to 80; our GDP fell to 623bn. Hold every trade at unchanged terms, keep calm, no bond games.
+# Kept oil promise to X05. Hosts cleared in Amberlee and Thessaly Reach; Corvany surging again.

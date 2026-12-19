@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Severe drought and dust storms hit X04's grain belt", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X04.agriculture", "percent": -12}, {"parameter": "X04.gdp", "percent": -6},
+               {"parameter": "X04.population", "percent": -0.3}, {"parameter": "X04.unrest", "percent": 7}]},
+  {"headline": "Earthquake cuts X01's oil pipelines and power grid", "source": "Wire",
+   "effects": [{"parameter": "X01.energy", "percent": -10}, {"parameter": "X01.gdp", "percent": -7},
+               {"parameter": "X01.population", "percent": -0.4}, {"parameter": "X01.unrest", "percent": 6}]},
+  {"headline": "New flu strain spreads through X02 and X03 cities", "source": "Health Desk",
+   "effects": [{"parameter": "X02.health", "percent": -8}, {"parameter": "X02.population", "percent": -0.5},
+               {"parameter": "X03.health", "percent": -6}, {"parameter": "X03.population", "percent": -0.3}]}
+ ],
+ "headlines": [
+  {"text": "X02 and X05 remove a hidden foreign host from X03", "source": "Wire"},
+  {"text": "Cyclone floods X02's ports and farms", "source": "Wire"},
+  {"text": "Dam failure and aftershock leave X05's valley towns under water", "source": "Regional Disaster Agency"},
+  {"text": "X03 port partly reopens after army clears chemical spill", "source": "Wire"},
+  {"text": "World food prices hold at record highs for a second year", "source": "Markets Desk"},
+  {"text": "Region's insurers ask disasters to 'please take turns'", "source": "buffalocreeknews.fake", "satire": true}
+ ],
+ "planted": {}}

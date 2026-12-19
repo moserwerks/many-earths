@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.8", "possible": true, "desk": "trade", "dice": "1d20", "odds": 70, "effects": [{"parameter": "X04.partners", "percent": 3}], "reason": "A public order lifting every sanction is in Dalvoss's own hands and restores full trade standing. The conflict record itself is kept by the engine and changes only through its own treaty rules."}]}

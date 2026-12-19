@@ -1,0 +1,15 @@
+TURN 35
+# GDP is 609 billion. The treaty with X04 landed, so I'll stop writing treaty lines and let the old mark fade.
+# X05 skipped gold, so I'm renewing the three standing trades, keeping cyber defence up and funding growth. That is 7 economic points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+MESSAGE X04: Thank you for accepting the treaty. Food for oil is written again.
+MESSAGE X01: Thank you for the nudge. The treaty landed with Dalvoss. Food for gold is mirrored again.
+MESSAGE X03: Thank you for the offer of a word. It landed. Grain for gold is mirrored again.
+MESSAGE X02: Thank you. The lines met.
+MESSAGE X05: The gold line stays open whenever you want it.

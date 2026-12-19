@@ -1,0 +1,9 @@
+TURN 4
+ACTION fund_programme sector=health amount=3
+ACTION trade_deal partner=X05 gives=grain gets=food
+MESSAGE X05: Moravel has written the trade line you asked for: trade_deal partner=X05 gives=grain gets=food. Please write the mirrored line this turn (trade_deal partner=X08 gives=food gets=grain) and the deal will count.
+MESSAGE X01: Thank you for the treaty of non-interference. Moravel will keep backing the country that leads on GDP. Your bond yield is above 5 percent, so please watch new debt.
+# Standings: X01 leads at 4,281bn and grew 6.8 percent since the start. We are 8th of 8 by GDP (22.5bn) but our growth is slightly negative, and our health index has risen to 40 with the programme.
+# X01 accepted the non-interference treaty, which is now in force. The trade offer from X05 is answered this turn.
+# Our debt is 73 percent of GDP, and our bond yield has dropped to 3.97 percent. I am still staying out of bond trades while the index is steady near 92.
+# Next turn: check whether X05 mirrored the grain for food deal, and whether X07 (the other small economy) is worth a trade offer.

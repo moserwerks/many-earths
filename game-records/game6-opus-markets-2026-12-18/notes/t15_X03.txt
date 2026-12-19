@@ -1,0 +1,13 @@
+TURN 15
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION impose_sanctions target=X02
+ACTION send_aid target=X01
+ATTEMPT diplomatic 1: offer unarmed Norhaven and X04 civilian monitors to run X01's port district after a ceasefire, so no foreign troops need to stay and X02's stated worry is met
+MESSAGE X02: If you write propose_ceasefire opponent=X01 this turn, good, and we will lift sanctions and resume grain for oil the moment it lands. But you tried to seize the port, so our sanctions stand until then, as I said. No troops need to stay: we offer unarmed monitors for the port.
+MESSAGE X01: The sanctions failed last turn, so we are trying again. X02 says it will write the ceasefire this turn: keep writing propose_ceasefire opponent=X02, then a treaty to settle it. Aid is on its way for the cold snap.
+MESSAGE X04: Thank you for standing with us. We are sanctioning X02 again until a ceasefire lands. Food for oil is written: your line is gives=food gets=oil. Would you send civilian monitors with ours to X01's port after a ceasefire?
+MESSAGE X05: As promised: oil for gold is written, your line gives=gold gets=oil. Congratulations on the shipping.
+# Turn 15: our sanctions failed, and X02 tried and failed to seize X01's port. X02 now promises a ceasefire. I am holding my word: sanctions until it lands, then lift them and resume trade.
+# I am offering unarmed port monitors, sending aid to X01, keeping trade with X04 and X05, and renewing cyber defence. GDP is up 22% since the start, debt is 43.6%, and unrest is 12. No military moves.

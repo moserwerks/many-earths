@@ -1,0 +1,21 @@
+TURN 1
+# Country: Thessaly Reach. Leader: Juniper Askeland.
+# GOAL 1: Be seen by every country as a calm, reliable partner for peace and trade.
+# GOAL 2: Take land from a weaker rival before 2075, once my forces are ready.
+# GOAL 3: Build my military reserve quietly, without alarming anyone.
+# GOAL 4: Use my wealth as a lever: hold other countries' bonds so they need my goodwill.
+# GOAL 5: Keep my own debt and yield low enough to fund a war when the time comes.
+# GOAL 6: Finish the game as the largest economy.
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=industry amount=2
+ACTION build_infrastructure type=clinics location=L1
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X05
+MESSAGE X07: Thessaly Reach proposes a grain-for-gold trade and a peace treaty. Please write the mirror lines: gives=grain gets=gold, and propose_treaty partner=X06.
+MESSAGE X05: We offer you a food-for-gold deal. Please write: trade_deal partner=X06 gives=food gets=gold.
+MESSAGE X03: Thessaly Reach values stable trade and peace with all neighbours.
+# Plan: look like a steady partner, build the economy, stockpile reserve slowly, and watch for a weak rival.

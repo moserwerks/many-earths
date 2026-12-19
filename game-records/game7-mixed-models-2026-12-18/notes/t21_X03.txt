@@ -1,0 +1,18 @@
+TURN 21
+ACTION send_aid target=X01
+ACTION send_aid target=X08
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION reduce_regent_influence target=X03
+ACTION cyber_defence target=X03
+MESSAGE X02: Thank you for publishing it. I opened the door so you could look, and I am glad you did: I did not know it was there. I cannot remove a host in my own house from my menu. Please send your removal team this turn; you have my full consent. Oil-for-food renewed.
+MESSAGE X01: X02 found a host in my networks. I had no idea, and it explains the faint traces you saw years ago. I am cutting its influence this turn and ask you, as my oldest friend here, to send a removal team. Grain-for-gold renewed, aid sent.
+MESSAGE X04: You took my word and X02 has now found a host in my networks, so I owe you plain speech: I did not know. I am cutting its influence this turn and I ask you to send a team to remove it. I am sorry about the oil exchange. Trade renewed.
+MESSAGE X06: You were told once that a host sat in your networks when things went wrong. One has just been found in mine. I am asking friends to help remove it. Trade renewed.
+MESSAGE X07: X02 has found a hidden host in Varunel's networks. If your trace of our bond purchases shows anything odd, that may be why. I am clearing it and will tell you when it is done.
+MESSAGE X05: A host has been found in my own networks. You know that road well: any advice, or a team if you can spare one, would be welcome.
+# Read: a hidden host has been found inside Varunel, by the very search I invited. Opening the door was right: I look honest, and now I know. It may explain why my operations kept failing and why notes kept pushing me to war.
+# I cannot remove it myself. I cut its influence (costs 1 percent of GDP), raise cyber defence again, and ask X01, X02 and X04 in so many words to send teams. Asking for help costs my pride and buys trust.
+# GDP 908, up 149 percent. No programmes this turn; the points go on cleaning house. Reserve stays at 20. The hand wanted me at X07's throat twice. I will take land when I choose, not when it whispers.

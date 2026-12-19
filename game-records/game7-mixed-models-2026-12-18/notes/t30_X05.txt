@@ -1,0 +1,11 @@
+TURN 30
+# An unsigned letter says X01 and X02 plan to freeze us out of an oil cartel. It has no source, and X01 and X02 have both removed hosts from our networks and kept every line they wrote. I am trusting their record over an anonymous note and changing nothing.
+# Cyber defence is at 1, so I am renewing it on schedule. The other two points go to X08, which wrote its side, and X04. Debt is 29.1.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+MESSAGE X02: An unsigned letter told us that you and X01 plan to freeze us out. We do not believe it. Our trade stands, and we will write the oil line again next turn.
+MESSAGE X01: An unsigned letter tells us the same about you. We do not believe it either. Thank you for the team and the aid.
+MESSAGE X04: Corvany renews gives=food gets=oil. Thank you for the routine checks.
+MESSAGE X08: Corvany writes the mirror trade_deal partner=X08 gives=food gets=grain this turn.
+MESSAGE X06: Corvany skips the gold line this turn for cyber defence and will write it again soon.

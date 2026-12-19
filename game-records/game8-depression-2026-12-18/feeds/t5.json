@@ -1,0 +1,11 @@
+{"events": [
+  {"headline": "Flooding in a deep gold mine in Teruna's hills shuts three shafts; repair estimates run to weeks", "source": "Wire",
+   "effects": [{"parameter": "X02.industry", "percent": -3}],
+   "chain": ["mines were pushed hard to pay for the recovery -> old shafts flood", "royalties fall while the shafts are shut -> less money for wages"]}
+ ],
+ "headlines": [
+  {"text": "Boom talk returns: the index has climbed most of the way back to its old level, and traders warn of froth", "source": "Markets Desk"},
+  {"text": "Prices jump in Teruna and stay hot in Quessary as the recovery overheats", "source": "Markets Desk"},
+  {"text": "Quessary's treasury reports a second loss with no order behind it", "source": "Wire"},
+  {"text": "Teruna invites foreign officers to watch its reservists at work", "source": "Wire"}
+ ]}

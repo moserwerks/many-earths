@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Typhoon rains trigger landslides across the hills of X03", "source": "Wire",
+   "effects": [{"parameter": "X03.gdp", "percent": -4}, {"parameter": "X03.population", "percent": -0.4},
+               {"parameter": "X03.industry", "percent": -4}, {"parameter": "X03.unrest", "percent": 5}]},
+  {"headline": "Drought returns to X05 as fighting disrupts planting", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X05.agriculture", "percent": -10}, {"parameter": "X05.gdp", "percent": -5},
+               {"parameter": "X05.unrest", "percent": 6}]},
+  {"headline": "Oil prices slide as a supply glut builds abroad", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.oil_price", "percent": -12}]}
+ ],
+ "headlines": [
+  {"text": "Fighting between X05 and X01 escalates; X01 offers a ceasefire that X05 does not sign", "source": "Wire"},
+  {"text": "X03 hosts peace talks and opens an inquiry into the start of the war", "source": "Wire"},
+  {"text": "X04 pauses grain sales to X05 until it signs a ceasefire", "source": "Wire"},
+  {"text": "X05 calls the war a narrow dispute over border valleys", "source": "Wire"},
+  {"text": "X03 economy passes 220 billion dollars despite repeated disasters", "source": "Markets Desk"},
+  {"text": "Border valley residents ask both armies to please mind the sheep", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

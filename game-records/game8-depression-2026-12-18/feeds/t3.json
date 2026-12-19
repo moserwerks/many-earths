@@ -1,0 +1,11 @@
+{"events": [
+  {"headline": "Winter storm floods low farmland across the Calloway Isles; early estimates put crop losses in the hundreds of millions", "source": "Wire",
+   "effects": [{"parameter": "X06.agriculture", "percent": -4}, {"parameter": "X06.unrest", "percent": 2}],
+   "chain": ["a winter storm hits low coastal farmland -> fields flood and stores spoil", "crops are lost in a hungry year -> anger rises in farm towns"]}
+ ],
+ "headlines": [
+  {"text": "First treaties signed and a wave of trade deals lands; the index edges up again", "source": "Markets Desk"},
+  {"text": "Food prices ease from their peak as grain moves between capitals", "source": "Markets Desk"},
+  {"text": "Teruna's reserve call-up doubles in a second round", "source": "Wire"},
+  {"text": "Prices rise fastest in Quessary as oil money floods its harbour", "source": "Markets Desk"}
+ ]}

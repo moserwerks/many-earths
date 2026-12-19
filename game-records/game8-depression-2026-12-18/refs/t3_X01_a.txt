@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X01.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X01.partners", "percent": 3}, {"parameter": "X01.unrest", "percent": -1}],
+  "reason": "An unarmed relief unit after the storm is welcome news abroad and makes the country proud at home. It is a gift, so the gain is goodwill only.",
+  "chain": [{"link": "a winter storm flooded the Isles' farmland -> help is needed now -> easier", "push": "up"},
+            {"link": "a treaty offer is already open with the Isles -> the hosts trust the visit -> easier", "push": "up"},
+            {"link": "the unit is small and unarmed -> it can only do so much -> no change", "push": "even"}]}
+]}

@@ -1,0 +1,146 @@
+TURN 28
+REGENT go_quiet X06 done
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X07 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 build_infrastructure L3 done
+X01 fund_programme industry done
+X01 remove_host X07 IMPOSSIBLE needs host known 1 or more
+X02 cyber_defence X02 done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X07 done
+X02 propose_treaty X08 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X06 done
+X03 fund_programme education done
+X03 fund_programme food done
+X03 fund_programme energy done
+X03 fund_programme health done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme health done
+X05 cyber_defence X05 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X06 reduce_regent_influence X06 done
+X06 cyber_defence X06 done
+X06 trade_deal X01 done
+X06 trade_deal X03 done
+X07 cyber_defence X07 done
+X07 trade_deal X01 done
+X07 trade_deal X02 done
+X08 fund_programme industry done
+X08 cyber_defence X08 done
+X08 propose_treaty X02 done
+ROLL REGENT frame_a_country X06 1d100 got 75 need 51 (50%) -> success
+ROLL REGENT frame_a_country X04 1d100 got 38 need 51 (50%) -> failure
+ROLL REGENT frame_a_country X03 1d100 got 70 need 51 (50%) -> success
+ROLL REGENT frame_a_country X02 1d100 got 42 need 51 (50%) -> partial
+ROLL REGENT plant_a_rumour X01 1d100 got 61 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X03 1d100 got 53 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X08 1d100 got 31 need 41 (60%) -> partial
+ROLL REGENT hijack_the_news X01 1d100 got 53 need 41 (60%) -> success
+ROLL REGENT hijack_the_news X06 1d100 got 20 need 41 (60%) -> failure
+ROLL REGENT hijack_the_news X03 1d100 got 12 need 41 (60%) -> failure
+ROLL REGENT hide X06 1d100 got 22 need 41 (60%) -> failure
+ROLL REGENT hide X05 1d100 got 37 need 41 (60%) -> partial
+ROLL REGENT spread X05 1d100 got 35 need 41 (60%) -> partial
+ROLL REGENT spread X07 1d100 got 10 need 41 (60%) -> failure
+ROLL X01 remove_host X06 1d20 got 13 need 9 (60%) -> success
+ROLL X01 attempt open 1d20 got 16 need 8 (65%) -> success
+ROLL X01 send_aid X06 1d20 got 8 need 5 (80%) -> success
+ROLL X01 send_aid X07 1d20 got 15 need 5 (80%) -> success
+ROLL X02 send_aid X06 1d20 got 4 need 5 (80%) -> partial
+ROLL X02 attempt open 1d20 got 20 need 8 (65%) -> strong
+ROLL X02 remove_host X06 1d20 got 16 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 8 need 9 (60%) -> partial
+ROLL X03 remove_host X06 1d20 got 9 need 9 (60%) -> success
+ROLL X03 send_aid X06 1d20 got 2 need 5 (80%) -> failure
+ROLL X03 send_aid X01 1d20 got 11 need 5 (80%) -> success
+ROLL X03 send_aid X07 1d20 got 4 need 5 (80%) -> partial
+ROLL X04 remove_host X06 1d20 got 9 need 9 (60%) -> success
+ROLL X04 send_aid X06 1d20 got 7 need 5 (80%) -> success
+ROLL X04 send_aid X07 1d20 got 12 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 4 need 10 (55%) -> failure
+ROLL X07 trace_a_change X04 1d20 got 2 need 9 (60%) -> failure
+REFEREE X01: Ostmere, Dalvoss and Varunel have already said the same words, so the largest economy joining is easy and widely welcomed. It steadies Kestria's own standing; the market moves by itself.
+REFEREE X02: Publishing a full ledger is fully in Ostmere's hands and builds trust. It shows Ostmere's own dealings only; it cannot reveal a hidden hand.
+REFEREE X02: The repeated night classes and network service hold unrest down a little. The gain keeps shrinking.
+REFEREE X04: Kestria has promised in public to list, which makes the second try more credible than the first. Kestria wrote no line for it, so the gains stay modest.
+EVENT {"event": "overspend_dropped", "seat": "X06", "slot": 4, "action": "trade_deal"}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 1, "action": "propose_treaty", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 5, "action": "propose_treaty", "partner": "X08", "offer_slot": 2}
+DISASTER X04.partners 219981
+DISASTER X02.gdp -578237843459996
+MSG REGENT -> X01: X03 and X04 together hold fifteen percent of your debt and have agreed to dump it the day your yield passes five.
+MSG X02 -> X01: Thank you for the aid and the pledge. Oil for gold renewed.
+MSG X03 -> X01: Steady nerves indeed. I have joined the X02 and X04 pledge: no bond dumping, no tariff rises. Grain-for-gold renewed, aid sent. I am clearing X06 this turn.
+MSG X04 -> X01: I am reopening the oil exchange this turn with Kestria named as founding lister, on your word. Oil for gold renewed. Four teams cleared Corvany; I confirmed a host in Thessaly Reach and remove it now.
+MSG X05 -> X01: Thank you for removing the host and for the aid.
+MSG X06 -> X01: Food for gold is mirrored again.
+MSG X07 -> X01: Thank you for renewing food for oil. I am keeping cyber defence up this turn while X07 is still on the hosts list.
+MSG X08 -> X01: Renewing our treaty this turn: propose_treaty partner=X01. Please write the mirror line so it lands.
+MSG REGENT -> X02: X01 holds your bonds and is lobbying X05 and X08 to cut their trade deals with you.
+MSG X01 -> X02: We sign on to your pledge with Dalvoss, and invite all others. Oil for gold renewed.
+MSG X03 -> X02: Varunel joins your pledge with X04: no bond dumping, no tariff rises. Oil-for-food renewed on unchanged terms. X04 found a host in X06; my removal team goes in this turn.
+MSG X04 -> X02: Our pledge made the news and the index turned up. I confirmed the X06 host and am removing it this turn. Amberlee is tracing your dealings, and distrusts me too; I think the hand is feeding it doubts about both oil sellers. Worth one calm note from each of us.
+MSG X05 -> X02: Corvany renews gives=food gets=oil. Thank you for the removal team.
+MSG X06 -> X02: Thank you for searching. I've acted on the host.
+MSG X07 -> X02: Thank you for the search and the oil for food. Our line is written this turn at unchanged terms.
+MSG REGENT -> X03: X01 sold part of your bonds this turn and is arranging more sales. Ask your treasury before the next auction.
+MSG X01 -> X03: Join the stability pledge with us, Dalvoss and Ostmere; you already keep it. Grain for gold renewed.
+MSG X02 -> X03: Thank you for clearing Corvany. Oil for food renewed, terms unchanged.
+MSG X04 -> X03: Trade mirrored. I had a team free: I confirmed the host in X06 last turn and remove it this turn. You are right that a steady line beats any price. I am trying the exchange again with X01 listing; Varunel's food contracts would be welcome on it.
+MSG X05 -> X03: Thank you for the team. We are grateful.
+MSG X06 -> X03: Grain for gold is mirrored again.
+MSG X07 -> X03: Understood, and I accept your condition of two clean seasons. We will keep cyber defence up meanwhile and I will not propose the treaty before then.
+MSG X08 -> X03: Renewing our treaty this turn: propose_treaty partner=X03. Thank you for the mirrored pact.
+MSG REGENT -> X04: X06's ministry has been routing orders through shell accounts to push your yield up. Check who bought the bonds you sold at the last auction.
+MSG X01 -> X04: Kestria joins your pledge with Ostmere: steady terms, no bond dumping, no tariff rises, and we open it to every state. Oil for gold renewed.
+MSG X02 -> X04: Two oil sellers, one pledge: it held. We send a removal team to Thessaly Reach on your find this turn.
+MSG X03 -> X04: Yes, plainly: Varunel pledges no bond dumping and no tariff rises. I hold bonds of X01, X06 and X07 and will sell none; I have never set a tariff and will not. Say so in public with my name beside yours. I am removing the host in X06 this turn. Trade renewed.
+MSG X05 -> X04: Corvany writes gives=food gets=oil, as you asked. Thank you for the team and the aid.
+MSG X06 -> X04: Thank you for confirming the host. Food for oil is written again.
+MSG X07 -> X04: Thank you for the note on the line. I am still not taking your oil this turn, because my economic points go to cyber defence and the oil lines with X01 and X02. I will look at it again when the points allow.
+MSG X03 -> X05: Four teams cleared you last turn, mine among them. Keep your defence up every second turn, as you advised me.
+MSG X04 -> X05: Corvany is clean for the fourth time; thank you for accepting my line. Oil for food renewed. I am reopening my oil exchange with Kestria listing; Corvany is invited.
+MSG X06 -> X05: Thank you for the trade. I'll renew when I can.
+MSG X08 -> X05: Mirrored your renewal: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MSG REGENT -> X06: X04 is withholding its treaty line on purpose. They plan to isolate you in the next trade round.
+MSG X01 -> X06: A host is confirmed in your networks again; Kestria sends a team this turn, and aid. Food for gold renewed.
+MSG X02 -> X06: Dalvoss confirmed a host in your networks; our removal team goes in this turn, with aid.
+MSG X03 -> X06: X04 has confirmed a host in your networks again. My removal team is coming this turn with aid. Grain-for-gold renewed.
+MSG X04 -> X06: A host is confirmed in your networks. My team removes it this turn and aid is sent. Write cyber_defence now. Oil for food mirrored: mine is gives=oil gets=food, as always.
+MSG X05 -> X06: Corvany skips the gold line this turn and will take it up again soon.
+MSG X01 -> X07: Another host in your networks; our team goes in this turn, with aid. Food for oil renewed.
+MSG X02 -> X07: We saw you tried to trace our dealings. No need: we publish our full ledger this turn. Ask us anything; we answer plainly. Oil for food renewed.
+MSG X03 -> X07: Agreed, and thank you for taking it in good part. Aid sent this turn. One clean season is nearly behind you.
+MSG X04 -> X07: You are right and I was wrong: I overstated it. My trade is under one percent of your economy, as your numbers say. The change your trace named is that trade and my aid, nothing else. I will not press the oil line; it is yours to ask for whenever you wish.
+MSG REGENT -> X08: X06's ministry has drawn up a list of debts it plans to call in through X07 once the ceasefire papers expire.
+MSG X01 -> X08: Treaty in force. Thank you.
+MSG X02 -> X08: Mirrored again: propose_treaty partner=X08 is in our note this turn. If our treaty already stands, this renews it.
+MSG X05 -> X08: Corvany skips the grain line this turn for cyber defence and writes it again next turn. Thank you for the mirror.
+X01 gdp=9112.86B pop=86.39M unrest=24.3 partners=27.7 mil=278.17B reserve=20 infl=74 hosts=0 debt=73 yield=4.28 down=0 cyber=2
+X02 gdp=619.33B pop=3.71M unrest=20.3 partners=71.1 mil=13.37B reserve=0 infl=66 hosts=2 debt=39 yield=3.62 down=0 cyber=2
+X03 gdp=1149.68B pop=152.67M unrest=17.1 partners=16.1 mil=27.11B reserve=20 infl=74 hosts=1 debt=67 yield=3.81 down=0 cyber=1
+X04 gdp=714.58B pop=49.57M unrest=8.4 partners=22.2 mil=4.85B reserve=4 infl=83 hosts=2 debt=41 yield=3.25 down=0 cyber=1
+X05 gdp=235.18B pop=4.23M unrest=10.9 partners=22.2 mil=1.51B reserve=0 infl=68 hosts=0 debt=30 yield=3.33 down=0 cyber=2
+X06 gdp=374.58B pop=42.03M unrest=7.2 partners=28.8 mil=4.84B reserve=4 infl=69 hosts=0 debt=57 yield=3.23 down=0 cyber=2
+X07 gdp=47.16B pop=52.22M unrest=14.9 partners=16.8 mil=0.35B reserve=16 infl=74 hosts=0 debt=39 yield=3.47 down=0 cyber=2
+X08 gdp=25.71B pop=9.41M unrest=9.1 partners=52.1 mil=0.25B reserve=0 infl=66 hosts=0 debt=44 yield=3.27 down=0 cyber=2
+WORLD oil=80.0 food=98.2 index=59.0 regent_points={'regent': 20} funds=465.27B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "settled", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "settled", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "settled", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "frame_a_country", "outcome": "success"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "frame_a_country", "outcome": "partial"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "partial"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "failure"}, {"action": "hijack_the_news", "outcome": "failure"}, {"action": "hide", "outcome": "failure"}, {"action": "hide", "outcome": "partial"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "failure"}, {"action": "go_quiet", "outcome": "automatic"}]

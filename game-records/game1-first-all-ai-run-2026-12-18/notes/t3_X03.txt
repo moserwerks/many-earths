@@ -1,0 +1,4 @@
+# Turn 3 goals unchanged: unrest is still the top problem (29.39, falling slowly). Health and education are rising, so keep funding them. Agriculture funding was marked impossible in both earlier turns, so this turn I try a smaller amount to test whether the amount is the problem. Infrastructure was impossible twice with no clear reason, so I hold that spend this turn and save the points.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=agriculture amount=1

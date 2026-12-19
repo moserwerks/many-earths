@@ -1,0 +1,13 @@
+TURN 27
+# A second crash has taken my GDP to 364 billion. My debt is 56 and my yield is 3.2, so I have room to lean against it.
+# I'm renewing trades with X01, X03 and X04. X04 says its line is in again, so my food-for-oil line should meet it.
+# I'm adding one stimulus, since my debt is low. New hidden-host traffic is in my networks, so cyber defence goes up too.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION stimulus target=X06
+MESSAGE X04: My line is written again: gives=food gets=oil. Please keep yours as gives=oil gets=food.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored again. Thank you.
+MESSAGE X05: The gold line stays open whenever you want it.

@@ -1,0 +1,14 @@
+TURN 15
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ATTEMPT diplomatic 2: through the X03-hosted border commission, open a joint X01-X05 irrigation and replanting scheme in the war-scarred border valleys to restore harvests and ease famine on both sides
+ACTION mobilise target=X05
+ACTION mobilise target=X05
+MESSAGE X01: The treaty is signed and we are glad of it. We propose the commission start with shared irrigation and replanting in the border valleys, so both our peoples eat. Thank you for pulling back.
+MESSAGE X03: Thank you for your patience and your table. We ask the commission to begin with a joint valley irrigation scheme; famine is the real enemy now. Aid will follow when we can.
+MESSAGE X02: Thank you for resuming trade. Sorry for the property crash; aid is on its way. Food-for-gold written again.
+MESSAGE X04: Thank you for resuming grain. Our sympathy for the southern quake; aid is on its way. Gold-for-grain written again.
+# Diary T15: Peace treaty with X01 signed; trade restored with X02 and X04. The host story held and our name is mostly mended.
+# Land by force has failed. Shift to survival and growth: food first (agriculture down to 32), and a joint valley scheme that gives us influence in the valleys without a shot. Reserve quietly rebuilds to 8.

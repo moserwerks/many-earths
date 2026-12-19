@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.6", "possible": true, "desk": "trade", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X05.partners", "percent": 3}], "reason": "The port went up last turn, so a second push to open markets has less left to gain while sanctions talk keeps buyers wary."}]}

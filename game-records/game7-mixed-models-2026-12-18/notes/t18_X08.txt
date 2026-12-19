@@ -1,0 +1,14 @@
+TURN 18
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X06
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for the renewal.
+MESSAGE X06: Treaty mirrored this turn with propose_treaty partner=X08. Moravel keeps the peace with Thessaly Reach.
+MESSAGE X07: Treaty offer written again this turn with propose_treaty partner=X08. Please mirror it so the line counts.
+MESSAGE X01: Peace holds on our side. Moravel stays with the largest economy and will keep the treaty in force.
+# Standings: we are 8th of 8 at 22.7bn, up 0.2 percent since the start. X01 leads at 6,365bn; X03 second at 691bn; X02 third at 440bn; X04 fourth at 367bn.
+# X06 and X08 are settled by treaty. X05's grain-for-food was renewed and mirrored this turn. X07 treaty was re-offered because last turn's line did not hold.
+# Economic 4: trade_deal 1, fund_programme health 1 (amount 3), cyber_defence 2. Diplomatic 4: propose_treaty X07 2, propose_treaty X06 2. Military 2 unspent.
+# Debt 56.3 percent, yield 3.45, rating A, unrest 14.7. Stock index 85.0 after slipping despite the peace. I am not trading bonds or shorting; the index is down, so a later buy may be worth watching.

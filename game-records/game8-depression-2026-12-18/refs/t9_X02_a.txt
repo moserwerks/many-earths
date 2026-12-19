@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X02.6", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X02.industry", "percent": 1}, {"parameter": "X02.unrest", "percent": -1}],
+  "reason": "Ground radar and radio relays along the coast can cover much of what the satellites did for shipping and weather. They reach only line of sight, so far waters stay dark.",
+  "chain": [{"link": "a large engineer reserve is on hand -> stations go up quickly -> easier", "push": "up"},
+            {"link": "ground radar sees only to the horizon -> coverage is partial -> no change", "push": "even"}]},
+ {"id": "X02.7", "possible": true, "desk": "resources", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X02.industry", "percent": 3}],
+  "reason": "The berth lease is signed and Quessary itself offered a rail spur, so the line has a destination and a willing host. Mountain rail is slow to build, but ore can start moving on the first stretch.",
+  "chain": [{"link": "a signed lease and the host's own offer of a spur -> the route is agreed -> easier", "push": "up"},
+            {"link": "army engineers and a large reserve are already at work on roads -> crews are ready -> easier", "push": "up"}]}
+]}

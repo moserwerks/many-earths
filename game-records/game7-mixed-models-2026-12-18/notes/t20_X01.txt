@@ -1,0 +1,21 @@
+TURN 20
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION buy_bonds target=X04
+ATTEMPT military 3: host a joint regional cyber-defence exercise with Dalvoss and Ostmere, sharing our tools to harden partners' government networks against the hidden hand
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+MESSAGE X04: Thank you for searching us. Kestria now buys Dalvoss bonds in return. We invite your team to a joint cyber exercise this turn.
+MESSAGE X02: No one here has signed a secret deal; we refuse them. Join our cyber exercise with Dalvoss this turn. Oil for gold renewed, aid sent.
+MESSAGE X03: Thank you for the aid and the offer of investigators; the drain has paused three turns. Grain for gold renewed. Aid back to you.
+MESSAGE X07: No need to keep apologising; take food for oil when you can, just write it and I will mirror. Aid sent.
+MESSAGE X06: Food for gold renewed. Congratulations on your peace with Moravel.
+MESSAGE X05: Glad your networks are clear. Aid sent.
+# Turn 20, halfway: 7,272bn, debt 75, yield 4.6, strip held, all wars settled. Goals 1, 2 and 6 on track.
+# Bonds in X03, X02 and now X04 give me levers. X03's networks resist every search: it is the one to watch.

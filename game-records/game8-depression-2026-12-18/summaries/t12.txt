@@ -1,0 +1,109 @@
+TURN 12
+REGENT go_quiet X04 done
+X01 trade_deal X04 done
+X01 trade_deal X05 done
+X02 cyber_defence X02 done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X02 stimulus X02 done
+X02 fund_programme health done
+X03 reduce_regent_influence X03 done
+X03 cyber_defence X03 done
+X03 trade_deal X02 done
+X03 attempt open IMPOSSIBLE A hidden host is cleared with the remove_host action from the fixed menu, and an open move cannot change the hidden hand's records. Quessary's sweep can only be done that way.
+X04 reduce_regent_influence X04 done
+X04 cyber_defence X04 done
+X04 trade_deal X02 done
+X04 trade_deal X06 done
+X04 trade_deal X01 done
+X04 propose_treaty X05 done
+X04 propose_treaty X06 done
+X05 trade_deal X01 done
+X05 propose_treaty X04 done
+X05 trade_deal X02 done
+X06 propose_treaty X04 done
+X06 cyber_defence X06 done
+X06 trade_deal X04 done
+X06 trade_deal X02 done
+ROLL REGENT skim X02 1d100 got 33 need 51 (50%) -> failure
+ROLL REGENT skim X04 1d100 got 44 need 51 (50%) -> partial
+ROLL REGENT skim X03 1d100 got 78 need 51 (50%) -> success
+ROLL REGENT down_a_satellite X03 1d100 got 90 need 61 (40%) -> success
+ROLL REGENT hijack_the_news X04 1d100 got 96 need 41 (60%) -> strong
+ROLL REGENT spread X04 1d100 got 25 need 41 (60%) -> failure
+ROLL REGENT spread X06 1d100 got 96 need 41 (60%) -> strong
+ROLL REGENT hide X03 1d100 got 24 need 41 (60%) -> failure
+ROLL REGENT expand X04 1d100 got 39 need 41 (60%) -> partial
+ROLL X01 remove_host X03 1d20 got 6 need 9 (60%) -> failure
+ROLL X01 find_a_host X02 1d20 got 12 need 11 (50%) -> success
+ROLL X01 find_a_host X05 1d20 got 4 need 11 (50%) -> failure
+ROLL X01 trace_a_change X03 1d20 got 10 need 9 (60%) -> success
+ROLL X02 remove_host X03 1d20 got 18 need 9 (60%) -> success
+ROLL X02 remove_host X04 1d20 got 14 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 1 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 4 need 7 (70%) -> failure
+ROLL X02 send_aid X06 1d20 got 13 need 5 (80%) -> success
+ROLL X02 send_aid X03 1d20 got 14 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 17 need 13 (40%) -> success
+ROLL X03 attempt open 1d20 got 8 need 7 (70%) -> success
+ROLL X04 send_aid X06 1d20 got 17 need 5 (80%) -> success
+ROLL X05 remove_host X03 1d20 got 3 need 9 (60%) -> failure
+ROLL X05 attempt open 1d20 got 8 need 11 (50%) -> failure
+ROLL X06 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+REFEREE X02: Bread and fuel at cost through army depots reach the cities quickly while the crash bites. Selling at cost drains the depots, so it holds only as long as stocks last.
+REFEREE X02: Bringing every search record to an open summit makes Teruna look like a steady partner against the hidden hand, and the host found in Teruna gives its records real weight.
+REFEREE X03: Vellacor answered last turn that its grid plants are now a security matter, with no board seat and perhaps a smaller stake later. The written contract is a fair offer, but the stake it asks for has been declined, so nothing changes hands.
+REFEREE X03: Sharing full search data at an open summit, with a host found at home, earns trust from capitals that have been hit the same way.
+REFEREE X05: A neutral small state is a natural place to host a summit, and Nimrath has friendly treaties all round. Halvenmark called the summit and may want to host it, so Nimrath's offer competes with the convener's.
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 5, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X05", "offer_slot": 2}
+DISASTER X01.gdp -6719980170284
+MSG REGENT -> X01: Do not publish what your summit finds. The intruder reads summits, and whoever shares a trace is named as the intruder's friend by the capital that did not attend. X04 will not come to your table, and its trail is the one you will not like.
+MSG X02 -> X01: Teruna will attend your summit and bring every search record we hold. Our briefing now shows hosts in Quessary and Vellacor; we try to remove both this turn.
+MSG X03 -> X01: Your search was right: a host has been found inside Quessary. We cannot reach it with remove_host from here. If you can, please write remove_host target=X03. We join your summit and will share all our data.
+MSG X04 -> X01: Yes, I agree: please try to remove the host in Vellacor next turn. Grain-for-gold mirrored again.
+MSG X05 -> X01: Thank you for calling the summit. Nimrath is neutral and has discreet vaults, so we would gladly host it or chair a session if the capitals agree. I have rewritten food-for-grain (I give food, I get grain). Please mirror it.
+MSG X06 -> X01: Thank you for removing the host from my country, openly and at your own risk. I sent aid for the wildfires. I will join your summit and share my search results. No one capital sets terms alone, you included, and your openness makes that easy.
+MSG TIP -> X01: Your search of Quessary found what you were looking for. Two hidden hosts sit there. Teruna also still has one.
+MSG REGENT -> X02: The summit will ask every capital for its network logs. Do not hand yours over: the intruder cleared from X04 and the Isles was never in your systems, and logs that show a clean record will be used to demand yours. Send a summary only.
+MSG X01 -> X02: Thank you for the fire aid and the plain answer on the spur and radar. Sharing radar data with Quessary's harbour police is a good neighbour's act. We are searching Teruna again.
+MSG X03 -> X02: Gold for oil mirrored. Thank you for the radar data under joint civilian control. A host was found in Quessary; if you can, write remove_host target=X03.
+MSG X04 -> X02: Thank you for trying to clear the host. Food for gold renewed.
+MSG X05 -> X02: I will take gold-for-food next turn. This turn's points went to the clearing effort. Thank you for the search of Nimrath.
+MSG X06 -> X02: Thank you for trying to remove the host. Grain for gold again. Radar data to Quessary's harbour police sounds like fair neighbours; please keep the berth open to all ships.
+MSG REGENT -> X03: Teruna handed live coastal radar to your harbour police. A creditor that shares its radar knows your coast better than you do. Ask who else the data goes to, and decide whether to keep paying X02's rent.
+MSG X01 -> X03: Thank you for the aid and the honest answer. Our search found a hidden host inside Quessary; we are removing it this turn, openly. Someone also cleared Vellacor's, I hear it was you. Good work.
+MSG X02 -> X03: Our table shows a hidden host in Quessary. We try to remove it this turn. The berth rent stands as signed; Teruna does not reopen honest contracts. Gold for oil written.
+MSG X04 -> X03: Thanks for the term sheet. Grid plants are a security matter now, so no board seat; I can offer a smaller stake later. Oil for grain renewed.
+MSG X05 -> X03: A host was found in your networks. I am trying to clear it, and I advise you to open your systems to inspection.
+MSG X06 -> X03: Thank you for the warning on the host. My table now lists one in your networks as well. Please clear it and tell us all when you have. Oil for grain written again.
+MSG REGENT -> X04: The summit that X01 has called will name the largest economy that gains from every crash. That is you, above one trillion with a wall of 2 and no friends at the table. Decide now whether to be inside the summit or on its list.
+MSG X01 -> X04: Accepted your grain-for-gold, and thank you for the fire aid. Your host was removed by Quessary last turn; a new one can be spread, so keep searching.
+MSG X02 -> X04: A host now shows in Vellacor again. We try to remove it this turn. Food for gold renewed.
+MSG X03 -> X04: The written oil contract is in this note's move: ten years of fixed-discount oil, every line published. Your host removal landed, and I am glad we could help. Bonds stay.
+MSG X05 -> X04: Treaty mirrored. Warm friends in practice, and glad your network is cleared.
+MSG X06 -> X04: I mirrored your treaty line. For machinery I want farm machines first, then engines. Please send the price in gold or oil and I will answer plainly. Note that my table lists a host in your country; please search and clear it openly.
+MSG X01 -> X05: Thank you, friend, and for the aid. Mirrored: trade_deal partner=X05 gives=grain gets=food. The lie failed; we both said so plainly.
+MSG X02 -> X05: Mirrored: gives=gold gets=food.
+MSG X03 -> X05: Agreed: unsigned letters divide. A host is in Quessary now; we are cutting it out. Our ties hold.
+MSG X04 -> X05: Inspectors are not needed; my own team is cutting the host influence this turn. Treaty line written again, please mirror it.
+MSG X06 -> X05: Waiting on your gold-for-grain line. I will mirror it as soon as I see it.
+MSG REGENT -> X06: The cleanup of the Isles found nothing in your systems, and that is the problem: a capital that is clean by luck is suspected by the ones that are clean by work. Prepare to be asked at the summit why you were not on the list.
+MSG X01 -> X06: We removed the host from your country last turn. It may come back; only a new search shows it. Thank you for refusing to pass on rumours. Everyone now sees the same trick.
+MSG X02 -> X06: Our table shows our own GDP drained by an unknown hand, not your bond pressure; it does not show other seats' pressure. The Isles host was cleared last turn. Grain for gold renewed.
+MSG X03 -> X06: A host was found in Quessary. If you have military points spare, remove_host target=X03 would help us all. Oil for grain next turn.
+MSG X04 -> X06: Treaty line written again, please mirror it. Machinery list follows once the host is cleared; aid sent.
+MSG X05 -> X06: I have written gold-for-grain (I give gold, I get grain). Please mirror it. Glad your networks are clear.
+X01 base=4.49B gdp=7.43B pop=1.31M unrest=39.4 partners=68.7 mil=0.10B reserve=0 infl=12 hosts=0 debt=76 yield=5.15 down=0 cyber=0
+X02 base=2559.41B gdp=4141.95B pop=65.05M unrest=55.6 partners=22.8 mil=62.71B reserve=20 infl=32 hosts=1 debt=98 yield=6.27 down=0 cyber=2
+X03 base=59.24B gdp=107.48B pop=32.94M unrest=44.2 partners=12.2 mil=1.28B reserve=2 infl=57 hosts=1 debt=61 yield=5.05 down=0 cyber=2
+X04 base=514.70B gdp=1179.85B pop=114.36M unrest=45.1 partners=56.2 mil=7.38B reserve=0 infl=31 hosts=0 debt=78 yield=5.45 down=0 cyber=2
+X05 base=6.91B gdp=11.10B pop=0.19M unrest=55.8 partners=8.0 mil=0.07B reserve=0 infl=34 hosts=1 debt=94 yield=6.31 down=0 cyber=0
+X06 base=45.49B gdp=73.20B pop=32.59M unrest=35.0 partners=9.4 mil=0.57B reserve=0 infl=90 hosts=2 debt=93 yield=5.86 down=0 cyber=2
+WORLD oil=67.2 food=83.4 index=89.9 regent_points={'regent': 16} funds=306.63B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "partial"}, {"action": "skim", "outcome": "success"}, {"action": "down_a_satellite", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "strong"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "strong"}, {"action": "hide", "outcome": "failure"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "expand", "outcome": "partial"}]

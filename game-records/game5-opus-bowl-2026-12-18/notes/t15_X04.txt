@@ -1,0 +1,15 @@
+TURN 15
+ACTION reduce_regent_influence target=X04
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Thank you for searching X04. Please do, and remove any host you find; we will back it. We took a second 'unknown' hit (about $287M), so we are paying to cut the hidden hand's influence at home this turn. Oil-for-grain is renewed.
+MESSAGE X02: Thank you for searching X04; remove what you find. Aid is coming for your banking collapse. Gold-for-grain is renewed.
+MESSAGE X05: Peace is settled, which is good. This turn our trade points go to fighting a hidden hand at home; gold-for-grain resumes next turn. Famine aid is on its way now.
+MESSAGE X01: Thank you for the warning; we are acting on it. Famine and flood aid is coming. Grain-for-oil resumes next turn.
+# Diary T15: A second 'unknown' hit (-$287M), after the satellite loss, means a host is likely in X04. I am paying 1% of GDP to reduce Regent influence, and X02 and X03 are searching us. We are +31%, a solid 3rd.
+# The war is settled. I am keeping the top-two trades this turn and the small ones next. X02 has a bubble and X03 a dam failure, but there is still no shift in the order. Reserve goes to 24.

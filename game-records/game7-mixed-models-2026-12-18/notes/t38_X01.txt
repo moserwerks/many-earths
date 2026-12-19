@@ -1,0 +1,19 @@
+TURN 38
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION short_the_market target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+MESSAGE X07: Treaty accepted, written this turn. Food for oil renewed, aid sent.
+MESSAGE X04: Wise word; Kestria holds cash and sells nothing. Oil for gold renewed, aid sent.
+MESSAGE X03: Our pact from turn 2 renewed; thirty-six turns of friendship. Grain for gold renewed.
+MESSAGE X02: Our farm-belt invitation stands; send auditors any time. Oil for gold renewed.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X05: Peace holds; thank you, Corvany.
+# Turn 38: 16,759bn. X04 warns the 92 index has always fallen after such jumps: hedge with a short, sell nothing, spend nothing new. Treaty with X07 sealed.

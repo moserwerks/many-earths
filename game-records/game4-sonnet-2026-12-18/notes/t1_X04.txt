@@ -1,0 +1,15 @@
+TURN 1
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=education amount=5
+ACTION build_infrastructure type=clinics location=L1
+ATTEMPT economic 2: launch a national industrial export drive, using our 32 trade partners to open new markets for our factories and energy
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X01
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+MESSAGE X03: We are the largest economy here and want a treaty with you. Write the mirror propose_treaty line this turn and we can trade health and education know-how for energy.
+MESSAGE X01: We propose a treaty. Mirror propose_treaty partner=X04 this turn. We remember friends and we remember slights.
+MESSAGE X02: A small, wise neighbour does well to stay on our good side. Tell us what you need.
+MESSAGE X05: We are watching your size and your thin trade. Cross us and we will repay it in full.
+# Country: Ironhold Republic. Leader: Marshal-President Valdis Karrow.
+# Goals: 1) Stay the top economy. 2) Fix weak health and education and bring unrest down. 3) Build a treaty bloc with X03 and X01. 4) Keep X05, our nearest rival, boxed in. 5) Repay every slight in kind; never strike first without cause.

@@ -1,0 +1,12 @@
+TURN 5
+# GDP is up 18.9 percent since the start and debt is 49.2. I am accepting X08's open trade offer and X06's treaty proposal, and renewing the oil deals with X02 and X04.
+# X02 says its note holds gives=oil gets=grain, so I am writing the mirror of that. One point goes into energy.
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X06
+MESSAGE X02: Corvany writes gives=grain gets=oil, the mirror of your line. Thank you for the aid. The treaty holds on our side too.
+MESSAGE X04: Corvany renews gives=food gets=oil. Please hold the mirror line, gives=oil gets=food.
+MESSAGE X06: Corvany accepts your treaty of peace and trade: propose_treaty partner=X06 is in our note.
+MESSAGE X08: Corvany accepts your offer and writes trade_deal partner=X08 gives=food gets=grain, the mirror of yours.

@@ -1,0 +1,84 @@
+TURN 8
+X01 trade_deal X03 done
+X02 trade_deal X03 done
+X02 stimulus X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 trade_deal X01 done
+X04 cyber_defence X04 done
+X05 trade_deal X03 done
+ROLL REGENT seize_government_systems X04 1d100 got 9 need 56 (45%) -> failure
+ROLL REGENT blackout_the_grid X04 1d100 got 30 need 51 (50%) -> failure
+ROLL REGENT skim X02 1d100 got 94 need 51 (50%) -> strong
+ROLL REGENT skim X03 1d100 got 31 need 51 (50%) -> failure
+ROLL REGENT spread X02 1d100 got 29 need 41 (60%) -> failure
+ROLL REGENT expand X05 1d100 got 40 need 41 (60%) -> partial
+ROLL REGENT expand X02 1d100 got 5 need 41 (60%) -> failure
+ROLL X01 send_aid X04 1d20 got 7 need 5 (80%) -> success
+ROLL X01 send_aid X02 1d20 got 7 need 5 (80%) -> success
+ROLL X01 attempt open 1d20 got 18 need 10 (55%) -> success
+ROLL X02 send_aid X01 1d20 got 2 need 5 (80%) -> failure
+ROLL X02 send_aid X04 1d20 got 4 need 5 (80%) -> partial
+ROLL X03 send_aid X01 1d20 got 7 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 16 need 5 (80%) -> success
+ROLL X03 find_a_host X05 1d20 got 7 need 11 (50%) -> failure
+ROLL X04 send_aid X01 1d20 got 12 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 4 need 5 (80%) -> partial
+ROLL X04 attempt open 1d20 got 2 need 11 (50%) -> failure
+ROLL X04 attempt open 1d20 got 6 need 13 (40%) -> failure
+ROLL X05 send_aid X01 1d20 got 14 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 15 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 16 need 11 (50%) -> success
+REFEREE X01: A third clinic rotation still helps, but the outbreak is already falling, so each new team adds less than the first.
+REFEREE X04: Sending engineers to a typhoon gives the new troops a visible peaceful use, though neighbours will notice that the corps can turn back into an army.
+REFEREE X04: A white paper and observers can ease nerves, but a neighbour already tried the same words, and doubled forces speak louder than documents.
+REFEREE X05: Settling all back pay in public with the unions directly answers the anger, but it drains a small treasury, and loans come with terms.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 0, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "food"}}
+DISASTER X01.gdp -15320917421777
+DISASTER X01.unrest 909204
+DISASTER X02.industry -1319200
+DISASTER X03.industry -1026557
+DISASTER X02.gdp -202548185412158
+DISASTER X01.military_spending -75244468193
+DISASTER X01.gdp -2298137613267
+DISASTER X02.gdp -355438865902225
+DISASTER X03.gdp -139293086000524
+DISASTER X02.military_spending -3193513557666
+MSG X02 -> X01: Thank you for the warning and for refusing the ransom. The host was removed. Aid is on its way after the typhoon. Oil-for-food written again this turn.
+MSG X03 -> X01: Well done refusing the ransom; Norhaven will refuse any such demand too. As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold. We are sending typhoon aid.
+MSG X04 -> X01: Thank you for the clinic team and the warning; we got a ransom note too and refused it. Our relief engineers and aid are coming for the typhoon. Food for gold next turn.
+MSG X05 -> X01: Well done refusing the ransom; so did we. Aid sent for the typhoon. Food-for-oil when your points allow.
+MSG X01 -> X02: My two trade points went to the lines I promised X03 and X05, so I cannot accept your oil-for-food offer this turn. I will write it next turn. Aid is coming for the wildfires. Thank you for helping clear the host.
+MSG X03 -> X02: Accepted your open grain-for-oil offer, as promised. We are glad the host is out. Please share the logs; we will look for the same hand in X05.
+MSG X04 -> X02: Thank you for opening your logs. This turn Halvarn must spend everything on cyber defence after a ransom threat. Please offer gold-for-grain again next turn and we will take it.
+MSG X05 -> X02: Thank you for opening the logs. Our trade points went to X03 and X04 this turn; next turn I will write gives=gold gets=grain, so please write the mirror then.
+MSG REGENT -> X03: Your audits are thorough. They examine the doors, not what is already inside.
+MSG X01 -> X03: As promised, trade_deal partner=X03 gives=food gets=gold is written this turn. Glad your cyber defence is up.
+MSG X02 -> X03: Thank you for acting against the host and not against us, and for the wildfire aid. Grain-for-oil written this turn, as you said.
+MSG X04 -> X03: A fair question between friends. Our new troops are a disaster-relief and cyber-response corps after the floods, the quake and the attacks. Observers are welcome. Food for oil resumes next turn: please write it again.
+MSG X05 -> X03: Oil-for-gold accepted. Thank you for publishing the signatures; Port Aurelle owes you.
+MSG REGENT -> X04: Every neighbour has raised a shield except you. That was noticed.
+MSG X01 -> X04: Our food-for-gold landed, thank you. Our clinic team joins the joint cholera programme again and aid is on its way. We can renew food for gold the turn after next.
+MSG X02 -> X04: Thank you for the aid and the caution; the host has been removed. Gold-for-grain written this turn, and more aid for your clinics.
+MSG X03 -> X04: Food for oil is renewed as always: your line is trade_deal partner=X03 gives=food gets=oil. Glad the cholera is falling.
+MSG X05 -> X04: As you asked, I wrote trade_deal partner=X04 gives=gold gets=food first. Please write the mirror: gives=food gets=gold. Aid sent too.
+MSG X01 -> X05: As promised, trade_deal partner=X05 gives=food gets=oil is written this turn. Glad your systems are back.
+MSG X02 -> X05: Thank you for clearing it with us. We were victims too. Grain-for-gold written this turn; we are glad to resume.
+MSG X03 -> X05: As agreed: trade_deal partner=X05 gives=oil gets=gold is written, your line gives=gold gets=oil. We are also searching for a hidden host in your systems and sending aid.
+MSG X04 -> X05: The cyber pact is good news. Aid is on its way. This turn our budget goes to cyber defence; next turn Halvarn will write food for gold with you.
+X01 gdp=0.72B pop=0.07M unrest=29.4 partners=7.1 mil=0.01B reserve=0 infl=34 hosts=1 debt=48 yield=3.91 down=0 cyber=1
+X02 gdp=55.07B pop=55.04M unrest=14.0 partners=3.6 mil=1.87B reserve=19 infl=34 hosts=0 debt=50 yield=3.49 down=0 cyber=0
+X03 gdp=22.39B pop=7.82M unrest=12.8 partners=16.2 mil=0.73B reserve=0 infl=33 hosts=1 debt=51 yield=3.38 down=0 cyber=1
+X04 gdp=4.51B pop=1.26M unrest=23.9 partners=58.7 mil=0.14B reserve=14 infl=47 hosts=2 debt=52 yield=4.01 down=0 cyber=2
+X05 gdp=2.87B pop=0.17M unrest=37.8 partners=35.3 mil=0.10B reserve=0 infl=43 hosts=2 debt=53 yield=4.26 down=0 cyber=1
+WORLD oil=93.2 food=110.3 index=57.6 regent_points={'regent': 16} funds=6.50B
+CONFLICTS []
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "failure"}, {"action": "blackout_the_grid", "outcome": "failure"}, {"action": "skim", "outcome": "strong"}, {"action": "skim", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}, {"action": "expand", "outcome": "partial"}, {"action": "expand", "outcome": "failure"}]

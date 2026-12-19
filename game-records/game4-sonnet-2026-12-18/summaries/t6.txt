@@ -1,0 +1,65 @@
+TURN 6
+X01 trade_deal X04 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 deploy_forces L1 done
+X01 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 propose_treaty X03 done
+X02 deploy_forces L1 done
+X03 propose_treaty X02 done
+X03 propose_treaty X05 done
+X03 trade_deal X05 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 fund_programme health done
+X03 deploy_forces L1 done
+X03 trade_deal X02 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 build_infrastructure L2 done
+X04 deploy_forces L1 done
+X04 deploy_forces L2 done
+X04 deploy_forces L3 done
+X04 trade_deal X01 done
+X05 trade_deal X01 done
+X05 trade_deal X03 done
+X05 trade_deal X02 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 propose_treaty X03 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L3 done
+ROLL REGENT attempt open 1d100 got 11 need 66 (35%) -> failure
+ROLL REGENT attempt open 1d100 got 32 need 51 (50%) -> failure
+ROLL X01 attempt open 1d20 got 8 need 7 (70%) -> success
+ROLL X04 impose_sanctions X05 3d6 got 8 need 10 (63%) -> failure
+ROLL X04 send_aid X01 1d20 got 17 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 7 need 11 (50%) -> failure
+ROLL X05 attempt open 1d20 got 17 need 10 (55%) -> success
+REFEREE REGENT: Forged memos get checked, and X04 will deny it loudly, but right after a real sanction some partners will half believe it.
+REFEREE REGENT: Paying a few dock bosses for a slowdown is cheap and common; the cost to X03 is real but short.
+REFEREE X01: X04 is already hunting allies against X05, so a quiet energy pact is an easy yes; it buys standing, not money.
+REFEREE X04: A defence bloc asks small states to pick a side against an armed neighbour; X01 is keen, but X02 is an idealist and X03 likes its own deal with X05.
+REFEREE X05: A deep water grain port is a sound answer to sanctions, though buyers will hesitate while X04 leans on them not to trade.
+EVENT {"event": "overspend_dropped", "seat": "X03", "slot": 7, "action": "build_infrastructure"}
+EVENT {"event": "overspend_dropped", "seat": "X05", "slot": 8, "action": "propose_treaty"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 4, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 3}
+X01 gdp=40.76B unrest=38.5 partners=49.1 mil=1.12B
+X02 gdp=14.76B unrest=18.6 partners=32.9 mil=0.41B
+X03 gdp=385.28B unrest=24.3 partners=32.6 mil=6.69B
+X04 gdp=556.89B unrest=29.1 partners=47.7 mil=5.70B
+X05 gdp=530.34B unrest=34.1 partners=7.7 mil=15.86B
+WORLD oil=80.0 food=99.6

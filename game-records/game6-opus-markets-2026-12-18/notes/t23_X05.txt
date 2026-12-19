@@ -1,0 +1,11 @@
+TURN 23
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 3: make the five-nation hunt cell a standing regional cyber and finance watch based in Port Aurelle, with shared alerts, joint account freezes and clean-hardware standards, so the remaining hosts stay contained
+MESSAGE X03: Oil-for-gold written as agreed: gives=gold gets=oil. Thank you for clearing X04 and for your partnership all game.
+MESSAGE X01: Food-for-oil written: gives=oil gets=food. Thank you for clearing our host. Tessaly and Port Aurelle, friends to the end.
+MESSAGE X02: The drains are stopped. Thank you for clearing X01 and for your traces. Port Aurelle proposes keeping the hunt cell as a standing regional watch.
+MESSAGE X04: Thank you for clearing X01 and joining the cell. We propose keeping it as a standing regional watch, based in Port Aurelle.
+# Final turn. The controller's accounts are frozen, its drains have stopped and its hosts are cleared or watched. GDP is up 17.2%, the second-best growth in the region after X03, and 1st per person. We have 51 partners, no wars, and were never the target of a coalition.
+# Goal check: not top two by size (4th by GDP), but we stayed with the leaders throughout and brokered the peace. Markets were a mixed record: a missed short, then a lost one.

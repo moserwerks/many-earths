@@ -1,0 +1,20 @@
+TURN 3
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X07
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Sealed: I have written trade_deal partner=X01 gives=grain gets=gold. Thank you for the aid to our clinics and schools. Varunel holds your friendship dear and will keep its word to you.
+MESSAGE X02: Done on both counts: propose_treaty partner=X02 is in my note, and I have renewed gives=food gets=oil. Mirror gives=oil gets=food again this turn or next and we keep it standing.
+MESSAGE X04: As agreed: trade_deal partner=X04 gives=food gets=oil is in my turn 3 note. When your envoys are free, write propose_treaty partner=X03 and I will mirror it at once.
+MESSAGE X06: Our pact stands and I am glad of it. Shall we add trade? Name a pair (say you give gold, we give grain) and I will write the mirror the turn you choose.
+MESSAGE X07: No promise needed. We sent aid again this turn. When your food balance is clear, name the deal and I will write the match. Varunel is your steady friend.
+# Read: treaties with X01 and X06 landed, X02 offers one, X04 soon. Everyone thinks Felix is harmless: goal 1 on track. The index fell 11 percent and we are down 0.7 since start; trade must carry us.
+# An unsigned note tries to frighten me about X01 selling our bonds. Could be the hidden hand stirring trouble. I keep X01 close and say nothing, but I will not lean on their money.
+# Reserve to 9 this turn. X07 is in treaty with nobody I know of and I hold 10 of its debt. Not yet: I want reserve near 14 and unrest falling before any first move, and no treaty with X07 ever.

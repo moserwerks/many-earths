@@ -1,0 +1,20 @@
+TURN 6
+ACTION cyber_defence target=X02
+ACTION buy_bonds target=X03
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION stimulus target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT diplomatic 3: Offer Quessary a rescue: Teruna pays its stalled public payroll for one turn in return for a 99-year lease of one deep-water berth and a duty-free rail corridor from our hills to it
+ACTION send_aid target=X03
+MESSAGE X03: Your systems are dark and your workers unpaid. Teruna will carry your payroll and has bought your bonds. In return we ask a long lease of one berth and a rail corridor to it. A friend's harbour, a friend's price.
+MESSAGE X01: Thank you for trying to clear the intruder. We are fighting it too. Your officers are welcome any time.
+MESSAGE X06: What I know: our briefing also shows a host in Teruna. We did not invite it. We cut its influence last turn and keep our shield up. Grain for gold again.
+MESSAGE X04: Mirrored at last: gives=gold gets=food. Hold yours.
+MESSAGE X05: Food for gold written again. Mirror gives=food gets=gold.
+# The boom broke and Quessary went dark. The harbour may be had by purse, not rifle. Offer the lease first.
+# Reserve passes 20. Enough for an operation later if the purse fails. No one has named us aggressor.

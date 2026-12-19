@@ -1,0 +1,15 @@
+{"events": [
+  {"headline": "Magnitude 6.8 earthquake strikes the mountain districts of X04", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X04.gdp", "percent": -6}, {"parameter": "X04.population", "percent": -0.4},
+               {"parameter": "X04.unrest", "percent": 8}, {"parameter": "X04.energy", "percent": -5}]},
+  {"headline": "Second year of drought cuts harvests across X05", "source": "Wire",
+   "effects": [{"parameter": "X05.agriculture", "percent": -12}, {"parameter": "X05.gdp", "percent": -3},
+               {"parameter": "X05.unrest", "percent": 6}]}
+ ],
+ "headlines": [
+  {"text": "Grain prices climb as dry season spreads", "source": "Wire"},
+  {"text": "X03 announces new rail corridor talks with its neighbours", "source": "Wire"},
+  {"text": "Cyber agencies warn of unexplained traffic on government networks", "source": "Wire"},
+  {"text": "Mayor declares local pothole a protected landmark", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {}}

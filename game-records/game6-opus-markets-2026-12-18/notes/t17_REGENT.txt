@@ -1,0 +1,13 @@
+TURN 17
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION skim target=X01
+ACTION skim target=X05
+ACTION ransom_the_treasury target=X05
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION expand target=X02
+MESSAGE X05: Your shield lapsed a third time. The pattern is the weakness, not the shield.
+# Turn 17: three turns left. Funds matter more than chaos now. Skim all five; ransom the one open treasury.
+# Keep hosts spread so at least three countries still carry one at the end.

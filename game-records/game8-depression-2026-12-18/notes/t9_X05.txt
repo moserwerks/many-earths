@@ -1,0 +1,11 @@
+TURN 9
+ACTION restore_systems target=X05
+ACTION trace_a_change target=X01
+MESSAGE X01: Thank you for the grain and the aid. My payroll is down, so I cannot write your grain-for-food mirror this turn, and I will write it next turn. Our friendship is unchanged.
+MESSAGE X06: Thank you. Payroll trouble this turn, so no new deals from me for now. I will answer your gold-for-grain offer next turn.
+MESSAGE X03: Glad the treaty is sealed. My government systems were seized this turn and I am restoring them. If you hear anything about who did it, please tell me.
+MESSAGE X04: My systems were seized this turn and I am restoring them. Renewal will follow. Please let me know if you notice anything strange in your networks.
+MESSAGE X02: Sorry to hear about the satellite loss. Nimrath was also hit this turn. Let us share what we learn.
+# Turn 9: My systems are down: payroll stopped, unrest is up to 60.6 and GDP took a loss. I restore them at once. The unsigned patron warned me one turn ahead and says the blame will be pushed onto X01. Foreknowledge means the patron is probably the one doing this, or controls it.
+# That makes it a rogue Regent who has taken me as a client. I will not discuss it with anyone and will not pin the blame on X01, who has been the kindest to me. I trace X01 only to test the claim.
+# Next turn: cyber_defence, since the 'confession' warning looks like a nudge to leave me exposed. Watch X03 and the hosts.

@@ -1,0 +1,16 @@
+TURN 1
+# Diary, X04 (paranoid government). Goals as we set them on turn 1:
+# 1. Fix our energy supply first: at 27 it is our weakest sector and it limits everything else.
+# 2. Raise agriculture from 40 so we do not depend on anyone's food. Trust nothing we cannot check in writing.
+# 3. Bring unrest (32, rising) down without repression. Health (73) and education (50) are our strengths; keep them.
+# 4. Stay defensive. No offensive military moves until we know who is lying to us.
+# 5. Every friendly offer is checked word for word against the mirror line before we act on it.
+ACTION fund_programme sector=energy amount=6
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION fund_programme sector=food amount=1
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+MESSAGE X02: We offer gold for food. We give gold and you give food, and we will check that your note's line matches ours word for word before we count it.

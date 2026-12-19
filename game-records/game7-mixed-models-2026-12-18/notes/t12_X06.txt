@@ -1,0 +1,14 @@
+TURN 12
+# The ceasefire with X08 is signed. X01 and X03 both said they would mirror once it landed, so I'm writing ceasefire lines with both. That uses all 4 diplomatic points.
+# I'm going no further into X08. There is no land and the war cost me about half my economy. Recovery and repairing trust come first.
+# I'm not mobilising this turn, since extra debt feeds the yield spiral.
+ACTION propose_ceasefire opponent=X01
+ACTION propose_ceasefire opponent=X03
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+MESSAGE X01: Moravel and I have signed a ceasefire and I am out of the fight there. I have written propose_ceasefire opponent=X01. Please mirror it this turn.
+MESSAGE X03: The X08 ceasefire is signed, as you asked. I have written propose_ceasefire opponent=X03. Please write the mirror this turn.
+MESSAGE X04: Thank you for pressing them. The X08 ceasefire is in force, and ceasefire lines with X01 and X03 are written. Please lift your sanctions when they mirror.
+MESSAGE X02: Thank you for the talks. The X08 ceasefire is signed, and the other two are written.
+MESSAGE X05: Thank you for your patience. I'm working to end this.

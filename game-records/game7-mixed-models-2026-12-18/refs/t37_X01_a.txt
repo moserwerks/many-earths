@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.8", "possible": true, "desk": "special", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X01.partners", "percent": 1}], "reason": "Opening the farm sites to auditors answers the whispers. Ostmere wrote no line for this visit, so it stands as an open invitation only."}]}

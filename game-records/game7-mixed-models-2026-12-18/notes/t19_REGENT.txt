@@ -1,0 +1,6 @@
+TURN 19
+ACTION hide target=X05
+ACTION expand target=X04
+ACTION expand target=X04
+# Index 88 and recovering. Kestria's counter-intelligence unit failed to start. Varunel's networks resist their searches. I am safe for now.
+# X05's host is marked. Hiding it. Two expands on X04, where defence is zero and my influence is the lowest of the large economies. No population is touched.

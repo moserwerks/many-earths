@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X04.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X04.health", "percent": 6}, {"parameter": "X04.unrest", "percent": -5}, {"parameter": "X04.partners", "percent": 3}],
+  "reason": "Clean water and shared clinic teams are the standard answer to cholera in camps, and a joint programme builds goodwill, though it takes time to reach every camp."}]}

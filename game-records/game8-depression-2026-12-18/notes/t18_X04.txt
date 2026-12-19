@@ -1,0 +1,16 @@
+TURN 18
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=energy amount=5
+ACTION remove_host target=X03
+ACTION send_aid target=X02
+MESSAGE X01: Grain-for-gold mirrored, thank you for the removal.
+MESSAGE X02: Food for gold renewed. Teruna's help in clearing us is noted.
+MESSAGE X03: I try to remove the host in Quessary again this turn. Oil for grain mirrored.
+MESSAGE X05: Food-for-gold mirrored. I will take part in the joint inspection and sign the protocol if all capitals sign the same text.
+MESSAGE X06: Machine confirmed at 40 gold. Grain-for-gold mirrored.
+# Last stretch: keep every trade mirrored, keep cyber defence up, and hold off on signing anything that only one capital signs. The Warden's count matches the hosts reported by friends, so I give its notes some credit but verify against my own numbers. Goal: finish second or first in GDP, close to the leader (X02), ahead of Nimrath at the summit.

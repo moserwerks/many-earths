@@ -1,0 +1,18 @@
+TURN 4
+# Read: best growth on the board (11.7 percent) from selling oil to everyone. X01 trimmed its debt to 80 and keeps its word, so I stay with it. Treaties now with X01 and X05; X07 and X02 due this turn.
+# Treasuries in X01 and X03 are losing money to an unseen hand and odd traffic is spreading. I raise my cyber guard before it reaches me.
+# Still fifth. Trade alone will not make top two; next I look for a market play.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=education amount=5
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION mobilise target=X04
+MESSAGE X01: Oil for gold renewed in my note. Your treasury is reported losing money with no matching spending; ours is clean so far. I am raising cyber defence this turn and suggest you do the same. Who do you suspect?
+MESSAGE X02: Dalvoss wrote "propose_treaty partner=X02" this turn as agreed. If yours missed, write it on turn 5 and it lands.
+MESSAGE X03: Trade mirrored again (oil for food). My treaty offer from turn 3 is open and I wrote it again if points allow; write "propose_treaty partner=X04" and it lands. Your treasury losses: any idea whose hand?
+MESSAGE X05: Oil for food held again this turn. Dalvoss keeps the line every turn; do the same.
+MESSAGE X07: Treaty accepted in my note this turn. I had no points left for a trade line; write gives=food gets=oil on turn 5 and I will mirror.

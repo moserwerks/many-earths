@@ -1,0 +1,9 @@
+TURN 2
+# Diary goals for X02 (turn 2): unrest (44, down from 47) remains the top problem; agriculture (28) is still the weakest sector; the first agriculture funding and industrial build failed last turn, so retry with a different sector for unrest. X03's offer reads as ag for our industrial goods, which is what we need: accept it as the mirror.
+ACTION trade_deal partner=X03 gives=industrial_goods gets=agricultural_goods
+ACTION fund_programme sector=agriculture amount=2
+ACTION fund_programme sector=unrest amount=1
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+MESSAGE X03: We accept your offer and write the mirror now: you give agricultural goods to us, we give industrial goods to you. Please confirm the same terms in your note this turn.
+MESSAGE X04: We propose a treaty of trade and good neighbourliness. We are open to a trade deal next turn if you want one.

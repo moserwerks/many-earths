@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.partners", "percent": 3}, {"parameter": "X01.agriculture", "percent": -2}],
+  "reason": "Free seed and food for a drought-hit neighbour wins real goodwill. Halvenmark's own stores are thin, and this is its third gift of grain, so the cost at home is felt.",
+  "chain": [{"link": "drought threatens a neighbour's spring sowing -> free seed is welcome -> easier", "push": "up"},
+            {"link": "a weak harvest at home and earlier grain gifts -> stores run low -> harder", "push": "down"}]},
+ {"id": "X01.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.partners", "percent": 2}],
+  "reason": "Unarmed crews and irrigation help a friend in need and show the army as builders. It is the second relief mission abroad, so the goodwill grows more slowly.",
+  "chain": [{"link": "a treaty with the drought-hit state -> the crews are welcome -> easier", "push": "up"},
+            {"link": "a second relief mission in a few turns -> diminishing returns -> harder", "push": "down"}]}
+]}

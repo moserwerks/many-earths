@@ -1,0 +1,11 @@
+TURN 22
+ACTION reduce_regent_influence target=X05
+ACTION remove_host target=X04
+ATTEMPT diplomatic 3: hunt cell engineers from all five countries purge the controller host found inside Port Aurelle's own networks, using the pooled traces, and rebuild the affected servers clean
+ATTEMPT diplomatic 2: the hunt cell sends a joint team into X01's networks with Tessaly's consent to cut out the host found there, since X01 lacks the staff to do it alone
+MESSAGE X04: The host in your networks is being removed by our engineers this turn, as you opened them to the sweep. Thank you, Halvarn.
+MESSAGE X03: The X03 host is gone. Hosts are now found in X01, X04 and here; we are taking X04, so please remove the one in X01 (remove_host target=X01). Oil-for-gold next turn.
+MESSAGE X01: A host was found in your networks. X03 is asked to remove it and the hunt cell is sending a team. Food-for-oil next turn; this turn's points go to the hunt.
+MESSAGE X02: The hunt cell has traced everything to one controller with no flag. Thank you for your traces. Grain-for-gold next turn.
+# The hunt cell confirmed one stateless controller behind every seizure, drain and the chip code. Hosts found in X01, X04 and us: cutting its influence at home, removing the one in X04, and asking X03 to take X01's.
+# GDP is up 14.8% since the start. The coalition is aimed at the controller, not at us.

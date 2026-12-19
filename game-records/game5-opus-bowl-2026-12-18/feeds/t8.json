@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Powerful earthquake levels towns across X05", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X05.population", "percent": -2}, {"parameter": "X05.gdp", "percent": -12},
+               {"parameter": "X05.health", "percent": -8}, {"parameter": "X05.unrest", "percent": 12}]},
+  {"headline": "Chemical plant explosion poisons a river in X01", "source": "Wire",
+   "effects": [{"parameter": "X01.health", "percent": -8}, {"parameter": "X01.gdp", "percent": -4},
+               {"parameter": "X01.unrest", "percent": 8}]},
+  {"headline": "Drought spreads to the grain belt of X03", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X03.agriculture", "percent": -14}, {"parameter": "X03.gdp", "percent": -4},
+               {"parameter": "X03.unrest", "percent": 6}]}
+ ],
+ "headlines": [
+  {"text": "X01 and X02 help remove a hidden foreign host from X03's networks", "source": "Wire"},
+  {"text": "X03 security sweep falls short as unexplained losses continue", "source": "Wire"},
+  {"text": "World food prices jump on crop failures abroad", "source": "Markets Desk"},
+  {"text": "Capital quake aid reaches X04 from every neighbour", "source": "Wire"},
+  {"text": "X03 warns all neighbours to refuse unsigned secret offers", "source": "Wire"},
+  {"text": "Hidden host found to have been using the office printer the whole time", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

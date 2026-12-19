@@ -1,0 +1,10 @@
+TURN 32
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirrored your renewal this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X03: Mirrored your pact line this turn: propose_treaty partner=X03. Peace and trade between us.
+# Turn 32, 2089. We are 8th of 8 at 32.6bn, up 44.3 percent since the start. X01 leads at 11,751bn; X03 second at 1,600bn; X04 third at 1,035bn; X02 fourth at 821bn.
+# The index climbed 66 to 75, the best since the crashes. Economic 4 spent on trade 1, industry 1 and cyber_defence 2; no bond buy this turn, so the rally is not captured by us.
+# Treaties with X01 and X02 are sealed and need no line this turn. Diplomatic 5: propose_treaty X03 (2), 3 held back. Military 2 unspent. Hosts found in X01 only.

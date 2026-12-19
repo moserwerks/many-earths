@@ -1,0 +1,20 @@
+TURN 17
+# Read: index fell 104 to 91 as X01's treasury lost another 130bn to the hidden hand. I saw the high and did not bet; a miss. GDP 357bn, up 194 percent, fourth; X02 is now only 81bn ahead after losing ground.
+# The X06 treaty never matched: we crossed again. Its line is open to me now and I take it, which should end the dispute at last.
+# Host found in X07: I remove it this turn. X01 and X03 hold the largest reserves in the region; if the top two ever fall out I must already know which way to lean, so I keep both close.
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X07
+ACTION send_aid target=X01
+ACTION send_aid target=X07
+MESSAGE X06: Your treaty line reached me as an open offer and I have accepted it this turn: "propose_treaty partner=X06" is in my note. The dispute is closed and the sanctions are over. Thank you for your patience with the crossed lines.
+MESSAGE X01: Another 130bn gone from your treasury. The host list still shows Kestria: one may have been planted again since turn 6. Run find_a_host on yourself through a friend, or tell me and I will send a team. Aid sent; oil for gold renewed.
+MESSAGE X07: A host is confirmed in your networks again. My team goes in to remove it this turn and aid is sent. Write cyber_defence and reduce_regent_influence this turn so it cannot come back. Oil for food mirrored.
+MESSAGE X03: Trade mirrored. On energy: fund it steadily every turn at 5 or more and build power, and keep buying my oil until it shows; that took me from 77 to 82. You and X01 hold the biggest reserves now. I trust that is for defence only?
+MESSAGE X02: We both found the Amberlee host; I am removing it this turn. X01 lost 130bn again and still shows a host. Can your team search Kestria? Mine failed there once.
+MESSAGE X05: Oil for food held. Index dropped to 91 on Kestria's losses; our trade line is steadier than any market. Same next turn.

@@ -1,0 +1,14 @@
+TURN 7
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X02
+ACTION trade_deal partner=X02 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=education amount=6
+ACTION build_infrastructure type=power location=L2
+ACTION deploy_forces location=L1
+MESSAGE X01: Accepting your treaty offer; I wrote propose_treaty partner=X01.
+MESSAGE X02: Wrote propose_treaty partner=X02 and oil-for-food. Please mirror.
+MESSAGE X05: Oil-for-grain written again; mirror it with gives=grain gets=oil.
+MESSAGE X04: We keep trade open with all and join no bloc. Our treaty stands.
+# Turn 7: stay inside points this time (6 economic, 4 diplomatic), keep treaties with X01 and X02, keep growing industry.

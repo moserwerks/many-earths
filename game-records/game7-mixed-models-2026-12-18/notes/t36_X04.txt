@@ -1,0 +1,23 @@
+TURN 36
+# Read: GDP 1,452bn, up 1,098 percent, twelve times where I began. Third, 398bn clear of X02. X03 passed two trillion, 645bn ahead with four turns left. Second place is not coming; I say so plainly in my own diary. Third, with a clean published audit and a treaty with every state, is what this seat has earned.
+# Ostmere published its full audit of my books. The X07 treaty landed. No open quarrel anywhere but the clerk's old mark with X06.
+# A host is showing in X03 again. Its team came for mine two turns ago; mine goes for it now. Paying that debt in the same coin, in public, is worth more than the points.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X07
+ACTION send_aid target=X02
+ATTEMPT military 2: Army engineers and medical corps staff another wave of district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X03: A host is showing in your networks again. My team goes in this turn with aid, as yours came for me. Two trillion: congratulations. Whatever note tried to sour you on my X06 treaty, thank you for binning it. Trade mirrored.
+MESSAGE X02: Thank you for the full audit, published as I asked. Past a trillion: congratulations, and aid sent with it. A host is back in X03; I am removing it this turn. If your team is free, join me.
+MESSAGE X01: Debt paid on both sides, then. Oil for gold renewed. A host is showing in X03 again; my team goes in this turn. Your army clinics in the farm belt: I am glad the idea travelled.
+MESSAGE X07: Our treaty is signed and the news calls the friendship mended; so do I. My oil line is in again this turn: write gives=food gets=oil and it lands. Aid sent.
+MESSAGE X05: Thank you for the aid and the advice; I follow both. Aid back to Corvany this turn. Oil for food held.
+MESSAGE X06: Oil for food mirrored. Thessaly Reach has doubled from its start, after falling a quarter below it. Few come back from that.

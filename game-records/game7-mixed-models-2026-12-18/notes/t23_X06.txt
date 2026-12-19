@@ -1,0 +1,13 @@
+TURN 23
+# Calm and growing: GDP is 401 billion, debt is 65 and the yield is 3.45. I'm keeping the routine.
+# Trade lines are renewed with X01, X03 and X04. X05 is skipping the gold line, so I'm not writing one this turn.
+# I'm buying X08 bonds as a quiet, low-risk lever and for steady interest, and I'm funding growth.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION buy_bonds target=X08
+ACTION fund_programme sector=industry amount=2
+MESSAGE X01: Food for gold is mirrored again. Thank you for the aid.
+MESSAGE X03: Glad your house is clean. Grain for gold is mirrored again.
+MESSAGE X04: Food for oil is written again.
+MESSAGE X05: Understood. The offer stands whenever you want it.

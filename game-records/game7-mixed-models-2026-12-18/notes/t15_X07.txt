@@ -1,0 +1,20 @@
+TURN 15
+ACTION propose_treaty partner=X08
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION mobilise target=X07
+ACTION trace_a_change target=X02
+MESSAGE X08: Accepted. We write propose_treaty partner=X08 this turn, mirroring your offer. Thank you for staying out of the regional wars with us.
+MESSAGE X03: Thank you for the aid. Our treaty offer is made again this turn; last turn your side did not write the mirrored line. Take it to your council when you are ready.
+MESSAGE X02: Food for oil again this turn on the same terms: we give food, you give oil. We will write our line as always.
+MESSAGE X04: Food for oil again this turn, same terms. Energy is still our weakest sector, so the oil line matters to us. We keep our word on it.
+MESSAGE X01: Food for oil again this turn, same terms. Glad the war is over. Our food stays for our people and trade partners.
+# Turn 15 read: unrest 29.72, now below our target of 30 (goal 4 met this turn). Energy 39.3 is still the weakest sector. GDP 34.8bn, 7th of 8.
+# Spent: 3 economic on food-for-oil trades and 1 on energy funding; 2 diplomatic on the treaty to X03 and 1 on a trace of X02; 1 military on mobilise. Debt 53.9 percent, bond yield 3.9.
+# Treaties: X08 offered propose_treaty X07 and I accept it by writing our mirror line. X01, X02, X04, X05, X06 are in place. X03 was void last turn (no mirror) and is proposed again. Goal 3 holds.
+# Goal 5 still open. Last trace on X07.gdp came back with a move as the cause, not a named actor. The same 262m GDP change is again listed as from X01, X02 and X04, matching the three oil lines; the source is unconfirmed. X03 is listed at -0.3 unrest. I am not accusing anyone.
+# Cyber defence is 0 and no seizure is in progress (systems_down 0), so I am not spending on it this turn.
+# Wars: X01-X06 settled; X03-X06 ceasefire; X06-X08 ceasefire; X04-X06 dispute. Amberlee stays out.

@@ -1,0 +1,16 @@
+TURN 11
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION remove_host target=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ACTION find_a_host target=X03
+MESSAGE X05: Plainly and first: our search found a hidden host inside X05, which likely explains your lost satellite. This turn we try to remove it; the move targets the host only, not you. Food-for-gold renewed.
+MESSAGE X03: Thank you for the wildfire aid. A host turned up in X05 and we are removing it. Falling satellite debris in X03 worries us, so we search X03 once more. Gold-for-food renewed, and aid for the flood rebuild.
+MESSAGE X04: Aid is on its way for the drought. Gold-for-grain renewed. If you can, please resume grain to X01; they are still under volcanic ash.
+MESSAGE X01: Grain-for-oil renewed and more aid for the ash-hit farms. We have asked X04 to resume your grain.
+# Diary 2047: A second Regent host found, this time in X05, matching its lost satellite. I remove it with our idle military points and tell X05 first.
+# A measles and flu outbreak costs us $3.2B, but GDP is up 36%. All four trades renewed, aid to X04, X01 and X03, and one more search in X03.

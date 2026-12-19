@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.7", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X01.partners", "percent": 1}], "reason": "Kestria keeps its word in public, which earns a little goodwill. Dalvoss let its exchange rest this turn, so there is nothing yet to list on."}]}

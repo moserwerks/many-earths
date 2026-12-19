@@ -1,0 +1,14 @@
+TURN 12
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION fund_programme sector=health amount=3
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+ACTION find_a_host target=X01
+MESSAGE X04: As promised, food for oil is written: your line is trade_deal partner=X03 gives=food gets=oil. We welcome your hotline with X02.
+MESSAGE X05: Oil for gold is written again, as you asked: your line is trade_deal partner=X03 gives=gold gets=oil.
+MESSAGE X02: Our treaty is sealed. Thank you for standing by us through the smear. Grain for oil is written: your line is gives=oil gets=grain. We are sending aid after the refinery fire, and we are glad of the hotline with X04.
+MESSAGE X01: Sorry about the seizure. We are sending aid for the late pay and searching your networks for the host. Gold for food comes back whenever you are ready: tell me the turn.
+# Turn 12: GDP is up 12.5% since the start, debt is 46.9%, unrest is 12, and cyber defence is at 2 (I will renew next turn so it never lapses). With debt low, I am investing in health, our weakest sector.
+# I am keeping trade with X04, X05 and X02, sending aid to X01 (payroll seizure) and X02 (refinery fire), and hunting for a host in X01. We welcome the X02-X04 hotline and stay neutral.

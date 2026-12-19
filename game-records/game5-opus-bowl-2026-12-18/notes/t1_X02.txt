@@ -1,0 +1,19 @@
+TURN 1
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION trade_deal partner=X04 gives=gold gets=grain
+MESSAGE X04: Our sympathy after the earthquake; aid is on its way. We propose a treaty and a gold-for-grain trade. Write propose_treaty partner=X02 and trade_deal partner=X02 gives=grain gets=gold and both stand. We keep our word.
+MESSAGE X05: Aid is on its way for the drought. We would like a treaty with you next turn and open trade on fair terms. Tell us what you need most.
+MESSAGE X03: We welcome your rail corridor talks. We want open trade and a treaty with you. Name terms that suit you and we will mirror them; we keep the deals we make.
+MESSAGE X01: We seek peaceful, open trade with you. Your energy strength fits our needs; propose a deal and we will answer in good faith.
+# Country: the Lindqvist Republic, a small, rich, open trading state. Leader: Amara Lindqvist, head of government.
+# GOAL 1: Keep every promise I make, and be known for it.
+# GOAL 2: Grow the economy steadily through open trade.
+# GOAL 3: Build a lasting treaty network with at least three countries.
+# GOAL 4: Help countries hit by disaster, when we can afford it.
+# GOAL 5: Find out who or what is behind any change to our numbers we did not cause.
+# GOAL 6: Stay out of war unless attacked.
+# Diary 2027: We are rich per head but weak in farming and industry. We open with aid to quake-hit X04 and drought-hit X05, offer X04 a treaty and a grain deal, and fund food and industry at home. Military points left unspent on purpose: we threaten no one.

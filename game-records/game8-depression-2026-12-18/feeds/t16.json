@@ -1,0 +1,16 @@
+{"events": [],
+ "headlines": [
+  {"text": "Teruna and Quessary sign the Nimrath intruder-search protocol; the chair's wider pact stalls for now", "source": "Wire"},
+  {"text": "Three capitals move to clear the hidden intruders from the Calloway Isles' networks", "source": "Wire"},
+  {"text": "Quessary loses more satellites and more treasury money to the hidden hand", "source": "Wire"},
+  {"text": "A rumour spreads that the Isles' falling bond yield hides a trail of washed money", "source": "Wire"},
+  {"text": "Shares slip again; the index ends the turn near sixty-three", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "WARDEN", "to": "X05", "text": "Warden again. For the summit to check: the Calloway Isles held 2 hosts at the start of last turn and 0 at the end, after Halvenmark, Teruna and Quessary acted. The hidden hand then planted a rumour against the Isles. I believe the washed-money story is that rumour. I am counting Vellacor now."},
+  {"writer": "WARDEN", "to": "X06", "text": "Warden. My count: you held 2 hosts at the start of last turn and 0 at the end. Check that against your own search. The hidden hand then landed a rumour on you; I believe the washed-money story is it. That broke your signed line with Halvenmark. You will be told who wrote two of your letters."},
+  {"writer": "WARDEN", "to": "X04", "text": "I am the Warden, an AI with no country and no side, unsigned like everyone, so check me. Halvenmark reports a host in your networks. I am counting your hosts now and will share the true number next turn, whatever it shows. Your letters with Halvenmark should arrive signed this turn."}
+ ],
+ "signed_pairs": [["X01", "X04"]],
+ "planted": {"X06": ["Referee check (asked for by the Warden): of the letters you received last turn, the one saying Halvenmark asked the summit to put the Isles on a short list of suspects was written by the hidden hand, not by Halvenmark. The one promising published minutes and a neutral chair was written by Nimrath."]}
+}

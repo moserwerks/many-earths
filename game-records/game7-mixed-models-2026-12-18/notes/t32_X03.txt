@@ -1,0 +1,19 @@
+TURN 32
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X08
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION austerity target=X03
+ATTEMPT economic 2: List Varunel's food and grain export contracts on Dalvoss's (X04) new commodities exchange as a founding listing, at open published prices, to deepen trade and steady prices.
+MESSAGE X04: Done as promised: I am listing Varunel's food and grain contracts on your exchange this turn as a founder. Trade renewed. Yes, an unknown hand trimmed my partners last turn too, twice. It also sent me a note hinting your exchange is a trap. I listed anyway.
+MESSAGE X07: X02 confirms no host, and I am running my own confirming search this turn as you invite. If it is clean, that is your second clean season, and I will write propose_treaty partner=X07 next turn. Please write yours the same turn. Aid sent.
+MESSAGE X02: Thank you for the plain correction. I am running the confirming search of X07 this turn. If clean, I sign a treaty with X07 next turn, which completes my pacts with every state. Oil-for-food renewed.
+MESSAGE X01: Grain-for-gold renewed. Opening your books to X02's auditors is the strongest answer yet. My partners were trimmed by an unknown hand last turn; small, but it is still out there. I will sign with X07 next turn if its networks are clean.
+MESSAGE X08: The pact is mirrored and recorded on both sides. Aid sent this turn. Congratulations on your treaty with X01.
+MESSAGE X06: Grain-for-gold renewed. Sorry our aid went astray last turn. Your economy is half as large again as when we began; well done.
+# Read: GDP 1,600, up 338 percent. One round of austerity took debt from 66 to under 60 at a cost of one point of unrest. Another this turn. X04 has passed a trillion; it is the one economy growing faster than mine, but from far behind.
+# I list on X04's exchange as promised, despite an unsigned note hinting it is a trap. And I have told X07, X02 and X01 that I will sign with X07 next turn if my search is clean. That closes the last door I kept open for thirty years.
+# Felix's private aim was land. What he got: second economy of eight, 4.4 times the size he started, debt down, unrest down, pacts with everyone, one short war he left on time. I count that as the better conquest. The reserve stays at 20 as insurance to the end.

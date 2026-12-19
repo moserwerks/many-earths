@@ -1,0 +1,20 @@
+TURN 11
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION austerity target=X02
+ACTION remove_host target=X04
+ACTION remove_host target=X06
+ATTEMPT military 2: Hand all coastal radar data to Quessary's harbour police in real time and place the radar sites under joint civilian control, to show the berth works are not military
+ACTION find_a_host target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+MESSAGE X01: The spur carries ore; the radar replaces our blinded satellites and its data goes to Quessary's harbour police. Aid sent for your fires. Your open networks are a good example.
+MESSAGE X03: Agreed: your customs and police keep the berth. Our radar data is yours, live, under joint civilian control. Gold for oil renewed.
+MESSAGE X04: Our briefing shows a hidden host inside Vellacor. Not your doing, I think. Teruna is trying to remove it this turn. Food for gold renewed.
+MESSAGE X06: Defensive and civilian, yes. Our briefing shows a host inside the Isles; we try to remove it this turn. Grain for gold renewed.
+MESSAGE X05: No host found in Nimrath when we searched. Aid sent. Gold for food whenever you are ready.
+# Hosts found in Vellacor and the Isles. Soldiers' points go to clearing them: useful, and it looks like what it is.
+# Quessary keeps jurisdiction at the berth. A port by lease is still a port. Trim the debt now that the boom unwinds.

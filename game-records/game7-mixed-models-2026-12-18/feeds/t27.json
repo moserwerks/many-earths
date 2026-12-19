@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "A second crash in two turns shakes the region's markets", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index crashes again, from 80 to 64, its lowest of the season", "source": "Markets Desk"},
+  {"text": "Varunel and Dalvoss confirm a hidden host in Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Kestria's team clears the hidden host from Amberlee once more", "source": "Cyber Watch"},
+  {"text": "New hidden-host traffic is seen in Thessaly Reach", "source": "Cyber Watch"},
+  {"text": "Ostmere's calm-the-markets pledge and farm plans fail to take hold", "source": "Markets Desk"},
+  {"text": "Analysts agree the market will go either up or down, possibly both", "source": "comedysite.fake", "satire": true}
+ ]}

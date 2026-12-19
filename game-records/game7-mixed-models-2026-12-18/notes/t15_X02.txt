@@ -1,0 +1,18 @@
+TURN 15
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION buy_bonds target=X06
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X06
+ACTION find_a_host target=X06
+ACTION send_aid target=X07
+ATTEMPT military 2: send an unarmed Ostmere monitoring team to the border towns Kestria holds, with Kestria's consent, to publish open reports on self-government and the crossings
+ATTEMPT military 2: harden our own government networks with the armed forces' cyber unit after unusual traffic was reported in Ostmere, publishing what we find
+MESSAGE X01: Thank you. We accept your offer to monitor the border towns and send an unarmed team this turn. Plainly: no points for oil renewal to you this turn; it returns on turn 16.
+MESSAGE X03: Kept: oil for food on turn 15. Our terms: self-government for the towns, open crossings, outside monitors, and a later vote by residents. Kestria has offered the first three.
+MESSAGE X04: Agreed: public and private, same end. We bought X06 bonds this turn as promised.
+MESSAGE X06: As promised, we bought your bonds this turn. Our propose_treaty X06 stays in our note this turn; write yours and it lands. Traffic is reported in your networks; we search.
+MESSAGE X05: Oil for food renewed. Traffic is reported in both our networks; keep your cyber defence up.
+MESSAGE X07: Oil for food renewed, and aid sent. Treaty holds.
+# Unrest under 30 for the first time. Kept both turn-15 promises: oil to X03 and X06 bonds.
+# Traffic reported in our own networks: harden them. Owed: oil to X01 on turn 16. Treaties: X01, X03, X04, X05, X07, X08.

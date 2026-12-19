@@ -1,0 +1,17 @@
+TURN 11
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X01
+MESSAGE X05: I wrote a treaty line again. Please mirror it this turn; you can still keep your distance in practice.
+MESSAGE X06: Treaty line written, please mirror. Machinery list: engines and farm machines first; send your price.
+MESSAGE X02: Thanks, I do not believe the unsigned letters either. Food for gold renewed.
+MESSAGE X03: Hold the grid-plant stake until I see the oil contract terms in writing. Oil for grain renewed.
+MESSAGE X01: Thanks. Aid sent, grain-for-gold mirrored.
+# Treaty goal is live; X05 and X06 are the new treaty targets. Unsigned notes keep stirring trouble between me and X02 and X03; I trust none of them and keep all partners warm. Cyber defence back up.

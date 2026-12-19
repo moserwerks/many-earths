@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.2", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X04.partners", "percent": 4}], "reason": "Opening your own systems to joint sweeps lets the cell look where a single country cannot. A new cell sweeping a hidden controller is still a long shot."}]}

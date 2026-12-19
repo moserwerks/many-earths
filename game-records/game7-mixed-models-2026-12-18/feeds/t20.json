@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Moravel and Thessaly Reach sign a formal peace treaty", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X08.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index jumps to 97, its best level since the early turns", "source": "Markets Desk"},
+  {"text": "Varunel and Dalvoss teams clear the hidden host from Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Dalvoss searches Kestria's networks at Kestria's request and finds no host", "source": "Cyber Watch"},
+  {"text": "A third attempt to search Varunel's networks fails to get through", "source": "Cyber Watch"},
+  {"text": "Kestria's economy passes seven trillion; no new losses from its treasury for three turns", "source": "Markets Desk"},
+  {"text": "Cyber teams now visit Corvany so often they have been given a parking space", "source": "buffalocorvanynews.fake", "satire": true}
+ ]}

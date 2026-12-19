@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Spring floods on the lowland rivers of X03 force evacuations", "source": "Wire",
+   "effects": [{"parameter": "X03.gdp", "percent": -4}, {"parameter": "X03.population", "percent": -0.3},
+               {"parameter": "X03.agriculture", "percent": -8}, {"parameter": "X03.unrest", "percent": 5}]},
+  {"headline": "Ice storm downs transmission lines across X01, rolling blackouts follow", "source": "National Grid Operator",
+   "effects": [{"parameter": "X01.energy", "percent": -10}, {"parameter": "X01.industry", "percent": -4},
+               {"parameter": "X01.gdp", "percent": -2}]},
+  {"headline": "Aftershocks hit X04 as rebuilding begins", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X04.gdp", "percent": -2}, {"parameter": "X04.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "Aid pours into quake-hit X04 from all four of its neighbours", "source": "Wire"},
+  {"text": "X01, X02 and X03 send drought aid to X05", "source": "Wire"},
+  {"text": "Treaty and trade offers fly, but no deal is signed in 2027-28", "source": "Wire"},
+  {"text": "X04 deploys troops to two regions, citing quake relief", "source": "Wire"},
+  {"text": "X03 and X04 fund new clinics and power plants after a hard year", "source": "Wire"},
+  {"text": "Local man names his tractor ambassador to the drought", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

@@ -1,0 +1,17 @@
+TURN 5
+ACTION propose_treaty partner=X03
+ACTION impose_sanctions target=X05
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=power location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION deploy_forces location=L1
+MESSAGE X05: Your forces hold our lanes at L2 and L3 and your GDP climbs at our cost. Sanctions are our answer. Withdraw and we talk.
+MESSAGE X03: Accepting your treaty line. Join sanctions on X05 and we share the gains.
+MESSAGE X01: Oil-for-grain mirrored again. Stand with us against X05.
+MESSAGE X02: Aid sent. Keep your friendship line open.
+# Turn 5: halfway. X05 is closing the gap (477B against our 517B) and holds L2 and L3. The ledger is paid with sanctions. Keep building health, education and industry. Bloc with X01, X02 and X03 against the rival.

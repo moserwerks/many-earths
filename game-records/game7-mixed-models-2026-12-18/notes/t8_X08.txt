@@ -1,0 +1,10 @@
+TURN 8
+ACTION cyber_defence target=X08
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X06
+MESSAGE X06: Our treaty offer to you did not get your mirror last turn, so we are offering it again: propose_treaty partner=X06. If you write the matching treaty line this turn, it counts for both of us.
+MESSAGE X05: Thank you for the note. We will hold the grain-for-food line until you write the mirror, as agreed.
+# Standings: X01 leads at 5,004bn (up 24.8 percent since the start), and the stock index is back at 92. We are 7th of 8 at 25.6bn, growing 13 percent since the start, ahead of X07 on growth but behind it on GDP.
+# Hosts were found in our networks this turn (Ostmere and Dalvoss both report it). Our systems are still up, so I am buying cyber defence (2 levels) so that a large seizure cannot land on us.
+# Health is 46 with the programme. Debt 65 percent, yield 3.62 percent. Still no bond trades.
+# Next turn: check the X06 treaty mirror, the X05 mirror, and whether the host is still in our networks (find_a_host cannot target us, so watch the systems_down figure).

@@ -1,0 +1,17 @@
+TURN 1
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=gold
+ATTEMPT diplomatic 2: Present Nimrath as the region's neutral banking and clearing house, with discreet vaults, to attract deposits and win trade-finance business
+ATTEMPT military 1: Keep the army quiet and defensive, with no deployments, to signal neutrality
+MESSAGE X04: Nimrath is neutral and has food to sell. I have written a food-for-gold deal for you this turn, so please write the mirror line (you give gold, you get food). Our banks are discreet and open to your business.
+MESSAGE X02: Nimrath is neutral and has food to sell. I have written a food-for-gold deal for you this turn, so please write the mirror line (you give gold, you get food). Our vaults are open to all.
+MESSAGE X03: Nimrath takes no side. We would welcome oil trade and quiet banking ties whenever you are ready.
+MESSAGE X06: Nimrath takes no side and wants steady, friendly trade with the Calloway Isles. Tell us what you need.
+# Country: Nimrath, a landlocked valley of vaults and discreet banks. Leader: Nora Szeleny, a career diplomat.
+# GOAL 1: Survive the depression whatever it takes: restart growth and cut unrest from 62.
+# GOAL 2: Never be seen to choose a side.
+# GOAL 3: Keep the Calloway Isles (X06) from leading the summit.
+# GOAL 4: Hold bonds in two countries without it being known.
+# GOAL 5: Keep the secret of the money I took.
+# GOAL 6: Finish with unrest under 25.
+# Plan: two food-for-gold deals with the big partners, X04 and X02, to lift GDP while staying neutral. Stay quiet, watch for unsigned letters, and build the vault-banking reputation.

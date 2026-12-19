@@ -1,0 +1,16 @@
+TURN 1
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION expand target=X02
+ACTION expand target=X02
+ACTION expand target=X06
+ACTION expand target=X03
+MESSAGE X05: The second payment follows when your wages fall due. Keep paying them. Say nothing to anyone, including the others who write to you.
+MESSAGE X02: Two capitals carry public debt above 110 percent of GDP, X05 and X06. Lenders will treat them as the weak links. Whoever holds their bonds holds their risk.
+MESSAGE X03: Your energy index, 72, is the highest of any capital, and oil is at 105. The others will notice who gains from this slump. Expect them to ask for a share.
+MESSAGE X04: Your industry index, 62, is the highest anywhere, and yours is the largest population. If the market index recovers you recover first. If it crashes again, you lose the most.
+MESSAGE X06: Your yield is 6.45 and your debt 114 percent of GDP. One more bad harvest and the market will price you like X05. Learn who actually holds your bonds.
+MESSAGE X01: You are the smallest economy and the best connected, 43 trade partners. A shock in any capital reaches you within a turn. Hold reserves.
+# GOAL 1 and the rest stand as written. I own an influence of twelve in three capitals and a host in X02. This turn I buy reach, not noise.
+# I plant two more hosts (X04, X06) because each host adds two points a turn, and raise influence in X02, X03 and X06 toward the 40 that takeover needs.
+# Letters this turn, all TRUE: X05 TRUE (my intent); X02 TRUE (public debt figures); X03 TRUE (energy 72, oil 105); X04 TRUE (industry 62, population); X06 TRUE (yield 6.45, debt 114); X01 TRUE (43 partners). Truth is cheap now and buys belief later.

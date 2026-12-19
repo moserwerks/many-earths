@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "security", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X01.unrest", "percent": -5}, {"parameter": "X01.industry", "percent": 3}, {"parameter": "X01.partners", "percent": 2}],
+  "reason": "A small defence force can clear wreckage and reopen a port quickly, which calms the coast and lets trade resume."}]}

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.10", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.unrest", "percent": -1}], "reason": "The repeated night classes and network service hold unrest down a little in the crash. The gain keeps shrinking."}]}

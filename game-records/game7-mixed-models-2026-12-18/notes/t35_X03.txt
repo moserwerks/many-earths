@@ -1,0 +1,20 @@
+TURN 35
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=other amount=4
+MESSAGE X04: Your host is out: my team landed with X01's and X02's. A public sweep of your own ministries was the right call. Aid sent, trade renewed. Glad your treaty with X06 finally landed; a note tried to make me suspicious of how. I ignored it.
+MESSAGE X07: My trade offer (I give gold, you give grain) is in my note again this turn. Mirror it with trade_deal partner=X03 gives=grain gets=gold if it suits; if your food balance says no, I understand.
+MESSAGE X01: Grain-for-gold renewed, aid sent. Three of us cleared X04 together, as three of you cleared me. That is the pattern that beats this hand: nobody is left to deal with it alone.
+MESSAGE X02: Oil-for-food renewed. Thank you for the audit work; it has done more against the forgeries than any search. If you want Varunel's books looked at next, they are open.
+MESSAGE X08: Mirrored again this turn: propose_treaty partner=X08. Peace and trade between Moravel and Varunel.
+MESSAGE X06: Grain-for-gold renewed. Congratulations on your treaty with X04 landing at last. May the dispute mark follow it off the books.
+# Read: GDP 1,875, up 413 percent, debt 50.5. Unrest crept to 18.4, some of it pushed by an unknown hand, so I put a little money into ordinary public spending instead of more cuts.
+# X04's host is cleared by three teams including mine. Every state has now had a host and every state has had help removing it. The hand has not managed to start one war since turn 10.
+# Five turns left. I offer my books to X02's auditors. Felix once would have feared that. There is nothing in them now but trade, aid, bonds I have pledged not to dump, and a reserve everyone already knows about.

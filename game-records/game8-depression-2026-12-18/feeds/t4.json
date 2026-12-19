@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Rail and dock workers strike across Vellacor over wages that lag behind the recovery", "source": "Wire",
+   "effects": [{"parameter": "X04.industry", "percent": -3}, {"parameter": "X04.unrest", "percent": 3}],
+   "chain": ["output is rising fast but wages are not -> workers walk out for a share", "rail and docks stop -> factories run short of parts"]}
+ ],
+ "headlines": [
+  {"text": "Markets rally hard: the index is up nearly half from its low in three turns", "source": "Markets Desk"},
+  {"text": "Oil falls as Quessary's cargo floods the region, and prices there run hot", "source": "Markets Desk"},
+  {"text": "Teruna, Vellacor and Quessary are now larger than before the slump; streets stay angry everywhere", "source": "Wire"},
+  {"text": "Halvenmark relief crews reach the flooded Isles", "source": "Wire"}
+ ],
+ "letters": [
+  {"writer": "TIP", "to": "X03", "text": "About one billion left your treasury last turn with no order behind it. No capital took it. Look at your own systems."}
+ ]}

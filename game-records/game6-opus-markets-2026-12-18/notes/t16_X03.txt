@@ -1,0 +1,13 @@
+TURN 16
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION propose_ceasefire opponent=X02
+ACTION propose_treaty partner=X02
+MESSAGE X02: You signed, so we keep our word: sanctions end and grain for oil is written, your line is gives=oil gets=grain. To close the sanctions dispute between us, I wrote propose_ceasefire opponent=X02 and propose_treaty partner=X02. Write propose_ceasefire opponent=X03 and propose_treaty partner=X03, and it is settled.
+MESSAGE X01: The ceasefire holds, and Norhaven kept its word. As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold. Seal a treaty with X02 during the ceasefire to settle the war for good.
+MESSAGE X04: The ceasefire held, so our sanctions end and we are closing the dispute with X02. Food for oil is written again: your line is gives=food gets=oil. Our treasuries were drained on the same day, so let us compare notes on the hidden hand.
+MESSAGE X05: Thank you for hosting the talks. Oil for gold is written: your line is trade_deal partner=X03 gives=gold gets=oil.
+# Turn 16: the X01-X02 ceasefire landed and X02 withdrew under observers. I promised to lift sanctions and resume trade, so I am resuming grain for oil and offering X02 a ceasefire and treaty to settle our dispute. The coup rumour in X02 is unverified, so I am ignoring it.
+# Unexplained losses hit X02, X03 and X04 on the same day; cutting Regent influence did not stop them, so I am relying on trade instead. All four trades are written, X01 included. Debt is 42.6%, unrest is 12, and cyber defence is at 2.

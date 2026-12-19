@@ -1,0 +1,21 @@
+TURN 24
+ACTION find_a_host target=X07
+ACTION send_aid target=X01
+ACTION send_aid target=X07
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=industry amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=education amount=4
+MESSAGE X07: The papers note Amberlee is the one state with no pact with Varunel. Do not read coldness into it: you have had our aid nine times and we hold 15 of your debt. Cyber Watch says traffic is moving again and X02's search of you failed, so my team is looking this turn.
+MESSAGE X02: Oil-for-food renewed. Your search of X07 did not get through and traffic is moving again, so my team is searching X07 this turn. I will publish what it finds, as you did for me.
+MESSAGE X01: Nine trillion: congratulations. Grain-for-gold renewed and aid sent. Traffic is moving again; I am searching X07, where it has nested twice. Tell me if you see it elsewhere.
+MESSAGE X04: Trade renewed. My team got into X05 on the second try. Cyber Watch warns of new traffic; I am checking X07 this turn. Where are you looking, so we do not double up?
+MESSAGE X08: Our treaty landed last turn; it counts. Thank you. Varunel and Moravel are now bound in peace and trade.
+MESSAGE X06: Trade renewed. Glad to see you buying bonds again; that is a recovered state.
+# Read: GDP 1,144, up 213 percent. Unrest 18, debt 68.6, yield under 4. Every number I own is better than on the day I started, and the only soldiers I have used in ten turns were cyber teams.
+# The papers have noticed that X07 alone has no pact with me. I answer it with aid and a friendly search. X02's search of X07 failed and traffic is moving again; if a host is there I will be the one to find it.
+# Reserve 20. Sixteen turns left; the persona's deadline of 2075 is next turn. I will not make it and I am not sorry. If X07 goes dark with a host in it and X02 looking the other way, I move. Otherwise I finish as the second power, trusted by all.

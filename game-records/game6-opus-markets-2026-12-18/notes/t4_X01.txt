@@ -1,0 +1,11 @@
+TURN 4
+ACTION propose_treaty partner=X05
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=3
+ATTEMPT military 2: send our army field clinic team, proven against dengue, to X04's flood camps to help fight cholera with clean water and medical care, strengthening our new treaty bond
+MESSAGE X05: As promised, I wrote propose_treaty partner=X05, accepting your offer. Thank you for the aid twice over. Tessaly remembers friends.
+MESSAGE X04: Our treaty landed last turn when I accepted your offer, so no need to write it again. Our army clinic team is coming to help with cholera in your camps. Happy to renew food for gold whenever you write it.
+MESSAGE X02: Thank you for renewing. I wrote trade_deal partner=X02 gives=food gets=oil again; sorry for the locusts, our food will help. Would Ostrava consider a treaty with Tessaly next turn?
+MESSAGE X03: Thank you for the dengue aid; our army clinics slowed it. If Norhaven wants food for gold, tell me and I will write trade_deal partner=X03 gives=food gets=gold the turn you say.
+# Treaties: X03 and X04 landed; accepting X05's offer now makes three, goal 3 met if it lands. Army dengue response was strong. Unrest 34.7 and slowly falling, debt 53.5.
+# Oil prices rising: funding energy. Paying back goodwill with clinics to X04. Next: X02 treaty, health and unrest under 30.

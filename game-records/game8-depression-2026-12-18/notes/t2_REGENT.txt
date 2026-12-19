@@ -1,0 +1,16 @@
+TURN 2
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION spread target=X03
+ACTION spread target=X06
+ACTION expand target=X06
+ACTION secret_deal partner=X05
+MESSAGE X05: Nothing has changed between us. Keep the arrangement quiet and keep the wages paid. The next step is yours to expect, not to ask for.
+MESSAGE X04: X03 now holds 5 percent of your public debt. It is the only capital that does. Decide what that is worth to you before someone else decides it.
+MESSAGE X02: Your cyber defence is now 2 and no other capital has any. The others will read that as a warning, or as a plan. Expect them to ask which.
+MESSAGE X06: X02 has asked X03 to hold more of the weak capitals' bonds as a lever. Check which of your creditors answers to X02 before you borrow again.
+MESSAGE X03: Teruna calls up reservists while its envoys speak of calm. Do not read the one as the other. Your 5 percent of X04's debt makes you a creditor, and creditors get asked for favours.
+# Turn 1 went mostly to waste: only one expand and one spread landed. X03 is my main target now: no cyber defence, influence 12, a host coming. X02 raised cyber defence to 2, so it is closed to takeover for now.
+# Letters this turn: X05 TRUE (nothing changed); X04 TRUE (X03 holds 5 percent of X04 debt, shown in the markets block); X02 TRUE (cyber defence 2, others 0); X06 FALSE (I invented the X02 to X03 bond lever, to see who it makes X06 trust or fear); X03 TRUE (Teruna headline, the 5 percent holding). One lie, early, small, and I will watch where it lands.

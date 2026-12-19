@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X05.unrest", "percent": -3}, {"parameter": "X03.partners", "percent": 2}], "reason": "A friendly response team can help clean ministry networks and reassure unpaid workers, and the help is remembered, though the restore itself is the host country's job."}]}

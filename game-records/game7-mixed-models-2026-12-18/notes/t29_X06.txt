@@ -1,0 +1,13 @@
+TURN 29
+# A third crash hit, GDP is 375 billion, but my yield and debt are fine and the host is cleared.
+# Last turn I overspent economic points and one trade line was dropped. This turn I'm inside 6: three trades, cyber defence and one stimulus.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION stimulus target=X06
+MESSAGE X04: Food for oil is written again. I'm not trying to isolate anyone, and I value our trade.
+MESSAGE X01: Thank you for the team and the aid. Food for gold is mirrored again.
+MESSAGE X03: Thank you for the team. Grain for gold is mirrored again.
+MESSAGE X02: Thank you for the team and the open ledger.
+MESSAGE X05: The gold line stays open whenever you want it.

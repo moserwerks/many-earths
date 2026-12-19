@@ -1,0 +1,17 @@
+TURN 16
+# I'm back to pre-war yields and GDP is growing again. The goal now is to be a calm, reliable partner and the largest economy I can be.
+# X04's dispute is still open, so I'm writing its treaty line. I'm also writing a treaty with X03 to turn our ceasefire into a settlement.
+# I'm renewing trade and funding recovery. No military build-up and no more austerity at this yield.
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=education amount=2
+MESSAGE X04: I have written propose_treaty partner=X04 as you asked. Please mirror it so the dispute is settled and the sanctions end.
+MESSAGE X03: I accept your apology and return it. I have written propose_treaty partner=X03 to turn our ceasefire into a settlement, and I have renewed grain for gold.
+MESSAGE X01: Food for gold is mirrored: gives=gold gets=food.
+MESSAGE X02: Thank you for the bonds and the treaty.
+MESSAGE X08: Thessaly Reach holds the ceasefire as well. I'd welcome a treaty when your side is ready.

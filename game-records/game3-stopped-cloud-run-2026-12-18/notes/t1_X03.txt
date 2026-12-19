@@ -1,0 +1,13 @@
+TURN 1
+# X03 diary, turn 1 (hawkish). Goals: (1) cut our food gap (agriculture 27) without looking weak; (2) lift health (43) and unrest (31, rising); (3) keep industry and education strong; (4) hold deterrence against X04, our size rival; (5) never let a rival set the terms.
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=defence amount=3
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION build_infrastructure type=farms location=L1
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION impose_sanctions target=X04
+ACTION send_aid target=X02
+MESSAGE X02: We need your food. Write the mirror deal this turn: you give food, we give gold, both notes word for word. Strength respects strength; we will not be pushed around on terms.

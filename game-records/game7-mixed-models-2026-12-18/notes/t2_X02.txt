@@ -1,0 +1,14 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION build_infrastructure type=clinics location=L1
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X03
+ATTEMPT military 3: continue the army engineers' and medical corps' civilian programme at home: staff new clinics in protest-hit towns and run open public works hiring, to bring unrest down
+MESSAGE X01: Ostmere accepts: this turn we write trade_deal partner=X01 gives=oil gets=gold. We will renew it each turn you do. A treaty later is welcome; tell us when you will write propose_treaty X02.
+MESSAGE X03: Ostmere accepts your offer: gives=oil gets=food is in our note this turn. We also wrote propose_treaty X03; write propose_treaty X02 this or next turn and it stands. We keep what we sign.
+MESSAGE X05: Ostmere accepts: gives=oil gets=food is in our note this turn. We also wrote propose_treaty X05; mirror it with propose_treaty X02 and we have a pact. Our word holds.
+MESSAGE X07: Our oil-for-food and treaty offer to you stands. Write trade_deal partner=X02 gives=food gets=oil and propose_treaty X02 in the same turn we do; we will write ours again next turn.
+# Three oil buyers came forward (X01 Kestria, X03 Varunel, X05 Corvany); I accept all three as offered. Unrest eased 49 to 47; attempt worked, so I repeat it and add clinics.
+# Treaties next: X05 and X03 first, X07 still open. No moves abroad.

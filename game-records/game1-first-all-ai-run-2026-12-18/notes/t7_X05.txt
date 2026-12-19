@@ -1,0 +1,8 @@
+# TURN 7 diary for X05: unrest is at 33.75 and still falling. Energy (58.38), health (56.93) and industry (39.55) are all rising. Partners are stuck at 11.66, and no trade deal or treaty has shown a result since turn 1, so I am repeating the offers. Goals: keep unrest falling, then grow energy, health and industry, and widen trade.
+TURN 7
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X04 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X02
+ACTION deploy_forces location=domestic

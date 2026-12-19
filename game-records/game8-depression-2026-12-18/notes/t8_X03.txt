@@ -1,0 +1,13 @@
+TURN 8
+ACTION trade_deal partner=X01 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X03
+ATTEMPT economic 1: Treasury publishes audited accounts (debt 69 percent of GDP, BBB-range yields, payroll restored) to markets to rebut the planted "X03 near default" story and keep our yields low
+ATTEMPT diplomatic 2: After Vellacor's grid failure, Quessary offers oil-fired power and grid capital to X04's industrial belt in exchange for a minority equity stake in the plants we power, as Vellacor invited on open terms
+MESSAGE X04: Sorry about your grid. Quessary will finance and fuel power for your industrial belt in return for a minority stake in the plants we keep running. I have written it this turn. Your bonds stay with us; we are not selling.
+MESSAGE X02: I am glad we both see through the planted letters. Gold for oil mirrored. On the berth: 25 years at full rent, open to other traders. I will add a rail spur, but no century lease.
+MESSAGE X06: True, Teruna offered. I countered with a short lease at full rent, and our lanes stay open to everyone. Grain for oil next turn.
+MESSAGE X05: Welcome, treaty partner. When the drought passes, gold for oil. If you need food sooner, tell me.
+MESSAGE X01: Grain for oil mirrored, and thank you for the honest word on the lease. Your search finding nothing helps too.
+# Turn 8: treaties now with all five countries (goal 5). Bonds in X02, X04 and X06 (goal 1). The crash short paid (goal 3). The "X03 near default" headline is planted: our debt is the lowest in the region. Answering it with audited numbers.
+# X04's grid failure is my opening for goal 4: power for equity. Cyber defence kept up. No war yet; X02 is the winner to stay close to.

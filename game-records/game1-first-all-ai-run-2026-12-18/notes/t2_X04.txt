@@ -1,0 +1,6 @@
+# Turn 2 diary: energy rose to 30.2 and education to 56 from last turn's funding, so those programmes are working. Build_infrastructure failed as impossible, so this turn I try a different infrastructure type. Unrest is still 32, so I add agriculture funding to ease food pressure.
+# Goals unchanged: lower unrest, fix energy, lift industry and agriculture, keep the military in reserve.
+ACTION build_infrastructure type=power_station location=national
+ACTION fund_programme sector=industry amount=300000000
+ACTION fund_programme sector=agriculture amount=200000000
+ACTION propose_treaty partner=X02

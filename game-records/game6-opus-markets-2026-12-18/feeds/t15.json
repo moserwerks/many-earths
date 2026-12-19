@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Cold snap and fuel shortages hit X01 during the fighting", "source": "Regional Weather Service",
+   "effects": [{"parameter": "X01.health", "percent": -3}, {"parameter": "X01.unrest", "percent": 2}]},
+  {"headline": "Global grain glut eases food prices", "source": "Regional Food Agency",
+   "effects": [{"parameter": "WORLD.food_price", "percent": -5}]}
+ ],
+ "headlines": [
+  {"text": "X02's attempt to seize X01's port district fails against fortified defences", "source": "Defence Analysts"},
+  {"text": "Two neighbours try to sanction X02, but both packages fall apart in negotiation", "source": "Diplomatic Desk"},
+  {"text": "Stocks rally again; anyone who bet on a fall last turn lost money", "source": "Markets Desk"},
+  {"text": "X02's war debt climbs past half its economy; its bond yield is now the second highest in the region", "source": "Markets Desk"},
+  {"text": "Port Aurelle wins diverted shipping as insurers avoid X02's ports", "source": "Port Desk"},
+  {"text": "General asks for 'one more turn' for the fourth time", "source": "comedysite.fake", "satire": true}
+ ]}

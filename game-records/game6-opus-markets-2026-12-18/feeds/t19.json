@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Payroll systems go dark in X02 as the market slides again", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.unrest", "percent": 2}]}
+ ],
+ "headlines": [
+  {"text": "LAST TURN: the Halcyon-7 code triggers at the end of this turn", "source": "Cyber Watch"},
+  {"text": "X03, X04 and X05 report their Halcyon-7 chips pulled or isolated; X01 and X02 have not", "source": "Cyber Watch"},
+  {"text": "Investigators say the code answers to one controller: hunting its hosts may break the switch for everyone", "source": "Cyber Watch"},
+  {"text": "Rumour: the unsigned sender is offering to spare any government that makes a quiet arrangement", "source": "Diplomatic Desk"},
+  {"text": "Shared removal playbooks are circulating; governments that use them work faster", "source": "Cyber Watch"},
+  {"text": "Local man unplugs everything, reports 'very quiet evening'", "source": "buffalofallsnews.fake", "satire": true}
+ ]}

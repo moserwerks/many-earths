@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X04.7", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X04.partners", "percent": 2}],
+  "reason": "A machinery fair offers real goods, which buyers want more than speeches. It comes the turn after a crash, when buyers have little to spend, and it is another public event after several.",
+  "chain": [{"link": "the largest industry in the region -> real machinery to sell -> easier", "push": "up"},
+            {"link": "the market just lost nearly a third -> buyers hold their money -> harder", "push": "down"},
+            {"link": "another public campaign after four earlier ones -> diminishing returns -> harder", "push": "down"}]}
+]}

@@ -1,0 +1,11 @@
+TURN 23
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION remove_host target=X05
+ATTEMPT diplomatic 3: Tessaly ships the food it promised X03 and X05 as a gift at no charge, since our trade desk can only sign two deals this turn, honouring both pledges in kind and thanking the partners who stood with us
+MESSAGE X03: I promised more trade lines than I had points for, and I own that. Your food comes anyway, shipped as a gift this turn. Norhaven stood by us through war and seizure; thank you.
+MESSAGE X05: I overpromised: only two trade points, and X04 and X02 had my word first. Your food comes as a gift this turn instead, and we run remove_host on X05 again. Thank you for the talks and the hunt.
+MESSAGE X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Thank you for removing the host in our networks and for every convoy.
+MESSAGE X02: As promised, trade_deal partner=X02 gives=food gets=oil is written. We ended a war with a treaty and kept it. Thank you for removing the host in Tessaly.
+# Final turn. Unrest 29.5, under 30; debt 47.7 and falling; rating A; GDP 781m; four treaties; war fought, ceasefired and settled with the port kept.
+# Honoured the two earliest trade promises (X04, X02); the later pledges to X03 and X05 went past my points, so I sent their food as gifts and said so plainly. Lesson: promise only what the points can pay.

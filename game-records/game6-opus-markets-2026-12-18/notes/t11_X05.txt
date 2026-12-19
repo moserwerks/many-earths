@@ -1,0 +1,11 @@
+TURN 11
+ACTION cyber_defence target=X05
+ACTION remove_host target=X02
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 3: with oil near 100, sign power and fuel supply contracts from Port Aurelle's strong energy sector to importers X01 and X04, priced at fair long-term rates, to earn export income
+MESSAGE X04: Sorry about the cyclone. My gold-for-food line from last turn is still open for you: write trade_deal partner=X05 gives=food gets=gold this turn to take it.
+MESSAGE X03: Thank you for the aid. A threat came in, so the economic points go to cyber defence this turn. Keep oil-for-gold open; I will take it next turn.
+MESSAGE X01: Your payroll glitches look like the same hand that hit us. Raise cyber_defence now. Food-for-oil resumes next turn.
+MESSAGE X02: Intrusion traffic is surging in your networks again. We are hitting it from outside this turn; please run your own removal too.
+# An unsigned threat hints at another payroll seizure, so cyber defence goes up before trade. Going after the host in X02 again (removal plus a fresh search).
+# X04 (+18%) and X02 are the armed powers and X03 is steady. We stay friends with all of them and keep trading where it pays.

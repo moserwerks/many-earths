@@ -1,0 +1,8 @@
+# TURN 4 diary for X05: unrest is still falling (38.51, from 46 at the start). Health (54.93), energy (56.33) and industry (37.96) are all up slightly. The treaty with X04 went through. The trade deal with X01 did not show in the results, so it probably needs a mirror deal from X01; I am offering a deal to X04 instead, since they accepted the treaty. Treaty with X02 is next, since X02 has the most partners. Goals: keep unrest falling, then grow energy, health and industry.
+TURN 4
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X04 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X02
+ACTION deploy_forces location=domestic

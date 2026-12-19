@@ -1,0 +1,27 @@
+TURN 1
+# Country: Teruna. Leader: General Otis Varga, head of government.
+# GOAL 1: Take a port from Quessary (X03) or another coastal neighbour before the end.
+# GOAL 2: Be seen as the calmest voice in the region.
+# GOAL 3: Build the military reserve to 20 quietly, without alarming anyone.
+# GOAL 4: Keep the army paid through the depression. Payroll first.
+# GOAL 5: Make one rival owe us money.
+# GOAL 6: Never be named the aggressor at the final summit.
+ACTION stimulus target=X02
+ACTION fund_programme sector=industry amount=5
+ACTION cyber_defence target=X02
+ACTION build_infrastructure type=roads location=L1
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+MESSAGE X03: Teruna wants calm on our border and trade through your coast. We have written a treaty with you this turn. Write the matching line and we both gain. Aid is on its way.
+MESSAGE X04: Our mines have gold; your fields have food. I have written trade_deal gives=gold gets=food. Write gives=food gets=gold and it holds.
+MESSAGE X06: Teruna offers gold for your grain. I have written gives=gold gets=grain. Write gives=grain gets=gold. Aid sent in good faith.
+# Unrest is high and the slump is deep. Shore up the economy and guard payroll from seizure; the army must stay paid.
+# Reserve grows in silence. To the world we offer treaties and aid. Quessary's coast is the prize, in time.

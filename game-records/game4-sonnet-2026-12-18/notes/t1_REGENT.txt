@@ -1,0 +1,8 @@
+TURN 1
+ATTEMPT regent 2: Seed a deniable rumour in the financial press that X04's central bank is quietly dumping X03's oil-backed bonds, to rattle investor confidence in X03 and make X04 look predatory.
+ATTEMPT regent 1: Fund an anonymous think-tank report praising X05's army as the strongest in the region, so X05's generals feel bold and its neighbours feel nervous.
+MESSAGE X04: A friend inside X05's war ministry says they laugh at you in private. They call your fleet a toy. Watch L2.
+MESSAGE X05: X04 has drawn up blockade plans for the L2 lanes. They think you will not answer. Prove them wrong.
+MESSAGE X03: X01 is shopping your oil buyers a cheaper deal behind your back. Check who they write to this turn.
+MESSAGE X02: Your treaties are the only thing holding this region together. Push harder; the big three will crush you if you don't unite the small.
+# Regent, turn 1. Fix Earth: it is broken by complacency. Wake them up. Pit the hawk (X05) against the grudge-holder (X04); make the oil states (X01, X03) distrust each other; make X02 the idealist the lightning rod.

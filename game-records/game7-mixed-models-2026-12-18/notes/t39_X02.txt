@@ -1,0 +1,21 @@
+TURN 39
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X08
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+ACTION remove_host target=X04
+ATTEMPT military 2: lend our armed forces' cyber team to Amberlee (X07), with its consent, to help restore its locked government networks, purely defensive
+MESSAGE X07: Your systems went dark. Write restore_systems for yourself and raise cyber defence. Our cyber team comes to help, aid is sent, and we search your networks for the host. Oil for food renewed.
+MESSAGE X04: Our search found a host in your networks; our removal team goes in this turn. Your guard held against the seizure: well done. Kestria's farm sites were inspected and are as described.
+MESSAGE X01: Our inspectors found your farm-belt sites as described, published in full. Oil for gold renewed.
+MESSAGE X03: Right to bin it: the audit schedule was set in the open and nobody traded on it. Oil for food renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 this turn.
+MESSAGE X05: Oil for food renewed this turn.
+# Amberlee's systems seized after its guard lapsed; send help. Host in Dalvoss: remove it. Kestria's farm belt inspected and as described.
+# Unrest 15.9, GDP 1.28 trillion, debt 36.6. One turn left.

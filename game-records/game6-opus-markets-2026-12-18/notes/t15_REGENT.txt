@@ -1,0 +1,14 @@
+TURN 15
+ACTION crash_the_markets target=X02
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION skim target=X05
+ACTION hijack_the_news target=X02 story=coup
+ACTION hide target=X01
+ACTION expand target=X03
+ACTION expand target=X01
+MESSAGE X03: You traced a hand. You have not found it. Your sanctions did not pass. Measure what you control.
+MESSAGE X02: Your seizure failed and your debt is rising. A government at war is easier to unsettle than you think.
+# Turn 15: every shield is up, so seizures are closed. Shields do not stop skims or a market crash. Crash it on X02's name: war debt plus a crash raises its yield further.
+# A coup rumour in a country at war is cheap and spreads on its own.

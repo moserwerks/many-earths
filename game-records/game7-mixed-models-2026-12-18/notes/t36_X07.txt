@@ -1,0 +1,18 @@
+TURN 36
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X03 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X02
+ACTION trace_a_change target=X02
+MESSAGE X01: Thank you for the food-for-oil renewal. Our line is written this turn.
+MESSAGE X02: Thank you for the oil-for-food renewal. Our line is written this turn, and I have proposed a treaty with you as well.
+MESSAGE X03: Thank you for repeating the gold-for-grain offer. I have mirrored it again this turn, gives=grain gets=gold.
+MESSAGE X04: Thank you for accepting our treaty. The oil-for-food line is written from my side this turn, so it lands.
+# Turn 36 read: unrest 10.4, low and well below our target of 30. GDP 73.0bn, 7th of 8. Debt 33.7 percent, bond yield 3.33. Stock index rose to 83.
+# Hosts: X07 is not in hosts_found_in. X03 is now listed as holding a host, and X04 has cleared its own. systems_down 0. Cyber defence is at 2 and decays to 1 next turn; I am not buying it this turn because X07 is not on the host list and the economic points are better spent on the four trades.
+# Treaties: X04 treaty landed last turn (automatic). X03 treaty stands. X08 stands. I offered a treaty to X02 this turn for the network goal.
+# Spent: 4 economic on trades (X01, X02, X03, X04); 1 on energy funding (amount 1). 2 diplomatic on a treaty offer to X02; 1 on a trace of X02 for goal 5. 1 diplomatic unspent. Military 2 unspent.
+# Goal 5: last turn's trace of X04 found nothing. Changes to me last turn came from X01, X02 and X03 (about 0.54bn each), with smaller ones from X04. Tracing X02 this turn; no accusation made.
+# Goal 3: treaties stand with X03, X04 and X08; X02 is offered one this turn.

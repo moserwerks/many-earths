@@ -1,0 +1,92 @@
+TURN 1
+X01 trade_deal X02 done
+X01 fund_programme energy done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 trade_deal X01 done
+X02 fund_programme food done
+X02 buy_bonds X03 done
+X03 cyber_defence X03 done
+X03 austerity X03 done
+X03 propose_treaty X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 fund_programme health done
+X04 propose_treaty X03 done
+X05 fund_programme health done
+ROLL REGENT spread X02 1d100 got 41 need 41 (60%) -> success
+ROLL REGENT spread X05 1d100 got 22 need 41 (60%) -> failure
+ROLL REGENT expand X05 1d100 got 68 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 5 need 41 (60%) -> failure
+ROLL REGENT expand X02 1d100 got 48 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 79 need 41 (60%) -> success
+ROLL X01 attempt open 1d20 got 16 need 7 (70%) -> success
+ROLL X02 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X02 send_aid X04 1d20 got 18 need 5 (80%) -> strong
+ROLL X03 send_aid X01 1d20 got 20 need 5 (80%) -> strong
+ROLL X04 send_aid X01 1d20 got 12 need 5 (80%) -> success
+ROLL X05 send_aid X02 1d20 got 12 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+REFEREE X01: A small defence force can clear wreckage and reopen a port quickly, which calms the coast and lets trade resume.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 5, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 2, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+DISASTER X01.gdp -66438000000000
+DISASTER X01.population -197613000
+DISASTER X01.agriculture -6100000
+DISASTER X01.unrest 2340000
+DISASTER X02.agriculture -6000000
+DISASTER X02.gdp -1804879037220000
+DISASTER X02.unrest 750000
+DISASTER X03.industry -2900000
+DISASTER X04.industry -2100000
+DISASTER X05.industry -1400000
+DISASTER X02.industry -2040000
+DISASTER X01.military_spending -332190000000
+DISASTER X01.unrest 780000
+DISASTER WORLD.food_price 200000
+DISASTER X01.gdp -4429200000000
+DISASTER X02.unrest 240000
+DISASTER WORLD.food_price 160000
+DISASTER X02.military_spending -27073185525000
+DISASTER X02.gdp -300813172870000
+DISASTER X03.gdp -339356281425000
+DISASTER X04.gdp -67340675925000
+DISASTER X05.gdp -57306658080000
+DISASTER X02.gdp -541463711166000
+DISASTER X01.gdp -1476400000000
+DISASTER X02.gdp -96260215318400
+MSG X02 -> X01: Our sympathies for the hurricane; aid is on its way. We export oil and you are short of energy. Write: trade_deal partner=X02 gives=food gets=oil. Same offer stands next turn.
+MSG X03 -> X01: Norhaven is sending hurricane aid this turn with no conditions. We hope your coast and port recover quickly. Tobiah Rasmussen.
+MSG X04 -> X01: Our thoughts are with you after the hurricane. Halvarn is sending aid now, and we would welcome closer trade once you have rebuilt your port.
+MSG X05 -> X01: Our sympathy for the hurricane. Aid is sent. We remember friends.
+MSG X01 -> X02: Lior Andrade of Tessaly here. Your farm belt is in drought; we grow food and lack energy. I have written trade_deal gives=food gets=oil. Write gives=oil gets=food to us and it happens. I keep every deal I make.
+MSG X03 -> X02: Your farm belt is in drought. I offered a trade deal this turn: we give food, you give oil. To accept, write: trade_deal partner=X03 gives=oil gets=food. The offer stays open next turn.
+MSG X04 -> X02: Halvarn wants steady trade and peace. We offer gold for your grain. Write trade_deal partner=X04 gives=grain gets=gold, and propose_treaty partner=X04. Our sympathies on the drought.
+MSG X05 -> X02: Port Aurelle backs the strongest. We offer a treaty and gold-for-grain (you write gives=grain gets=gold). Aid is on its way for your drought. Mirror both lines and we are your banker in this region.
+MSG X01 -> X03: Tessaly proposes a treaty of friendship and trade. I wrote propose_treaty partner=X03 this turn; write propose_treaty partner=X01 this turn or next and it stands. We keep our word.
+MSG X02 -> X03: We want steady trade and calm in the region. Write: trade_deal partner=X02 gives=grain gets=oil. We are also buying your bonds as a sign of confidence.
+MSG X04 -> X03: Halvarn proposes a treaty of friendship and trade. If you write propose_treaty partner=X04 this turn, it is sealed. We are a reliable partner.
+MSG X05 -> X03: Port Aurelle wants calm markets and open trade. Tell us what you need; we can talk gold, food or bonds.
+MSG X01 -> X04: Tessaly is small, open and honest. We would like a treaty and food trade with you. Tell me what you need and I will write the matching line next turn.
+MSG X02 -> X04: A small gift of aid from us, no strings. We would welcome a treaty of friendship next turn if you are open to it.
+MSG X03 -> X04: Norhaven proposed a treaty of friendship and trade this turn. To accept, write propose_treaty partner=X03. If it misses, the offer stays open next turn. We keep the deals we make.
+MSG X05 -> X04: Fellow small trader: let us keep the sea lanes open and tariffs at zero. Open to a gold or food deal next turn if you name the terms.
+MSG REGENT -> X05: The market is about to turn. A quiet friend can help you land on the right side of it: write secret_deal partner=UNSIGNED.
+MSG X01 -> X05: Tessaly and you are the two smallest here. You are strong in energy, we in farming. Shall we trade food for oil and sign a treaty? Name it and I will write the mirror line next turn.
+MSG X02 -> X05: We are a reliable oil and farm partner and open to trade on fair terms. Tell us what you need.
+MSG X03 -> X05: Norhaven wants open trade with you. Tell me which goods you need and what you can give. A deal only counts when we both write the mirrored line in the same turn, so name the exact line.
+MSG X04 -> X05: Halvarn wishes you a peaceful decade. We are open to a treaty and to trade whenever you are ready.
+X01 gdp=0.68B pop=0.07M unrest=37.0 partners=5.1 mil=0.01B reserve=0 infl=4 hosts=1 debt=57 yield=4.17 down=0 cyber=0
+X02 gdp=58.80B pop=52.08M unrest=15.6 partners=3.0 mil=1.79B reserve=3 infl=14 hosts=1 debt=44 yield=3.45 down=0 cyber=0
+X03 gdp=22.34B pop=7.40M unrest=11.7 partners=14.8 mil=0.68B reserve=0 infl=13 hosts=0 debt=67 yield=3.55 down=0 cyber=2
+X04 gdp=4.48B pop=1.19M unrest=28.5 partners=45.6 mil=0.13B reserve=2 infl=12 hosts=0 debt=55 yield=3.90 down=0 cyber=0
+X05 gdp=3.81B pop=0.16M unrest=32.0 partners=28.0 mil=0.11B reserve=0 infl=23 hosts=0 debt=63 yield=4.08 down=0 cyber=0
+WORLD oil=80.0 food=100.4 index=96.8 regent_points={'regent': 8} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}]

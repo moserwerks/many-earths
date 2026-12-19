@@ -1,0 +1,11 @@
+TURN 12
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=health amount=2
+ATTEMPT military 2: army signals unit, guided by the intruder traces our engineers found in two ministries, isolates and purges those machines and moves payroll to a clean offline system before the threatened stoppage
+ATTEMPT diplomatic 2: Prime Minister Andrade settles all late public pay with unions in full, publishes the new unsigned threat, and meets protest leaders in open town halls to calm unrest
+MESSAGE X02: As promised, without fail: trade_deal partner=X02 gives=food gets=oil is my first line this turn. Thank you for your patience and the offer of clinics.
+MESSAGE X03: Thank you for the measles aid and the warning. A new unsigned threat came; we refuse it. Our trade points are pledged this turn; cyber_defence goes up next turn. Food for gold after that.
+MESSAGE X04: Thank you for the measles aid. Another unsigned threat reached us; we will not pay. Food for gold the turn after next.
+MESSAGE X05: Thank you for the warning. Cyber defence goes up next turn; food-for-oil the turn after that. If you write gives=oil gets=food now, it stays open for me to accept.
+# Seizure cost us 40m GDP and 12 unrest (now 44), yield 5. New threat with intruder traces. Kept my word to X02 instead of buying cyber defence: a real risk, taken knowingly.
+# Turn 13: cyber_defence first (both econ). No trade promises for turn 13. Then keep it up every other turn.

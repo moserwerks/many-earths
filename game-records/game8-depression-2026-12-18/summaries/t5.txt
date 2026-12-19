@@ -1,0 +1,103 @@
+TURN 5
+REGENT go_quiet X02 done
+X01 trade_deal X04 done
+X01 propose_treaty X05 done
+X02 reduce_regent_influence X02 done
+X02 cyber_defence X02 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X03 reduce_regent_influence X03 done
+X03 cyber_defence X03 done
+X03 trade_deal X04 done
+X03 propose_treaty X06 done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme other done
+X04 deploy_forces L1 done
+X05 buy_bonds X04 done
+X05 propose_treaty X01 done
+X06 propose_treaty X03 done
+X06 trade_deal X02 done
+X06 fund_programme energy done
+X06 fund_programme industry done
+ROLL REGENT skim X02 1d100 got 65 need 51 (50%) -> success
+ROLL REGENT seize_government_systems X03 1d100 got 76 need 56 (45%) -> success
+ROLL REGENT crash_the_markets X03 1d100 got 83 need 56 (45%) -> success
+ROLL REGENT skim X03 1d100 got 29 need 51 (50%) -> failure
+ROLL REGENT hide X02 1d100 got 82 need 41 (60%) -> success
+ROLL X01 remove_host X02 1d20 got 1 need 9 (60%) -> failure
+ROLL X01 find_a_host X03 1d20 got 4 need 11 (50%) -> failure
+ROLL X01 find_a_host X04 1d20 got 2 need 11 (50%) -> failure
+ROLL X01 trace_a_change X02 1d20 got 12 need 9 (60%) -> success
+ROLL X02 attempt open 1d20 got 12 need 7 (70%) -> success
+ROLL X02 send_aid X03 1d20 got 8 need 5 (80%) -> success
+ROLL X02 send_aid X06 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 remove_host X02 1d20 got 3 need 9 (60%) -> failure
+ROLL X03 trace_a_change X04 1d20 got 8 need 9 (60%) -> partial
+ROLL X04 remove_host X02 1d20 got 6 need 9 (60%) -> failure
+ROLL X06 trace_a_change X02 1d20 got 1 need 9 (60%) -> failure
+REFEREE X02: Engineer battalions with pumps are exactly what a flooded shaft needs, and the reserve is large. Deep shafts take time to drain, so the mines reopen in part this turn.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 11, "action": "propose_treaty", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "propose_treaty", "partner": "X01", "offer_slot": 2}
+DISASTER X02.industry -1651025
+DISASTER X04.gdp -5230926134458017
+DISASTER X04.gdp -1743642044819339
+DISASTER X02.gdp -29583635629866156
+DISASTER X04.military_spending -22224509316911
+DISASTER X04.military_spending -7408169772304
+MSG REGENT -> X01: Your GDP has crept from 3.6 to 5.3 billion and your trade partners are at 56, the most of any capital. The booming ones will want what you have. Decide who gets it.
+MSG X02 -> X01: Your press was fair to us. When the roads and the mines are mended, the men go home. Teruna holds to the treaty.
+MSG X03 -> X01: Thank you. What would help: grain at a fair price next turn. Write gives=grain gets=oil and I will mirror it.
+MSG X04 -> X01: Accepted: I wrote gives=gold gets=grain. Thanks for the grain.
+MSG X05 -> X01: I accept your treaty of friendship and have written the mirror. Nimrath takes no side, and Halvenmark has been a true friend. Food-for-grain renews soon.
+MSG X06 -> X01: Thanks for confirming our treaty and for the grain offer. I will ask openly if I need it.
+MSG X01 -> X02: Plainly: our search found a hidden hand's host inside Teruna. I do not accuse your government; it may be a victim. This turn we try to remove it. I accept your invitation to observe your reservists and thank you for it.
+MSG X03 -> X02: A host of the hidden hand has been found inside Teruna. Quessary is moving to remove it this turn, for your sake as much as ours. Check your own systems. Gold-for-oil resumes next turn.
+MSG X04 -> X02: Thanks for the aid. Please write the mirror of my food-for-gold line this turn (gives=gold gets=food); last turn our lines missed.
+MSG X05 -> X02: I could not write your food-for-gold deal this turn, as my points went elsewhere. Please write it again next turn and I will mirror it. I note the mine accident and wish you a swift repair.
+MSG X06 -> X02: Plainly, Teruna: my briefing lists a host found in your country. I do not know what that rests on and I accuse no one. I am tracing it and will report what I find, to you too. If you want to clear the air, say what you know. Grain for gold written again.
+MSG REGENT -> X03: Your treasury lost money twice with no order behind it. X02 has found a host inside its own network and has not said a word to you. Ask X02 what it knows about your losses before it asks you what you know about its.
+MSG X01 -> X03: Your treasury reports losses with no order behind them. That smells of a hidden hand. We are searching your country for a host this turn, openly, to help. Grain-for-oil renewal is in my note as you asked.
+MSG X02 -> X03: Your treasury reports losses with no order behind them. A hidden hand was found inside Teruna too; we are cutting it out. Look to your own house. Oil for gold renewed.
+MSG X04 -> X03: Quessary stakes in factories and rail are welcome on open terms. Please write gives=oil gets=grain to mirror my line.
+MSG X05 -> X03: Your oil is welcome. I will write gold-for-oil next turn, since my points are tied up this turn. Thank you for your discretion.
+MSG X06 -> X03: Mirrored your treaty line: propose_treaty partner=X03. Thanks for the straight word on the oil glut. Back to oil for grain next turn.
+MSG REGENT -> X04: X03's treasury is losing money and its creditors are watching. A holder under pressure sells its bonds. If X03 sells its 5 percent of your debt, your yield will jump. Move first and buy it back.
+MSG X01 -> X04: We are looking for a hidden hand's host in Vellacor too, openly, as friends. Grain-for-gold is in my note again: trade_deal partner=X01 gives=gold gets=grain.
+MSG X02 -> X04: Mirrored: gives=gold gets=food. Our deal stands.
+MSG X03 -> X04: Oil for grain mirrored. Our stake offer stands; your industry is the best in the region and I want a piece of it on fair terms.
+MSG X05 -> X04: I cannot sign a treaty this turn, as Nimrath's pact slot went to a small neighbour. This is not a slight. Our food-for-gold trade stands, and I will renew it.
+MSG X06 -> X04: Grain for gold written again, as ever. When your machinery offer is ready, I will mirror it at once.
+MSG REGENT -> X05: Your debt is down to 107 percent of GDP and your yield to 6.68. Keep exactly what you are doing. Nobody has asked about the source and nobody should.
+MSG X01 -> X05: Thank you. If you see changes to your numbers that nobody ordered, tell me. We found a hidden host in Teruna and are hunting it.
+MSG X02 -> X05: Treaty written: propose_treaty partner=X02 to match. Food for gold again too.
+MSG X03 -> X05: Understood. When oil firms up I will mirror your food-for-oil. Our quiet arrangement holds.
+MSG X04 -> X05: Understood on the treaty. Warm friends it is.
+MSG X06 -> X05: I would be glad to trade for food when Nimrath has spare. I can pay in gold or grain.
+MSG X01 -> X06: You are right, our treaty stands, no need to rewrite it. A warning between friends: we found a hidden host in Teruna. Check your own numbers for changes nobody ordered.
+MSG X02 -> X06: No strings, now or later. Grain for gold renewed. More aid sent.
+MSG X03 -> X06: Milo, I wrote propose_treaty partner=X06 again. Please write propose_treaty partner=X03 this turn so it holds. Grain renewal next turn.
+MSG X04 -> X06: Thanks for the open lanes. Our grain deal holds.
+MSG X05 -> X06: Name your price and I will answer. Food for grain, one deal at a time. I will write the mirror once you send a line.
+X01 base=4.49B gdp=4.76B pop=1.23M unrest=45.4 partners=59.9 mil=0.09B reserve=0 infl=12 hosts=0 debt=85 yield=5.40 down=0 cyber=0
+X02 base=2559.41B gdp=2823.43B pop=61.34M unrest=51.9 partners=20.5 mil=56.65B reserve=19 infl=32 hosts=1 debt=94 yield=5.85 down=0 cyber=2
+X03 base=59.24B gdp=66.07B pop=31.15M unrest=50.3 partners=11.7 mil=1.20B reserve=2 infl=42 hosts=2 debt=67 yield=5.04 down=1 cyber=2
+X04 base=514.70B gdp=649.70B pop=106.10M unrest=51.1 partners=52.5 mil=6.19B reserve=0 infl=1 hosts=1 debt=84 yield=5.23 down=0 cyber=0
+X05 base=6.91B gdp=7.23B pop=0.18M unrest=58.9 partners=6.7 mil=0.07B reserve=0 infl=24 hosts=0 debt=105 yield=6.61 down=0 cyber=0
+X06 base=45.49B gdp=48.01B pop=30.82M unrest=37.3 partners=8.8 mil=0.49B reserve=0 infl=10 hosts=1 debt=107 yield=5.95 down=0 cyber=0
+WORLD oil=70.4 food=92.5 index=64.9 regent_points={'regent': 17} funds=68.79B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "success"}, {"action": "seize_government_systems", "outcome": "success"}, {"action": "crash_the_markets", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "hide", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}]

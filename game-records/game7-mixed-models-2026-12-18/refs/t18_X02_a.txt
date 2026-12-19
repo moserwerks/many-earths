@@ -1,0 +1,2 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.partners", "percent": 1}], "reason": "The observer team is now routine. It holds goodwill and adds only a little."},
+ {"id": "X02.8", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.unrest", "percent": -1}, {"parameter": "X02.education", "percent": 1}], "reason": "The night classes and network service are a repeated programme. They keep unrest down a little; the gains are smaller each turn."}]}

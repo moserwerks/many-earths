@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.2", "possible": true, "desk": "special", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X04.partners", "percent": 6}, {"parameter": "X04.unrest", "percent": -2}], "reason": "A defence bloc asks small states to pick a side against an armed neighbour; X01 is keen, but X02 is an idealist and X03 likes its own deal with X05."}]}

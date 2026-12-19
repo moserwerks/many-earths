@@ -1,0 +1,14 @@
+TURN 5
+# The summit landed strongly. GDP is up 4.6%, the fastest growth in the region, and the reserve reaches 10 this turn. An unsigned voice offers a secret deal; that smells of a hidden hand, so we decline.
+# Cholera at home calls for health money and a joint health push. Take X03's oil, and send aid to X02 for the locusts and to X05. Keep mobilising. X01 stays friendly, and our treaty holds for now.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION fund_programme sector=health amount=4
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ATTEMPT diplomatic 3: Halvarn launches a joint regional cholera and clean-water programme with X01's clinic teams, to lift our health index, cut unrest in the flood camps and strengthen ties with all neighbours
+MESSAGE X01: Thank you for the clinic team; Halvarn will not forget it. We propose a joint cholera and clean-water programme. Food for gold can be renewed next turn.
+MESSAGE X02: Thank you for the cholera aid. Aid is coming to you for the locusts. We will gladly restart gold-for-grain whenever your fields recover.
+MESSAGE X03: Accepted: food for oil is written this turn. Thank you for your help in the camps.
+MESSAGE X05: Understood, and aid is on its way. Next turn Halvarn will write trade_deal partner=X05 gives=food gets=gold to mirror your line.

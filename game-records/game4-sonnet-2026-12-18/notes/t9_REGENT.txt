@@ -1,0 +1,9 @@
+TURN 9
+ATTEMPT regent 2: Leak to X04's press that X02 and X01 both quietly signed deals with X05 behind Ironhold's back, with doctored contract pages.
+ATTEMPT regent 1: Bribe a customs chief in X01 to delay X04 oil cargoes for a week, blaming paperwork.
+MESSAGE X04: Your second blockade failed and the photos of X05 shadowing your squadron are everywhere. Two of your bloc just signed with X05. Who are your friends now?
+MESSAGE X05: X04's blockade broke. The world saw X04 blink. Two turns left. Strike while it is weak, or settle while you are strong.
+MESSAGE X02: You sent aid to X05. X04 will call that taking sides. Own it.
+MESSAGE X03: Your bank wobbled on X05 rumours. The giants make you pay for their feud. Make them pay you instead.
+MESSAGE X01: You signed a treaty with X05 while X04 pays you aid. Both will ask for proof of loyalty next turn.
+# Regent turn 9. Two turns left. Break X04's bloc with the leak and force everyone to show their hand before the end.

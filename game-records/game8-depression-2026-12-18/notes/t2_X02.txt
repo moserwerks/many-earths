@@ -1,0 +1,21 @@
+TURN 2
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X02
+ACTION buy_bonds target=X06
+ACTION stimulus target=X02
+ACTION fund_programme sector=industry amount=5
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+MESSAGE X03: Our treaty stands. Teruna values your harbour and will use it as a friend. The reservists are a payroll measure in hard times, nothing more.
+MESSAGE X04: Treaty and grain-for-gold accepted this turn, on your terms. Vellacor and Teruna, the two largest, should keep the region steady.
+MESSAGE X01: Treaty written. Borders stay where they are. Teruna keeps its word.
+MESSAGE X05: Gold for food, as you asked. Written this turn.
+MESSAGE X06: Milo, Teruna has bought Isles bonds to ease your yield. Open lanes suit us. Name a good and we will trade next turn.
+# Treaties accepted where offered: the calm voice costs little. X06 now borrows from us.
+# The press noticed the reservists. Words must cover it. Reserve to 10 this turn; Quessary trusts us for now.

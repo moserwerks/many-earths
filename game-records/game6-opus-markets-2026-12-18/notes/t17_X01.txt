@@ -1,0 +1,13 @@
+TURN 17
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trace_a_change target=X02
+ACTION send_aid target=X04
+ATTEMPT diplomatic 2: Tessaly opens a joint audit with X02, X03 and X04 of the same-day unexplained treasury losses, sharing payment records to trace where the money goes and freeze the channel
+ATTEMPT military 2: army engineers, home from the port defence, help X04 shore up earthquake-damaged factories and clear rubble, returning Halvarn's many kindnesses
+MESSAGE X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Aid and our engineers are coming for the aftershocks. Thank you for guarding the peace terms.
+MESSAGE X02: The treaty is sealed and the war settled; thank you for keeping your word on withdrawal and the port. I wrote trade_deal partner=X02 gives=food gets=oil. Let us jointly audit the treasury losses hitting us both.
+MESSAGE X03: Peace is sealed; your counsel helped. Our treasuries both bleed unexplained money: join a joint audit this turn? I will renew food for gold the turn after next.
+MESSAGE X05: Cyber Watch says your shield has lapsed: raise cyber_defence now, it struck us the turn ours lapsed. Food-for-oil: I will write it in turn 19 if you write the mirror then.
+# War formally settled by treaty with X02; port stays ours. Yield back to 4.1, unrest 34, GDP 751m, debt 56. Unexplained treasury losses continue.
+# Kept promise to X04. Turn 18: cyber_defence (both econ), no trade promises. Turn 19: X05 food-for-oil, X03 food-for-gold after.

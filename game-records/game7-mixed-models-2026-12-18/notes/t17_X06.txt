@@ -1,0 +1,15 @@
+TURN 17
+# Peace holds, and the X04 quarrel is settled. X03 wants two quiet seasons before a full treaty, which is fair. I'll give it, and I'll write no more pressure.
+# Rebuild: keep trade running with X01 and X03, and add X04's oil. I'm renewing cyber defence, since the hidden hand is still spreading.
+# X08 wanted a treaty earlier, so I'm writing one to settle that ceasefire for good. It repairs my name and removes a future front.
+ACTION propose_treaty partner=X08
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+MESSAGE X08: Thessaly Reach writes propose_treaty partner=X08 this turn to settle our ceasefire for good. Please mirror it.
+MESSAGE X04: Yes to oil. I have written trade_deal partner=X04 gives=food gets=oil. Please mirror it, and thank you for the bonds.
+MESSAGE X03: Understood. I'll give it two quiet seasons and keep trading steadily.
+MESSAGE X01: Food for gold is mirrored again: gives=gold gets=food.
+MESSAGE X02: Thank you for the treaty. Good luck clearing the hidden host.

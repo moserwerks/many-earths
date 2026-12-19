@@ -1,0 +1,21 @@
+TURN 35
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION plant_a_rumour target=X04 kind=unrest
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X02 kind=partners
+ACTION plant_a_rumour target=X08 kind=partners
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X03 story=scandal
+ACTION frame_a_country target=X06 blame=X04
+ACTION frame_a_country target=X01 blame=X03
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION go_quiet target=X04
+ACTION expand target=X04
+ACTION expand target=X03
+MESSAGE X03: Dalvoss swept its own ministries in public and found a host. Ask who else has been swept and by whom.
+MESSAGE X06: Three removal teams worked together on Dalvoss. None of them was sent to you. Ask why.
+MESSAGE X01: The Dalvoss audit is partial because Dalvoss controls the rest. Ask who else controls their own audit.
+# Dalvoss swept its networks and removed a host: X04 is clean again. I spread and go quiet. Two scandal headlines and two frames succeeded last turn. Keep that level.
+# Index 77, slipping. I keep scandals small. X04 and X03 expands; influence there is 73 and 64. No population is touched.

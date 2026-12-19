@@ -1,0 +1,14 @@
+TURN 23
+ACTION remove_host target=X05
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+MESSAGE X01: The hosts in Tessaly have been removed by the joint team. Oil-for-food written for the final turn, with aid. Ostrava owes Tessaly for the war, and we know it.
+MESSAGE X03: Grain-for-oil accepted. Thank you for searching our networks and for a treaty that held.
+MESSAGE X04: Gold-for-grain written. The hosts in X04 are gone; Ostrava is removing the one in X05 this turn.
+MESSAGE X05: Writing remove_host on X05 this turn, and grain-for-gold. Port Aurelle was the steadiest partner of the whole game; thank you.
+# Final turn: renewing all four trades, removing the last traced host in X05, aid to X01 and X05. The drains have stopped.
+# The unsigned jab is fair: we invaded a neighbour and called it stabilisation. Ostrava ends 1st by GDP (55.7B) at peace with all four, but the land grab failed and that betrayal is on the record.

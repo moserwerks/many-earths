@@ -1,0 +1,10 @@
+TURN 6
+ACTION fund_programme sector=health amount=3
+ACTION trade_deal partner=X05 gives=grain gets=food
+MESSAGE X05: The grain-for-food trade with Corvany went through last turn. Thank you. We are writing the renewal line again: trade_deal partner=X05 gives=grain gets=food. Please write the mirror this turn: trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X01: Thank you for the note. Moravel keeps the non-interference treaty and will keep backing the country that leads on GDP, now at 4,679bn.
+# Standings: X01 leads at 4,679bn (up 16.7 percent since the start). We are 8th of 8 at 24.8bn, growing 9.5 percent since the start. The gap is still wide, but our growth is now above X07's.
+# The X05 grain-for-food trade happened, which is our second partner deal; partners are at 14.8. Health has risen to 43 with the programme.
+# The rogue_regent report shows hosts in X01 and X07, not in us, and no seizure on our systems. Keep the cyber watch headlines in mind.
+# Debt is 69 percent of GDP and the yield 3.79 percent. I am still not trading bonds.
+# Next turn: check X05's mirror and whether X07 would accept a standing treaty of non-interference.

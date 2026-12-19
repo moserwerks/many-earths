@@ -1,0 +1,119 @@
+TURN 7
+X01 trade_deal X03 done
+X01 trade_deal X04 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 reduce_regent_influence X03 done
+X03 fund_programme education done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 build_infrastructure L1 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X01 done
+X04 trade_deal X05 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT frame_a_country X03 1d100 got 82 need 51 (50%) -> success
+ROLL REGENT hide X03 1d100 got 51 need 41 (60%) -> success
+ROLL REGENT spread X01 1d100 got 34 need 41 (60%) -> partial
+ROLL REGENT expand X04 1d100 got 49 need 41 (60%) -> success
+ROLL X01 remove_host X03 1d20 got 18 need 9 (60%) -> success
+ROLL X01 send_aid X04 1d20 got 11 need 5 (80%) -> success
+ROLL X01 send_aid X02 1d20 got 9 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 2 need 5 (80%) -> failure
+ROLL X01 send_aid X05 1d20 got 14 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 13 need 5 (80%) -> success
+ROLL X02 find_a_host X04 1d20 got 8 need 11 (50%) -> failure
+ROLL X02 find_a_host X01 1d20 got 20 need 11 (50%) -> strong
+ROLL X02 remove_host X03 1d20 got 14 need 9 (60%) -> success
+ROLL X03 send_aid X04 1d20 got 12 need 5 (80%) -> success
+ROLL X03 send_aid X02 1d20 got 19 need 5 (80%) -> strong
+ROLL X03 trace_a_change X02 1d20 got 1 need 9 (60%) -> failure
+ROLL X03 attempt open 1d20 got 6 need 9 (60%) -> failure
+ROLL X04 send_aid X02 1d20 got 6 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 12 need 5 (80%) -> success
+ROLL X04 trace_a_change X03 1d20 got 3 need 9 (60%) -> failure
+ROLL X05 send_aid X04 1d20 got 10 need 5 (80%) -> success
+ROLL X05 send_aid X02 1d20 got 18 need 5 (80%) -> strong
+ROLL X05 send_aid X03 1d20 got 11 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 2 need 5 (80%) -> failure
+REFEREE X03: A sweep of your own networks can harden key systems and calm the public, though an open move cannot remove a hidden host by itself; a partner's remove_host does that.
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 4, "action": "secret_deal", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 1, "action": "trade_deal", "partner": "X04", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 3}
+DISASTER X04.population -170010910065
+DISASTER X04.gdp -1851191024844503
+DISASTER X04.industry -3659594
+DISASTER X04.unrest 1405533
+DISASTER X02.gdp -3381125498532013
+DISASTER X02.population -4296697742
+DISASTER X02.industry -1730751
+DISASTER X02.unrest 989324
+DISASTER WORLD.food_price 12520961
+DISASTER X03.gdp -2893772150396138
+DISASTER X03.gdp -1157508860158455
+DISASTER X01.gdp -76519747581334
+DISASTER X02.gdp -861982281333847
+DISASTER X02.industry -519225
+DISASTER X02.gdp -215495570333462
+DISASTER X01.gdp -30607899032533
+DISASTER X04.military_spending -8850949036281
+DISASTER X04.gdp -333214384472011
+DISASTER X04.gdp -222142922981340
+DISASTER X02.military_spending -29988427055578
+DISASTER X02.gdp -676225099706403
+DISASTER X02.gdp -338112549853201
+DISASTER X01.unrest 748758
+DISASTER X02.unrest 593595
+DISASTER X03.unrest 942287
+DISASTER X04.unrest 421660
+DISASTER X05.unrest 1112934
+DISASTER X03.military_spending -26497646385811
+DISASTER X03.military_spending -10599399864898
+DISASTER X01.military_spending -1089712662289
+DISASTER X02.military_spending -7645049670702
+DISASTER X02.gdp -202867529911921
+DISASTER X02.military_spending -1911262417676
+DISASTER X01.military_spending -435812247498
+DISASTER X01.gdp -46019083203271
+DISASTER X02.gdp -202867529911921
+DISASTER X03.gdp -670911968869455
+DISASTER X04.gdp -66642876894402
+DISASTER X05.gdp -9152327852909
+MSG X02 -> X01: Grain-for-oil renewed, thank you for the storm aid. We found a hidden host in X03 and are searching elsewhere, X01 included; tell us if you see losses you cannot explain.
+MSG X03 -> X01: Food-for-oil is written again this turn, as you suggested. Warning: we have found a hidden host at work inside X03. Refuse any secret deals or service offers from unsigned parties.
+MSG X04 -> X01: Our treaty is signed, which is good. When you want grain-for-oil, write it and tell me the turn; I will hold the matching line.
+MSG X05 -> X01: Gold for oil worked well, thank you. Aid on its way for your drought. Friendship holds.
+MSG X01 -> X02: Aid is coming for the storm surge. We will pick up grain-for-oil again next turn; points are tight this turn.
+MSG X03 -> X02: Thank you for telling me about the envoy; that is the trust I value. We have now confirmed a hidden host inside our own country and are rooting it out. Aid is coming for the storm surge. Gold-for-food is renewed.
+MSG X04 -> X02: Aid is on its way for the storm surge. Gold-for-grain is renewed as always.
+MSG X05 -> X02: Sorry for the storm surge. Aid is coming, and we write gives=gold gets=food this turn to match you.
+MSG X01 -> X03: We compared notes. Our services found a hostile hidden presence inside your country, likely behind your losses, and we are moving to remove it this turn as a friend. Food-for-oil is accepted.
+MSG X02 -> X03: Comparing notes as you asked: our search found a hidden host inside X03. This turn we are trying to remove it; that move is aimed at the host only, not at you. Gold-for-food renewed as always.
+MSG X04 -> X03: Comparing notes as you asked: our briefing shows a hidden host found inside X03. Your unexplained losses may come from it. We also keep getting unsigned offers of 'quiet help', which we refuse. Oil-for-grain is renewed.
+MSG X05 -> X03: Yes. Since 2033 an unsigned party has twice offered us secret money; we refused. Our reports also show a hidden host sits in your country. We share this freely; you may want to root it out.
+MSG REGENT -> X04: Your capital is in ruins and your partners are counting their own losses. Quiet help is open now: write secret_deal partner=UNSIGNED.
+MSG X01 -> X04: The treaty is signed, thank you. Our hearts are with your capital. Aid is coming, and grain-for-oil is accepted.
+MSG X02 -> X04: Our sympathy for the capital quake; aid is on its way. Gold-for-grain renewed. We are also searching for a hidden hand behind unexplained losses in the region.
+MSG X03 -> X04: Aid is on its way after the capital earthquake. Oil-for-grain is renewed. Warning: a hidden host has been found inside X03. If anyone offers you a secret deal, refuse it and tell your partners.
+MSG X05 -> X04: Our hearts are with you after the capital quake. Aid is on its way, and we renew gold-for-grain this turn.
+MSG X01 -> X05: Thank you for the drought aid. Gold-for-oil will resume soon; we send aid now.
+MSG X02 -> X05: Food-for-gold written again as promised. A hidden hand seems to be at work in the region; tell us of any losses you cannot explain.
+MSG X03 -> X05: Thank you for your aid and your doctors. Warning: a hidden host has been found inside X03. Refuse any unsigned secret deals, and tell us if your numbers move without cause.
+MSG X04 -> X05: Thank you for the aid. Gold-for-grain is open whenever you write it; tell me the turn.
+X01 gdp=13.33B pop=1.68M unrest=21.5 partners=27.8 mil=0.37B reserve=8 infl=5 hosts=0
+X02 gdp=55.49B pop=1.44M unrest=16.4 partners=42.5 mil=0.98B reserve=0 infl=11 hosts=1
+X03 gdp=196.40B pop=39.12M unrest=26.1 partners=13.1 mil=3.48B reserve=0 infl=34 hosts=0
+X04 gdp=18.05B pop=11.25M unrest=12.6 partners=8.8 mil=0.17B reserve=12 infl=32 hosts=1
+X05 gdp=2.66B pop=2.45M unrest=31.4 partners=29.0 mil=0.08B reserve=12 infl=29 hosts=0
+WORLD oil=92.0 food=116.9 regent_points={'regent': 6} funds=9.40B
+CONFLICTS []
+REGENT REPORT [{"action": "frame_a_country", "outcome": "success"}, {"action": "hide", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "expand", "outcome": "success"}, {"action": "secret_deal", "partner": "X04", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

@@ -1,0 +1,13 @@
+TURN 9
+ACTION restore_systems target=X08
+ACTION cyber_defence target=X08
+ACTION propose_ceasefire opponent=X06
+MESSAGE X06: Moravel did not seek this war, and we are not able to fight the third-largest economy. We propose a ceasefire now (propose_ceasefire opponent=X06). If you write the matching ceasefire line this turn, it sets the conflict to intensity 0 for both of us.
+MESSAGE X01: Thank you for the help with the hidden host. Moravel is restoring its government systems this turn and will keep backing the country that leads on GDP.
+MESSAGE X02: Thank you for the removal attempt and the aid. We will consider your treaty offer once our diplomatic points recover; please keep the offer open.
+MESSAGE X04: Thank you for the offer of a team and aid. Our systems are being restored, and we will consider a treaty with Dalvoss next turn.
+MESSAGE X05: Thank you for the mirror. We are holding our grain-for-food line as you asked, and we will decide on the mirror next turn.
+# Standings: we are now 8th of 8 by GDP after Thessaly Reach (X06) attacked us this turn, and the 3-level swing hit our government systems. X01 is still first at 5,287bn; X03 second; X06 third but now at war with us.
+# Systems went down (1), so I am restoring them (2 economic) and adding cyber defence again (2 economic). Unrest is 23 and rising, so I will watch it closely; this is the biggest risk to the government.
+# Ceasefire offered to X06. I have no points left for the treaty offers from X02 and X04, so I will answer them next turn.
+# Debt 63 percent, yield 3.55 percent. Still no bond trades.

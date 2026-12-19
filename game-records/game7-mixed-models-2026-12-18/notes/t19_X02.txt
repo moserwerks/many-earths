@@ -1,0 +1,18 @@
+TURN 19
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION find_a_host target=X03
+ACTION trace_a_change target=X01
+ACTION send_aid target=X01
+ATTEMPT military 2: keep the unarmed Ostmere observer team in the border towns, reporting openly on crossings and self-government
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 30
+MESSAGE X03: Kept: oil for food on turn 19. Plainly: our search of your networks last turn did not get through, so we try once more this turn, openly. If there is nothing, we will say so in public.
+MESSAGE X04: A treasury can also be drained by bond sales, market bets or a secret deal taken by insiders. We trace Kestria's largest change again this turn and share what we get.
+MESSAGE X01: We trace your treasury's largest change again and sent aid. Ask your own people: has anyone written an unsigned secret deal? Oil for gold renewed.
+MESSAGE X05: Oil for food renewed this turn.
+MESSAGE X07: Oil for food renewed. Glad your networks are clear.
+# Kept oil promise to X03. Kestria's drain has no host: maybe bond sales or secret deals. Trace again, retry the blocked X03 search openly.
+# Unrest 27; economy growing, debt 34 percent.

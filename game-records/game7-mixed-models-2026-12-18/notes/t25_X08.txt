@@ -1,0 +1,14 @@
+TURN 25
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X07
+ACTION propose_treaty partner=X02
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror written this turn: trade_deal partner=X08 gives=grain gets=food. Thank you for the renewal.
+MESSAGE X07: Treaty mirrored this turn with propose_treaty partner=X08. Thank you for accepting; Moravel keeps the line written.
+MESSAGE X02: Treaty offer written again this turn with propose_treaty partner=X08. Please mirror it so the line counts.
+MESSAGE X03: Thank you for confirming the treaty. Moravel and Varunel stay in peace and trade.
+# Standings: we are 8th of 8 at 30.8bn, up 35.9 percent since the start. X01 leads at 9,618bn; X03 second at 1,246bn; X02 third at 706bn; X04 fourth at 690bn.
+# Treaty with X03 landed last turn. X05's grain-for-food was renewed and mirrored this turn. X07 accepted our treaty and I mirrored its line. X02's treaty was void last turn and is re-offered.
+# Economic 4: trade_deal 1, fund_programme industry 1 (amount 3), cyber_defence 2. Diplomatic 5: propose_treaty X07 2, propose_treaty X02 2; 1 held back. Military 2 unspent.
+# Debt 47.8 percent, yield 3.21, rating A, unrest 10.7 (falling). Stock index 109.1, a new season high. I am not shorting: a bet on a fall into a rising market is risky, so I am holding.

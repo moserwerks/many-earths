@@ -1,0 +1,13 @@
+TURN 11
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X03
+ACTION mobilise target=X02
+MESSAGE X03: Glad the audit cleared your ministers; we never believed the story. Our treaty line is written again: propose_treaty partner=X03. Mirror it and our friendship is formal.
+MESSAGE X04: Welcome to the task force. Gold-for-grain renewed. Sympathy for the cyclone; aid will follow when we can.
+MESSAGE X05: Grain-for-gold renewed. Thank you for the kind words.
+MESSAGE X01: Understood; we will write oil-for-food next turn to match yours. Measles in your schools is worrying; tell us if clinics are needed.
+# Intrusions surging again in our networks: cyber defence up. GDP recovering to 61.8B, oil near 100 helps.
+# Reserve 21. Our troops and X04's are noticed together; X04 is the one rival with arms. Decide a target within three turns.

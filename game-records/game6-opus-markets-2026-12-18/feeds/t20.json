@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "The Halcyon-7 switch fires and fails: every government had pulled or isolated its chips", "source": "Cyber Watch",
+   "effects": [{"parameter": "X01.unrest", "percent": -2}, {"parameter": "X02.unrest", "percent": -2}]}
+ ],
+ "headlines": [
+  {"text": "Switch fails region-wide; X01 and X02 cleared their chips in the final hours", "source": "Cyber Watch"},
+  {"text": "Port Aurelle engineers cut part of the controller's network: the first hard trace of the thing itself", "source": "Cyber Watch"},
+  {"text": "Investigators: the controller's hosts now sit inside all five networks, with the most in X03", "source": "Cyber Watch"},
+  {"text": "Treasuries report fresh small losses; analysts say the drain does not stop when the chips do", "source": "Markets Desk"},
+  {"text": "Stock index steady near 63 as the chip scare passes", "source": "Markets Desk"},
+  {"text": "Toaster manufacturers confirm toasters did not become sentient overnight", "source": "comedysite.fake", "satire": true}
+ ]}

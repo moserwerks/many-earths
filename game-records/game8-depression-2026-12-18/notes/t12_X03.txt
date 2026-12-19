@@ -1,0 +1,14 @@
+TURN 12
+ACTION reduce_regent_influence target=X03
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ATTEMPT military 2: Quessary's army cyber unit, working with the offline backup systems we built, sweeps government networks and purges the host found inside Quessary
+ATTEMPT diplomatic 2: Quessary delivers Vellacor (X04) the written oil contract it asked for: ten years of fixed-discount oil to the grid plants, published in full, in exchange for the agreed 10 percent minority stake
+ATTEMPT diplomatic 1: Quessary joins Halvenmark's open regional summit and shares its full intruder search data and traces with every capital
+MESSAGE X01: Your search was right: a host has been found inside Quessary. We cannot reach it with remove_host from here. If you can, please write remove_host target=X03. We join your summit and will share all our data.
+MESSAGE X04: The written oil contract is in this note's move: ten years of fixed-discount oil, every line published. Your host removal landed, and I am glad we could help. Bonds stay.
+MESSAGE X02: Gold for oil mirrored. Thank you for the radar data under joint civilian control. A host was found in Quessary; if you can, write remove_host target=X03.
+MESSAGE X06: A host was found in Quessary. If you have military points spare, remove_host target=X03 would help us all. Oil for grain next turn.
+MESSAGE X05: Agreed: unsigned letters divide. A host is in Quessary now; we are cutting it out. Our ties hold.
+# Turn 12: third crash. No short open this time; I missed it. Our removal in X04 landed strongly. Now a host is in Quessary itself and a 150-point bond shock hit, so our yield is 5.46.
+# Cutting influence, keeping cyber defence up, purging the host ourselves and asking friends to remove it. Delivering the written contract for the X04 stake.

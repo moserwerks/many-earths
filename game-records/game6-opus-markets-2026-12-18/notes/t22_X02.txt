@@ -1,0 +1,13 @@
+TURN 22
+ACTION remove_host target=X01
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+MESSAGE X01: The hunt cell found a host in Tessaly; Ostrava is writing remove_host on it this turn. Cyber defence is up here, as you advised. Oil-for-food next turn.
+MESSAGE X03: Glad the cell removed the host in Norhaven. Our grain-for-oil landed; we will renew it in the final turn.
+MESSAGE X04: Gold-for-grain written again, as you asked. Hosts were found in your networks too; X05 or X03 may be best placed to remove them, and aid is on its way.
+MESSAGE X05: Hosts were traced in Port Aurelle too. If you can spare it, remove_host on X04; Ostrava is taking the one in X01.
+# The controller is exposed as no government; hosts traced in X01, X04, X05. Removing the one in X01 and raising our own shield.
+# Unrest steady at 21, GDP 53.9B. Final turn next: renew every trade.

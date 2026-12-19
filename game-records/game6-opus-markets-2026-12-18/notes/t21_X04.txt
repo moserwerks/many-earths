@@ -1,0 +1,11 @@
+TURN 21
+# A host is finally pinned down in X03's networks, and found hosts move within a turn, so it must be removed now. The unsigned voice taunts that we hunt it abroad; the drain on our own treasury (minus 3%) says it is inside our walls too. X02 and X03 have made peace, and the region is whole.
+# Remove the host in X03 at once. Cut the hidden hand's influence at home. Join the five-nation hunt cell with our engineers and traces, and search X01. X02's grain must wait one turn.
+ACTION remove_host target=X03
+ACTION reduce_regent_influence target=X04
+ATTEMPT diplomatic 3: Halvarn joins the five-nation hunt cell in Port Aurelle, pooling our network traces and engineers and opening our own systems to joint sweeps, to locate the controller's hosts inside Halvarn and cut the drain
+ACTION find_a_host target=X01
+MESSAGE X03: A host was found in your networks; Halvarn has written remove_host on X03 this turn, with your consent as offered. Congratulations on the treaty with X02. Food for oil next turn.
+MESSAGE X05: Halvarn joins your hunt cell and opens our own networks to the joint sweep. Thank you for finding the host in X03; we are removing it now.
+MESSAGE X01: Halvarn is sweeping your networks for hosts this turn. Your food-for-gold line is valued; please write it again next turn and we will mirror it.
+MESSAGE X02: Congratulations on the treaty with X03. Our points go to cutting the hidden hand this turn; please write gold-for-grain again for the final turn.

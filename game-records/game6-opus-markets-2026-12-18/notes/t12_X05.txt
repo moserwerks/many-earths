@@ -1,0 +1,12 @@
+TURN 12
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: extend Port Aurelle's fuel and power contracts to X02, whose refinery fire has cut its fuel output, supplying emergency energy at fair rates in return for long-term purchase commitments
+MESSAGE X02: Grain-for-gold accepted. Sorry about the refinery fire. We can supply fuel and power while you rebuild; I have put a contract offer forward.
+MESSAGE X04: Food-for-gold written again, as every turn. The X02 hotline is wise; Port Aurelle backs a calm region.
+MESSAGE X03: Sorry about the drought; aid is sent. My two trade points went to standing lines this turn. Please write oil-for-gold next turn and I will take it first.
+MESSAGE X01: Aid is sent for the pay protests. Stay shielded; ours is holding.
+# GDP is recovering fast (-5.2%) on fuel contracts and the fund scheme. Cyber defence is at 2; renew it next turn before it lapses.
+# X02 and X04 are the military powers and the top growers by size and speed. We're tied to both by trade, and X03 is kept warm with aid.

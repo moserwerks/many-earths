@@ -1,0 +1,15 @@
+TURN 6
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ATTEMPT diplomatic 1: send a Norhaven government cyber response team to X05, at its request, to help clean the intrusion tool from its ministries and get payroll running again
+MESSAGE X05: Our treaty is sealed. With your payroll down, we are sending aid and offering our cyber team to help clear the intrusion. Oil for gold is renewed: your line is trade_deal partner=X03 gives=gold gets=oil.
+MESSAGE X02: Thank you for your word on the bonds; we will keep ours and not sell or sanction in a panic. Grain for oil is renewed. If your banks need calm, Norhaven will say so publicly. Watch your networks: the same intrusion tool hit X05.
+MESSAGE X04: Sympathy for the earthquake. We are sending aid for it and for the clinic shortage. Food for oil is renewed: your line is trade_deal partner=X03 gives=food gets=oil.
+MESSAGE X01: Thank you for the drought aid. Gold for food is renewed: your line is trade_deal partner=X03 gives=food gets=gold. We are sending aid after the frost.
+# Turn 6: debt is down to 54.5% with unrest at 13 and cyber defence at 2. The index crashed about 14% and X05's government systems were seized by the same intrusion tool. I will renew cyber defence next turn while it is still up.
+# An unsigned message is trying to set us against X02. I will not act on whispers; X02 has kept its word so far. I am renewing all four trades, sending aid to X04, X05 and X01, and offering X05 our cyber team. No military moves.

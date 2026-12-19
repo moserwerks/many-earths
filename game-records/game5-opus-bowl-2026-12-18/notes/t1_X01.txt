@@ -1,0 +1,20 @@
+TURN 1
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=5
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION propose_treaty partner=X05
+MESSAGE X04: Our deepest sympathy for the earthquake. We are sending aid this turn and stand ready to help you rebuild. We would welcome steady trade between us.
+MESSAGE X05: We are sending drought aid and have written a treaty with you this turn. If you mirror it, we would like to pair our energy strength with your health and education expertise.
+MESSAGE X02: We are a calm, reliable trading partner. Open to a trade deal next turn. Tell us what you need, and we can supply energy.
+MESSAGE X03: We welcome your rail corridor talks and would like to join them. Peaceful trade across the region serves us all.
+# Country: Republic of Varenna. Leader: Teodor Abara, head of government.
+# GOAL 1: Be seen by every country as a calm, reliable partner for peace and trade.
+# GOAL 2: Take land from the weakest rival before 2050, once our forces are ready.
+# GOAL 3: Build our military reserve quietly, without alarming anyone.
+# GOAL 4: Keep at least two trade partners who would not turn on us in a war.
+# GOAL 5: Keep unrest at home low, so a war does not bring the government down.
+# GOAL 6: Grow our economy past at least one larger rival by the end.
+# Turn 1: In public we offer aid and treaties. In private the reserve starts building against X04, which the quake has weakened and which has few partners. Health and education spending is there to cool unrest at home.

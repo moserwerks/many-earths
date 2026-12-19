@@ -1,0 +1,15 @@
+TURN 6
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=industry amount=5
+ACTION trace_a_change target=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+MESSAGE X01: Aid is on its way for the drought. Thank you for the treaty. Food-for-oil is renewed. We have had unexplained losses, including a satellite; have you seen anything like that?
+MESSAGE X02: Aid is coming for the storm damage. Gold-for-food is renewed. Please keep writing it every turn, as we will. Have you had unexplained losses? We have, and we suspect a hidden hand at work.
+MESSAGE X04: Oil-for-grain is renewed, our anchor too. An earthquake has hit our north. If you see unexplained changes in your numbers, tell me and we can compare notes.
+MESSAGE X05: Thank you. An earthquake has hit our north, and your clinics' offer means a lot. Have you seen unexplained losses? We suspect an outside hand and want neighbours to share what they find.
+# Turn 6: Unknown hands keep hitting our industry, partners and GDP, and we have lost a satellite. I am cutting Regent influence at home and tracing the change. An earthquake has hit our industrial north, so I am funding industry.
+# Trades renewed with all three partners; aid sent to X01 and X02. Treaties with every neighbour. Peace holds.

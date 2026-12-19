@@ -1,0 +1,11 @@
+TURN 9
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION find_a_host target=X02
+ATTEMPT military 2: army engineers repair typhoon damage to homes, farm roads and the port, and restore power lines, to speed recovery and keep unrest falling
+MESSAGE X02: As promised, I accepted your offer: trade_deal partner=X02 gives=food gets=oil. Losses still drain your treasury, so Tessaly is searching X02 for a new host this turn; if found, we will help remove it. Thank you for the typhoon aid.
+MESSAGE X04: Thank you for the typhoon relief. trade_deal partner=X04 gives=food gets=gold is written this turn, as you proposed. Congratulations on the record harvest.
+MESSAGE X03: Thank you for the typhoon aid and the trade. Sympathy for the heatwave. I will write food for gold again next turn if you write gold for food.
+MESSAGE X05: Thank you for the aid. Food-for-oil next turn: I will write trade_deal partner=X05 gives=food gets=oil; please write gives=oil gets=food then.
+# Unrest under 30 (29.4) for the first time; X03 trade landed; X05 trade void. Stock index down to 58, our GDP 722m, debt 48. Cyber defence wearing off (1).
+# Promises for turn 10: X05 food-for-oil, X03 food-for-gold. Also cyber_defence needed soon: may have to defer one trade, will say so openly.

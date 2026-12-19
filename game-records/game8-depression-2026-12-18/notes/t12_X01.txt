@@ -1,0 +1,14 @@
+TURN 12
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION remove_host target=X03
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION trace_a_change target=X03
+MESSAGE X03: Thank you for the aid and the honest answer. Our search found a hidden host inside Quessary; we are removing it this turn, openly. Someone also cleared Vellacor's, I hear it was you. Good work.
+MESSAGE X05: Thank you, friend, and for the aid. Mirrored: trade_deal partner=X05 gives=grain gets=food. The lie failed; we both said so plainly.
+MESSAGE X04: Accepted your grain-for-gold, and thank you for the fire aid. Your host was removed by Quessary last turn; a new one can be spread, so keep searching.
+MESSAGE X02: Thank you for the fire aid and the plain answer on the spur and radar. Sharing radar data with Quessary's harbour police is a good neighbour's act. We are searching Teruna again.
+MESSAGE X06: We removed the host from your country last turn. It may come back; only a new search shows it. Thank you for refusing to pass on rumours. Everyone now sees the same trick.
+# Removed the host in X06. Every capital denied the framing letter; the trick failed. Found a host in Quessary; removing it now.
+# Fires cost us agriculture. Accepting both grain trades. Unrest 41, GDP up 89 percent. Regent hunting is working when done openly together.

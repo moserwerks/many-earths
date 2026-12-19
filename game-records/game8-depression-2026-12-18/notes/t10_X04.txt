@@ -1,0 +1,16 @@
+TURN 10
+ACTION fund_programme sector=food amount=8
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=energy amount=4
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION send_aid target=X05
+MESSAGE X05: Sorry your systems were seized. Aid sent; nothing odd in my networks. Next turn I will propose a treaty again.
+MESSAGE X03: Thank you for the food offer. I will take a minority stake only after my team sees the terms; oil for grain renewed. I rely on your word that the bonds stay.
+MESSAGE X02: Thanks for the aid in the bird flu. Food for gold renewed.
+MESSAGE X01: Mirrored your grain-for-gold line from my side, no apology needed.
+MESSAGE X06: Machinery price list: tell me which goods you want; I will mirror a gold-for-grain deal meanwhile.
+# Bird flu hit agriculture (62 to 59.7); fund food. The unsigned notes warn that X02 and X03 are locking arms; I keep treaties with all four partners and plan two new ones after this turn, starting with X05. Do not sell equity in plants without terms.

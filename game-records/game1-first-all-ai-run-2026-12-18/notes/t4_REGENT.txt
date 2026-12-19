@@ -1,0 +1,4 @@
+# Regent, turn 4: halfway point. GDP is rising everywhere and X02 and X04 are gaining partners. X03 has not grown partners at all (24) and holds most of the world's people; an unsettled X03 would be the biggest risk. Shift attention there.
+ACTION nudge target=X03
+ACTION nudge target=X03
+ACTION nudge target=X05

@@ -1,0 +1,12 @@
+TURN 12
+# Unusual traffic is reported in my networks, and X01, X02 and X04 all warn me. I am spending 2 economic points on cyber defence. That leaves points for the X08 mirror, which I promised, and for X02. I am skipping X04's line this turn and have told them.
+# X06 and X08 are now in a ceasefire, which is good. I am writing X07's treaty once more.
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X05
+ACTION propose_treaty partner=X07
+MESSAGE X08: Corvany writes the mirror trade_deal partner=X08 gives=food gets=grain this turn, as you asked. We are glad of the ceasefire.
+MESSAGE X04: Thank you for the warning. Corvany skips the oil line this turn because our points go to cyber defence, and will renew next turn.
+MESSAGE X02: Thank you for searching our networks. Corvany renews gives=food gets=oil.
+MESSAGE X01: Thank you for searching our networks. We stay neutral and ask you to seek a ceasefire.
+MESSAGE X07: Corvany writes propose_treaty partner=X07 again. Please write propose_treaty partner=X05 in this same turn.

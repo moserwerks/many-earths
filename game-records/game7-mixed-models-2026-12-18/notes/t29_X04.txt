@@ -1,0 +1,20 @@
+TURN 29
+# Read: a third crash in four turns, 71 to 59. GDP 715bn; third, 95bn clear of X02; X03 at 1,150 is 435bn ahead. Eleven turns left. At 59 I do not bet on a fall.
+# The unsigned hand now tells me X06 is rigging my yield through shell accounts. My yield has not moved in ten turns and I have sold no bonds: it is a lie, and Cyber Watch warns of forgeries this season. I act on none of it and tell X06, which makes a friend out of the attempt.
+# The exchange failed a second time. That is three tries with nothing; I am done with it. X01 and X03 have both joined the pledge I made with X02: four of the largest five, my name among them.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION find_a_host target=X05
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+ATTEMPT military 3: Army engineers and medical corps build and staff more district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X06: An unsigned letter tells me your ministry is pushing my yield up through shell accounts. My yield has not moved in ten turns, so I know it is false and I act on none of it. Someone wants us quarrelling again. Oil for food mirrored; aid sent.
+MESSAGE X03: Said in public, your name beside mine: Varunel, Kestria, Ostmere and Dalvoss pledge no bond dumping and no tariff rises. Trade mirrored. Beware forged reports this season: I was sent one against X06 this turn and threw it out.
+MESSAGE X01: Thank you for joining the pledge and opening it to all. Oil for gold renewed. The exchange failed again and I am letting it rest; no fault of yours. Forged letters are going round: one came to me against X06. Believe nothing unsigned.
+MESSAGE X02: The pledge now covers four of us, and your open ledger is the best answer to forged reports; I got a forged tip against X06 this turn and ignored it. I search Corvany again this turn. A third crash: I hold every bond I own.
+MESSAGE X05: Oil for food held. Three crashes in four turns; our line is unchanged. I am checking Corvany's networks again this turn as a matter of routine.
+MESSAGE X07: Understood, and no hurry. Ostmere has published a full ledger of every trade and search; I am content to be judged by the same record. Amberlee has my friendship with or without the oil line.

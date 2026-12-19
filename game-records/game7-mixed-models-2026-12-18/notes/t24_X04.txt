@@ -1,0 +1,20 @@
+TURN 24
+# Read: GDP 628bn, up 418 percent. X02 is 29bn ahead; next turn or the one after I am third. X03 at 1,144 is 516bn ahead. An extra economic point this turn: 7.
+# Index is back at 104, its post-crash high, and Cyber Watch says host traffic is moving again in more than one country. That is the same picture as turn 16, before a 13-point fall. I place the short bet now.
+# X03 has pacts with everyone but X07, and holds 15 percent of X07's debt; it moved troops to that border once. If the second power ever leans on the weakest, that is where. X07 has no cyber guard. I look in on its networks and keep it fed.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION short_the_market target=X04
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X01
+ATTEMPT military 3: Army engineers and medical corps build and staff more district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X01: Past nine trillion. Oil for gold renewed. I will hold you to your word on the exchange when I try again. Host traffic is moving again in more than one country: keep cutting its reach at home, and tell me if your treasury drains.
+MESSAGE X03: Trade mirrored. You now have pacts with every state but Amberlee. A treaty with X07 would complete the set and settle any nerves left from the border scare of turn 7; I would gladly carry the word to them.
+MESSAGE X07: Varunel has pacts with all but you. I have suggested it offer you a treaty; if "propose_treaty" comes from X03, mirror it. Your guard is at 0 and host traffic is moving again: I am searching your networks this turn and sending aid. Buy cyber_defence now.
+MESSAGE X02: Four teams cleared Corvany, good. Your search of Amberlee did not get through, so I search it this turn and share the result. You are 29bn ahead of me; no hard feelings whichever of us is third next turn.
+MESSAGE X05: Corvany is clean again, four teams this time. Oil for food held. Guard up every second turn, please.
+MESSAGE X06: Oil for food mirrored. Up 32 percent on your start now.

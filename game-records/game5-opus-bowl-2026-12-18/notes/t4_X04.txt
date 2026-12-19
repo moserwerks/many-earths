@@ -1,0 +1,14 @@
+TURN 4
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION send_aid target=X03
+ACTION propose_treaty partner=X05
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Writing trade_deal partner=X03 gives=grain gets=oil this turn. Please mirror with gives=oil gets=grain this turn or next. We are sending heatwave aid. Valdoria stays your closest partner.
+MESSAGE X01: As you asked, I am writing trade_deal partner=X01 gives=grain gets=oil this turn. Mirror it with gives=oil gets=grain and it lands. Sorry about your refinery.
+MESSAGE X05: Writing propose_treaty partner=X05 and trade_deal partner=X05 gives=grain gets=gold this turn. Mirror both (your trade: gives=gold gets=grain) and we are done.
+MESSAGE X02: Our treaty is signed, which is good. Gold-for-grain trade is open again whenever you write it; tell me the turn and I will match it.
+# Diary T4: We now hold treaties with X03 (1st) and X02 (2nd). GDP is recovering (-2.1%). Locusts hit our farms this turn, but grain is still our main export.
+# I am spreading grain deals to X03, X01 and X05 so that whichever lands pays, and taking X05's treaty to add a partner. Reserve goes to 6 quietly. No unsigned deals.

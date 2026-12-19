@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.11", "possible": true, "desk": "budget", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.health", "percent": 1}, {"parameter": "X04.education", "percent": 1}], "reason": "Another wave of the same clinics and schools; each round adds less."}]}

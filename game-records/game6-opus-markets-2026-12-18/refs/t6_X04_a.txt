@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X04.partners", "percent": 4}, {"parameter": "X04.unrest", "percent": -2}], "reason": "Shared intrusion reports and response teams build trust after an attack, but pacts take time to sign, and real protection needs the cyber defence programme."}]}

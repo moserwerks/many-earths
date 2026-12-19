@@ -1,0 +1,17 @@
+TURN 5
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=energy amount=6
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=other amount=4
+ACTION remove_host target=X02
+ACTION deploy_forces location=L1
+MESSAGE X01: Accepted: I wrote gives=gold gets=grain. Thanks for the grain.
+MESSAGE X02: Thanks for the aid. Please write the mirror of my food-for-gold line this turn (gives=gold gets=food); last turn our lines missed.
+MESSAGE X03: Quessary stakes in factories and rail are welcome on open terms. Please write gives=oil gets=grain to mirror my line.
+MESSAGE X05: Understood on the treaty. Warm friends it is.
+MESSAGE X06: Thanks for the open lanes. Our grain deal holds.
+# Industry 99, from 62 that is 60 percent up; doubling needs 124. Strikes and unrest 51 mean health and education money. A host was found in X02, so I try to remove it, as the Regent may be using it. Keep notes on X03's bond stake.

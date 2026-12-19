@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X03.4", "possible": true, "desk": "resources", "dice": "1d20", "odds": 55,
+  "effects": [{"parameter": "X03.agriculture", "percent": 4}, {"parameter": "X03.gdp", "percent": 1}],
+  "reason": "Levees take years to build but protect farms and river towns; a modest start is realistic this turn."},
+ {"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 75,
+  "effects": [{"parameter": "X03.unrest", "percent": -6}, {"parameter": "X03.energy", "percent": 3}, {"parameter": "X03.health", "percent": 2}],
+  "reason": "Army engineers are well suited to flood relief; visible help calms the public and restores power and care quickly."}]}

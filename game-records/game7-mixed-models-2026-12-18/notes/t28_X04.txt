@@ -1,0 +1,21 @@
+TURN 28
+# Read: GDP 744bn, my best, up 514 percent. Third, 91bn clear of X02; X03 at 1,205 is 461bn ahead. The pledge with X02 made the news: Dalvoss as a steady hand in a crash is exactly the name I want.
+# X07 caught me out: I told it my trade was a tenth of its economy when it was under one percent. A careless boast, and to the one state already wary of me. I own the error plainly and stop pressing the oil line. Cheaper to be wrong once than doubted twice.
+# Host confirmed in X06; I clear it. X01 gave its word to list on my exchange, so I try it once more with that promise in hand. Points freed from X07 go to schools, clinics and industry.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X07
+ATTEMPT diplomatic 2: Reopen the Dalvoss oil and commodities exchange with Kestria as founding lister, as Kestria has promised, inviting every treaty partner to settle trades there, raising our trade partners and GDP.
+MESSAGE X07: You are right and I was wrong: I overstated it. My trade is under one percent of your economy, as your numbers say. The change your trace named is that trade and my aid, nothing else. I will not press the oil line; it is yours to ask for whenever you wish.
+MESSAGE X01: I am reopening the oil exchange this turn with Kestria named as founding lister, on your word. Oil for gold renewed. Four teams cleared Corvany; I confirmed a host in Thessaly Reach and remove it now.
+MESSAGE X03: Trade mirrored. I had a team free: I confirmed the host in X06 last turn and remove it this turn. You are right that a steady line beats any price. I am trying the exchange again with X01 listing; Varunel's food contracts would be welcome on it.
+MESSAGE X02: Our pledge made the news and the index turned up. I confirmed the X06 host and am removing it this turn. Amberlee is tracing your dealings, and distrusts me too; I think the hand is feeding it doubts about both oil sellers. Worth one calm note from each of us.
+MESSAGE X06: A host is confirmed in your networks. My team removes it this turn and aid is sent. Write cyber_defence now. Oil for food mirrored: mine is gives=oil gets=food, as always.
+MESSAGE X05: Corvany is clean for the fourth time; thank you for accepting my line. Oil for food renewed. I am reopening my oil exchange with Kestria listing; Corvany is invited.

@@ -1,0 +1,6 @@
+TURN 24
+ACTION spread target=X05
+ACTION expand target=X01
+ACTION expand target=X01
+# Index 104. Kestria passes nine trillion. Four teams cleared Corvany's host. Cyber Watch warns traffic is moving again in more than one country; that is mine.
+# Hosts hold in X02, X03, X04, X06, X07. X05 lost its host; one spread. Two expands on X01. No population is touched.

@@ -1,0 +1,13 @@
+TURN 9
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X04
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+MESSAGE X05: Mirror written: trade_deal gives=food gets=grain. Thank you for the grain.
+MESSAGE X03: Please write the oil-for-food deal and the treaty again; we hold our mirrors.
+MESSAGE X04: Aid sent. Thank you for the school reforms.
+MESSAGE X01: Pact stands. We call on all to lift any blockade and keep peace.
+# Turn 9: hold all deals and treaties, aid X04, keep forces home. One turn left.

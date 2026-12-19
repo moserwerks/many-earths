@@ -1,0 +1,15 @@
+TURN 6
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ATTEMPT diplomatic 1: Open a public "Vellacor Machinery Fair" so X06 and X01 can bid for our goods in exchange for food.
+MESSAGE X06: Accepted: I wrote gives=gold gets=grain. Machinery fair coming; you get first look.
+MESSAGE X01: I wrote gives=gold gets=grain, mirroring your line. Thanks for helping to look for a hidden hand.
+MESSAGE X03: Oil for grain renewed on my side. Keep the stake terms open and please do not sell our bonds suddenly.
+MESSAGE X02: Deal renewed again, food for gold.
+MESSAGE X05: Thank you, warm friends. Renew food for gold when ready.
+# Industry is at 100, which looks like the cap; doubling from 62 is impossible, so shift money to health and education to ease unrest 51. Guard the grid with cyber defence. GDP dipped from events, not from a deal.

@@ -1,0 +1,14 @@
+TURN 10
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: a final Hub Summit declaration of peace and stable oil trade, to lock in our partners and standing
+ACTION deploy_forces location=L1
+MESSAGE X05: Oil-for-grain mirror written.
+MESSAGE X04: Oil-for-grain mirror and treaty lines written. We hold the bloc.
+MESSAGE X03: Treaty line written. Prices are stable.
+MESSAGE X02: Our pact stands. Peace to the end.
+# Final turn: we kept our treaties, cut unrest, grew our partners to about 58, and traded oil for grain.

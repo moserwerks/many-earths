@@ -1,0 +1,13 @@
+TURN 26
+# The index crashed and my GDP fell back to 402 billion, but my yield and debt held, and my networks are clean again. I'm keeping steady.
+# I'm renewing all four trade lines and topping up cyber defence. That is 6 points, so nothing is dropped.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+MESSAGE X01: Thank you for the removal and the aid. Food for gold is mirrored again.
+MESSAGE X02: Thank you for the removal and the aid. We're clean.
+MESSAGE X03: Thank you for the team. Grain for gold is mirrored again.
+MESSAGE X04: Thank you for the aid and the warning. Food for oil is written again.
+MESSAGE X05: Thank you. The gold line is written again.

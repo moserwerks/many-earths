@@ -1,0 +1,14 @@
+TURN 6
+ACTION restore_systems target=X03
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION propose_treaty partner=X05
+ACTION trace_a_change target=X02
+ATTEMPT military 2: Army logistics units guard government data centres and pay public wages by hand from harbour toll cash until systems are back, to calm the streets
+MESSAGE X01: Thank you for searching openly; that is what a friend does. Our systems went dark anyway. Grain renewal next turn, I promise. Did your search find anything inside Quessary?
+MESSAGE X02: Gold for oil mirrored. We both have a hidden hand in our networks. Let us share what we find: what did you see inside Teruna, and did any of it point at Quessary?
+MESSAGE X04: The stake offer stands. Our systems are down this turn, so the fund moves next turn. Keep the grain line ready.
+MESSAGE X05: I have written propose_treaty partner=X05. Mirror it with propose_treaty partner=X03 and our quiet ties become formal. Gold for oil whenever you are ready.
+MESSAGE X06: Treaty done, thank you, Milo. Oil for grain next turn.
+# Turn 6: the crash came (index 93 to 65), and the short was open into it: goal 3. But our systems were seized, payroll stopped, unrest is 50 and a bond shock hit. Restore, rebuild cyber defence, pay wages by hand.
+# Treaties now with X02, X04, X01 and X06; trying X05 to complete the set. The host is likely in our own house, not just Teruna's.

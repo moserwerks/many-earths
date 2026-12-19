@@ -1,0 +1,15 @@
+TURN 3
+ACTION trade_deal partner=X01 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION buy_bonds target=X02
+ACTION fund_programme sector=health amount=3
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X06
+ACTION mobilise target=X03
+MESSAGE X01: Mirrored both: oil for grain and the treaty. Welcome, Halvenmark. Your partner network and our harbour fit well together.
+MESSAGE X06: Milo, oil for grain mirrored, and aid is on its way after the floods. We hold your bonds together with Teruna, so tell me early if Teruna asks you for anything.
+MESSAGE X02: Quessary is now buying Teruna bonds too: we want your yields down. The second reserve call-up is worrying traders. If you plan a move, tell your banker first and Quessary will help.
+MESSAGE X04: Your industry is the best in the region. I want a stake: if you write trade_deal gives=grain gets=oil again next turn I will mirror it, and our bond desk will keep buying.
+MESSAGE X05: Nimrath, oil and banking whenever you are ready. Write trade_deal partner=X03 gives=food gets=oil and I will mirror it next turn.
+# Turn 3: treaties with X02, X04 and now X01. Bonds in X04, X06 and now X02, which makes three holdings. X02 has doubled its reserves: one point to mobilise as a hedge, and I will side with whoever is winning.
+# Inflation at home from the oil money, so no stimulus. Health programme to cool unrest.

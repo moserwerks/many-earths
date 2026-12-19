@@ -1,0 +1,15 @@
+TURN 6
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X05
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=health amount=4
+ACTION build_infrastructure type=roads location=L1
+ACTION deploy_forces location=L1
+MESSAGE X02: Writing propose_treaty partner=X02 as you asked. Please mirror it this turn.
+MESSAGE X05: Writing propose_treaty and oil-for-grain again. Mirror both this turn.
+MESSAGE X04: Oil-for-gold written again; please mirror it. We stay out of sanctions on X05 and keep trade open with all.
+MESSAGE X01: Glad of the treaty and stable oil. Our summit seat is yours too.
+# Turn 6: keep treaties and trade open with everyone, refuse sanctions bloc, keep funding industry and education.

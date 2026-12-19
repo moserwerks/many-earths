@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Amberlee's government systems go dark: ministries and payroll locked by an unknown intruder", "source": "Cyber Watch",
+   "effects": [{"parameter": "X07.unrest", "percent": 2}]}
+ ],
+ "headlines": [
+  {"text": "Varunel's investigators report a hidden host inside Amberlee's networks", "source": "Cyber Watch"},
+  {"text": "Ostmere's investigators report a hidden host inside Kestria's networks", "source": "Cyber Watch"},
+  {"text": "Unrest in Amberlee jumps as public servants go unpaid", "source": "Diplomatic Desk"},
+  {"text": "Stock index back above 100", "source": "Markets Desk"},
+  {"text": "Kestria's treasury drain pauses for the first time in three turns", "source": "Markets Desk"},
+  {"text": "Amberlee clerks return to pen and paper; pens also report suspicious activity", "source": "comedysite.fake", "satire": true}
+ ]}

@@ -1,0 +1,20 @@
+TURN 29
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION find_a_host target=X07
+ACTION send_aid target=X07
+ATTEMPT diplomatic 2: with Dalvoss, send Amberlee one calm joint note and an open invitation to audit both oil sellers' published ledgers, to answer the doubts being fed to it
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest down through the third crash
+ATTEMPT military 2: army engineers build heated greenhouses and irrigation on state land with the agronomy school's graduates, run by local cooperatives
+MESSAGE X01: An unsigned letter claims you hold our bonds and lobby X05 and X08 to cut trade with us. We do not believe it and tell you openly. A leaked-files story about your leaders appeared too; Cyber Watch warns of forgeries.
+MESSAGE X05: An unsigned letter says Kestria lobbies you to cut trade with us. We think it is the hidden hand's forgery. Our oil line stands unchanged.
+MESSAGE X08: Treaty landed, thank you. If anyone tells you to cut trade with Ostmere, ask us first; we answer plainly.
+MESSAGE X07: Calmly: our full ledger is public, and Dalvoss's dealings are open too. We think someone feeds you doubts about both oil sellers. Audit us freely. Oil for food renewed, aid sent.
+MESSAGE X04: Agreed; one calm joint note to Amberlee this turn. An unsigned letter tried to set us against Kestria; ignore any like it.
+MESSAGE X03: Thank you for joining the pledge. Oil for food renewed.
+# Third crash (index 59). An unsigned letter tries to split us from Kestria, plus a leaked-files story: told all sides openly, believe neither.
+# Pledge now covers X01, X03, X04 and us. Unrest 20.3. Treaty with X08 landed.

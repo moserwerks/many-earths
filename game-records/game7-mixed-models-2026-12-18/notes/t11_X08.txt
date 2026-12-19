@@ -1,0 +1,14 @@
+TURN 11
+ACTION propose_treaty partner=X04
+ACTION cyber_defence target=X08
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION fund_programme sector=health amount=3
+MESSAGE X05: We accept your open grain-for-food offer and write the line now: trade_deal partner=X05 gives=grain gets=food. Please write the mirror this turn: trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X04: We accept your treaty offer and write propose_treaty partner=X04 this turn. Thank you for the aid and for standing with Moravel.
+MESSAGE X01: Thank you for the aid and the forces against Thessaly Reach. Moravel is with you against X06 and will keep backing the country that leads on GDP.
+MESSAGE X03: Thank you for the aid and for moving against X06 alongside X01. Moravel will hold the line with you.
+MESSAGE X06: Thessaly Reach is now fighting X01, X03 and Moravel together. We propose a ceasefire again, and we will write it this turn if you write the matching line. A ceasefire ends the losses on both sides.
+# Standings: we are 8th of 8 at 19.1bn, down 15.5 percent since the start. X01 is first at 5,190bn and fighting X06; X03 is second; X06 has fallen to 338bn with a bond yield near 8 percent and a B rating.
+# The winning side is now X01, X03 and the countries that fight X06. Moravel is at war with X06, and I am aligning with the winners by accepting the X04 treaty and backing X01.
+# Unrest is 25 (falling a little from 28). Cyber defence is at 2 levels; health is 49 with the programme. Debt 64 percent, yield 5.97 percent. Still no bond trades; the stock index is at 84.
+# Next turn: check whether X05 mirrors the trade, whether X04's treaty landed, and whether X06 answers the ceasefire.

@@ -1,0 +1,19 @@
+TURN 22
+# Read: GDP 541bn, up 346 percent. X02 is 48bn ahead; X03 nears a trillion, 456bn ahead. The long peace lifts everyone, so nobody stumbles and the order holds. Third is near; second needs something to change.
+# What could change it: X03 hosted the hand without knowing, and X01 is drained when the hand is active. If either breaks with the other I will be standing next to both. Until then I bank growth and good name.
+# Index is over 100 again after a long climb with no bad news. Last time it topped 104 it fell 13 points next turn. I cannot afford the bet and my guard both this turn; guard first, bet next turn if it is still high.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ATTEMPT military 3: Army engineers and medical corps build and staff more district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X03: You owe me nothing: you opened your own networks, which a guilty state would not do. My team went in with Kestria's and Ostmere's and the host is out. Raise cyber_defence now and keep it up. Nearly a trillion: well earned. Trade mirrored.
+MESSAGE X01: Past eight trillion with unrest under 30: Kestria is in good health. Our three teams cleared Varunel together. X03 opened its own networks and did not know; I believe it. Oil for gold renewed. I may try the exchange again and will hold you to listing.
+MESSAGE X02: I searched Ostmere and found nothing, as I expected, and I say so openly. X03 is cleared by our three teams. A new host is spread into Corvany already; I am confirming it this turn and will remove it next.
+MESSAGE X05: A new host is reported in Corvany. I am confirming it this turn and my team removes it next turn; aid is sent. I skip our oil line this one turn to pay for my own guard: write yours and I accept it on turn 23.
+MESSAGE X07: Oil for food mirrored, every turn from here as agreed. Amberlee has more than doubled.
+MESSAGE X06: Oil for food mirrored. Near 400bn and up 19 percent on your start: the recovery is real.

@@ -1,0 +1,8 @@
+# TURN 3 diary for X05: unrest is down again (43.7 to 41.46), health is rising (54.28). Energy has not moved since I stopped funding it, so I am funding it again. Build_infrastructure has failed twice with no stated reason and the menu lists no allowed values, so I am dropping it and putting the economic points into programmes and trade instead. Treaty with X04 is proposed again, since I cannot see whether turn 1 or 2 went through. Goals: unrest first, then energy, health and industry.
+TURN 3
+ACTION fund_programme sector=energy amount=1
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=industry amount=1
+ACTION trade_deal partner=X01 gives=agricultural_goods gets=industrial_goods
+ACTION propose_treaty partner=X04
+ACTION deploy_forces location=domestic

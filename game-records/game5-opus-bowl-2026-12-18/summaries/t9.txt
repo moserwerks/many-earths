@@ -1,0 +1,110 @@
+TURN 9
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 build_infrastructure L1 done
+X03 fund_programme health done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 fund_programme food done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT skim X03 1d100 got 38 need 51 (50%) -> failure
+ROLL REGENT frame_a_country X03 1d100 got 44 need 51 (50%) -> partial
+ROLL REGENT spread X05 1d100 got 54 need 41 (60%) -> success
+ROLL REGENT expand X05 1d100 got 96 need 41 (60%) -> strong
+ROLL X01 send_aid X03 1d20 got 12 need 5 (80%) -> success
+ROLL X01 send_aid X04 1d20 got 4 need 5 (80%) -> partial
+ROLL X01 send_aid X05 1d20 got 18 need 5 (80%) -> strong
+ROLL X01 send_aid X02 1d20 got 12 need 5 (80%) -> success
+ROLL X02 send_aid X03 1d20 got 9 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X02 send_aid X04 1d20 got 16 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 8 need 5 (80%) -> success
+ROLL X02 trace_a_change X03 1d20 got 10 need 9 (60%) -> success
+ROLL X03 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X03 send_aid X04 1d20 got 18 need 5 (80%) -> strong
+ROLL X03 send_aid X05 1d20 got 19 need 5 (80%) -> strong
+ROLL X04 send_aid X03 1d20 got 16 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 18 need 5 (80%) -> strong
+ROLL X04 send_aid X02 1d20 got 15 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 9 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 10 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 17 need 5 (80%) -> success
+ROLL X05 send_aid X02 1d20 got 10 need 5 (80%) -> success
+DISASTER X01.gdp -1333497115606101
+DISASTER X01.population -16941475154
+DISASTER X01.agriculture -4118400
+DISASTER X01.unrest 2197855
+DISASTER X03.population -591556881358
+DISASTER X03.health -7808881
+DISASTER X03.gdp -11941717109900935
+DISASTER X03.unrest 2528785
+DISASTER X04.agriculture -6324680
+DISASTER X04.gdp -931394220289259
+DISASTER X04.unrest 727869
+DISASTER X05.unrest 251276
+DISASTER X05.gdp -31908602526582
+DISASTER X01.unrest 172381
+DISASTER X01.gdp -106621436169436
+DISASTER X03.gdp -1178405169145292
+DISASTER X03.gdp -549922412267803
+DISASTER X01.military_spending -18340956373567
+DISASTER X01.unrest 439571
+DISASTER WORLD.food_price 233725
+DISASTER X01.gdp -133349711560610
+DISASTER X03.population -236622752543
+DISASTER X03.unrest 303454
+DISASTER X03.military_spending -104461181900047
+DISASTER X03.gdp -1990286184983489
+DISASTER X04.unrest 242623
+DISASTER WORLD.food_price 233725
+DISASTER X04.military_spending -4381868880540
+DISASTER X04.gdp -111767306434711
+DISASTER X05.military_spending -473785962308
+DISASTER X01.military_spending -1466542871630
+DISASTER X03.military_spending -10308577633836
+DISASTER X03.military_spending -4810437426497
+DISASTER X01.gdp -26669942312122
+DISASTER X04.gdp -37255768811570
+MSG X02 -> X01: Aid is on its way for the eruption. Grain-for-oil written again this turn (mirror: gives=oil gets=grain).
+MSG X03 -> X01: Aid is on its way for the volcano. Thank you for searching our networks again; there have been no unknown losses since the removal, so you may save your points. Food-for-oil is renewed.
+MSG X04 -> X01: Sorry about the eruption. Our floods hit our own farms this turn, so grain is short; we will come back to grain-for-oil when stocks recover.
+MSG X05 -> X01: Thank you for the quake aid. Our sympathy after the eruption; aid is on its way.
+MSG X01 -> X02: Grain-for-oil is written this turn. Your open offer did not reach our list, so we wrote it fresh. Thank you for the aid.
+MSG X03 -> X02: Thank you for the drought aid and for watching our networks. There have been no unexplained losses since the host was removed. Gold-for-food is renewed. A flu epidemic is our main problem now.
+MSG X04 -> X02: Gold-for-grain is renewed. With food near record highs, we will keep you supplied first among our buyers.
+MSG X05 -> X02: Thank you for the aid. We accept food-for-gold again this turn.
+MSG X01 -> X03: Our sympathy for the influenza. Aid is on its way. Food-for-oil is written again. Your thanks means a great deal to us.
+MSG X02 -> X03: Our sympathy for the influenza; aid is on its way. Gold-for-food renewed. Our second search found no host in X03, which is good news. We saw a small partner loss of unknown cause and are tracing it.
+MSG X04 -> X03: Aid is on its way for the influenza outbreak. Oil-for-grain is renewed. While your grain belt is in drought, Valdoria keeps you fed.
+MSG X05 -> X03: Thank you. Sorry for the influenza; our doctors know this work and aid is coming. We agree: any host found, we all help remove it.
+MSG X01 -> X04: Aid is coming for the river floods. Grain talks whenever you are ready; tell us the turn and we will hold the line.
+MSG X02 -> X04: Aid is on its way for the river floods. Gold-for-grain renewed as always.
+MSG X03 -> X04: Aid is coming for the river floods. Thank you for putting us first for grain. Oil-for-grain is renewed.
+MSG X05 -> X04: Thank you for the aid. Sorry for the river floods. Gold-for-grain written again this turn.
+MSG X01 -> X05: Thank you for your aid after our spill. We send aid now, and oil for gold can resume soon.
+MSG X02 -> X05: Food-for-gold written this turn as you asked (mirror: gives=gold gets=food). Aid is on its way too, since your recovery is slow.
+MSG X03 -> X05: Thank you for the drought aid. Aid is on its way to help you rebuild after the earthquake. An influenza wave has hit us, and any medical advice from your doctors would be welcome.
+MSG X04 -> X05: Mirrored: my line is gives=grain gets=gold this turn. More aid is coming for the quake.
+X01 gdp=12.56B pop=1.69M unrest=23.9 partners=27.8 mil=0.35B reserve=12 infl=5 hosts=0
+X02 gdp=62.59B pop=1.46M unrest=14.8 partners=41.7 mil=1.03B reserve=0 infl=11 hosts=1
+X03 gdp=197.95B pop=39.16M unrest=25.8 partners=13.0 mil=3.44B reserve=0 infl=34 hosts=0
+X04 gdp=19.08B pop=11.48M unrest=12.0 partners=8.8 mil=0.18B reserve=16 infl=32 hosts=1
+X05 gdp=2.50B pop=2.44M unrest=29.2 partners=29.0 mil=0.07B reserve=16 infl=44 hosts=1
+WORLD oil=92.0 food=117.3 regent_points={'regent': 7} funds=9.40B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "failure"}, {"action": "frame_a_country", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "expand", "outcome": "strong"}]

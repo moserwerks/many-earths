@@ -1,0 +1,17 @@
+TURN 6
+ACTION impose_sanctions target=X05
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: attend X01's Oil and Industry Summit as guest of honour and found an Ironhold-led bloc of X01, X02 and X03 for trade and mutual defence, to isolate X05
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=energy amount=4
+ACTION build_infrastructure type=clinics location=L2
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: We come to your summit as guest of honour. Let us make it the founding of a bloc.
+MESSAGE X02: We will share our education reforms. Join the bloc and keep X05 out.
+MESSAGE X03: Keep the know-how flowing. Join the bloc.
+MESSAGE X05: You say you burned no convoy. We say our ledger is open and our sanctions stay until your ships leave L2.
+# Turn 6: sanctions on X05 again. A bloc play through the summit. Keep building health, education and industry. Hold all three places. We lead at 529B against X05 at 488B.

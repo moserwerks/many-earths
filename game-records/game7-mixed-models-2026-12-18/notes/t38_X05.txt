@@ -1,0 +1,11 @@
+TURN 38
+# Debt is 25.6. Cyber defence is at 1, so I am renewing it on schedule. X04's line is open and X02 has been steady, so I am writing both.
+# X03's offer gives food for oil. I have no oil of my own to give and I keep my promises, so I decline it plainly and ask X03 for the grain pair instead.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+MESSAGE X03: Corvany cannot give oil, because we buy it. Please write gives=grain gets=food and we will write gives=food gets=grain. We would rather decline an offer than break a promise.
+MESSAGE X04: Corvany writes gives=food gets=oil, as you asked. Thank you.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany skips the grain line this turn for cyber defence and writes it again next turn.
+MESSAGE X06: Corvany skips the gold line this turn. Thank you.

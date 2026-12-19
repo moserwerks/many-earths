@@ -1,0 +1,16 @@
+TURN 9
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION trace_a_change target=X03
+MESSAGE X03: Our sympathy for the influenza; aid is on its way. Gold-for-food renewed. Our second search found no host in X03, which is good news. We saw a small partner loss of unknown cause and are tracing it.
+MESSAGE X01: Aid is on its way for the eruption. Grain-for-oil written again this turn (mirror: gives=oil gets=grain).
+MESSAGE X04: Aid is on its way for the river floods. Gold-for-grain renewed as always.
+MESSAGE X05: Food-for-gold written this turn as you asked (mirror: gives=gold gets=food). Aid is on its way too, since your recovery is slow.
+# Diary 2043: No second host in X03. A small partner loss from an unknown hand hit us; I trace it. Our GDP is up 22% since the start.
+# Disasters everywhere but here this turn: aid to all four neighbours, and every trade line renewed as promised.

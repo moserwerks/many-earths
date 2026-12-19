@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.3", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.partners", "percent": 4}], "reason": "Sharing treasury traces with all five governments helps the freeze land fully. The controller has already moved some weight, so part of the money may be out of reach."}]}

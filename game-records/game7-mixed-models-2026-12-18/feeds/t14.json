@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria and Thessaly Reach sign a ceasefire; for the first time in five turns no war is being fought", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X01.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index rises to 95 as the last war pauses", "source": "Markets Desk"},
+  {"text": "Thessaly Reach's bond yield eases from near ten percent to seven and a half", "source": "Markets Desk"},
+  {"text": "Kestria now pays the highest borrowing costs in the world, above eight percent", "source": "Markets Desk"},
+  {"text": "Ostmere's public call for the seized border towns to be returned draws support from smaller states", "source": "Diplomatic Desk"},
+  {"text": "Dalvoss's economy has more than doubled since the season began", "source": "Markets Desk"},
+  {"text": "Region's generals agree on one thing: nobody ever reads the ceasefire paperwork twice", "source": "buffalowestmarchnews.fake", "satire": true}
+ ]}

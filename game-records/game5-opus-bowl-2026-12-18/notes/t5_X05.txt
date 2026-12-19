@@ -1,0 +1,14 @@
+TURN 5
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION mobilise target=X05
+ACTION mobilise target=X05
+MESSAGE X04: Gladly. We write propose_treaty partner=X04 and trade_deal gives=gold gets=grain this turn. Aid is on the way for the mine collapse.
+MESSAGE X01: We write trade_deal partner=X01 gives=gold gets=oil this turn; mirror it with gives=oil gets=gold and it lands now or next turn. Our friendship holds too.
+MESSAGE X02: Thank you. Food helps us most after the flash floods. We are proud to share your treaty network.
+MESSAGE X03: Glad our treaty is signed. We hope the heatwave has eased; our clinics remain at your service.
+# Diary T5: Treaties with X01, X02, X03; X04 now too. We are everyone's friend, the sick little neighbour. Declined the unsigned offer again.
+# Reserve to 8. Strike needs an operation (4 reserve) and seizure (5) at intensity 3+, so this is a long build. Keep growing reserve and economy; X01 (small army, weak health, oil we want) or X04 (strikes, locusts) remain options.

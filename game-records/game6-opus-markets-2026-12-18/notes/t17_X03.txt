@@ -1,0 +1,12 @@
+TURN 17
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION propose_ceasefire opponent=X02
+ACTION propose_treaty partner=X02
+MESSAGE X02: Congratulations on the treaty with X01. Our sanctions are over in deed: grain for oil is written again. To formally close the dispute between us, I wrote propose_ceasefire opponent=X02 and propose_treaty partner=X02. Please write propose_ceasefire opponent=X03 and propose_treaty partner=X03 this turn.
+MESSAGE X01: Congratulations on the settlement, and on keeping the port. This turn our trade points go to cyber defence and to X02 and X05; gold for food comes back next turn, and I will write gives=gold gets=food then.
+MESSAGE X04: Food for oil stays open: next turn I will write gives=oil gets=food again. Sympathy for the aftershocks. Thank you for sending monitors to the port.
+MESSAGE X05: Glad to deepen ties. Oil for gold is written: your line is gives=gold gets=oil. Cyber Watch says your defences have lapsed, so raise them before anything else.
+# Turn 17: the X01-X02 war is settled and the port stays with X01. GDP is up 33% since the start, the region's best; debt is 41% and unrest is 12. Inflation is warning of overheating, so no stimulus.
+# I am renewing cyber defence, resuming trade with X02 and X05, and offering X02 a ceasefire and treaty to formally close our sanctions dispute. X01 and X04 trades come back next turn, as I told them.

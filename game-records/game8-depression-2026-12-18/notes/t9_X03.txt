@@ -1,0 +1,14 @@
+TURN 9
+ACTION short_the_market target=X03
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION fund_programme sector=education amount=3
+ATTEMPT diplomatic 2: Quessary's fund buys a minority equity stake in Vellacor (X04) poultry and food-processing firms hit by bird flu, recapitalising them on the open terms Vellacor offered, and our harbour handles their restocking imports
+ACTION send_aid target=X05
+MESSAGE X04: Sorry about the bird flu. Quessary capital will recapitalise your hit food firms for a minority stake, on the open terms you offered. Written this turn. Oil for grain mirrored.
+MESSAGE X05: Your payroll went dark as ours did. Aid is on its way. Restore your systems, then raise cyber defence at once: it worked for us. My record shows our treaty already holds.
+MESSAGE X02: The lease is signed: good business for both of us. Thank you for backing our bonds. Sorry about your satellites; our harbour radar can help your shipping until they are back.
+MESSAGE X06: Thank you for standing up publicly against the default story, Milo. I will not forget that. Oil for grain mirrored.
+MESSAGE X01: Thank you for refusing to trade on rumours. Grain for oil again next turn.
+# Turn 9: GDP 89.6bn, up 89 percent. The default story is dead, the X02 lease is signed at full rent, and every treaty holds. The index is back at 93.5, where it broke last time, so I am shorting again.
+# The hidden hand hit X05's payroll and X02's satellites. Our cyber defence is up. Still working on a stake in X04 (goal 4), and putting some money into education.

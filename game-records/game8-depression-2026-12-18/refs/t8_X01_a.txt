@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X01.5", "possible": true, "desk": "resources", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.unrest", "percent": -2}],
+  "reason": "Renewed paid works keep wages flowing in the towns. It is the fourth army works plan, so each round adds less than the last.",
+  "chain": [{"link": "joblessness is still the main cause of anger -> paid work helps directly -> easier", "push": "up"},
+            {"link": "the fourth works plan in eight turns -> diminishing returns -> harder", "push": "down"}]}
+]}

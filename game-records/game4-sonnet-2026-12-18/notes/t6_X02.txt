@@ -1,0 +1,11 @@
+TURN 6
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+MESSAGE X03: Mirror lines written: trade_deal gives=food gets=oil, plus propose_treaty partner=X03. Please write propose_treaty partner=X02 this turn.
+MESSAGE X05: Mirror lines written: trade_deal gives=food gets=grain and propose_treaty partner=X05. Please hold both on your side this turn.
+MESSAGE X04: Thank you for the aid. Our pact stands.
+MESSAGE X01: Thank you for backing peace. Our pact stands.
+# Turn 6: accept the open trade offers from X03 and X05, seal treaties. No sanctions: we are the idealists.

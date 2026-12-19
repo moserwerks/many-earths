@@ -1,0 +1,22 @@
+TURN 28
+ACTION remove_host target=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+ACTION send_aid target=X07
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=health amount=4
+MESSAGE X04: Yes, plainly: Varunel pledges no bond dumping and no tariff rises. I hold bonds of X01, X06 and X07 and will sell none; I have never set a tariff and will not. Say so in public with my name beside yours. I am removing the host in X06 this turn. Trade renewed.
+MESSAGE X02: Varunel joins your pledge with X04: no bond dumping, no tariff rises. Oil-for-food renewed on unchanged terms. X04 found a host in X06; my removal team goes in this turn.
+MESSAGE X01: Steady nerves indeed. I have joined the X02 and X04 pledge: no bond dumping, no tariff rises. Grain-for-gold renewed, aid sent. I am clearing X06 this turn.
+MESSAGE X06: X04 has confirmed a host in your networks again. My removal team is coming this turn with aid. Grain-for-gold renewed.
+MESSAGE X07: Agreed, and thank you for taking it in good part. Aid sent this turn. One clean season is nearly behind you.
+MESSAGE X05: Four teams cleared you last turn, mine among them. Keep your defence up every second turn, as you advised me.
+# Read: the index is turning (71) and I rebounded hardest, as I hoped: GDP 1,205, up 230 percent, industry at the top of its scale. Unrest 17.4, debt 67.3.
+# X04 asks me to join the pledge against bond dumping and tariff rises. I join gladly and loudly. It costs me a lever I was not going to pull: my bonds in X07 were meant as a weapon once, and I am now promising in public never to fire it.
+# That is where Felix has ended up. The pledge binds my hands on X07 more than any treaty would, and I gave it without being pushed. Reserve still 20; twelve turns left; I no longer expect to use it. I will not disarm either. A quiet stockpile is still the cheapest peace.

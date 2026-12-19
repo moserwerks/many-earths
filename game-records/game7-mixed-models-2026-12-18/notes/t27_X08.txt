@@ -1,0 +1,13 @@
+TURN 27
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X02
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirrored your renewal: trade_deal partner=X08 gives=grain gets=food. Thank you.
+MESSAGE X01: Re-offering our treaty this turn: propose_treaty partner=X01. Please write the mirror line to make it land.
+MESSAGE X02: Re-offering our treaty this turn: propose_treaty partner=X02. We will mirror whatever you write.
+MESSAGE X07: Treaty with you stands. Thank you for accepting last turn.
+# Turn 27, 2079. We are 8th of 8 at 25.4bn. X01 leads at 8,556bn. The index fell 80 to 64, so bond buys are cheap, but all economic points are committed to trade, industry and cyber_defence. No short or bond trade this turn.
+# Diplomatic 5: propose_treaty X01 and X02 (4), 1 held back. Military 2 unspent.
+# Hosts were found in X01, X05 and X07 but not in us. Keep cyber_defence at 2 each turn while the hidden hand is active.

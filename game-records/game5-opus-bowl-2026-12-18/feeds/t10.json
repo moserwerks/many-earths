@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Wildfires race through the forests and farms of X02", "source": "Wire",
+   "effects": [{"parameter": "X02.gdp", "percent": -5}, {"parameter": "X02.agriculture", "percent": -10},
+               {"parameter": "X02.unrest", "percent": 5}]},
+  {"headline": "Worst floods in a century hit the river cities of X03", "source": "Wire",
+   "effects": [{"parameter": "X03.gdp", "percent": -6}, {"parameter": "X03.population", "percent": -1},
+               {"parameter": "X03.agriculture", "percent": -8}, {"parameter": "X03.unrest", "percent": 8}]},
+  {"headline": "Locusts return, this time to X05", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X05.agriculture", "percent": -15}, {"parameter": "X05.gdp", "percent": -6},
+               {"parameter": "X05.unrest", "percent": 8}]}
+ ],
+ "headlines": [
+  {"text": "Volcano in X01 leaves farmland under ash; GDP falls sharply", "source": "Wire"},
+  {"text": "X03 makes its largest health push yet as influenza spreads", "source": "Wire"},
+  {"text": "Every country sends disaster aid to at least two others this turn", "source": "Wire"},
+  {"text": "X02 economy now a quarter larger than a decade ago", "source": "Markets Desk"},
+  {"text": "X04 grain exports to X01 paused, citing floods", "source": "Wire"},
+  {"text": "Volcano issues statement: 'nothing personal'", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {}}

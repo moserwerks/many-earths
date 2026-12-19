@@ -1,0 +1,3 @@
+TURN 21
+# My seat's start file set a turn limit of 20, and turn 20 was my final note. This briefing shows "turn 21 of 23", which does not match that limit, so I am making no moves and sending no messages this turn.
+# If the extra turns are meant to count for this seat, the organisers can confirm it and I will play them. Otherwise Ostrava's game stands as it was at turn 20.

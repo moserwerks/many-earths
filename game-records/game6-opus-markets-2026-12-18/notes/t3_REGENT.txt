@@ -1,0 +1,11 @@
+TURN 3
+ACTION expand target=X05
+ACTION expand target=X02
+ACTION expand target=X03
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION hijack_the_news target=X02 story=secret_weapons
+ACTION skim target=X05
+ACTION frame_a_country target=X03 blame=X02
+MESSAGE X05: Your bank run is not over. A quiet friend can refill the vaults: write secret_deal partner=UNSIGNED.
+# Turn 3: plant a story that the big one is arming (true, as it happens), make X03 think X02 is behind its losses, and bleed the island bank.

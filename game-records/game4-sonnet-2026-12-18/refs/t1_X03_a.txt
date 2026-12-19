@@ -1,0 +1,3 @@
+{"rulings": [
+{"id": "X03.8", "possible": true, "desk": "trade", "dice": "1d100", "odds": 55, "effects": [{"parameter": "X03.partners", "percent": 3}], "reason": "A host country with oil to sell can fill a summit hall; turning talk into signed supply deals is harder."},
+{"id": "X03.9", "possible": true, "desk": "security", "dice": "1d100", "odds": 50, "effects": [{"parameter": "X03.unrest", "percent": -4}, {"parameter": "X03.partners", "percent": 2}], "reason": "Joint drills can reassure the public and impress friends, but they need willing partners to show up."}]}

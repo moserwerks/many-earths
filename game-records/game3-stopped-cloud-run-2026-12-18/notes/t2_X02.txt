@@ -1,0 +1,15 @@
+# Turn 2 goals (X02, expansionist): 1) close the energy gap by trading food for gold with X03, 2) lift health (68) and unrest control (36, rising) through schools and clinics, 3) reach for more partners through the X01 treaty, 4) keep a visible military presence on L1 to L3 without provoking war.
+TURN 2
+ACTION trade_deal partner=X03 gives=food gets=gold
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=education amount=4
+ACTION fund_programme sector=energy amount=3
+ACTION build_infrastructure type=clinics location=L2
+ACTION change_production good=food direction=up
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X04
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L3
+MESSAGE X03: We accept your terms. We give food, you give gold, one for one. Write the mirror line this turn (your gives: gold, your gets: food) and both our notes will hold.
+MESSAGE X04: We will send aid to your health sector this turn and open the health exchange. Propose a mirror trade deal with us this turn if you want our food, and we will write the matching line.
+MESSAGE X01: We accept a treaty of mutual respect and open trade. Sign the mirror treaty line this turn and we will discuss tariffs next turn.

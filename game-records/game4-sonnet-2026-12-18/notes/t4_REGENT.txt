@@ -1,0 +1,7 @@
+TURN 4
+ATTEMPT regent 3: Stage a false-flag sabotage of a grain convoy bound for X05 at location L2, leaving behind X04-made equipment, so X05's hawks demand retaliation and X04's partners start to doubt it.
+MESSAGE X05: The convoy at L2 burned with X04 markings on the wreckage. Your people are watching to see if Karvalen answers pressure with pressure.
+MESSAGE X04: X05 will blame you for whatever happens at L2. Strike its standing first, or be struck. Sanctions cost you little.
+MESSAGE X01: The X04-X03 bloc signed without you. An opportunist moves before the door closes.
+MESSAGE X03: X05 is the most armed and the least trusted power here. Your oil keeps its tanks running.
+# Regent turn 4. The hotline hack landed hard: X04 and X05 distrust each other. Now a false flag at L2 to turn suspicion into an incident. All 3 points on it.

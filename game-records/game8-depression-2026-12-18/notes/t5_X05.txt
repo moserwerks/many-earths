@@ -1,0 +1,11 @@
+TURN 5
+ACTION buy_bonds target=X04
+ACTION propose_treaty partner=X01
+MESSAGE X01: I accept your treaty of friendship and have written the mirror. Nimrath takes no side, and Halvenmark has been a true friend. Food-for-grain renews soon.
+MESSAGE X02: I could not write your food-for-gold deal this turn, as my points went elsewhere. Please write it again next turn and I will mirror it. I note the mine accident and wish you a swift repair.
+MESSAGE X04: I cannot sign a treaty this turn, as Nimrath's pact slot went to a small neighbour. This is not a slight. Our food-for-gold trade stands, and I will renew it.
+MESSAGE X03: Your oil is welcome. I will write gold-for-oil next turn, since my points are tied up this turn. Thank you for your discretion.
+MESSAGE X06: Name your price and I will answer. Food for grain, one deal at a time. I will write the mirror once you send a line.
+# Turn 5: Growth is strong (up 45.5 percent) but unrest is stuck at 60, and the unsigned patron claims credit for my debt falling. A host has been found in X02, which is worth watching. The Regent may use X02.
+# I buy X04 bonds, my second hidden position (goal 4), and sign a small treaty with X01, which is harmless and does not read as a side.
+# Next turn: renew the X02 gold deal and work on unrest, with schools and clinics.

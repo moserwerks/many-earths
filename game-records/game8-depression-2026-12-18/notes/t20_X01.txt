@@ -1,0 +1,14 @@
+TURN 20
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION find_a_host target=X06
+ACTION find_a_host target=X02
+ACTION send_aid target=X06
+ATTEMPT military 2: our army signals engineers sweep Halvenmark's own government networks, with foreign inspectors and the press watching, to find and cut out the hidden host said to sit inside us
+MESSAGE X02: Thank you for the aid and the plain word; I believe you. A count says a hidden host sits in Halvenmark's own networks. I cannot target myself. If you can, find_a_host target=X01 and remove_host target=X01. I ask in the open.
+MESSAGE X03: Thank you for keeping our bonds to the end. A count says a host sits in our networks; please search us, find_a_host target=X01, and remove it if found. Everything we see will be published.
+MESSAGE X04: Mirrored your grain-for-gold. A count says a host hides in Halvenmark; please search us and remove it if you can. I ask openly; we have nothing to hide.
+MESSAGE X05: Nora, mirrored grain-for-food. Thank you for chairing a fair summit. Please search Halvenmark for a host; I am told we carry one.
+MESSAGE X06: Thank you for signing. Aid is on its way, and we search the Isles once more. I am told Halvenmark itself carries a host; please search us too.
+# Last turn. GDP roughly doubled from 3.6 to 6.8 billion: goal one met. Unrest fell from 54 to 38 but never under 30: goal two missed. Fed the Isles and Nimrath unasked; no land taken by anyone; no treaty broken.
+# A "Warden" says a host sits in our own networks. Whoever it is, the claim can be checked, so I ask every friend to search us openly. The hidden hand was found and cleared many times but never named; goal five half done. I judge by deeds to the end.

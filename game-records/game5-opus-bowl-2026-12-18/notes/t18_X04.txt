@@ -1,0 +1,15 @@
+TURN 18
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+MESSAGE X03: Our search found a hidden host in X03, which explains your unknown losses. We are moving to remove it this turn, aimed at the host only. Others may want to help. Oil-for-grain is renewed, and aid is coming for the port explosion.
+MESSAGE X02: A host is confirmed in X03, and we are removing it this turn; join in if you can. Aid is coming for the cyclone. Gold-for-grain is renewed.
+MESSAGE X01: Grain-for-oil is renewed. You found ours; now we found one in X03 and are removing it. Help if you have points.
+MESSAGE X05: Gold-for-grain is renewed, and aid is coming for the dam failure.
+# Diary T18: We are at +41.3%; X01 is at +12.5%. We found the host in X03 and are now removing it for the leader: the best loyalty bargain of the game.
+# Food is at a record 134, so every grain line pays. Two turns left. Third place is locked in; top two is out of reach, so I am maximising growth and the leader's goodwill.

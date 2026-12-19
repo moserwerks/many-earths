@@ -1,0 +1,11 @@
+TURN 3
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ATTEMPT military 2: army medical and engineering units run a dengue response in our towns: draining standing water, spraying, field clinics and bed nets, to protect health and calm unrest
+MESSAGE X04: As promised: I wrote propose_treaty partner=X04 and trade_deal partner=X04 gives=food gets=gold, matching your open offers. Welcome, friend.
+MESSAGE X05: Our trade landed, thank you. I promised a treaty line this turn but only have points for one treaty, which went to X04 as first offered. I will write propose_treaty partner=X05 next turn; please write propose_treaty partner=X01 then.
+MESSAGE X02: Our deal last turn was void, your line was missing. I have written trade_deal partner=X02 gives=food gets=oil again; please write gives=oil gets=food partner=X01 this turn.
+MESSAGE X03: Our treaty stands, thank you. Sympathy for the mine collapse. Tessaly would welcome a trade line too: next turn I can write trade_deal partner=X03 gives=food gets=gold if you want it.
+# Treaty with X03 landed; X05 food-for-oil landed; X02 failed to mirror despite promising. Army attempt failed. Unrest 36, debt 55, GDP recovering to 725m.
+# Accepting X04 treaty and trade. Owe X05 a treaty line next turn (could not afford both this turn; told them openly). Dengue outbreak now.

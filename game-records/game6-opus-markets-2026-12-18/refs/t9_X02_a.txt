@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.3", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 45, "effects": [{"parameter": "X02.partners", "percent": 4}, {"parameter": "X02.gdp", "percent": 0.5}], "reason": "Shared logs across a task force can find where money is leaking, but the hand behind it is careful, and several neighbours are already running their own searches."}]}

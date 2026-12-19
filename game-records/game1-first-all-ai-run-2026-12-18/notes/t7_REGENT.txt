@@ -1,0 +1,4 @@
+# Regent, turn 7: a calm world, every economy a little bigger than at the start. My hand has been light and, I hope, invisible. Next to last turn: the same three quiet nudges where the strain was greatest.
+ACTION nudge target=X05
+ACTION nudge target=X03
+ACTION nudge target=X04

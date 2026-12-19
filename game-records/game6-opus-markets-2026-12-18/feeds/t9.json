@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "Heatwave and power cuts hit X03's cities", "source": "Energy Desk",
+   "effects": [{"parameter": "X03.energy", "percent": -4}, {"parameter": "X03.gdp", "percent": -1}, {"parameter": "X03.unrest", "percent": 4}]},
+  {"headline": "Good rains bring a record harvest in X04", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X04.agriculture", "percent": 5}, {"parameter": "X04.gdp", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Stocks slide again with no single cause; the index is now down by about two fifths over four years", "source": "Markets Desk"},
+  {"text": "Anyone who bet on a fall last turn made money, traders say", "source": "Markets Desk"},
+  {"text": "Unexplained losses keep draining X02's treasury despite the host removal", "source": "Markets Desk"},
+  {"text": "X05 settles back pay with unions; strikes end", "source": "Port Desk"},
+  {"text": "X02 troop numbers reach a new high as its economy shrinks", "source": "Defence Analysts"},
+  {"text": "Stock market now officially 'taking a little break', says nobody", "source": "comedysite.fake", "satire": true}
+ ]}

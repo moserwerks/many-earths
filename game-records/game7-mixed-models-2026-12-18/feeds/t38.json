@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere publishes its full audit of Varunel's books", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X03.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Ostmere and Amberlee sign a treaty; Kestria and Varunel renew theirs", "source": "Diplomatic Desk"},
+  {"text": "Markets hold at 92", "source": "Markets Desk"},
+  {"text": "Kestria passes 16.7 trillion; Varunel 2.56 trillion; Dalvoss 1.79 trillion; Ostmere 1.24 trillion", "source": "Markets Desk"},
+  {"text": "Moravel's trade partners reach the top of the scale", "source": "Markets Desk"},
+  {"text": "Kestria's invitation to inspect its farm-belt sites stands; no auditor has visited yet", "source": "Diplomatic Desk"},
+  {"text": "Local weather service forecasts clear skies, declines to forecast markets", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

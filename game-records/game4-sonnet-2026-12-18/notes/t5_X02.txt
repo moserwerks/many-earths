@@ -1,0 +1,11 @@
+TURN 5
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X01
+ACTION fund_programme sector=education amount=9
+ACTION fund_programme sector=energy amount=9
+ACTION deploy_forces location=L1
+MESSAGE X05: Accepting your treaty with the mirror line. Friends and grain partners.
+MESSAGE X01: Accepting your treaty line again. We hold our pact and ask for energy know-how.
+MESSAGE X04: Our pact stands. We ask you to share your education reforms and join us in a peace league.
+MESSAGE X03: Thank you for the oil-for-food deal. Please write propose_treaty partner=X02 so our pact is complete.
+# Turn 5: seal treaties with X05 and X01, push education and energy, keep calm forces. Only X03 has no treaty yet.

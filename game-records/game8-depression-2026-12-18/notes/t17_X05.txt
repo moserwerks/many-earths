@@ -1,0 +1,12 @@
+TURN 17
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=gold
+ATTEMPT diplomatic 3: Close the summit as chair: fix the joint-inspection date, put the logs of the protocol on the table for all six capitals before anyone signs, and get the wider pact signed with minutes and X06's open audit published
+MESSAGE X01: Signed, Nora Szeleny of Nimrath. Thank you for signing the protocol. The inspection date is next turn, and all six capitals will be inspected the same way.
+MESSAGE X02: Signed, Nora Szeleny of Nimrath. I ask that the protocol logs be laid before all six capitals before I sign anything. The chair signs only what everyone has read.
+MESSAGE X03: Signed, Nora Szeleny of Nimrath. I ask the same of you as of Teruna: the logs go to the whole table. Then Quessary may sign the wider pact.
+MESSAGE X04: Signed, Nora Szeleny of Nimrath. I have rewritten food-for-gold (I give food, I get gold). Please mirror it. The joint inspection is next turn.
+MESSAGE X06: Signed, Nora Szeleny of Nimrath. I have written food-for-grain as you asked (I give food, I get grain). Your open audit will be published with the minutes.
+# Turn 17: The summit is closing. The Warden's host count (2 down to 0 in the Isles) fits the news, so it passes my test. The unsigned warning that X02 and X03 want the logs kept between the two of them fits a pattern of the hidden hand dividing us, so I ask for the logs for all.
+# Goal 3 is helped by a clean audit of X06 in front of everyone, rather than a rumour. I sign my notes by name.
+# My bonds stay hidden, and the rumours do not name me. Unrest 54.

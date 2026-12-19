@@ -1,0 +1,11 @@
+TURN 19
+ACTION trade_deal partner=X03 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=food gets=oil
+ATTEMPT military 2: army signals and engineer teams physically pull or isolate every Halcyon-7 chip in payroll, ministry, port and power systems before the code fires, replacing them with clean spare hardware
+ATTEMPT diplomatic 3: Tessaly adopts the shared Halcyon-7 removal playbooks from X03, X04 and X05, runs them jointly with their teams, and refuses any quiet arrangement with the unsigned controller
+MESSAGE X03: As promised, trade_deal partner=X03 gives=food gets=gold is written. Thank you for the warning on Halcyon-7: we are pulling the chips now; please send your method.
+MESSAGE X05: As promised, trade_deal partner=X05 gives=food gets=oil is written. We are pulling our Halcyon-7 chips this turn; thank you.
+MESSAGE X04: Thank you for the urgent warning and the aid. We are pulling Halcyon-7 chips by hand now and using your playbook. Food for gold can wait, as you say.
+MESSAGE X02: Thank you for the chip warning; pull yours too, we are both still exposed. As promised, food-for-oil comes next turn: I will accept trade_deal partner=X01 gives=oil gets=food in turn 20.
+# Unsigned controller boasts the chips were its code, firing next turn; X03, X04, X05 have pulled theirs. Pulling ours with army teams and shared playbooks. No quiet deal.
+# Kept promises to X03 and X05. Turn 20: food-for-oil with X02 as promised; cyber shield then 1.

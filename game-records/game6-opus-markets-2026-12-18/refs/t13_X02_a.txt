@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 30, "effects": [{"parameter": "X02.partners", "percent": 3}], "reason": "A limited-aims plan with rebuilding money may soften some neighbours, but it asks them to accept a seized port from a country that broke its word."}]}

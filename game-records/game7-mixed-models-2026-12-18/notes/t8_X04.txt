@@ -1,0 +1,20 @@
+TURN 8
+# Read: growth 51 percent, the best on the board, but still fifth: X02 is at 297 to my 183. Treaties now with six of seven; only X08 is left, and a host sits there.
+# The terminal plan failed and pushed prices up, so no more stunts this turn: I go back to what works. Trades, schools, and energy.
+# I clear the host in X08 and offer it a treaty. Being the one who cleans a neighbour's house is cheap good name. X01 keeps discarding letters against me; the bonds were well spent.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=education amount=5
+ACTION remove_host target=X08
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X08
+ACTION send_aid target=X07
+MESSAGE X08: Dalvoss found a hidden host in your networks and is sending a team to remove it this turn, with aid. I propose a treaty: write "propose_treaty partner=X04" on turn 9 and it lands. Raise cyber_defence now.
+MESSAGE X01: Oil for gold renewed. Thank you for throwing out the letter about our cloud providers; it is false. I found a host in X08 and am removing it this turn. You passed 5,000bn: Dalvoss is glad to be your creditor.
+MESSAGE X03: Trade mirrored. I found nothing in X01's host; X02's team cleared it before mine got in. A host is confirmed in X08 and I am removing it now. X01 saw faint traces in your networks: check your own house.
+MESSAGE X02: We both found the host in X08. I am sending a team to remove it this turn; if you do too, one of us lands it. What did you find in X06?
+MESSAGE X06: Treaty landed, thank you. When you want oil, write "trade_deal partner=X04 gives=food gets=oil" and I will mirror it the same turn or the next.
+MESSAGE X07: I wrote gives=oil gets=food this turn and sent aid again. If your line is in, it lands; if not, write gives=food gets=oil on turn 9 and it will.

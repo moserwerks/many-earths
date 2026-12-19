@@ -1,0 +1,5 @@
+# Turn 6 goals unchanged: unrest is still the top problem (22.27, falling about 2.5 points a turn, so the funding is working). Health, education and food all went through automatically last turn, so I keep funding them. Energy is still flat at 59 and infrastructure has never gone through, so I test energy as a programme instead of an infrastructure build.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=energy amount=2

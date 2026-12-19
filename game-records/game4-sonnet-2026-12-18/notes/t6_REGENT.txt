@@ -1,0 +1,9 @@
+TURN 6
+ATTEMPT regent 2: Leak a forged X04 cabinet memo to every capital showing X04 plans to carve up X05's grain routes once sanctions bite, so its partners start to wonder who is next.
+ATTEMPT regent 1: Pay dockworkers in X03's main port to stage a slowdown the week X03's new trade deal starts.
+MESSAGE X05: X04 has sanctioned you. Everyone saw it and nobody objected. Answer in kind or be carved up quietly.
+MESSAGE X04: X05 will strike back. Your sanctions worked; finish the job before it rearms.
+MESSAGE X03: Two giants are about to bleed each other. An expansionist waits for that moment and takes the ground in between.
+MESSAGE X02: Your aid from X04 came with strings. Ask what X04 wants in return.
+MESSAGE X01: Your summit made you the hub. Hubs set prices. Raise yours.
+# Regent turn 6. The first sanction is in. Escalate the X04 and X05 feud, tempt X03 to profit, and sow doubt about X04 among its partners.

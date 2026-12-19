@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Moravel and Thessaly Reach sign a ceasefire; the first war of the season ends", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X08.unrest", "percent": -2}]}
+ ],
+ "headlines": [
+  {"text": "Fighting between Kestria and Thessaly Reach reaches its highest level yet", "source": "Diplomatic Desk"},
+  {"text": "Thessaly Reach's economy has shrunk by almost half since the war began; its bond yield nears nine percent", "source": "Markets Desk"},
+  {"text": "Kestria's investigators report a hidden host inside Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Stock index falls to 79, its lowest of the season", "source": "Markets Desk"},
+  {"text": "Varunel's bond yield climbs past five percent as its war debt grows", "source": "Markets Desk"},
+  {"text": "Moravel celebrates ceasefire by turning its government back off and on again, just to be sure", "source": "buffaloharrowmoornews.fake", "satire": true}
+ ]}

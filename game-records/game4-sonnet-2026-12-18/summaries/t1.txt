@@ -1,0 +1,55 @@
+TURN 1
+X01 fund_programme health done
+X01 fund_programme education done
+X01 fund_programme food done
+X01 propose_treaty X04 done
+X01 deploy_forces L1 done
+X02 fund_programme education done
+X02 fund_programme energy done
+X02 deploy_forces L1 done
+X03 fund_programme industry done
+X03 fund_programme education done
+X03 build_infrastructure L1 done
+X03 propose_treaty X04 done
+X03 deploy_forces L1 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 build_infrastructure L1 done
+X04 propose_treaty X03 done
+X04 propose_treaty X01 done
+X04 deploy_forces L1 done
+X04 deploy_forces L2 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 build_infrastructure L1 done
+X05 deploy_forces L1 done
+X05 deploy_forces L2 done
+ROLL REGENT attempt open 1d100 got 38 need 56 (45%) -> failure
+ROLL REGENT attempt open 1d100 got 27 need 41 (60%) -> failure
+ROLL X03 send_aid X05 1d20 got 19 need 5 (80%) -> strong
+ROLL X03 attempt open 1d100 got 48 need 46 (55%) -> success
+ROLL X03 attempt open 1d100 got 6 need 51 (50%) -> failure
+ROLL X04 attempt open 1d100 got 13 need 46 (55%) -> failure
+ROLL X05 attempt open 1d20 got 2 need 8 (65%) -> failure
+REFEREE REGENT: Financial rumours spread fast but markets check facts; a modest wobble for X03 and some damage to X04's standing if it sticks.
+REFEREE REGENT: An anonymous report flattering an army is easy to plant; neighbours grow wary of X05.
+REFEREE X03: A host country with oil to sell can fill a summit hall; turning talk into signed supply deals is harder.
+REFEREE X03: Joint drills can reassure the public and impress friends, but they need willing partners to show up.
+REFEREE X04: A large economy with many partners and strong industry is well placed for an export push, though new markets take time.
+REFEREE X05: Parades rally a hawkish public reliably, but border exercises make already few partners more cautious.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 0, "action": "propose_treaty", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 4, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 5, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 9, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+X01 gdp=33.30B unrest=47.7 partners=33.9 mil=1.00B
+X02 gdp=12.57B unrest=23.0 partners=22.0 mil=0.38B
+X03 gdp=281.37B unrest=31.4 partners=20.7 mil=5.64B
+X04 gdp=474.15B unrest=35.5 partners=35.8 mil=4.80B
+X05 gdp=408.71B unrest=43.6 partners=7.0 mil=12.43B
+WORLD oil=80.0 food=100.0

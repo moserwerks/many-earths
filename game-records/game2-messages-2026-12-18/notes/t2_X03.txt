@@ -1,0 +1,11 @@
+TURN 2
+# Diary (goals for X03): 1) keep raising health and education, unrest 32.5 still too high. 2) energy build failed last turn, retry with a different location. 3) keep trade with X02 and open trade with X01 and X04 by mirror deals. 4) keep military at 7, avoid conflict.
+ACTION trade_deal partner=X01 gives=industry gets=agriculture
+ACTION trade_deal partner=X02 gives=agriculture gets=industry
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=education amount=5
+ACTION build_infrastructure type=energy location=national
+ACTION propose_treaty partner=X04
+MESSAGE X01: We have written the mirror trade deal this turn, industry for agriculture. We are ready to discuss tariffs next turn.
+MESSAGE X02: Our mirror trade deal is written this turn. Please keep yours so both deals count. We will discuss tariffs next turn.
+MESSAGE X04: We have proposed a treaty and are open to tariff talks. Write a mirror deal with us this turn and name the tariffs you would lower.

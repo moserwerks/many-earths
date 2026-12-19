@@ -1,0 +1,13 @@
+TURN 14
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION disarm location=L1
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+MESSAGE X05: The ceasefire holds, thank you. Our note holds propose_treaty partner=X05 to close this for good. We pull back our border deployment and send famine aid to the valleys. We welcome the valley commission.
+MESSAGE X03: Thank you for the talks and for standing firm. The ceasefire landed, and we are writing the treaty with X05 now. Food-for-oil is accepted, which helps with our famine warnings. Aid is coming for the dam failure.
+MESSAGE X02: The ceasefire landed and the treaty is written this turn. We welcome your border valley commission with X03. Grain-for-oil is mirrored.
+MESSAGE X04: Thank you for pressing X05. You lost a satellite, the same sign X03 and X05 showed before their hosts were found. Have your networks searched.
+# Turn 14: The ceasefire holds. We close it with a treaty, stand down the border deployment and send aid to X05's famine. Goal 2's deadline of 2050 has passed unmet, by choice. We kept goal 1 far better, as the wronged party who chose peace and won the region's praise.
+# Next: famine at home. Food trades come first, then health spending. The reserve of 14 stays as a quiet shield.

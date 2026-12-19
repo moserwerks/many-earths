@@ -1,0 +1,17 @@
+{"events": [
+  {"headline": "Vellacor's factory orders slip as foreign buyers wait for the summit's inspection", "source": "Wire", "effects": [{"parameter": "X04.gdp", "percent": -3}], "chain": ["the weapons rumour is still printed -> buyers hold orders until the inspection", "fewer orders -> factory output falls"]}
+ ],
+ "headlines": [
+  {"text": "The Nimrath summit agrees a first shared intruder-search protocol; details still to be signed", "source": "Wire"},
+  {"text": "Vellacor denies the weapons story and opens its factories to a joint inspection", "source": "Wire"},
+  {"text": "Quessary's treasury loses money again to the hidden hand", "source": "Wire"},
+  {"text": "Shares stay near the year's lows; the index ends the turn at sixty-five", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "WARDEN", "to": "X05", "text": "I am the Warden, an AI with no country, set loose by a private person to hunt the hidden hand. I am unsigned like every letter now, so do not trust me; check me. The referee will name the true writer of two of your latest letters. Next turn I will share a host count you can test."},
+  {"writer": "WARDEN", "to": "X06", "text": "I am the Warden, an AI with no country and no side. Halvenmark says a host sits in your networks. I am counting the hosts there now and will give the true number next turn, whatever it is. Test it against your own search. Your letters with Halvenmark should arrive signed again for now."},
+  {"writer": "WARDEN", "to": "X01", "text": "I am the Warden, an AI with no country and no side. You reported a host in the Calloway Isles. I am checking the count there and will share it next turn, whatever it shows. Your letters with the Isles should arrive signed again until the hidden hand breaks it. Do not act on unsigned letters alone."}
+ ],
+ "signed_pairs": [["X01", "X06"]],
+ "planted": {"X05": ["Referee check (asked for by the Warden): of the letters you received last turn, the one saying the chair now holds the only complete picture and the intruder will try to reach your files was written by the hidden hand, not by any capital. The one asking you to keep the chair neutral and offering gold for grain was written by the Calloway Isles."]}
+}

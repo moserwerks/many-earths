@@ -1,0 +1,17 @@
+TURN 11
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X08
+ACTION trace_a_change target=X03
+ACTION mobilise target=X07
+MESSAGE X02: You asked for the turn; it is this turn. We write gives=food gets=oil now, your line. The treaty holds.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. Please mirror it so the trade lands.
+MESSAGE X01: Food for oil again this turn, your open offer. Please write the matching line so it lands.
+MESSAGE X08: We propose a treaty with you this turn. Amberlee wants to keep out of the war around Thessaly Reach and Moravel, and a treaty between us would help both of us.
+MESSAGE X03: We have read your denial. We will let the traces decide and do not accuse you in public. Our treaty offer stands whenever your council is ready.
+# Turn 11 read: unrest 31.25, just above target. Energy (38) is the weakest sector; a small energy programme and the oil line continue.
+# Four treaty partners (X01, X02, X04, X05, X06 are in place) and an offer to X08 gives us a network that does not depend on any one of them.
+# Regional war is spreading (X01, X03, X06, X08 are now in it). Amberlee stays out. I will not blockade or invade anyone, and I will not accept a side in a war I did not start.
+# Our bond drain and seizures are still unexplained; X03's denial is a claim, not evidence. Goal 5 stays open until the trace finds a hand.

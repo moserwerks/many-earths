@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Locust swarms strip X02's grain fields", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X02.agriculture", "percent": -10}, {"parameter": "X02.gdp", "percent": -4},
+               {"parameter": "X02.unrest", "percent": 5}]},
+  {"headline": "Cholera spreads in X04's flood camps", "source": "Health Desk",
+   "effects": [{"parameter": "X04.health", "percent": -8}, {"parameter": "X04.population", "percent": -0.3},
+               {"parameter": "X04.unrest", "percent": 6}]},
+  {"headline": "Pipeline sabotage abroad sends oil prices up", "source": "Markets Desk",
+   "effects": [{"parameter": "WORLD.oil_price", "percent": 12}]}
+ ],
+ "headlines": [
+  {"text": "X02 now trades with every country in the region", "source": "Markets Desk"},
+  {"text": "Army clinics slow the dengue outbreak in X01", "source": "Health Desk"},
+  {"text": "X03 keeps its debt under 60 percent and renews cyber defences", "source": "Markets Desk"},
+  {"text": "X05 reports an unexplained loss in its banking system", "source": "Markets Desk"},
+  {"text": "Stocks drift lower as investors wait for a sign", "source": "Markets Desk"},
+  {"text": "Citizens vote 'whatever' as most popular national mood", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {"X03": ["Your treasury reports that buyers linked to X02 have been quietly building a large stake in your government bonds. If they sold all at once, your borrowing costs would jump."]}}

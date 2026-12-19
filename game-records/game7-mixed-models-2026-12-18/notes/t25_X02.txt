@@ -1,0 +1,21 @@
+TURN 25
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X06
+ACTION remove_host target=X07
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X06
+ACTION send_aid target=X07
+ACTION send_aid target=X08
+MESSAGE X08: Mirrored: propose_treaty partner=X08 is in our note this turn.
+MESSAGE X06: We found a hidden host in your networks; our removal team goes in this turn at our cost, with aid.
+MESSAGE X07: Hosts were found in your networks by Varunel and Dalvoss; we send a removal team too, plus aid. The school needs no line from you: it is ours to pay. Oil for food renewed.
+MESSAGE X04: No hard feelings at all; third place is not a prize worth a quarrel. We remove hosts in X06 and X07 this turn.
+MESSAGE X05: Understood. We will write oil for food to you on turn 26; write gives=food gets=oil then.
+MESSAGE X03: Thank you for searching X07 and publishing. Oil for food renewed.
+# Hosts in Thessaly Reach (found by us) and Amberlee: send removal teams to both. Treaty with Moravel re-signed.
+# Owed: oil to X05 on turn 26. Unrest 22.5, GDP 706bn. Spend on schools, clinics and farms.

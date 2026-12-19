@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X02.8", "possible": true, "desk": "security", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X02.unrest", "percent": -2}, {"parameter": "X02.industry", "percent": 1}],
+  "reason": "Paid road work and flood crews give idle reservists a wage and a public face. Roads toward the coast also serve an army, and neighbours who have counted the call-up will notice where the roads go.",
+  "chain": [{"link": "a depression has left many idle -> paid road work calms the street -> easier", "push": "up"},
+            {"link": "the call-up doubled in two turns and the press is counting -> neighbours doubt the story -> harder", "push": "down"}]}
+]}

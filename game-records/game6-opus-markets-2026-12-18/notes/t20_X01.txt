@@ -1,0 +1,13 @@
+TURN 20
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION remove_host target=X03
+ACTION find_a_host target=X02
+ACTION trace_a_change target=X03
+MESSAGE X02: As promised, trade_deal partner=X02 gives=food gets=oil is written this turn. Our chips are cleared too. Tessaly is hunting the controller's hosts in X02's networks this turn.
+MESSAGE X03: Thank you for the engineers and clean servers: our chips are out in time. The controller's hosts sit thickest in your networks, so Tessaly is running remove_host on X03 this turn to repay you.
+MESSAGE X04: Food for gold is written this turn: trade_deal partner=X04 gives=food gets=gold. Thank you for hunting hosts in our networks; we are hunting them in X02 and X03.
+MESSAGE X05: Thank you for the team and for cutting the controller's network. Food-for-oil landed. Next turn I will write it again if you write gives=oil gets=food.
+MESSAGE unsigned: Tessaly refuses. No secret deal, now or ever, and this message will be shared with all our partners.
+# Chips cleared in the final hours; the switch failed region-wide. Unsigned controller offered a secret deal: refused and disclosed. Unrest 31, debt 51.5, rating back to A, GDP 712m.
+# Kept promise to X02. Now hunting the controller's hosts in X03 and X02 with our partners. Promise for turn 21: food-for-oil with X05.

@@ -1,0 +1,19 @@
+TURN 31
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X06
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: formally accept Ostmere's open-audit invitation, opening Kestria's treasury, bond holdings and cyber staff records to Ostmere's auditors, so no forged letter about Kestria can stand
+MESSAGE X02: Thank you for saying so openly. Kestria accepts your open audit this turn: treasury, bonds and cyber staff. Oil for gold renewed.
+MESSAGE X03: Thank you, friend; the forgeries now try to set every pair of us against each other. None land. Grain for gold renewed.
+MESSAGE X04: Congratulations on opening the exchange. Kestria lists as founder, as named. Oil for gold renewed.
+MESSAGE X05: Thank you for telling us. We believe nothing unsigned.
+MESSAGE X06: Our team tries your networks again this turn. Food for gold renewed.
+MESSAGE X08: Treaty mirrored. Thank you.
+# Turn 31: 10,575bn, unrest 22. An unknown hand keeps trimming my partners; cut its reach. Join Ostmere's audit to close the forgery door for good.

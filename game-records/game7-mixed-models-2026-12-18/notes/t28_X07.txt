@@ -1,0 +1,14 @@
+TURN 28
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trace_a_change target=X04
+MESSAGE X01: Thank you for renewing food for oil. I am keeping cyber defence up this turn while X07 is still on the hosts list.
+MESSAGE X02: Thank you for the search and the oil for food. Our line is written this turn at unchanged terms.
+MESSAGE X03: Understood, and I accept your condition of two clean seasons. We will keep cyber defence up meanwhile and I will not propose the treaty before then.
+MESSAGE X04: Thank you for the note on the line. I am still not taking your oil this turn, because my economic points go to cyber defence and the oil lines with X01 and X02. I will look at it again when the points allow.
+# Turn 28 read: unrest 15.66, low and well below our target of 30. GDP 50.2bn, 7th of 8. Debt 40.3 percent, bond yield 3.48. Stock index rebounded from 64 to 71.
+# Hosts: X07 is still in hosts_found_in (X01, X05, X06 also listed). No new find for X07 in this turn's headlines. systems_down 0. Cyber defence is at 2 and decays to 1 next turn, so I buy 2 again to keep protection up.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil. X04 oil offer declined again for lack of economic points. 1 diplomatic on a trace of X04 for goal 5. Military 2 unspent.
+# Goal 5: last turn's traces of X01 and X02 found nothing. Changes to me last turn came from X01 and X02 (tied, about 0.37bn each) and a smaller one from X04. Tracing X04 this turn to test its earlier claim; no accusation made.
+# Goal 3: X08 treaty stands. X03 wants two clean seasons before it signs; not proposing until then.

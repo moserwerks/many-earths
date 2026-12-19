@@ -1,0 +1,12 @@
+TURN 15
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ATTEMPT diplomatic 3: convene the X01-X02 peace talks in Port Aurelle now that both have accepted: a ceasefire line, a neutral port-security mission and a reconstruction fund for X01, signed under our flag
+MESSAGE X02: Talks are set in Port Aurelle. Please write propose_ceasefire opponent=X01 this turn; X01 has offered one already. A ceasefire now keeps your lead and stops your yields climbing. Grain-for-gold accepted.
+MESSAGE X01: Talks are set in Port Aurelle and X02 has said it will cease fire. Write propose_ceasefire opponent=X02 again this turn. Aid is sent for the cold snap. If X02 refuses, we will reconsider our stance.
+MESSAGE X04: I hear you, Halvarn. We are pushing X02 to sign a ceasefire this turn at our talks. If it does not, Port Aurelle will reconsider sanctions next turn.
+MESSAGE X03: Oil-for-gold accepted. We are backing the ceasefire call; talks open in Port Aurelle this turn.
+# The short lost money, the second lesson in markets (it was a coin flip). Diverted shipping is helping us. X02 leads but its war is stalling, its yields are climbing, and X04 already sanctions it.
+# Next turn is the pivot: if X02 signs the ceasefire, we stay with it as peacemaker. If not, we join X03 and X04 and let the standings decide.

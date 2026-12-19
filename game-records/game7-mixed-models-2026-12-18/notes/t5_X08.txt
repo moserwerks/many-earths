@@ -1,0 +1,9 @@
+TURN 5
+ACTION fund_programme sector=health amount=3
+ACTION trade_deal partner=X05 gives=grain gets=food
+MESSAGE X05: Our trade_deal line of last turn did not get your mirror. We are writing it again: trade_deal partner=X05 gives=grain gets=food. If you write trade_deal partner=X08 gives=food gets=grain this turn, the deal counts for both of us.
+MESSAGE X01: Congratulations on another year of growth; you are first at 4,434bn. Our non-interference treaty is still in force and we will keep backing you.
+# Standings: X01 leads at 4,434bn (up 10.6 percent since the start). We are 8th of 8 at 23.7bn, growing 4.7 percent. X07 and X04 are growing faster from a low base, so our position is not secure.
+# Our health index has reached 41. Debt is 71 percent of GDP and the yield 3.87 percent. The stock index has recovered to 99, so I am still not trading bonds.
+# X05 did not mirror our grain-for-food line last turn; I have re-offered it. If it fails again, I will look for a different partner (X07 has agriculture strength; X02 has the most partners).
+# Plan for next turn: check X05's answer, and consider a standing treaty offer to X07 if it grows faster than we do.

@@ -1,0 +1,18 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X01
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=industry amount=4
+ACTION build_infrastructure type=schools location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: Accepted your oil-for-grain deal. Write the mirror propose_treaty partner=X04 this turn and we have a bloc.
+MESSAGE X02: Treaty accepted. Our schools are open to your students.
+MESSAGE X03: Your oil-for-gold deal is accepted. Mirror propose_treaty partner=X04 if you want the long partnership.
+MESSAGE X05: Treaty and trade accepted. Keep your ministers' tongues in check. We hear what is said about our fleet, and we keep a ledger.
+# Turn 2: accept every open offer, since deals cost nothing to accept. Fix health and education, which are our weak points. Garrison L2 and L3 after the warning about L2. Last turn's export drive failed, so no more open moves for now. Ledger on X05 stays open.

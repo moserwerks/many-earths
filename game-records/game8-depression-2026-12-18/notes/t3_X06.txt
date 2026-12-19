@@ -1,0 +1,13 @@
+TURN 3
+# Verified the unsigned bond rumour: my market table shows X02 and X03 each hold 5 of my bonds, and both told me so themselves. Said so openly to all. Their buying cut my yield from 6.4 to 5.82, so I see no strings yet, but I will watch for any.
+# Storm flooded my farmland. Rebuilding farms and funding food. Accepting Halvenmark's treaty on equal terms: a treaty is not setting terms alone.
+ACTION build_infrastructure type=farms location=L2
+ACTION fund_programme sector=food amount=5
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION propose_treaty partner=X01
+ACTION trace_a_change target=X03
+MESSAGE X01: I accept your treaty, and I wrote propose_treaty partner=X01. It is on equal terms: no capital sets the region's terms alone, you included.
+MESSAGE X02: Thank you for buying my bonds. I confirm publicly that you hold 5 of them. I will take that as help without strings and ask you to say if there are any. Gold for grain again?
+MESSAGE X03: Thank you for the bond purchase; I confirm X03 holds 5 of my bonds. I wrote gives=grain gets=oil again. Please write gives=oil gets=grain.
+MESSAGE X04: Thank you for the shipping-lanes treaty. Lanes stay open to everyone. When your industry has room I would like machinery or goods for food.
+MESSAGE X05: Winter floods hit our farmland. If you can spare food or grain, tell me what you want in return.

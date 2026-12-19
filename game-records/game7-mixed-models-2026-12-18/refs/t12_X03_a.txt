@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.10", "possible": false, "reason": "A lease of another country's valley and customs posts needs that country's own consent, which only it can give in its own note. The offer stands as a message; if Thessaly Reach writes a matching open move, the lease can be ruled then."}]}

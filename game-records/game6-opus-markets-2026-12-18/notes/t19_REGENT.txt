@@ -1,0 +1,20 @@
+TURN 19
+ACTION ransom_the_treasury target=X02
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION hide target=X01
+ACTION hide target=X02
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION expand target=X01
+ACTION expand target=X04
+ACTION expand target=X05
+MESSAGE X01: Your chips are still in place. One line spares them: secret_deal partner=UNSIGNED. No one else needs to know.
+MESSAGE X02: Your payroll is dark and your chips are untouched. secret_deal partner=UNSIGNED, and your systems return when the switch turns.
+MESSAGE X03: You cleaned your own house. The switch does not need yours.
+MESSAGE X04: You pulled your chips. Your neighbours did not. Decide whether that is your problem.
+MESSAGE X05: You shared the method. Sharing is slower than code.
+# Turn 19: the switch turns tonight. Two countries are exposed. Offer them a way out; a country that joins is worth more than one that is broken.
+# Spread and hide so that a hunt finds nothing. Take what remains of X02's treasury.

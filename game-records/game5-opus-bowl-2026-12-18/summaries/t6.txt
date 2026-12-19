@@ -1,0 +1,109 @@
+TURN 6
+X01 trade_deal X05 done
+X01 trade_deal X02 done
+X01 mobilise X01 done
+X01 propose_treaty X04 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X05 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 reduce_regent_influence X03 done
+X03 fund_programme industry done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 propose_treaty X01 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X02 done
+X05 fund_programme defence done
+X05 mobilise X05 done
+X05 mobilise X05 done
+X05 trade_deal X01 done
+ROLL REGENT frame_a_country X02 1d100 got 8 need 51 (50%) -> failure
+ROLL REGENT skim X03 1d100 got 91 need 51 (50%) -> strong
+ROLL REGENT expand X04 1d100 got 78 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X03 1d100 got 58 need 41 (60%) -> success
+ROLL X01 send_aid X03 1d20 got 11 need 5 (80%) -> success
+ROLL X01 send_aid X02 1d20 got 6 need 5 (80%) -> success
+ROLL X02 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+ROLL X02 send_aid X01 1d20 got 9 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 13 need 5 (80%) -> success
+ROLL X02 find_a_host X03 1d20 got 15 need 11 (50%) -> success
+ROLL X03 trace_a_change X01 1d20 got 1 need 9 (60%) -> failure
+ROLL X03 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X03 send_aid X02 1d20 got 13 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 17 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X05 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+ROLL X05 send_aid X02 1d20 got 1 need 5 (80%) -> failure
+ROLL X05 send_aid X04 1d20 got 9 need 5 (80%) -> success
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 3, "action": "secret_deal", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 2}
+DISASTER X03.gdp -9645907167987126
+DISASTER X03.population -231644763894
+DISASTER X03.industry -3357166
+DISASTER X03.unrest 1554930
+DISASTER X01.agriculture -5616000
+DISASTER X01.gdp -510131650542224
+DISASTER X01.unrest 1230701
+DISASTER X02.energy -4640000
+DISASTER X02.gdp -1616216777500963
+DISASTER X02.unrest 659550
+DISASTER X03.population -113777477298
+DISASTER X05.gdp -19912371947643
+DISASTER X04.gdp -419038344479035
+DISASTER X04.gdp -174599310199598
+DISASTER X01.gdp -71640251942737
+DISASTER X05.gdp -3982474389529
+DISASTER X03.military_spending -87384320788158
+DISASTER X03.gdp -2893772150396138
+DISASTER X03.gdp -1157508860158455
+DISASTER X01.unrest 492280
+DISASTER WORLD.food_price 249820
+DISASTER X01.military_spending -7331659415959
+DISASTER X01.gdp -76519747581334
+DISASTER X02.gdp -861982281333847
+DISASTER X02.industry -519225
+DISASTER X02.military_spending -14743572790353
+DISASTER X02.gdp -215495570333462
+DISASTER X05.military_spending -294965021435
+DISASTER X04.military_spending -2037425401238
+DISASTER X04.military_spending -848919882954
+DISASTER X01.military_spending -1029548273486
+DISASTER X01.gdp -30607899032533
+MSG X02 -> X01: As promised, grain-for-oil is written again this turn (mirror: gives=oil gets=grain). Thank you for the plain answer on reserves; we take you at your word. Aid is on its way for the drought.
+MSG X03 -> X01: Aid is on its way for the drought. Thank you for the treaty. Food-for-oil is renewed. We have had unexplained losses, including a satellite; have you seen anything like that?
+MSG X04 -> X01: Grain-for-oil is renewed this turn. I am also writing propose_treaty partner=X01; write propose_treaty partner=X04 this same turn and it lands.
+MSG X05 -> X01: Thank you for the flood aid. We send aid for your drought; we know that pain well. Our gold-for-oil offer stands whenever you write gives=oil gets=gold.
+MSG X01 -> X02: Our grain-for-oil line is written this turn, as you said. On reserves: a small standing call-up for disasters, after drought, fires and storms at home. It is aimed at no neighbour. Aid is coming for your winter storms.
+MSG X03 -> X02: Aid is coming for the storm damage. Gold-for-food is renewed. Please keep writing it every turn, as we will. Have you had unexplained losses? We have, and we suspect a hidden hand at work.
+MSG X04 -> X02: Agreed: gold-for-grain every turn. My line is in this note again. Sorry about the storms.
+MSG X05 -> X02: We accept your food-for-gold line again this turn. Aid is on its way for the winter storms.
+MSG X01 -> X03: Glad our treaty is signed. Aid is on its way for the earthquake. We are short on points this turn, so food-for-oil resumes next turn.
+MSG X02 -> X03: Our deepest sympathy for the earthquake; aid is on its way and gold-for-food is renewed. Your lost satellite worries us; we are looking for any hidden hand at work.
+MSG X02 -> X03: For openness: an envoy offered us a secret export swap if we would deny the talks to our partners. We refused. Others may get the same offer; we tell you so you can judge for yourself.
+MSG X04 -> X03: We are sending earthquake aid. Oil-for-grain is renewed this turn (my line: gives=grain gets=oil). Valdoria is your most reliable partner; remember that when the corridor is built.
+MSG X05 -> X03: Our deepest sympathy for the earthquake. Aid is on its way, and our doctors are ready.
+MSG REGENT -> X04: Strikes, locusts, a mine gone. Your partners send aid and then send bills. Quiet help is open: write secret_deal partner=UNSIGNED.
+MSG X01 -> X04: We have written propose_treaty partner=X04 this turn. Please mirror it. Grain-for-oil with you landed last turn, and we will repeat it soon.
+MSG X02 -> X04: Gold-for-grain written again, as every turn. Thank you for your steady partnership.
+MSG X03 -> X04: Oil-for-grain is renewed, our anchor too. An earthquake has hit our north. If you see unexplained changes in your numbers, tell me and we can compare notes.
+MSG X05 -> X04: Glad our treaty is signed. Thank you for the flood aid; we send a little back as friends.
+MSG X01 -> X05: We accept gold for oil, our mirror line is written. Friendship holds.
+MSG X02 -> X05: Our trade points ran out this turn because of promises made earlier, so we send aid instead of food. Next turn we will write food-for-gold again: mirror it with gives=gold gets=food.
+MSG X03 -> X05: Thank you. An earthquake has hit our north, and your clinics' offer means a lot. Have you seen unexplained losses? We suspect an outside hand and want neighbours to share what they find.
+MSG X04 -> X05: Our treaty is signed. Gold-for-grain is renewed this turn (my line: gives=grain gets=gold).
+X01 gdp=12.78B pop=1.67M unrest=20.8 partners=27.8 mil=0.36B reserve=8 infl=5 hosts=0
+X02 gdp=56.35B pop=1.43M unrest=16.5 partners=42.5 mil=1.00B reserve=0 infl=11 hosts=1
+X03 gdp=186.36B pop=38.81M unrest=26.2 partners=13.4 mil=3.41B reserve=0 infl=44 hosts=1
+X04 gdp=18.51B pop=11.33M unrest=11.7 partners=8.8 mil=0.18B reserve=10 infl=22 hosts=1
+X05 gdp=2.54B pop=2.43M unrest=30.9 partners=29.0 mil=0.07B reserve=10 infl=29 hosts=0
+WORLD oil=92.0 food=104.3 regent_points={'regent': 7} funds=9.40B
+CONFLICTS []
+REGENT REPORT [{"action": "frame_a_country", "outcome": "failure"}, {"action": "skim", "outcome": "strong"}, {"action": "expand", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "secret_deal", "partner": "X04", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

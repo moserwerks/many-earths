@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Varunel and Moravel sign a treaty; Amberlee is now the only state with no pact with Varunel", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X08.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Four nations' teams clear the hidden host from Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Cyber Watch warns hidden-host traffic is moving again in more than one country", "source": "Cyber Watch"},
+  {"text": "Ostmere's search of Amberlee's networks fails to get through", "source": "Cyber Watch"},
+  {"text": "Stock index back at 104, matching its post-crash high", "source": "Markets Desk"},
+  {"text": "Kestria's economy passes nine trillion", "source": "Markets Desk"},
+  {"text": "Ostmere opens a joint agronomy school with Amberlee staff", "source": "Diplomatic Desk"}
+ ]}

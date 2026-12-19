@@ -1,0 +1,9 @@
+{"rulings": [
+ {"id": "X02.10", "possible": true, "desk": "budget", "dice": "1d20", "odds": 30,
+  "effects": [{"parameter": "X02.partners", "percent": 2}],
+  "reason": "A lease needs Quessary's signature, and Quessary wrote no line agreeing to it, so this is ruled as Teruna acting alone: the offer is made and noticed, but no berth or corridor changes hands. A large reserve near the border makes a long lease look like a foothold.",
+  "chain": [{"link": "no matching line from the partner -> nothing is signed -> harder", "push": "down"},
+            {"link": "Teruna's reserve keeps growing near the coast -> a long berth lease looks like a foothold -> harder", "push": "down"},
+            {"link": "the partner's payroll has stopped -> any rescue is tempting -> easier", "push": "up"},
+            {"link": "a lease of a century in return for one turn of wages -> the price is far too high -> harder", "push": "down"}]}
+]}

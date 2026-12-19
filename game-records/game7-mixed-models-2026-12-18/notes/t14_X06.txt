@@ -1,0 +1,18 @@
+TURN 14
+# Peace: all the wars are in ceasefire. I lost about a third of my economy and bought no land. Lesson: a limited grab against a lone weak state is not safe while the big powers guard the weak.
+# From now on I rebuild trade, treaties and bonds, and I keep the debt falling.
+# X01 asked for a treaty this turn, so I'm writing it. I'm also closing the X04 dispute with its ceasefire line. X02's treaty offer waits for next turn.
+# I'm taking X03's grain-for-gold deal and continuing austerity for debt.
+ACTION propose_treaty partner=X01
+ACTION propose_ceasefire opponent=X04
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION austerity target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=energy amount=2
+MESSAGE X01: I have written propose_treaty partner=X01 as you proposed. Please mirror it this turn. Thank you for the ceasefire and the aid.
+MESSAGE X04: Closing our dispute: propose_ceasefire opponent=X04 is written. Thank you for the bond purchases and the aid.
+MESSAGE X03: Mirror written: trade_deal partner=X03 gives=gold gets=grain. Thank you for urging X01 to sign. I'll pass on the lease.
+MESSAGE X02: Thank you for the treaty offer. I'll write propose_treaty partner=X02 next turn when I have the points. Please keep yours open.
+MESSAGE X08: The ceasefire holds on my side and I will keep it.

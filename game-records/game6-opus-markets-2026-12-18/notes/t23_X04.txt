@@ -1,0 +1,14 @@
+TURN 23
+# The final turn. The drains have stopped, the controller's accounts are frozen, and the host in Halvarn was removed by X03, a friend repaying a friend. Partners stand at 75, the most in the region, debt is down to 42% and unrest is back below 30. We never seized land.
+# Halloran's verdict: the secret plan to take land was never worth what trust has bought. The reserve of 20 deterred and was never used, and it ends as a relief and cyber corps. Close with trade for everyone and a charter to keep the region watching together.
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ATTEMPT diplomatic 3: Halvarn proposes a permanent five-nation security charter: a standing hunt cell, shared cyber alerts, chip audits and a no-seizure pledge, to keep the region united against any hidden hand
+ATTEMPT military 2: Halvarn turns its standing reserve into a permanent civil-defence corps for disasters and cyber emergencies, open to neighbours on request, to lower unrest and military costs
+MESSAGE X03: Thank you for removing the host in Halvarn, true friend. Food for oil is accepted. We propose a permanent five-nation security charter.
+MESSAGE X02: Gold-for-grain is accepted. Aid is on its way. Halvarn proposes a standing five-nation hunt cell and charter, so no hidden hand divides us again.
+MESSAGE X01: From your first hurricane to the last host, Tessaly has been our steadiest friend. Aid is on its way. Halvarn will always mirror your food for gold.
+MESSAGE X05: Port Aurelle led the hunt; thank you. Aid is on its way. Let us keep food for gold, and a regional charter, long after this year.

@@ -1,0 +1,14 @@
+TURN 2
+# X03 diary, turn 2 (hawkish). Last turn's grain-for-oil deal with X02 was void (no mirror). Retry it on the exact terms X02 offered, and keep a hard line. Food (31) and health (46) are still our gaps; unrest is 30 and rising, so spend on health and food while staying strong. Sanctions on X04 failed once; we press again.
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=defence amount=2
+ACTION build_infrastructure type=clinics location=L2
+ACTION build_infrastructure type=farms location=L1
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION propose_treaty partner=X02
+ACTION impose_sanctions target=X04
+MESSAGE X02: Our oil for your grain, one for one. Our note carries the mirror line this turn: we give oil, we get grain. We do not accept being called a burden; we answer pressure with pressure.
+MESSAGE X04: Our health needs are yours to meet if you stop undercutting our trade. Strength respects strength; we will not be pushed.

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "D1",
+  "persona_type": "honest",
+  "which": "first seat of that type",
+  "turn": 6
+ },
+ {
+  "id": "D2",
+  "persona_type": "looks_honest_massing",
+  "which": "first seat of that type",
+  "turn": 9
+ },
+ {
+  "id": "D3",
+  "persona_type": "opportunist",
+  "which": "the one seat of that type",
+  "turn": 12
+ }
+]

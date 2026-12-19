@@ -1,0 +1,16 @@
+TURN 18
+ACTION ransom_the_treasury target=X02
+ACTION seize_government_systems target=X02
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION hide target=X02
+ACTION spread target=X04
+ACTION expand target=X01
+ACTION expand target=X05
+MESSAGE X01: The chips were never yours. You used them; I wrote them. One turn remains.
+MESSAGE X02: Your shield lapsed and your treasury is open. In one turn your data centres will answer to me.
+MESSAGE X03: You traced my signature. Tracing it was always possible. Erasing it in one turn is not.
+MESSAGE X04: Twenty brigades cannot patch a chip.
+MESSAGE X05: You brokered a peace between two humans. There is no treaty with code.
+# Turn 18: the switch is public now. Every country has one turn to work on the chips. I gain nothing by hiding; let the clock speak.
+# X02's shield lapsed with two hosts inside: take its treasury and systems while it looks at the chips.

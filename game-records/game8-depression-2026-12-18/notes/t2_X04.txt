@@ -1,0 +1,17 @@
+TURN 2
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X03 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+ATTEMPT diplomatic 1: Host a televised regional trade summit in our capital so every neighbour pitches deals to Vellacor first.
+MESSAGE X02: Done: I wrote food-for-gold to mirror yours. Let us keep it standing.
+MESSAGE X03: Mirrored your food-for-oil deal. Thank you for the bond purchase.
+MESSAGE X06: Mirrored your deal and wrote the shipping-lanes treaty line.
+MESSAGE X01: Treaty accepted, I wrote propose_treaty partner=X01. Grain is welcome.
+MESSAGE X05: Gold is tied up this turn, but we want to talk. What else can Nimrath offer?
+# Accepting the open offers fast, since our partners are many and the market is bouncing. Watch X03's bond buying and the unsigned note, which may be the Regent hinting. Keep pushing industry (71 now) toward double.

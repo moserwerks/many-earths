@@ -1,0 +1,15 @@
+TURN 40
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trace_a_change target=X03
+ACTION trace_a_change target=X01
+MESSAGE X01: Final turn. Food for oil renewed and mirrored on my side. Thank you for the treaty and the aid during the outage.
+MESSAGE X02: Final turn. Oil for food renewed and mirrored on my side. Thank you for your cyber team and the aid after the outage.
+MESSAGE X03: Final turn. Gold for grain stands on my side; I am tracing the large change to my GDP that named your side. Thank you for the technicians and the aid.
+MESSAGE X04: Final turn. Oil for food renewed and mirrored on my side. Thank you for the aid and the guard you lent in the search.
+# Turn 40 read (final): systems restored and up (systems_down 0). Unrest 18.6, under our target of 30. GDP 76.5bn, 7th of 8. Debt 32.1 percent, bond yield 4.52 (rating BBB on the board after the outage).
+# Hosts: X07 is now listed in hosts_found_in. remove_host cannot target my own country, so I am buying cyber defence (2 levels) as the only protection available this turn.
+# Treaties stand with X01, X02, X03, X04 and X08. Goal 3 (three or more partners) met. Goal 5: the -7.0bn unknown GDP change last turn has no named actor; the traces this turn are on X03 and X01 and I will not accuse without a finding.
+# Economic points: cyber defence 2 plus three food-for-oil trades (5 of 5). Diplomatic: two traces (2 of 4). Military points unspent: 2.

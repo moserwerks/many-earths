@@ -1,0 +1,18 @@
+TURN 35
+ACTION trade_deal partner=X03 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X04
+ACTION trace_a_change target=X04
+MESSAGE X03: Thank you for the gold-for-grain line. I accept it and have written the mirror this turn: gives=grain gets=gold. Thank you for the treaty and for your patience.
+MESSAGE X04: Thank you for telling me yourself about the host in your networks. I have re-offered our treaty this turn, and I accept your food-for-oil line. I hope your removal teams clear it quickly.
+MESSAGE X01: Thank you for the food-for-oil renewal and for your congratulations. Our line is written this turn, and I am keeping cyber defence up.
+MESSAGE X02: Thank you for the oil-for-food renewal and your congratulations. Our line is written this turn at unchanged terms.
+# Turn 35 read: unrest 10.9, low and well below our target of 30. GDP 67.2bn, 7th of 8. Debt 34.5 percent, bond yield 3.34. Stock index slipped from 81 to 77.
+# Hosts: X07 is not in hosts_found_in. X04 reports a host in its own networks and says its removal teams are in. systems_down 0. Cyber defence is at 2 and decays to 1 next turn. Unspent economic points are lost, so I buy 2 again.
+# Treaty: the X03 treaty landed last turn. My treaty offer to X04 was void last turn (no mirror), so I am offering it again this turn; it costs only diplomatic points, which are otherwise lost.
+# Trade: X03 wrote gives=gold gets=grain; I accepted and mirrored it this turn. X04's oil line is accepted, and X01 and X02 renewals are written. All 5 economic points used: 2 cyber, 3 trades (X01, X02, X03). Energy funding skipped to fit.
+# Spent: 2 diplomatic on the X04 treaty offer; 1 on a trace of X04 for goal 5. 1 diplomatic unspent. Military 2 unspent.
+# Goal 5: last turn's trace of X01 showed a move in X07.gdp, with no named actor, as in earlier traces. Changes to me last turn came from X01, X02 and X04 (about 0.53bn each), with smaller ones from X03 and X04. Tracing X04 this turn; no accusation made.
+# Goal 3: treaties stand with X08 and X03. X04 is offered one this turn.

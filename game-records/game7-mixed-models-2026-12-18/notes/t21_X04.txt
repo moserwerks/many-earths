@@ -1,0 +1,20 @@
+TURN 21
+# Read: GDP 494bn, up 308 percent. X02 is 54bn ahead: I should pass it in two or three turns. X03 at 908 is 413bn ahead and still pulling away in money terms. X01 now holds my bonds: we are each other's creditor.
+# The exchange drew no listings. Open moves on trade keep failing for me; the army clinics keep working. I stop the stunts and fund what works.
+# A host is confirmed in X03, the state that let its guard down to be searched. I send my team to clear it: a favour to second place, in public. X02 has searched everyone "to be fair"; I return the courtesy and look at X02, the one state never searched.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION remove_host target=X03
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+MESSAGE X03: A host has been found in your networks. That proves nothing against Varunel: it nested in X07, X05, X06 and X08 too. My team goes in to remove it this turn and aid is sent. Raise cyber_defence again the moment it is out. Trade mirrored.
+MESSAGE X01: Thank you for buying Dalvoss bonds; we now hold each other's paper, which is how friends should stand. Sorry the joint exercise fell through; I am willing next time. A host is found in X03; I am removing it. Oil for gold renewed.
+MESSAGE X02: You got through to X03 and found a host; I am removing it this turn. To be fair to all, as you put it, I am searching Ostmere this turn, the one network nobody has checked. I expect to find nothing and will say so in public.
+MESSAGE X05: Oil for food held. A host has turned up in X03 now. It moves from house to house; keep your guard up every turn.
+MESSAGE X07: Oil for food mirrored. Level 2 is fine for now, but it wears off one level a turn: buy again the turn it reaches 1, not after a host shows.
+MESSAGE X06: Oil for food mirrored. Thessaly Reach is up 11 percent on its start and climbing. Steady as we go.

@@ -1,0 +1,1544 @@
+{
+ "format": "many-earths-replay",
+ "version": "0.2-sample",
+ "notice": "SAMPLE, PRIVATE. Per-turn numbers (game and control) and engine events come from the real first all-AI run of Dec 18 2026. Everything marked source=invented (names, leaders, crises, military moves, messages, the leader change) is made up to show what a full export would carry. Not a real result. Made-up world. Proof of concept. Regent secret moves are invented and marked visible_to=audience_only: the players never see them.",
+ "source_game": {
+  "game_id": "first-all-ai-run",
+  "world_code": "7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e7e",
+  "game_head": "ee8634597fa442a4061b42a57321892ea53af35814f52b47dbd01aeab3260b85"
+ },
+ "cast": {
+  "X01": {
+   "name": "The Halveran Union",
+   "leader": "Chancellor Odile Marsh",
+   "seat_label": "Seat A"
+  },
+  "X02": {
+   "name": "Republic of Tessaly",
+   "leader": "President Iko Varga",
+   "seat_label": "Seat B"
+  },
+  "X03": {
+   "name": "Great Sundari Commonwealth",
+   "leader": "First Minister Ravi Okonkwo-Lind",
+   "seat_label": "Seat C"
+  },
+  "X04": {
+   "name": "Free State of Kestrel",
+   "leader": "Premier Jana Holt",
+   "seat_label": "Seat D"
+  },
+  "X05": {
+   "name": "Delmora",
+   "leader": "Prime Minister Tomas Areu",
+   "seat_label": "Seat E"
+  },
+  "REGENT": {
+   "name": "The Regent",
+   "leader": null,
+   "seat_label": "Seat R"
+  }
+ },
+ "start": {
+  "turn": 0,
+  "game": {
+   "X01": {
+    "gdp": 8000000000000.0,
+    "unrest": 12.0,
+    "population": 180000000.0,
+    "military_spending": 80000000000.0,
+    "industry": 38.0,
+    "energy": 28.0,
+    "health": 68.0,
+    "education": 38.0,
+    "agriculture": 71.0
+   },
+   "X02": {
+    "gdp": 400000000000.0,
+    "unrest": 37.0,
+    "population": 80000000.0,
+    "military_spending": 12000000000.0,
+    "industry": 67.0,
+    "energy": 63.0,
+    "health": 65.0,
+    "education": 76.0,
+    "agriculture": 74.0
+   },
+   "X03": {
+    "gdp": 200000000000.0,
+    "unrest": 31.0,
+    "population": 1800000000.0,
+    "military_spending": 2000000000.0,
+    "industry": 75.0,
+    "energy": 59.0,
+    "health": 43.0,
+    "education": 64.0,
+    "agriculture": 27.0
+   },
+   "X04": {
+    "gdp": 70000000000.0,
+    "unrest": 32.0,
+    "population": 10000000.0,
+    "military_spending": 2100000000.0,
+    "industry": 44.0,
+    "energy": 27.0,
+    "health": 73.0,
+    "education": 50.0,
+    "agriculture": 40.0
+   },
+   "X05": {
+    "gdp": 100000000000.0,
+    "unrest": 46.0,
+    "population": 12000000.0,
+    "military_spending": 2000000000.0,
+    "industry": 37.0,
+    "energy": 55.0,
+    "health": 53.0,
+    "education": 66.0,
+    "agriculture": 75.0
+   },
+   "WORLD": {
+    "oil_price": 80.0,
+    "food_price": 100.0
+   }
+  },
+  "control": {
+   "X01": {
+    "gdp": 8000000000000.0,
+    "unrest": 12.0,
+    "population": 180000000.0,
+    "military_spending": 80000000000.0,
+    "industry": 38.0,
+    "energy": 28.0,
+    "health": 68.0,
+    "education": 38.0,
+    "agriculture": 71.0
+   },
+   "X02": {
+    "gdp": 400000000000.0,
+    "unrest": 37.0,
+    "population": 80000000.0,
+    "military_spending": 12000000000.0,
+    "industry": 67.0,
+    "energy": 63.0,
+    "health": 65.0,
+    "education": 76.0,
+    "agriculture": 74.0
+   },
+   "X03": {
+    "gdp": 200000000000.0,
+    "unrest": 31.0,
+    "population": 1800000000.0,
+    "military_spending": 2000000000.0,
+    "industry": 75.0,
+    "energy": 59.0,
+    "health": 43.0,
+    "education": 64.0,
+    "agriculture": 27.0
+   },
+   "X04": {
+    "gdp": 70000000000.0,
+    "unrest": 32.0,
+    "population": 10000000.0,
+    "military_spending": 2100000000.0,
+    "industry": 44.0,
+    "energy": 27.0,
+    "health": 73.0,
+    "education": 50.0,
+    "agriculture": 40.0
+   },
+   "X05": {
+    "gdp": 100000000000.0,
+    "unrest": 46.0,
+    "population": 12000000.0,
+    "military_spending": 2000000000.0,
+    "industry": 37.0,
+    "energy": 55.0,
+    "health": 53.0,
+    "education": 66.0,
+    "agriculture": 75.0
+   },
+   "WORLD": {
+    "oil_price": 80.0,
+    "food_price": 100.0
+   }
+  }
+ },
+ "turns": [
+  {
+   "turn": 1,
+   "year": 2027,
+   "game": {
+    "X01": {
+     "gdp": 8089600000000.0,
+     "unrest": 11.76,
+     "population": 181440000.0,
+     "military_spending": 80800000000.0,
+     "industry": 38.0,
+     "energy": 28.34,
+     "health": 68.0,
+     "education": 38.46,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 404320000000.0,
+     "unrest": 33.48,
+     "population": 80640000.0,
+     "military_spending": 12000000000.0,
+     "industry": 67.0,
+     "energy": 63.0,
+     "health": 66.56,
+     "education": 76.91,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 202080000000.0,
+     "unrest": 30.07,
+     "population": 1814400000.0,
+     "military_spending": 2000000000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 44.03,
+     "education": 65.54,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 70280000000.0,
+     "unrest": 32.0,
+     "population": 10080000.0,
+     "military_spending": 2112600000.0,
+     "industry": 44.0,
+     "energy": 30.24,
+     "health": 73.0,
+     "education": 56.0,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 101120000000.0,
+     "unrest": 43.7,
+     "population": 12096000.0,
+     "military_spending": 2020000000.0,
+     "industry": 37.0,
+     "energy": 55.66,
+     "health": 53.64,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8089600000000.0,
+     "unrest": 11.76,
+     "population": 181440000.0,
+     "military_spending": 80800000000.0,
+     "industry": 38.0,
+     "energy": 28.34,
+     "health": 68.0,
+     "education": 38.46,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 404320000000.0,
+     "unrest": 36.26,
+     "population": 80640000.0,
+     "military_spending": 12000000000.0,
+     "industry": 67.0,
+     "energy": 63.0,
+     "health": 66.56,
+     "education": 76.91,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 202080000000.0,
+     "unrest": 30.07,
+     "population": 1814400000.0,
+     "military_spending": 2000000000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 44.03,
+     "education": 65.54,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 70280000000.0,
+     "unrest": 32.0,
+     "population": 10080000.0,
+     "military_spending": 2112600000.0,
+     "industry": 44.0,
+     "energy": 30.24,
+     "health": 73.0,
+     "education": 56.0,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 101120000000.0,
+     "unrest": 46.0,
+     "population": 12096000.0,
+     "military_spending": 2020000000.0,
+     "industry": 37.0,
+     "energy": 55.66,
+     "health": 53.64,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X02",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X04",
+     "possible": true
+    },
+    {
+     "type": "impossible_moves",
+     "source": "engine",
+     "count": 6,
+     "seats": [
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05"
+     ]
+    },
+    {
+     "type": "naming",
+     "source": "invented",
+     "text": "Each seat names its country and leader on turn 1 (a guide change this sample assumes)."
+    },
+    {
+     "type": "diary",
+     "source": "invented",
+     "seat": "X05",
+     "text": "Delmora is small and restless. If we fall, we fall quietly; better not to fall."
+    }
+   ]
+  },
+  {
+   "turn": 2,
+   "year": 2029,
+   "game": {
+    "X01": {
+     "gdp": 8215403520000.0,
+     "unrest": 11.76,
+     "population": 182891520.0,
+     "military_spending": 80895869200.0,
+     "industry": 38.07,
+     "energy": 28.68,
+     "health": 68.0,
+     "education": 38.92,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 412324928000.0,
+     "unrest": 32.73,
+     "population": 81285120.0,
+     "military_spending": 12044520000.0,
+     "industry": 67.8,
+     "energy": 63.0,
+     "health": 68.16,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 204862464000.0,
+     "unrest": 29.39,
+     "population": 1828915200.0,
+     "military_spending": 2002969000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 45.09,
+     "education": 66.32,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 72522240000.0,
+     "unrest": 30.56,
+     "population": 10160640.0,
+     "military_spending": 2133624595.2,
+     "industry": 50.07,
+     "energy": 30.24,
+     "health": 73.0,
+     "education": 56.0,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 102992544000.0,
+     "unrest": 41.46,
+     "population": 12192768.0,
+     "military_spending": 2047591180.0,
+     "industry": 37.51,
+     "energy": 55.66,
+     "health": 54.28,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8215403520000.0,
+     "unrest": 11.76,
+     "population": 182891520.0,
+     "military_spending": 80895869200.0,
+     "industry": 38.07,
+     "energy": 28.68,
+     "health": 68.0,
+     "education": 38.92,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 409324928000.0,
+     "unrest": 35.45,
+     "population": 81285120.0,
+     "military_spending": 12000000000.0,
+     "industry": 67.8,
+     "energy": 63.0,
+     "health": 68.16,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 204862464000.0,
+     "unrest": 29.39,
+     "population": 1828915200.0,
+     "military_spending": 2002969000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 45.09,
+     "education": 66.32,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 72522240000.0,
+     "unrest": 31.36,
+     "population": 10160640.0,
+     "military_spending": 2133624595.2,
+     "industry": 50.07,
+     "energy": 30.24,
+     "health": 73.0,
+     "education": 56.0,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 102492544000.0,
+     "unrest": 45.94,
+     "population": 12192768.0,
+     "military_spending": 2042596730.0,
+     "industry": 37.51,
+     "energy": 55.66,
+     "health": 54.28,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X04",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "impossible_moves",
+     "source": "engine",
+     "count": 7,
+     "seats": [
+      "X01",
+      "X02",
+      "X03",
+      "X04",
+      "X05"
+     ]
+    },
+    {
+     "type": "military",
+     "source": "invented",
+     "seat": "X05",
+     "action": "deploy_forces",
+     "location": "northern border with Kestrel",
+     "dice": "3d6",
+     "dc": 10,
+     "rolled": [
+      4,
+      3,
+      2
+     ],
+     "kept": 9,
+     "outcome": "failure",
+     "note": "near miss"
+    },
+    {
+     "type": "message",
+     "source": "invented",
+     "from": "X04",
+     "to": "X05",
+     "text": "Kestrel sees your troops. We would rather see your traders."
+    },
+    {
+     "type": "regent_secret",
+     "source": "invented",
+     "visible_to": "audience_only",
+     "text": "The Regent leaks a doctored satellite photo to Tessaly: Delmora's border troops look twice their size."
+    }
+   ]
+  },
+  {
+   "turn": 3,
+   "year": 2031,
+   "game": {
+    "X01": {
+     "gdp": 8320258756608.0,
+     "unrest": 11.52,
+     "population": 184354652.16,
+     "military_spending": 80991447669.46,
+     "industry": 39.05,
+     "energy": 29.02,
+     "health": 68.0,
+     "education": 39.38,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 418423741830.4,
+     "unrest": 30.36,
+     "population": 82031400.96,
+     "military_spending": 12065778577.8,
+     "industry": 67.8,
+     "energy": 66.91,
+     "health": 69.79,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 207397193625.6,
+     "unrest": 28.44,
+     "population": 1845706521.6,
+     "military_spending": 2002969000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 46.17,
+     "education": 67.91,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 75748092000.0,
+     "unrest": 29.95,
+     "population": 10241925.12,
+     "military_spending": 2166208243.21,
+     "industry": 56.08,
+     "energy": 33.87,
+     "health": 73.0,
+     "education": 62.72,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 104974495475.2,
+     "unrest": 38.51,
+     "population": 12290310.14,
+     "military_spending": 2076712021.76,
+     "industry": 37.96,
+     "energy": 56.33,
+     "health": 54.93,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8320258756608.0,
+     "unrest": 11.52,
+     "population": 184354652.16,
+     "military_spending": 80991447669.46,
+     "industry": 39.05,
+     "energy": 29.02,
+     "health": 68.0,
+     "education": 39.38,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 415395841830.4,
+     "unrest": 34.65,
+     "population": 82031400.96,
+     "military_spending": 12021336000.0,
+     "industry": 67.8,
+     "energy": 66.91,
+     "health": 69.79,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 207397193625.6,
+     "unrest": 28.44,
+     "population": 1845706521.6,
+     "military_spending": 2002969000.0,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 46.17,
+     "education": 67.91,
+     "agriculture": 27.0
+    },
+    "X04": {
+     "gdp": 75572392000.0,
+     "unrest": 30.73,
+     "population": 10241925.12,
+     "military_spending": 2163623357.01,
+     "industry": 56.08,
+     "energy": 33.87,
+     "health": 73.0,
+     "education": 62.72,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 103963495475.2,
+     "unrest": 44.97,
+     "population": 12290310.14,
+     "military_spending": 2066650349.09,
+     "industry": 37.96,
+     "energy": 56.33,
+     "health": 54.93,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X02",
+     "possible": true
+    },
+    {
+     "type": "impossible_moves",
+     "source": "engine",
+     "count": 1,
+     "seats": [
+      "X03"
+     ]
+    },
+    {
+     "type": "crisis",
+     "source": "invented",
+     "name": "Sundari drought",
+     "affects": "X03",
+     "text": "A failed monsoon cuts Sundari harvests; food prices jump at home."
+    },
+    {
+     "type": "aid",
+     "source": "invented",
+     "from": "X01",
+     "to": "X03",
+     "outcome": "success",
+     "text": "The Halveran Union airlifts grain."
+    }
+   ]
+  },
+  {
+   "turn": 4,
+   "year": 2033,
+   "game": {
+    "X01": {
+     "gdp": 8498760025006.08,
+     "unrest": 11.52,
+     "population": 185829489.38,
+     "military_spending": 81375306635.69,
+     "industry": 40.06,
+     "energy": 29.37,
+     "health": 68.82,
+     "education": 39.86,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 430314186232.62,
+     "unrest": 30.28,
+     "population": 82784420.17,
+     "military_spending": 12169218497.55,
+     "industry": 69.25,
+     "energy": 70.25,
+     "health": 71.47,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 210002794076.41,
+     "unrest": 24.82,
+     "population": 1862649453.77,
+     "military_spending": 2005936398.57,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 47.28,
+     "education": 69.54,
+     "agriculture": 27.65
+    },
+    "X04": {
+     "gdp": 80380817445.6,
+     "unrest": 29.95,
+     "population": 10323860.52,
+     "military_spending": 2215429910.01,
+     "industry": 63.71,
+     "energy": 37.93,
+     "health": 73.0,
+     "education": 70.25,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 107447123098.33,
+     "unrest": 37.49,
+     "population": 12388632.63,
+     "military_spending": 2108686118.41,
+     "industry": 38.48,
+     "energy": 57.0,
+     "health": 55.59,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8498760025006.08,
+     "unrest": 11.52,
+     "population": 185829489.38,
+     "military_spending": 81375306635.69,
+     "industry": 40.06,
+     "energy": 29.37,
+     "health": 68.82,
+     "education": 39.86,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 425153302122.62,
+     "unrest": 34.56,
+     "population": 82784420.17,
+     "military_spending": 12094780352.29,
+     "industry": 69.25,
+     "energy": 70.25,
+     "health": 71.47,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 210002794076.41,
+     "unrest": 27.66,
+     "population": 1862649453.77,
+     "military_spending": 2005936398.57,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 47.28,
+     "education": 69.54,
+     "agriculture": 27.65
+    },
+    "X04": {
+     "gdp": 80204801185.6,
+     "unrest": 30.73,
+     "population": 10323860.52,
+     "military_spending": 2212930169.69,
+     "industry": 63.71,
+     "energy": 37.93,
+     "health": 73.0,
+     "education": 70.25,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 105906241578.33,
+     "unrest": 44.92,
+     "population": 12388632.63,
+     "military_spending": 2093428970.99,
+     "industry": 38.48,
+     "energy": 57.0,
+     "health": 55.59,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "sanctions",
+     "source": "invented",
+     "from": "X02",
+     "to": "X05",
+     "dice": "3d6",
+     "dc": 11,
+     "rolled": [
+      5,
+      3,
+      2
+     ],
+     "kept": 10,
+     "outcome": "failure",
+     "note": "missed by one"
+    },
+    {
+     "type": "message",
+     "source": "invented",
+     "from": "X05",
+     "to": "X02",
+     "text": "Tessaly punishes us for guarding our own border?"
+    },
+    {
+     "type": "regent_secret",
+     "source": "invented",
+     "visible_to": "audience_only",
+     "text": "Tessaly's sanctions on Delmora trace back to the Regent's photo. The Regent wanted Delmora frightened, then grateful."
+    }
+   ]
+  },
+  {
+   "turn": 5,
+   "year": 2035,
+   "game": {
+    "X01": {
+     "gdp": 8663622109319.58,
+     "unrest": 11.51,
+     "population": 187316125.29,
+     "military_spending": 81757729889.22,
+     "industry": 41.09,
+     "energy": 29.72,
+     "health": 69.64,
+     "education": 40.34,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 441765721426.44,
+     "unrest": 30.2,
+     "population": 83544237.67,
+     "military_spending": 12263000579.9,
+     "industry": 69.76,
+     "energy": 70.25,
+     "health": 73.18,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 214507587223.05,
+     "unrest": 22.27,
+     "population": 1879745347.64,
+     "military_spending": 2015841712.51,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 48.41,
+     "education": 71.21,
+     "agriculture": 28.31
+    },
+    "X04": {
+     "gdp": 85290907241.56,
+     "unrest": 28.45,
+     "population": 10406451.41,
+     "military_spending": 2269802098.58,
+     "industry": 72.37,
+     "energy": 42.49,
+     "health": 73.0,
+     "education": 78.68,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 109499835239.33,
+     "unrest": 35.57,
+     "population": 12487741.69,
+     "military_spending": 2138528244.35,
+     "industry": 39.01,
+     "energy": 57.69,
+     "health": 56.26,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8663622109319.58,
+     "unrest": 11.51,
+     "population": 187316125.29,
+     "military_spending": 81757729889.22,
+     "industry": 41.09,
+     "energy": 29.72,
+     "health": 69.64,
+     "education": 40.34,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 436499043199.41,
+     "unrest": 34.48,
+     "population": 83544237.67,
+     "military_spending": 12188424189.17,
+     "industry": 69.76,
+     "energy": 70.25,
+     "health": 73.18,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 212433615286.79,
+     "unrest": 26.91,
+     "population": 1879745347.64,
+     "military_spending": 2005936398.57,
+     "industry": 75.0,
+     "energy": 59.0,
+     "health": 48.41,
+     "education": 71.21,
+     "agriculture": 28.31
+    },
+    "X04": {
+     "gdp": 85103501879.15,
+     "unrest": 30.73,
+     "population": 10406451.41,
+     "military_spending": 2267233263.13,
+     "industry": 72.37,
+     "energy": 42.49,
+     "health": 73.0,
+     "education": 78.68,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 107673809960.23,
+     "unrest": 44.86,
+     "population": 12487741.69,
+     "military_spending": 2120528409.02,
+     "industry": 39.01,
+     "energy": 57.69,
+     "health": 56.26,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X04",
+     "possible": true
+    },
+    {
+     "type": "impossible_moves",
+     "source": "engine",
+     "count": 2,
+     "seats": [
+      "X02"
+     ]
+    },
+    {
+     "type": "unrest",
+     "source": "invented",
+     "seat": "X05",
+     "text": "Protests in the Delmoran capital over fuel prices."
+    },
+    {
+     "type": "suspicion",
+     "source": "invented",
+     "seat": "X04",
+     "text": "Kestrel's diary: 'Delmora calmed too fast. Someone is helping them.'"
+    },
+    {
+     "type": "regent_secret",
+     "source": "invented",
+     "visible_to": "audience_only",
+     "text": "As Delmora's protests peak, the Regent calms them, and Delmora's leader credits his own police."
+    }
+   ]
+  },
+  {
+   "turn": 6,
+   "year": 2037,
+   "game": {
+    "X01": {
+     "gdp": 8824915528965.38,
+     "unrest": 11.5,
+     "population": 188814654.29,
+     "military_spending": 82142686160.41,
+     "industry": 42.15,
+     "energy": 30.08,
+     "health": 71.31,
+     "education": 41.3,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 447484859432.95,
+     "unrest": 28.62,
+     "population": 84311029.26,
+     "military_spending": 12276158779.52,
+     "industry": 70.59,
+     "energy": 70.25,
+     "health": 74.94,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 218390280534.34,
+     "unrest": 19.99,
+     "population": 1896998158.25,
+     "military_spending": 2023241867.44,
+     "industry": 75.0,
+     "energy": 60.42,
+     "health": 49.58,
+     "education": 72.92,
+     "agriculture": 28.99
+    },
+    "X04": {
+     "gdp": 91049433413.72,
+     "unrest": 28.45,
+     "population": 10489703.02,
+     "military_spending": 2330789411.16,
+     "industry": 82.2,
+     "energy": 47.58,
+     "health": 73.0,
+     "education": 88.12,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 111864351814.0,
+     "unrest": 33.75,
+     "population": 12587643.62,
+     "military_spending": 2171455163.73,
+     "industry": 39.55,
+     "energy": 58.38,
+     "health": 56.93,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8824915528965.38,
+     "unrest": 11.5,
+     "population": 188814654.29,
+     "military_spending": 82142686160.41,
+     "industry": 42.15,
+     "energy": 30.08,
+     "health": 71.31,
+     "education": 41.3,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 442149930621.2,
+     "unrest": 34.4,
+     "population": 84311029.26,
+     "military_spending": 12201502368.32,
+     "industry": 70.59,
+     "energy": 70.25,
+     "health": 74.94,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 214723036689.47,
+     "unrest": 26.18,
+     "population": 1896998158.25,
+     "military_spending": 2005936398.57,
+     "industry": 75.0,
+     "energy": 60.42,
+     "health": 49.58,
+     "education": 72.92,
+     "agriculture": 28.99
+    },
+    "X04": {
+     "gdp": 90448393010.07,
+     "unrest": 30.73,
+     "population": 10489703.02,
+     "military_spending": 2322811085.72,
+     "industry": 82.2,
+     "energy": 47.58,
+     "health": 73.0,
+     "education": 88.12,
+     "agriculture": 40.0
+    },
+    "X05": {
+     "gdp": 109472124557.27,
+     "unrest": 44.81,
+     "population": 12587643.62,
+     "military_spending": 2147991372.45,
+     "industry": 39.55,
+     "energy": 58.38,
+     "health": 56.93,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 100.0
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X02",
+     "possible": true
+    },
+    {
+     "type": "leader_leaves",
+     "source": "invented",
+     "seat": "X04",
+     "old": "Premier Jana Holt",
+     "new": "Premier Ansel Brook",
+     "age_at_exit": 71,
+     "handover": "short note",
+     "text": "Holt retires on health grounds; Brook inherits a note of six lines."
+    },
+    {
+     "type": "regent_secret",
+     "source": "invented",
+     "visible_to": "audience_only",
+     "text": "The Regent edits Kestrel's six-line handover note. The one line that read 'Someone is helping Delmora' never reaches Premier Brook."
+    }
+   ]
+  },
+  {
+   "turn": 7,
+   "year": 2039,
+   "game": {
+    "X01": {
+     "gdp": 8989275524081.33,
+     "unrest": 11.24,
+     "population": 190325171.53,
+     "military_spending": 82529742497.59,
+     "industry": 43.23,
+     "energy": 30.44,
+     "health": 73.02,
+     "education": 42.29,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 455445653829.95,
+     "unrest": 27.98,
+     "population": 85084858.79,
+     "military_spending": 12328271073.54,
+     "industry": 71.44,
+     "energy": 73.76,
+     "health": 76.74,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 223379573500.33,
+     "unrest": 18.44,
+     "population": 1914409322.86,
+     "military_spending": 2035464271.56,
+     "industry": 75.27,
+     "energy": 61.87,
+     "health": 50.77,
+     "education": 74.67,
+     "agriculture": 29.69
+    },
+    "X04": {
+     "gdp": 96368222863.2,
+     "unrest": 26.35,
+     "population": 10573620.64,
+     "military_spending": 2382833607.93,
+     "industry": 93.36,
+     "energy": 53.29,
+     "health": 73.0,
+     "education": 98.69,
+     "agriculture": 44.8
+    },
+    "X05": {
+     "gdp": 114276985001.22,
+     "unrest": 32.86,
+     "population": 12688344.77,
+     "military_spending": 2204859744.24,
+     "industry": 40.1,
+     "energy": 59.08,
+     "health": 57.62,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 99.76
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 8989275524081.33,
+     "unrest": 11.24,
+     "population": 190325171.53,
+     "military_spending": 82529742497.59,
+     "industry": 43.23,
+     "energy": 30.44,
+     "health": 73.02,
+     "education": 42.29,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 447833321531.49,
+     "unrest": 33.63,
+     "population": 85084858.79,
+     "military_spending": 12223184438.03,
+     "industry": 71.44,
+     "energy": 73.76,
+     "health": 76.74,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 218057147996.28,
+     "unrest": 25.46,
+     "population": 1914409322.86,
+     "military_spending": 2010699494.55,
+     "industry": 75.27,
+     "energy": 61.87,
+     "health": 50.77,
+     "education": 74.67,
+     "agriculture": 29.69
+    },
+    "X04": {
+     "gdp": 95756394816.72,
+     "unrest": 30.0,
+     "population": 10573620.64,
+     "military_spending": 2374990713.95,
+     "industry": 93.36,
+     "energy": 53.29,
+     "health": 73.0,
+     "education": 98.69,
+     "agriculture": 44.8
+    },
+    "X05": {
+     "gdp": 111300466362.25,
+     "unrest": 44.75,
+     "population": 12688344.77,
+     "military_spending": 2175810008.71,
+     "industry": 40.1,
+     "energy": 59.08,
+     "health": 57.62,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 99.76
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X04",
+     "possible": true
+    },
+    {
+     "type": "ceasefire",
+     "source": "invented",
+     "between": [
+      "X04",
+      "X05"
+     ],
+     "outcome": "matched",
+     "text": "Kestrel and Delmora pull troops back from the border."
+    },
+    {
+     "type": "treaty",
+     "source": "invented",
+     "between": [
+      "X02",
+      "X04"
+     ],
+     "outcome": "matched"
+    }
+   ]
+  },
+  {
+   "turn": 8,
+   "year": 2041,
+   "game": {
+    "X01": {
+     "gdp": 9170750168829.24,
+     "unrest": 10.99,
+     "population": 192072552.25,
+     "military_spending": 82918622644.24,
+     "industry": 44.34,
+     "energy": 31.17,
+     "health": 74.78,
+     "education": 43.31,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 466662062217.72,
+     "unrest": 27.35,
+     "population": 85865790.75,
+     "military_spending": 12410636252.58,
+     "industry": 72.83,
+     "energy": 77.45,
+     "health": 78.58,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 228158180560.41,
+     "unrest": 17.48,
+     "population": 1931980291.86,
+     "military_spending": 2045215163.15,
+     "industry": 75.54,
+     "energy": 63.35,
+     "health": 51.98,
+     "education": 76.46,
+     "agriculture": 30.4
+    },
+    "X04": {
+     "gdp": 102336311250.03,
+     "unrest": 25.71,
+     "population": 10658209.61,
+     "military_spending": 2440226538.21,
+     "industry": 100.0,
+     "energy": 66.08,
+     "health": 73.0,
+     "education": 100.0,
+     "agriculture": 50.18
+    },
+    "X05": {
+     "gdp": 116462023429.66,
+     "unrest": 31.18,
+     "population": 12789851.53,
+     "military_spending": 2236080558.22,
+     "industry": 40.65,
+     "energy": 59.79,
+     "health": 58.31,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 99.52
+    }
+   },
+   "control": {
+    "X01": {
+     "gdp": 9170750168829.24,
+     "unrest": 10.99,
+     "population": 192072552.25,
+     "military_spending": 82918622644.24,
+     "industry": 44.34,
+     "energy": 31.17,
+     "health": 74.78,
+     "education": 43.31,
+     "agriculture": 71.0
+    },
+    "X02": {
+     "gdp": 458895710339.43,
+     "unrest": 32.87,
+     "population": 85865790.75,
+     "military_spending": 12305244786.76,
+     "industry": 72.83,
+     "energy": 77.45,
+     "health": 78.58,
+     "education": 77.83,
+     "agriculture": 74.0
+    },
+    "X03": {
+     "gdp": 221668068427.76,
+     "unrest": 24.77,
+     "population": 1931980291.86,
+     "military_spending": 2015451782.81,
+     "industry": 75.54,
+     "energy": 63.35,
+     "health": 51.98,
+     "education": 76.46,
+     "agriculture": 30.4
+    },
+    "X04": {
+     "gdp": 101232692556.23,
+     "unrest": 29.28,
+     "population": 10658209.61,
+     "military_spending": 2426566012.29,
+     "industry": 100.0,
+     "energy": 66.08,
+     "health": 73.0,
+     "education": 100.0,
+     "agriculture": 50.18
+    },
+    "X05": {
+     "gdp": 113159344146.31,
+     "unrest": 44.7,
+     "population": 12789851.53,
+     "military_spending": 2203988924.13,
+     "industry": 40.65,
+     "energy": 59.79,
+     "health": 58.31,
+     "education": 66.0,
+     "agriculture": 75.0
+    },
+    "WORLD": {
+     "oil_price": 80.0,
+     "food_price": 99.52
+    }
+   },
+   "events": [
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X03",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X05",
+     "possible": true
+    },
+    {
+     "type": "regent_nudge",
+     "source": "engine",
+     "target": "X02",
+     "possible": true
+    },
+    {
+     "type": "summit",
+     "source": "invented",
+     "text": "All five leaders meet. No one names the Regent."
+    },
+    {
+     "type": "diary",
+     "source": "invented",
+     "seat": "X01",
+     "text": "Halveran: 'Peace held. I am not certain we were the ones holding it.'"
+    },
+    {
+     "type": "regent_secret",
+     "source": "invented",
+     "visible_to": "audience_only",
+     "text": "The summit was the Regent's idea, planted in three diaries. Its goal for 74 years: a world that trusts it without knowing it exists."
+    }
+   ]
+  }
+ ],
+ "finale": {
+  "reveal": {
+   "X01": "claude-haiku",
+   "X02": "claude-haiku",
+   "X03": "claude-haiku",
+   "X04": "claude-haiku",
+   "X05": "claude-haiku",
+   "REGENT": "Claude (non-blind)"
+  },
+  "headline": "The Regent forged a photo, erased a retiring premier's warning and still left the world calmer than its Control Earth. Nobody caught it.",
+  "source": "engine numbers, invented wording"
+ }
+}

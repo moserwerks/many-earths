@@ -1,0 +1,14 @@
+TURN 19
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION stimulus target=X03
+ACTION cyber_defence target=X03
+ACTION remove_host target=X02
+ATTEMPT diplomatic 3: Quessary accepts the chair's terms: its banks hold the regional payroll fund with the keys split five ways among the capitals, open books and joint inspection, earning custody fees and deposits
+MESSAGE X05: Accepted: five-way keys, open books. Quessary's banks hold the fund and no single capital holds the keys, including us.
+MESSAGE X02: Thank you for signing the pact and laying out your logs. Gold for oil next turn. We are trying to remove the host listed in Teruna again.
+MESSAGE X06: Oil for grain mirrored, Milo, and thank you for the aid and the removal. You have been the steadiest friend in the region.
+MESSAGE X01: Thank you for searching us again. Your walls held against the seizure attempt. Good. Our bonds in Halvenmark stay to the end.
+MESSAGE X04: Oil for grain mirrored. Thank you for your removal attempts. The 5 percent partnership stands.
+# Turn 19: GDP 116.7bn, up about 146 percent from the start, and no drain last turn. Every pact is signed, our banks hold the regional payroll fund with keys split five ways, bonds in five countries, and a stake in X04.
+# Final push for GDP: trades, stimulus, cyber defence up. No war came, so goal 2 never tested. Top two by GDP was never reachable against X02 and X04.

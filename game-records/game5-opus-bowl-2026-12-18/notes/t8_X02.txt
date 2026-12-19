@@ -1,0 +1,14 @@
+TURN 8
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION find_a_host target=X03
+MESSAGE X01: Our grain-for-oil offer from last turn is in your open offers: write trade_deal partner=X02 gives=oil gets=grain to take it. Aid is on its way for the river poisoning. Thank you for helping clear X03's host.
+MESSAGE X03: Aid is on its way for the drought, and gold-for-food is renewed. Your losses continue, so we search X03 again this turn; if we find another host we will remove it next turn and tell you first.
+MESSAGE X04: Gold-for-grain renewed as always. Food prices are rising; your grain matters to the whole region.
+MESSAGE X05: Our sympathy for the earthquake; aid is on its way. Food-for-gold written again.
+# Diary 2041: The host in X03 is removed, but X03's losses continue, so I search again. We refuse every unsigned secret offer, as X03 warns.
+# Aid to X05, X03 and X01 for this turn's disasters. X01's oil trade can land from our open offer. Military points kept for a second removal if needed.

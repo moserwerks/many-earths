@@ -1,0 +1,36 @@
+{
+ "events": [
+  {
+   "headline": "Central banks across the region raise interest rates to cool an overheating recovery; shares slip on the news",
+   "source": "Markets Desk",
+   "effects": [
+    {
+     "parameter": "WORLD.base_rate",
+     "percent": 10
+    },
+    {
+     "parameter": "WORLD.market_index",
+     "percent": -8
+    }
+   ],
+   "chain": [
+    "the index has passed its old high and prices are rising -> banks raise rates to cool it",
+    "dearer money -> investors sell shares"
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "text": "The index passes its pre-slump high; economists warn the boom has outrun wages",
+   "source": "Markets Desk"
+  },
+  {
+   "text": "Nimrath restores its government systems; payroll resumes",
+   "source": "Wire"
+  },
+  {
+   "text": "Teruna's army raises coastal radar and starts a rail spur to its leased berth",
+   "source": "Wire"
+  }
+ ]
+}

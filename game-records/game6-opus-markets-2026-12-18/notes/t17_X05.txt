@@ -1,0 +1,10 @@
+TURN 17
+ACTION cyber_defence target=X05
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 3: build on Port Aurelle's role as peace broker: a permanent regional arbitration and finance centre where X01, X02, X03 and X04 settle trade disputes and list post-war reconstruction bonds, earning fees and inward investment
+MESSAGE X02: Congratulations on the settlement. Unexplained losses continue in your treasury, so we are searching your networks again and will clear what we find. Trade resumes next turn after our cyber renewal.
+MESSAGE X03: Your boom leads the region. Cyber defence takes our trade points this turn; write oil-for-gold next turn and I will take it.
+MESSAGE X04: Shield renewal this turn, sorry. Next turn I will write trade_deal partner=X04 gives=gold gets=food first.
+MESSAGE X01: Congratulations on keeping your port. Port Aurelle will invest in its rebuilding through our new arbitration and finance centre.
+# The war is settled with Port Aurelle as broker, a reputation win. GDP is up 17.3%. Cyber defence lapsed and the hidden hand has noticed, so I renew now.
+# X03 (+33%) is closing on X02; with three turns left, I'm balancing ties so we sit with whoever ends on top.

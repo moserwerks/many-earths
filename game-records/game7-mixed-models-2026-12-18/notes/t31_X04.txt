@@ -1,0 +1,20 @@
+TURN 31
+# Read: GDP 886bn, up 631 percent. Third, 162bn clear of X02. X03 at 1,395 is 509bn ahead with nine turns left. The exchange opened at the third try, in my name only; the founders have yet to show.
+# For the first time an unknown hand touched my own numbers: partners down 0.65 and about a billion off GDP. Small, but it is the hand turning to me, and its letters now work on my standing dispute with X06. I trace it, renew my guard, and keep saying everything in the open.
+# Lesson from last turn: I sent a removal team where no host was known and wasted it. Confirm first, then remove.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION trace_a_change target=X06
+ACTION find_a_host target=X07
+ACTION send_aid target=X06
+ATTEMPT military 2: Army engineers and medical corps keep the district clinics and trade schools running and train local staff to take them over, raising health and education.
+MESSAGE X01: The exchange is open at the third try, so far in my name only. Your offer to list stands, you say: list oil-for-gold this turn and it has its first founder. An unknown hand cut my partners and GDP a little last turn; I am tracing it. Oil for gold renewed.
+MESSAGE X03: The exchange is open. Varunel's food contracts as a founding listing this turn would make it real; you asked to be counted in. Trade mirrored. An unknown hand trimmed my partners and GDP last turn; has it touched you again?
+MESSAGE X06: The unsigned hand now asks me who gains from "our dispute". We have none: treaty signed, sanctions lifted, trade every turn. The books still list it; if you write "propose_treaty partner=X04" on turn 32 I will mirror it and wipe the last mark. Oil for food mirrored; aid sent.
+MESSAGE X02: Noted and repeated: you found no host in Amberlee; the headline was false. I am searching Amberlee myself this turn to settle it. An unknown hand took a little from my partners and GDP last turn. Has it touched Ostmere?
+MESSAGE X05: Oil for food held. My removal team was turned back last turn: your host was already gone. Good. Keep the guard up.
+MESSAGE X07: Glad the record reads clear to you. A false report said Ostmere found a host in your networks; it did not. I am running one routine check this turn and will publish what I find, either way.

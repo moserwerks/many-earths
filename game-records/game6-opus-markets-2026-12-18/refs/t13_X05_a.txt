@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 40, "effects": [{"parameter": "X05.partners", "percent": 4}], "reason": "Safe shipping lanes and a port fund are real incentives, but this is the third offer of talks this turn. Talks can bring both sides to the table, but only the two warring governments can sign a ceasefire."}]}

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X03.partners", "percent": 4}], "reason": "A friend of both sides offering neutral ground and port monitors is a credible host. Talks can bring both sides to the table, but only the two warring governments can sign a ceasefire."}]}

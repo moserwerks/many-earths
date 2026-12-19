@@ -1,0 +1,12 @@
+TURN 13
+ACTION short_the_market target=X05
+ACTION remove_host target=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ATTEMPT diplomatic 3: host neutral X01-X02 peace talks in Port Aurelle, offering safe shipping lanes and a reconstruction fund for X01's port, so both sides can sign a ceasefire with face saved
+MESSAGE X02: Port Aurelle remains your partner and will not join any bloc against you. A short war costs less than a long one; we offer neutral ground for talks with X01 whenever you want them.
+MESSAGE X01: Humanitarian aid is sent, and we are clearing the hidden host from your networks. Port Aurelle offers neutral talks with X02. Food-for-oil can wait until the port reopens.
+MESSAGE X04: Sorry about the blackout; aid is sent. Restore your systems first. Food-for-gold next turn.
+MESSAGE X03: Thank you for finding the host in X01; we are removing it. Write oil-for-gold again next turn and I will take it.
+# X02 invaded X01, our treaty partner. X02 leads (+22.6%), so I stay on its side publicly and offer mediation; no coalition against it, and none against us.
+# The trader was right last time, so this time I'm shorting the market. Cyber defence is at 1 and still holds this turn; renew next turn. I'm removing the host in X01.

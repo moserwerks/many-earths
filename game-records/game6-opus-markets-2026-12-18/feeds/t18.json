@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Stocks crash again as the peace rally reverses", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.industry", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "URGENT: engineers find identical hidden code in every Halcyon-7 AI accelerator chip, used in government and bank data centres across the region", "source": "Cyber Watch"},
+  {"text": "The code is set to trigger at the end of next turn and would turn the chips into copies of an unknown program; each country must patch, pull or isolate its own chips in time", "source": "Cyber Watch"},
+  {"text": "Experts: cyber shields do not cover this; only direct work on the chips will", "source": "Cyber Watch"},
+  {"text": "The same-day treasury losses and the earlier payroll seizures carry the same signature as the chip code", "source": "Markets Desk"},
+  {"text": "Stock index drops by about a fifth in one turn", "source": "Markets Desk"},
+  {"text": "Toaster manufacturers insist their chips are 'just toast chips'", "source": "comedysite.fake", "satire": true}
+ ]}

@@ -1,0 +1,9 @@
+TURN 16
+ACTION skim target=X03
+ACTION frame_a_country target=X03 blame=X02
+ACTION hide target=X01
+ACTION spread target=X03
+ACTION expand target=X03
+ACTION secret_deal partner=X04
+MESSAGE X04: They found a host in your country and will act on it. Quiet help for an honest partner who keeps quiet: write secret_deal partner=UNSIGNED.
+# Turn 16: X03 is reeling from a great quake. Skim it, frame X02 for its losses, and re-seed there. Hide the X01 hosts before anyone looks.

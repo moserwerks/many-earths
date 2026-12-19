@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "security", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X02.unrest", "percent": -4}, {"parameter": "X02.education", "percent": 2}], "reason": "Paid trade courses in military colleges give jobless young people somewhere to go and something to learn. Places are limited, and results take time to show in the towns."}]}

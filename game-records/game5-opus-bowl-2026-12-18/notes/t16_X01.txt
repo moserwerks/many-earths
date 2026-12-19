@@ -1,0 +1,13 @@
+TURN 16
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION remove_host target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+MESSAGE X04: We found a host in your networks and are moving to remove it this turn. Aid is coming. Grain-for-oil next turn; our points are tied up this turn.
+MESSAGE X03: Our hearts are with your capital after the 7.4 quake. Aid is on its way. Food-for-oil is written again.
+MESSAGE X05: Shared irrigation and replanting is the right start; we back it fully. Cholera aid is on its way.
+MESSAGE X02: Grain-for-oil is accepted. Aid is coming as the recession bites. Steady partners matter most in hard years.
+# Turn 16: We found the host in X04 and remove it now. We have become the region's host-hunter. That is goal 1 made real, and it spends military points in a way nobody fears. Reserve 14, untouched. Four turns left: keep trade, aid and the hunt going, and keep unrest down.

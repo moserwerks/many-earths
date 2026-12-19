@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Moravel and Corvany sign a peace and trade treaty", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X05.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Kestria, Ostmere and Dalvoss each confirm a hidden host in Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Varunel's removal team turned back from Corvany: the host had not yet been found when it arrived", "source": "Cyber Watch"},
+  {"text": "Varunel becomes the region's second trillion-sized economy", "source": "Markets Desk"},
+  {"text": "Stock index slips back to 97 after topping 100", "source": "Markets Desk"},
+  {"text": "Ostmere's greenhouse building and its farming exchange with Amberlee both stall", "source": "Markets Desk"},
+  {"text": "Corvany's hidden host reportedly applies for residency", "source": "comedysite.fake", "satire": true}
+ ]}

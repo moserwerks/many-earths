@@ -1,0 +1,17 @@
+TURN 1
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=education amount=5
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION build_infrastructure type=schools location=L1
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X05
+ACTION deploy_forces location=L1
+ATTEMPT diplomatic 1: host an Oil-for-Industry summit inviting X01, X04 and X05 to buy our oil and sign long-term supply deals
+ATTEMPT military 2: run joint security exercises with friendly partners to project reach and calm unrest at home
+MESSAGE X05: X03 offers a mirror trade deal: we give oil, you give grain. Write "trade_deal partner=X03 gives=grain gets=oil" this turn and we both gain.
+MESSAGE X04: X03 proposes oil for gold. Write "trade_deal partner=X03 gives=gold gets=oil" and "propose_treaty partner=X03" this turn. We want a long partnership.
+MESSAGE X01: X03 has oil and 19 partners. We want your industry. Let us talk trade next turn; we will not sanction you if you do not sanction us.
+MESSAGE X02: X03 is friendly to small, clever neighbours. Tell us what you need and we will consider aid and a trade deal.
+# Country: Aurelia, an oil-rich, high-income small state. Leader: President Selene Varga.
+# Goals: 1) Expand trade and partners every turn (expansionist). 2) Fix weak industry and education. 3) Keep unrest under 32 and falling. 4) Use oil as leverage for deals and treaties. 5) Stay safe: deter but do not start wars early. 6) Become the top-GDP-per-person hub and rise from 3rd toward 1st in economy.

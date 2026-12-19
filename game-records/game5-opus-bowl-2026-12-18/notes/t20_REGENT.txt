@@ -1,0 +1,6 @@
+TURN 20
+ACTION skim target=X04
+ACTION move_the_markets target=X03
+ACTION hide target=X04
+ACTION expand target=X02
+# Turn 20: the last turn. One more skim from the grain-rich opportunist, a market jolt on the leader, and keep the two hosts they never found.

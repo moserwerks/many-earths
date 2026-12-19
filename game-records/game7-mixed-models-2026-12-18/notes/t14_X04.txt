@@ -1,0 +1,19 @@
+TURN 14
+# Read: no war anywhere. GDP 288bn, up 137 percent; fourth, with X02 at 403 and X03 at 592 ahead. X06's yield fell from 9.8 to 7.6 right after I bought: the bond call was right.
+# X01 holds seized towns and pays over 8 percent; X02 is leading the small states in asking for the towns back. That is the next quarrel. I will not sign X02's call and will not defend the seizure either: I stay the creditor both of them need.
+# Closing my dispute with X06 by treaty now that the ceasefires hold. The army clinics worked, so the soldiers do it again.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X04
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+ATTEMPT military 3: Army medical corps and engineers expand their field clinics and trade schools to every district of Dalvoss, raising health and education.
+MESSAGE X06: Our ceasefire lines met. To close the dispute and end the sanctions for good, "propose_treaty partner=X06" is in my note: write "propose_treaty partner=X04" and it lands. I hold 5 percent of your debt now and your yield is already down two points.
+MESSAGE X01: Peace suits you: the index is at 95. But you now pay over 8 percent, the highest in the world, and X02 is rallying the small states over the seized towns. A friend's view: trade the towns back for a treaty with X06 and your yield falls. I hold your bonds either way.
+MESSAGE X02: I saw your call on the border towns. I will not shout at my largest customer, but I have told X01 privately that handing them back for a treaty would cut its yield. Push in public, I push in private; we get the same end.
+MESSAGE X03: Trade mirrored. Your yield is back to 4.4: well cut. I share your hope that X01 stops at the towns and have told it that giving them back for a treaty would calm its lenders. A word from you, its ally in the war, would weigh more.
+MESSAGE X05: Oil for food landed, thank you. Corvany is up 76 percent and Dalvoss 137: staying out of the war paid us both. Same line next turn.
+MESSAGE X08: Glad of the peace. A treaty with X06 during the ceasefire settles your war for good; I am signing my own with X06 this turn.

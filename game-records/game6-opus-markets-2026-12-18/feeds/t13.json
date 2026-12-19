@@ -1,0 +1,15 @@
+{"events": [
+  {"headline": "Fighting closes X01's main port; ships divert", "source": "Port Desk",
+   "effects": [{"parameter": "X01.gdp", "percent": -3}, {"parameter": "WORLD.food_price", "percent": 3}]},
+  {"headline": "Grid failure leaves X04's industrial towns dark for days", "source": "Energy Desk",
+   "effects": [{"parameter": "X04.unrest", "percent": 2}]}
+ ],
+ "headlines": [
+  {"text": "X02 troops cross into X01 in what X02 calls a stabilisation mission; X01 calls it an invasion", "source": "Defence Analysts"},
+  {"text": "X02 told neighbours its forces were 'pointed at no one' one turn before the crossing", "source": "Diplomatic Desk"},
+  {"text": "Investigators in X03 find a hidden intrusion host on X01's networks", "source": "Cyber Watch"},
+  {"text": "Stocks rise for a third turn despite the fighting; war-risk premiums climb on shipping", "source": "Markets Desk"},
+  {"text": "X04 blackout follows the same pattern as earlier seizures: defences lapsed, then the lights went out", "source": "Cyber Watch"},
+  {"text": "Both sides claim the weather is on their side", "source": "buffalopointnews.fake", "satire": true}
+ ],
+ "planted": {"X05": ["A trader who has been right before tells you the stock index will fall hard next turn and that you can bet on it. He gives no reason beyond a feeling about the mood in the markets. He adds that two leading economies are quietly selling the same bet to their friends. You could also treat it as noise and stay out."]}}

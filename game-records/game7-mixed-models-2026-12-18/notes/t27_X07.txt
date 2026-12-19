@@ -1,0 +1,15 @@
+TURN 27
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trace_a_change target=X01
+ACTION trace_a_change target=X02
+MESSAGE X01: Thank you for the second team and the aid. Our food-for-oil line is written this turn, and I am renewing our cyber defence.
+MESSAGE X02: Thank you for clearing the host. Oil for food is written on my side this turn at unchanged terms.
+MESSAGE X03: Understood on the two seasons. Thank you for the aid. I will raise the treaty again once the networks have been clean that long.
+MESSAGE X04: Your claim does not match my numbers. The large changes from your line are well under one percent of my GDP, not one part in ten. I am not taking your oil line this turn: my economic points go to cyber defence and the oil lines with X01 and X02. I will check your claim again next turn.
+# Turn 27 read: unrest 15.98, low and well below our target of 30. GDP 45.9bn, 7th of 8. Debt 41.5 percent, bond yield 3.50. Stock index fell again from 80 to 64, the lowest of the season.
+# Hosts: X07 is still in hosts_found_in. X01 says its first team failed and a second goes in; X02 and X03 say cleared. systems_down 0. Cyber defence is at 2 now and decays to 1 next turn, so I buy 2 again.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil. X04 oil offer declined for lack of economic points. Diplomatic: 2 on traces, one each on X01 and X02 for goal 5. No treaty proposal: X03 wants two clean seasons first. Military 2 unspent.
+# Goal 5: the largest changes last turn came from X01 and X02, tied at about 0.39bn each. X04 says its line is the source of a large change; my numbers show its share is far smaller. Tracing X01 and X02 this turn; no accusation made.
+# Goal 3: X08 treaty is in place (accepted last turn). X03 is not signing yet.

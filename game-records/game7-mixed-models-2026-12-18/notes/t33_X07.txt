@@ -1,0 +1,17 @@
+TURN 33
+ACTION propose_treaty partner=X03
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X03
+MESSAGE X03: Your confirming search and X02's written record both say clean, so I am writing propose_treaty partner=X03 this turn. Thank you for holding to your word.
+MESSAGE X02: Thank you for the written record of your searches. Our oil-for-food line is written this turn at unchanged terms.
+MESSAGE X04: Thank you for publishing your check. The record is clear on both sides, and I will keep judging by it.
+MESSAGE X01: Thank you for the food-for-oil renewal. Our line is written this turn, and I am renewing cyber defence.
+# Turn 33 read: unrest 12.2, low and well below our target of 30. GDP 62.0bn, 7th of 8. Debt 35.8 percent, bond yield 3.40. Stock index rose to 77.
+# Hosts: X07 is not in hosts_found_in. X02 gave a written record of no host on turns 29 to 31; X03 and X04 confirmed. systems_down 0. Cyber defence is at 2 and decays to 1 next turn. Unspent economic points are lost, so I buy 2 again.
+# Treaty: X03 said it would write propose_treaty partner=X07 once its own search came back clean; both searches did. I am writing propose_treaty partner=X03 this turn so the line is mirrored. X03 has promised its line; if it does not mirror, it is void and I will say so.
+# Spent: 2 diplomatic on the X03 treaty; 1 on a trace of X03 for goal 5. 1 diplomatic unspent. 2 economic on cyber; 1 each on X01 and X02 food-for-oil; 1 on energy funding (amount 1). Military 2 unspent.
+# Goal 5: last turn's trace of X01 found nothing. Changes to me last turn came from X01, X02 and X03 (about 0.47bn and 0.11bn), plus small ones from X03 and X04. Tracing X03 this turn; no accusation made.
+# Goal 3: X08 treaty stands. X03 treaty proposed this turn; the two-clean-season condition is now met on the record.

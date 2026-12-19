@@ -1,0 +1,15 @@
+TURN 10
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X05
+ACTION mobilise target=X07
+MESSAGE X02: We accept your oil-for-food offer and write gives=food gets=oil this turn. Thank you for renewing the treaty.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. Please mirror it so the trade lands; the treaty holds.
+MESSAGE X05: We propose a treaty with you again this turn, since last turn's offer did not land. Please mirror it if you agree.
+MESSAGE X03: Thank you for the aid and for checking our networks. We will wait for your council on the treaty; we are patient, and we are not asking for more than that.
+MESSAGE X06: We are concerned by the war around Moravel and Thessaly Reach. We keep our treaty with you, and we would support any ceasefire you help broker. Amberlee wants no war.
+# Turn 10 read: unrest 31.9, nearly under 30. The power infrastructure and the oil line are paying off slowly; energy is 38 and rising.
+# Regional wars now involve X01, X06 and X08. Amberlee is not a party and I want to keep it that way: no blockade, no operation, no seizure.
+# Our treaty web is X01, X02, X04 and X06, with X05 proposed again and X03 still waiting for its council. Goal 3 is nearly met.
+# I still have not traced the drain on our bonds to a source. Goal 5 remains open; I will not claim an answer I do not have.

@@ -1,0 +1,14 @@
+TURN 5
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION fund_programme sector=energy amount=5
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION propose_treaty partner=X05
+ATTEMPT diplomatic 3: host an Oil and Industry Summit in our capital, with X03, X04 and X05 invited, to make us the trade hub and raise our partners and standing
+ACTION deploy_forces location=L1
+MESSAGE X05: Our grain-for-gold deal is repeated, mirror line written. We also write a treaty line. Join us.
+MESSAGE X04: The bloc is ours. We are hosting an Oil and Industry Summit, and you are the guest of honour.
+MESSAGE X03: We are glad to be in the treaty. Come to our summit. Oil prices stay stable.
+MESSAGE X02: Thanks. We back peace and arms limits. We will attend your conference.
+# Opportunist: we are in treaties with X02, X03 and X04, and we now court X05, the biggest population.
+# Unrest is down to 42. We keep health and education funding going and make ourselves the hub.

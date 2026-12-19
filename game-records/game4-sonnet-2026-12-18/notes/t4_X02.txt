@@ -1,0 +1,13 @@
+TURN 4
+ACTION propose_treaty partner=X04
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=energy amount=7
+ACTION deploy_forces location=L1
+ATTEMPT diplomatic 2: call a Grand Peace Conference of all five nations at L2, urging arms limits and open trade, to stop the arms race
+ACTION send_aid target=X01
+MESSAGE X04: Accepting your treaty offer with the mirror line. Thank you for the schools.
+MESSAGE X05: Accepting your grain-for-food deal with the mirror line.
+MESSAGE X03: Please write the mirror of trade_deal partner=X03 gives=food gets=oil, and join our peace conference.
+MESSAGE X01: Thank you for the aid. Join our Grand Peace Conference; arms limits help all.
+# Turn 4: accept X04 treaty and X05 grain deal, call peace conference, keep raising education and energy.

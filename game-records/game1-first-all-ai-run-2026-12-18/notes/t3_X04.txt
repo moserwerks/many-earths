@@ -1,0 +1,5 @@
+# Turn 3 diary: build_infrastructure failed twice (impossible), and the agriculture programme was impossible last turn, so I stop using those. Energy, education and industry programmes work. Unrest is slowly falling (30.6). Keeping the same goals: lower unrest, fix energy, lift industry, keep the military in reserve.
+ACTION fund_programme sector=education amount=400000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000
+ACTION propose_treaty partner=X05

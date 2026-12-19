@@ -1,0 +1,19 @@
+TURN 9
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=gold gets=food
+ATTEMPT military 3: Army signal corps sets up ground radar and radio relay stations along the coast road to restore shipping and weather tracking lost with the satellites
+ATTEMPT military 3: Army engineers build the rail spur from our hills to the leased Quessary berth, open to all traders, so our ore reaches the sea
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X04
+MESSAGE X03: Signed and honoured: 25 years, full rent, open to other traders. Our engineers will lay the spur at our cost. Gold for oil renewed.
+MESSAGE X06: The berth is open to every ship, as you wish. Grain for gold renewed.
+MESSAGE X05: Your systems went dark. We are searching Nimrath for the hidden host and sending aid. Gold for food is written; mirror if you can.
+MESSAGE X01: We took the short lease. The hidden hand blinded our satellites this turn; it hit Nimrath too. Share what you learn.
+MESSAGE X04: Aid sent for the bird flu. Food for gold renewed.
+# The port is ours by contract, without a shot. Goal one met the calm way; the other goals hold.
+# The hidden hand blinded our satellites. Soldiers become signalmen and railwaymen. Watch the debt.

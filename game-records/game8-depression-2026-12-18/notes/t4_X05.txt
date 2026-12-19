@@ -1,0 +1,13 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION fund_programme sector=industry amount=3
+ACTION trace_a_change target=X01
+ATTEMPT diplomatic 1: Quietly circulate word among the capitals that Nimrath's vaults are the safest neutral custody in the region, so deposits and trade finance flow in
+MESSAGE X04: Mirror written: I give food, I get gold. Thank you. I will hold the treaty for now. Nimrath keeps its distance from formal pacts, but we remain warm friends.
+MESSAGE X01: Thank you for the grain and the aid. The Calloway flood is not ours, and I do not know whose it is. Nimrath will remember Halvenmark's kindness.
+MESSAGE X03: Thank you. I will write food-for-oil with you next turn, so please keep the mirror ready. Your oil is cheap now, so I will wait one turn for a better price.
+MESSAGE X06: Sorry about the flood. Halvenmark's crews are already with you. When Nimrath has spare food I will write. Tell me what you can give in oil or gold.
+MESSAGE X02: Thank you. Quiet banking is available whenever Teruna is ready. Send word and we will arrange it.
+# Turn 4: GDP is up 30 percent since the start and unrest is 60. X01 says the flood might be someone's work and asks whose. The Regent may be at work, so I am tracing X01's changes to me.
+# I accepted the secret deal last turn, so the unsigned patron is now in my books. I hold X03 bonds. Next I want a second bond position, in X04, to meet goal 4.
+# I decline the X04 treaty to avoid looking aligned. Neutrality is cover.

@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Varunel and Amberlee sign a treaty of peace and trade, the last open pair in Varunel's pacts", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X07.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Dalvoss opens its books to Ostmere's auditors; the first findings are partial", "source": "Diplomatic Desk"},
+  {"text": "Markets climb to 81", "source": "Markets Desk"},
+  {"text": "Kestria passes 13.2 trillion; Varunel 1.85 trillion; Dalvoss 1.25 trillion; Ostmere nears 950 billion", "source": "Markets Desk"},
+  {"text": "Ostmere's smaller greenhouse plots take root", "source": "Farm Desk"},
+  {"text": "Thessaly Reach and Dalvoss treaty lines cross again; the old dispute mark stays on the books", "source": "Diplomatic Desk"},
+  {"text": "Treaty clerks ask leaders to agree on which day of the week they will agree", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

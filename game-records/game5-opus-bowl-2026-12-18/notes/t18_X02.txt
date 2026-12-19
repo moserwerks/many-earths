@@ -1,0 +1,16 @@
+TURN 18
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X03
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION find_a_host target=X01
+MESSAGE X03: A host is listed again in X03, likely behind your $6.8B loss. This turn we try to remove it; the move targets the host only. Aid for the port explosion is on its way. Gold-for-food renewed: unbroken to the end, as you say.
+MESSAGE X01: Grain-for-oil written again this turn as you said (mirror: gives=oil gets=grain). Aid for the blizzards is on its way, and we check X01 with your blessing.
+MESSAGE X04: Gold-for-grain renewed. Thank you for keeping grain with friends in a record food year.
+MESSAGE X05: Aid is on its way for the aftershock and dam failure. Food-for-gold renewed.
+# Diary 2061: A host shows again in X03, so I use our military points to remove it and tell X03 first. X01 welcomes a check, so I search there too.
+# A cyclone costs us $5.1B, but GDP is back near 73B. Aid to X03, X05 and X01; all four trades renewed for the final years.

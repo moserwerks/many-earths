@@ -1,0 +1,16 @@
+TURN 3
+# Read: X01 signed the treaty and the oil-for-gold deal. I am now tied to the leader and selling oil to four buyers. Growth 3.3 percent while X03 and X06 slipped below their start.
+# The index fell 11 percent and X01's rating dropped to BB with debt at 84. I hold its bonds for now but watch: if its yield keeps climbing I sell before others do.
+# Next: a treaty with X03 (second place) so I sit well with both of the top two.
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=grain
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X03
+ACTION mobilise target=X04
+MESSAGE X03: Dalvoss mirrored your food-for-oil trade this turn and wrote "propose_treaty partner=X03". Write "propose_treaty partner=X04" on turn 4 and it lands. Good to hear X01 treats you well; it does the same with us.
+MESSAGE X01: Thank you, Kestria. Both deals landed. Let us renew oil-for-gold on turn 4: I will write gives=oil gets=gold, you write gives=gold gets=oil. Your yield is at 5; tell me if a second bond purchase from us would help.
+MESSAGE X05: Mirrored: oil for food this turn. Our treaty is signed. Keep sending a trade line each turn and I will match it.
+MESSAGE X07: Mirrored: oil for grain this turn. I ran out of envoys for the treaty twice; write "propose_treaty partner=X04" on turn 5 and I will write the mirror that turn.
+MESSAGE X02: Dalvoss still means its word: no force, no sanctions between us. Treaty on turn 5 if you write "propose_treaty partner=X04" then; I will mirror it.

@@ -1,0 +1,17 @@
+TURN 10
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ATTEMPT economic 2: final grain export drive through allied ports to lift GDP and trade partners
+ACTION propose_treaty partner=X01
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: Gold-for-grain and treaty accepted. Lines written.
+MESSAGE X02: Grain-for-food written. Thank you, friends to the end.
+MESSAGE X03: Oil-for-grain written on our side. Thank you for the aid.
+MESSAGE X04: We hold L2 and we hold our friends. Lift your sanctions and we can end this in peace.
+# Turn 10: final turn. Accept X01 offers, keep the three grain deals, fund health, education and industry, hold all lanes, and end strong with unrest down and GDP up.

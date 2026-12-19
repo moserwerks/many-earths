@@ -1,0 +1,12 @@
+TURN 28
+# Debt is down to 30.3 and unrest is 10.9. Cyber defence is at 1, so I am renewing it on schedule.
+# The other two points go to X04's open line and X02's oil line. X08 and X06 go unwritten this turn, and I have told them.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+MESSAGE X04: Corvany writes gives=food gets=oil, as you asked. Thank you for the team and the aid.
+MESSAGE X02: Corvany renews gives=food gets=oil. Thank you for the removal team.
+MESSAGE X08: Corvany skips the grain line this turn for cyber defence and writes it again next turn. Thank you for the mirror.
+MESSAGE X06: Corvany skips the gold line this turn and will take it up again soon.
+MESSAGE X01: Thank you for removing the host and for the aid.
+MESSAGE X03: Thank you for the team. We are grateful.

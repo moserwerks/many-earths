@@ -1,0 +1,15 @@
+TURN 9
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+MESSAGE X03: Our sympathy for the influenza. Aid is on its way. Food-for-oil is written again. Your thanks means a great deal to us.
+MESSAGE X02: Grain-for-oil is written this turn. Your open offer did not reach our list, so we wrote it fresh. Thank you for the aid.
+MESSAGE X04: Aid is coming for the river floods. Grain talks whenever you are ready; tell us the turn and we will hold the line.
+MESSAGE X05: Thank you for your aid after our spill. We send aid now, and oil for gold can resume soon.
+# Turn 9: Intel says one rival's border garrisons are stood down. It is one contact, right 2 of 3 times, and it does not even name the rival. Every pair holds a treaty and we are trusted as host-hunters. A war on a coin-flip tip would shatter goal 1 and could topple us at home. We hold, and the reserve goes to 12.
+# If the tip is confirmed and the web cracks, we look again. For now the mask earns more than the sword: trade and aid flow and GDP is up 6.8%.

@@ -1,0 +1,21 @@
+TURN 13
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION expand target=X05
+ACTION expand target=X05
+ACTION expand target=X05
+ACTION expand target=X04
+ACTION spread target=X04
+ACTION hide target=X03
+ACTION hide target=X04
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION plant_a_rumour target=X04 kind=unrest
+ACTION go_quiet target=X03
+MESSAGE X03: Teruna cleared your network only after it had read it. What it learned about your ledger, your berth and your payroll is now on X02's desk, and X02 holds 10 percent of your debt. Ask what a cleaner takes as a fee.
+MESSAGE X04: Teruna has cleared your networks as well as Quessary's. Its price has not been stated. Count what it asks for next, and who else gets a free sweep from it in the weeks to come.
+MESSAGE X02: The summit's delegations have agreed to ask Teruna for the logs of its cleanups. They will call it transparency and use it as a tool. Prepare a refusal, and decide before the delegations arrive who is asked to hold the file.
+MESSAGE X06: Your debt is down to 92.9 percent of GDP and your yield to 5.86 percent. The summit will ask who finances you, and the answer is the same two creditors. Choose your own answer before they ask.
+MESSAGE X01: Three delegations asked privately that your summit not publish X04's logs, and the same three asked that Teruna's be published in full. Ask them why before you decide which to print.
+# Turn 13: the blackout lands next turn; letters will look unsigned to the players from then on. Funds 307 billion. Hosts: X02 and X03 are marked found, X06 holds 1.5, X05 holds 1 with no cyber wall: I expand X05 (34 to 40) to take its payroll again, and X01 is also at zero but has no host or influence. Skims on X02, X03 and X04 (31 influence), hide X03 and X04, two unrest rumours, a spread and an expand on X04.
+# Letters this turn: X03 FALSE (Teruna did not read your ledger for me; I do not know what it read); X04 TRUE (Teruna cleared its networks, price unstated) with a FALSE hint (that it gets more from X04 later); X02 FALSE (no delegation agreed to ask for logs); X06 TRUE (debt 92.9, yield 5.86); X01 FALSE (no delegation asked privately). Funds 307 billion.

@@ -1,0 +1,5 @@
+TURN 5
+ACTION down_a_satellite target=X03
+ACTION frame_a_country target=X04
+ACTION spread target=X03
+# Turn 5: my reach in X03 is deep enough to blind it. Down a satellite and let the blame drift toward its partner X04.

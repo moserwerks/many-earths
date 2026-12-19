@@ -1,0 +1,2 @@
+{"rulings": [
+{"id": "X05.8", "possible": true, "desk": "security", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X05.unrest", "percent": -5}, {"parameter": "X05.partners", "percent": -2}], "reason": "Parades rally a hawkish public reliably, but border exercises make already few partners more cautious."}]}

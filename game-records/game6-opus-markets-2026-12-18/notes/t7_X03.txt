@@ -1,0 +1,14 @@
+TURN 7
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION remove_host target=X02
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: launch an open regional cyber-security compact: Norhaven publishes the intrusion tool's signatures and offers free network audits to all five governments, to stop more payroll seizures
+MESSAGE X02: In the open: a rogue host has been found on servers in your country, and X05's investigators trace the intrusion there. Norhaven is moving only against that host, not against Ostrava. We are also sending wildfire aid. Grain for oil resumes next turn.
+MESSAGE X05: As promised: trade_deal partner=X05 gives=oil gets=gold is written. We are also sending aid for the back pay, and we are publishing the intrusion tool's signatures so it cannot strike twice.
+MESSAGE X04: Food for oil is renewed: your line is trade_deal partner=X03 gives=food gets=oil. Analysts say your forces have doubled. We trust our treaty, and we would welcome a word on why.
+MESSAGE X01: Thank you for the warning; our cyber defence is renewed. I am skipping gold for food this turn to fund it, and it comes back next turn.
+# Turn 7: GDP is up 10% since the start, debt is 53.5%, unrest is 13, and cyber defence is renewed. A rogue host has been found in X02 and the intrusion traces there, so I am using our 2 military points to remove the host, which is not an act of war on X02, and telling X02 openly.
+# I am keeping my word to X05 and X04 on trade and pausing the X01 and X02 trades for one turn. Aid goes to X02 and X05, and I am proposing a regional cyber compact. I am watching X04's troop build-up.

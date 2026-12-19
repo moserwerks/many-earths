@@ -1,0 +1,13 @@
+TURN 19
+ACTION reduce_regent_influence target=X01
+ACTION find_a_host target=X06
+ACTION find_a_host target=X04
+ACTION find_a_host target=X05
+ATTEMPT military 2: send unarmed Halvenmark army inspectors, with our free press, to Teruna's depots and arsenals at Teruna's invitation, and publish exactly what they find, to settle the banned-weapons story either way
+MESSAGE X02: We accept your invitation: our inspectors go to your depots this turn and we will print what they find, good or bad. Thank you for signing the pact and laying your logs before all six.
+MESSAGE X06: We removed the host in the Isles last turn and it landed. We search again in case a new one spread. The roster should be public; I will press the chair to publish it.
+MESSAGE X05: Nora, the seizure attempts on both our payrolls failed against our walls. Good. Please publish the watch roster so the Isles can sign. Grain-for-food whenever you can.
+MESSAGE X04: Thank you for mirroring. We search Vellacor once more this turn, openly, as with everyone.
+MESSAGE X03: Thank you. Our searches found no host in Quessary or Teruna last turn. Good news, at last.
+# An unsigned letter warned our payroll would stop; the attempt came and failed against our wall. My trace names the hand behind our unrest change only as UNSIGNED. Cutting its influence in our country now.
+# A "Warden" says it will count our own networks. I welcome any honest count, of us as of anyone. Inspecting Teruna's depots at its invitation. GDP up 117 percent; unrest 39.

@@ -1,0 +1,15 @@
+TURN 15
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT diplomatic 2: open the X01-X05 border valley commission in our capital with X03, with shared surveys and a joint farm-rebuilding plan for the war-scarred valleys, to lock in the peace and restore trade
+MESSAGE X01: Congratulations on the peace treaty and on pulling back from the border. The valley commission opens this turn. Aid for the floods is on its way; grain-for-oil renewed.
+MESSAGE X05: Congratulations on the peace treaty. Food-for-gold continues every turn. The valley commission opens this turn, with farm rebuilding for the border valleys.
+MESSAGE X03: The war is settled; thank you, partner. Aid for the dam repairs is on its way and gold-for-food is renewed. We open the valley commission together this turn.
+MESSAGE X04: Our sympathy for the southern quake; aid is on its way. Gold-for-grain renewed. Your satellite loss turned up no host in our search, but tell us of any unexplained losses.
+# Diary 2055: The X01-X05 war is formally settled, and we resumed food to X05 as promised. I open the valley commission with X03 to lock in the peace.
+# A property bubble costs us $11.2B at home, but GDP is still up 57%. All four trades renewed and aid to X04, X01 and X03.

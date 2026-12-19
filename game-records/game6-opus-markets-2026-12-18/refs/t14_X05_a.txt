@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.3", "possible": true, "desk": "trade", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X05.gdp", "percent": 3}, {"parameter": "X05.energy", "percent": 2}], "reason": "When insurers shun one country's ports, ships look for the nearest insured neutral harbour, and a fuel-rich port is well placed to catch them."}]}

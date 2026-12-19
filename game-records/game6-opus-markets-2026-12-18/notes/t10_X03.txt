@@ -1,0 +1,14 @@
+TURN 10
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=oil gets=gold
+ACTION reduce_regent_influence target=X03
+ACTION trace_a_change target=X02
+ACTION send_aid target=X05
+ATTEMPT diplomatic 1: answer the leaked bribery story by opening all ministers' accounts and contracts to an independent public audit, publishing the results in full, to restore trust at home and abroad
+MESSAGE X01: As promised, gold for food is written: your line is trade_deal partner=X03 gives=food gets=gold.
+MESSAGE X05: As promised, oil for gold is written: your line is trade_deal partner=X03 gives=gold gets=oil. We are sending aid for the bridges.
+MESSAGE X02: Norhaven gladly co-leads the cyber task force. We removed a second host on your servers last turn. We lost GDP to an unknown hand ourselves, so I am cleaning our own house this turn. Grain for oil returns next turn.
+MESSAGE X04: Thank you for the heatwave aid. Yes to more food: next turn I will write gives=oil gets=food again. This turn I am spending on rooting out a hidden hand at home.
+MESSAGE X01: A bribery story about Norhaven's leaders appeared this turn. We think it is planted, and we are opening our books to a public audit so you can judge for yourselves.
+# Turn 10: an unknown hand took 448M of GDP and some partners from us, and a bribery story about our leaders has appeared. The whisper about what is already inside fits, so I am cutting Regent influence at home and tracing the hand.
+# Debt is 49%, unrest is 13, and cyber defence is at 2. I am keeping my promises to X01 and X05, telling X02 and X04 their trades return next turn, sending flood aid to X05, and meeting the bribery smear with a public audit.

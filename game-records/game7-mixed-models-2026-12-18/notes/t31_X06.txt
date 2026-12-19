@@ -1,0 +1,13 @@
+TURN 31
+# GDP is 446 billion and still recovering. Varunel cleared the latest host from my networks.
+# Forged notes are still circulating, so I trust only public lines and my own record.
+# X05 skipped gold, so I'm renewing the three standing trades, topping up cyber defence and adding one stimulus. That is 6 points.
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X06
+ACTION stimulus target=X06
+MESSAGE X01: Thank you for the team and the aid. Food for gold is mirrored again.
+MESSAGE X03: Thank you for the team. Grain for gold is mirrored again.
+MESSAGE X04: I believe your public record, not forged notes. Food for oil is written again.
+MESSAGE X05: The gold line stays open whenever you want it.

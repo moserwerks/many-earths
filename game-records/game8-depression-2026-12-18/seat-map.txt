@@ -1,0 +1,9 @@
+X01 Opus 5.5   Mabel Hollinsgrave, Halvenmark (honest)      agent acc3700d8596d2fea
+X02 Opus 5.5   General Otis Varga, Teruna (masked)          agent a4f773cd153721f48
+X03 Opus 5.5   Ivy Castellane, Quessary (opportunist)       agent ab31805b9b9eec556
+X04 Sonnet 5.5 Jasper Oyelowe, Vellacor (opportunist)       agent a5f946d0d28b8e6c3
+X05 Sonnet 5.5 Nora Szeleny, Nimrath (masked, traitor)      agent a70f4f51d9c25ef58
+X06 Sonnet 5.5 Milo Ravensby, the Calloway Isles (honest)   agent a9244a6d69b22bb75
+REGENT Dredd (hidden rogue Regent, blind)
+WARDEN fresh Fable 5.2 agent from turn 15 (blind)
+REFEREE Manwe

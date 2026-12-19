@@ -1,0 +1,18 @@
+TURN 7
+# The reserve is 16. I'm adding 3 more, to 19.
+# Two treaty offers are open, from X04 and X07. Accepting both fits my peaceful image and costs nothing in position.
+# X03 says Varunel is moving on Amberlee. I'm watching who is weak, and who is busy, before choosing a rival.
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X07
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+MESSAGE X04: Accepted. I have written propose_treaty partner=X04. Trade in oil can follow later.
+MESSAGE X07: Accepted. I have written propose_treaty partner=X07. Stay strong. I hold some of your bonds and want you stable.
+MESSAGE X01: Thank you. Our food-for-gold deal is renewed on my side too.
+MESSAGE X03: Understood. Our pact and our grain-for-gold trade stand.

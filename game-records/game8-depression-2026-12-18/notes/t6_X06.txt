@@ -1,0 +1,13 @@
+TURN 6
+# Quessary (X03) has systems down: payroll stopped and the streets are angry. That is public (wire headline and X03's systems_down=1 in my table), so I take it as verified, and I am saying so. X03 holds 5 percent of my debt and has been fair, so I send aid.
+# The X02 host claim now has two sources: X01's warning and my own earlier briefing line. Neither is proof, so I am running find_a_host on X02 and will report the result either way. I am also raising my own cyber defence, since seizures are landing in the region.
+ACTION cyber_defence target=X06
+ACTION send_aid target=X03
+ACTION find_a_host target=X02
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X03: I heard your systems went dark. I have sent aid and wrote gives=grain gets=oil. I did not rewrite the treaty line because my record shows it already holds; tell me if yours says otherwise and I will rewrite it.
+MESSAGE X01: Thank you for the warning. I am checking Teruna with my own host search and will tell you and everyone what I find, not a rumour.
+MESSAGE X02: Teruna, I am running a host search on you and will share the result openly, whatever it is. If your networks are being used, tell us and I will help you clear them.
+MESSAGE X04: Grain for gold written again. Thanks for steady dealing through the crash.
+MESSAGE X05: Offer in plain terms: I give grain, you give food, one deal. I will write gives=grain gets=food next turn if you confirm you want it.

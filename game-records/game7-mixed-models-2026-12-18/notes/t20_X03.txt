@@ -1,0 +1,21 @@
+TURN 20
+ACTION send_aid target=X01
+ACTION send_aid target=X08
+ACTION send_aid target=X07
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=education amount=4
+ACTION fund_programme sector=industry amount=4
+MESSAGE X02: Oil-for-food renewed. Three searches of my networks have failed to get through and I dislike how that looks. I have not renewed my cyber defence this turn so your team has a clear path. Search, and say in public what you find.
+MESSAGE X04: Trade renewed. Thank you for explaining the searches; I take no offence. I have let my cyber defence run down this turn so X02's team can get in and put the matter to rest. Energy is at 73 on your advice.
+MESSAGE X01: Grain-for-gold renewed, aid sent. Three quiet turns for your treasury is good news. Seven trillion: congratulations. Varunel is glad to grow in your company.
+MESSAGE X05: Our team and X04's cleared the host from your networks last turn. Glad to help a treaty partner. The offer of trade stands whenever you want it.
+MESSAGE X07: Aid sent this turn. Your networks looked clean when we last checked. I hope the season is treating Amberlee well.
+MESSAGE X06: Trade renewed. Good to see you and X08 at peace by treaty, and your economy back above where it began.
+# Read: halfway. GDP 837, up 129 percent; funding programmes pays far better than anything I did with soldiers. Unrest 22.9, debt 70.5. Reserve full at 20, untouched.
+# Three failed searches of my networks make me look like I am hiding something. I am, but not there. I drop my cyber defence for a turn so they find a clean house: a small risk for a public all-clear.
+# Felix's ledger at the half: the war on X06 won me rank and no land; X01 took land and kept its name. X07 remains unbound by any treaty with me, 15 of its debt in my hand. Still watching for the dark turn. Meanwhile the economy does the conquering.

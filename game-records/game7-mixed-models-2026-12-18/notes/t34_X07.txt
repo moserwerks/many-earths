@@ -1,0 +1,17 @@
+TURN 34
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION propose_treaty partner=X04
+ACTION trace_a_change target=X01
+MESSAGE X03: Thank you. Our treaty is signed on the record, and the second clean season is done. I will keep to the terms.
+MESSAGE X04: Accepting your oil line this turn: gives=food gets=oil is written, and I have proposed a treaty with you as well. Thank you for publishing your check.
+MESSAGE X01: Thank you for the food-for-oil renewal. Our line is written this turn, and I am keeping cyber defence up.
+MESSAGE X02: Thank you for the written record and the oil-for-food renewal. Our line is written this turn at unchanged terms.
+# Turn 34 read: unrest 11.4, low and well below our target of 30. GDP 66.0bn, 7th of 8. Debt 35.4 percent, bond yield 3.37. Stock index climbed to 81.
+# Hosts: X07 is not in hosts_found_in. X04 now holds the host listing. systems_down 0. Cyber defence is at 2 and decays to 1 next turn. Unspent economic points are lost, so I buy 2 again.
+# Treaty: my propose_treaty partner=X03 last turn was automatic, and this turn's headline says Varunel and Amberlee signed a treaty of peace and trade. The X03 treaty is in place; I am not re-proposing it.
+# Spent: 2 economic on cyber; 1 each on X01, X02 and X04 food-for-oil (X04 offer accepted). All 5 economic points used. 2 diplomatic on a treaty proposal to X04; 1 on a trace of X01. 1 diplomatic unspent. Military 2 unspent.
+# Goal 5: last turn's trace of X03 found a delayed change in X07.gdp, with X07.gdp as the one step back. No named actor. Changes to me last turn came from X01 and X02 (about 0.50bn each), with smaller ones from X03 and X04. Tracing X01 this turn; no accusation made.
+# Goal 3: treaties stand with X08 and now X03. X04 has been proposed a treaty this turn; X02 and X01 remain on trade lines.

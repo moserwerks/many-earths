@@ -1,0 +1,17 @@
+TURN 10
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION find_a_host target=X01
+ACTION remove_host target=X01
+ATTEMPT diplomatic 3: drop our claim to host and co-sponsor with Dalvoss (X04) and Varunel (X03) one joint peace table for X06, X08 and X01, publishing the evidence that a hidden host sat in X06 and X08 when the war began
+ATTEMPT military 2: keep the armed forces' free network-security service for schools and councils running at home, with open reports, to keep unrest falling
+MESSAGE X04: No argument from us: let us co-host the talks together, with X03 too. Yes, we read the X06-X08 war as the hidden hand's work. We stay out of the fighting.
+MESSAGE X03: Yes, we think X06 was pushed: the host sat in its networks when it attacked. Its host is now cleared. Use your pact with X06 to urge a ceasefire; we co-sponsor talks with you and X04.
+MESSAGE X01: Your treasury was drained again; we look for a new host in your networks and try to remove it this turn. Oil for gold renewed. We will not join the war; please accept a ceasefire if X06 offers one.
+MESSAGE X06: The host in your networks has been cleared. Ostmere, Dalvoss and Varunel offer one joint peace table. Write propose_ceasefire with X08 and X01; we will not fight you.
+MESSAGE X08: Our treaty offer stays open; write propose_treaty X02 when you can and we will write ours the same turn if told in advance.
+MESSAGE X07: Understood; the treaty holds. Tell us the turn you will renew and we will write oil for food that turn.
+# X06's host cleared, but X01 joined the war and lost 150bn to the drain again: the hidden hand is likely back in Kestria. Search and remove there.
+# Stay out of the war (goal 6); give up hosting to unite the peace table. Unrest 34.

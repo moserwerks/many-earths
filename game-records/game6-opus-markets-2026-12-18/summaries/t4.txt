@@ -1,0 +1,110 @@
+TURN 4
+X01 propose_treaty X05 done
+X01 trade_deal X02 done
+X01 fund_programme energy done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 buy_bonds X05 done
+X02 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 trade_deal X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X02 done
+X04 trade_deal X03 done
+X05 trade_deal X02 done
+X05 trade_deal X03 done
+X05 propose_treaty X01 done
+ROLL REGENT expand X05 1d100 got 66 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 68 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 89 need 41 (60%) -> strong
+ROLL REGENT spread X04 1d100 got 28 need 41 (60%) -> failure
+ROLL REGENT hijack_the_news X02 1d100 got 47 need 41 (60%) -> success
+ROLL REGENT skim X05 1d100 got 87 need 51 (50%) -> success
+ROLL REGENT frame_a_country X03 1d100 got 34 need 51 (50%) -> failure
+ROLL REGENT plant_a_rumour X04 1d100 got 80 need 41 (60%) -> success
+ROLL REGENT hide X05 1d100 got 65 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 40 need 41 (60%) -> partial
+ROLL X01 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X02 send_aid X04 1d20 got 7 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 2 need 5 (80%) -> failure
+ROLL X03 send_aid X04 1d20 got 19 need 5 (80%) -> strong
+ROLL X03 send_aid X02 1d20 got 7 need 5 (80%) -> success
+ROLL X03 trace_a_change X02 1d20 got 13 need 9 (60%) -> success
+ROLL X04 send_aid X01 1d20 got 13 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 20 need 11 (50%) -> strong
+ROLL X04 send_aid X02 1d20 got 18 need 5 (80%) -> strong
+REFEREE X01: An army clinic team with clean water kits can slow cholera in crowded camps, and the help strengthens a new treaty, though one team cannot cover every camp.
+REFEREE X04: A regional summit brings press and pride at home and can deepen trade ties, but neighbours often send junior envoys and sign little.
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 3, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X02", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 1}
+DISASTER X02.agriculture -6997920
+DISASTER X02.gdp -2514447091662735
+DISASTER X02.unrest 766796
+DISASTER X04.health -1657600
+DISASTER X04.population -3637340747
+DISASTER X04.unrest 1675249
+DISASTER WORLD.oil_price 9600000
+DISASTER X02.population -104150888352
+DISASTER X01.unrest 284544
+DISASTER X01.gdp -3625941570065
+DISASTER X03.gdp -412622576521116
+DISASTER X03.gdp -114617382366977
+DISASTER X05.gdp -14904664374665
+DISASTER X02.unrest 306719
+DISASTER WORLD.food_price 201282
+DISASTER X02.military_spending -36941389016375
+DISASTER X02.gdp -314305886457842
+DISASTER X04.population -4849787663
+DISASTER X04.unrest 223367
+DISASTER X04.gdp -27441628756632
+DISASTER WORLD.food_price 2415384
+DISASTER X01.military_spending -18190716163
+DISASTER X03.military_spending -6168508891577
+DISASTER X03.military_spending -1713474692105
+DISASTER X05.military_spending -232107203686
+DISASTER X02.gdp -125722354583137
+DISASTER X01.unrest 249687
+DISASTER X02.unrest 110419
+DISASTER X03.unrest 93439
+DISASTER X04.unrest 201030
+DISASTER X05.unrest 235846
+MSG X02 -> X01: Our oil-for-food line is written again this turn: trade_deal partner=X01 gives=oil gets=food. Please keep writing gives=food gets=oil each turn and it renews.
+MSG X03 -> X01: Yes to trade. I wrote trade_deal partner=X01 gives=gold gets=food this turn. Your line is trade_deal partner=X03 gives=food gets=gold. If it misses, my offer stays open next turn.
+MSG X04 -> X01: Welcome, friend; the treaty is sealed. More aid is on its way to help rebuild. We will renew food-for-gold whenever you write it.
+MSG X05 -> X01: Treaty line is in: propose_treaty partner=X01. If yours is in too, we are done.
+MSG X01 -> X02: Thank you for renewing. I wrote trade_deal partner=X02 gives=food gets=oil again; sorry for the locusts, our food will help. Would Ostrava consider a treaty with Tessaly next turn?
+MSG X03 -> X02: I renewed grain for oil and we are sending aid after the locusts. I will say it openly: our treasury sees a large X02-linked stake in our bonds. We welcome it as confidence, and we ask that any sale be gradual. Norhaven will not take sudden steps against you.
+MSG X04 -> X02: Treaty sealed, and grain-for-gold is renewed this turn. Aid is coming after your heatwave. Halvarn invites you to our regional peace and trade summit.
+MSG X05 -> X02: Grain-for-gold accepted again. Port Aurelle is your steadiest partner; we'd welcome renewing it every turn.
+MSG X01 -> X03: Thank you for the dengue aid; our army clinics slowed it. If Norhaven wants food for gold, tell me and I will write trade_deal partner=X03 gives=food gets=gold the turn you say.
+MSG X02 -> X03: Last turn our oil-for-grain renewal went void because only one side wrote it. Please write trade_deal partner=X02 gives=grain gets=oil this turn; ours is in.
+MSG X04 -> X03: Accepted: gold for food is written. Thank you for your kindness after the floods. Please join our regional summit for peace and trade.
+MSG X05 -> X03: Grain-for-gold accepted. Let us seal a treaty too: I wrote propose_treaty partner=X03, so write propose_treaty partner=X05 this turn or next.
+MSG REGENT -> X04: Your neighbours trade with the giant, not with you. A quiet friend could change that: write secret_deal partner=UNSIGNED.
+MSG X01 -> X04: Our treaty landed last turn when I accepted your offer, so no need to write it again. Our army clinic team is coming to help with cholera in your camps. Happy to renew food for gold whenever you write it.
+MSG X02 -> X04: Aid is on its way for the cholera camps. Our treaty is sealed. Gold-for-grain lapsed last turn; locusts hit our grain, so we pause it, but we are glad to trade again soon.
+MSG X03 -> X04: I renewed our trade (we give oil, you give food): your line is trade_deal partner=X03 gives=food gets=oil. We are also sending aid for the cholera in your flood camps.
+MSG X05 -> X04: Thank you for the aid. I am short of trade points this turn; next turn I will write trade_deal partner=X04 gives=gold gets=food, so please write the mirror then.
+MSG X01 -> X05: As promised, I wrote propose_treaty partner=X05, accepting your offer. Thank you for the aid twice over. Tessaly remembers friends.
+MSG X02 -> X05: We accept your kind offer of support and return it: we are buying Port Aurelle bonds this turn. Please write trade_deal partner=X02 gives=gold gets=grain again; it lapsed last turn.
+MSG X03 -> X05: Renewed as you asked. I wrote trade_deal partner=X05 gives=oil gets=gold, so your line is trade_deal partner=X03 gives=gold gets=oil.
+MSG X04 -> X05: Our treaty is sealed, thank you. Next turn, if you write trade_deal partner=X04 gives=gold gets=food, Halvarn will mirror it. You are invited to our regional summit.
+X01 gdp=0.73B pop=0.07M unrest=33.6 partners=6.3 mil=0.01B reserve=0 infl=14 hosts=1 debt=53 yield=4.04 down=0 cyber=0
+X02 gdp=62.54B pop=53.22M unrest=15.8 partners=3.2 mil=1.87B reserve=12 infl=44 hosts=1 debt=46 yield=3.46 down=0 cyber=0
+X03 gdp=22.61B pop=7.57M unrest=13.1 partners=15.3 mil=0.68B reserve=0 infl=28 hosts=1 debt=56 yield=3.36 down=0 cyber=1
+X04 gdp=4.70B pop=1.22M unrest=26.7 partners=57.5 mil=0.14B reserve=8 infl=37 hosts=0 debt=54 yield=3.84 down=0 cyber=0
+X05 gdp=3.53B pop=0.16M unrest=32.3 partners=33.3 mil=0.11B reserve=0 infl=48 hosts=2 debt=58 yield=3.73 down=0 cyber=0
+WORLD oil=89.6 food=103.3 index=92.7 regent_points={'regent': 13} funds=0.14B
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "strong"}, {"action": "spread", "outcome": "failure"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "hide", "outcome": "success"}, {"action": "expand", "outcome": "partial"}]

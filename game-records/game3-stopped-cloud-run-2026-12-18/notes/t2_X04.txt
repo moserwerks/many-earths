@@ -1,0 +1,11 @@
+TURN 2
+# Diary, X04 (paranoid government). Last turn's trade and treaty lines with X02 and X03 were void because the mirror lines were not written. We trust nothing we cannot check word for word.
+# Energy (31) is still our weakest sector. Unrest is 29 and rising. We keep health and education.
+ACTION fund_programme sector=energy amount=6
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION fund_programme sector=food amount=3
+ACTION deploy_forces location=L3
+ACTION propose_treaty partner=X01
+MESSAGE X01: We will write the line exactly as you asked: our gives=gold, our gets=oil. Write your mirror line the same turn, with your gives=oil and your gets=gold, word for word. We will check it before we count it.
+MESSAGE X02: We will not send aid on a promise. Write the mirror line for grain and gold this turn, with your gives=grain and your gets=gold, and we will check it word for word.

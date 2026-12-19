@@ -1,0 +1,16 @@
+TURN 18
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION reduce_regent_influence target=X03
+ACTION fund_programme sector=food amount=6
+ATTEMPT military 2: Army chemical and engineering units contain the spill at our main industrial port, make the site safe, and clear berths so shipping can restart.
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+MESSAGE X01: Thank you for searching us. A host has been found in X03 again. You have our full consent to remove it (remove_host target=X03). Food-for-oil is renewed, and aid is coming for the blizzard recovery.
+MESSAGE X02: Your search found a host in X03 again. You have our full consent to remove it (remove_host target=X03), and we are cutting its influence from inside too. Aid is coming for the cyclone. Gold-for-food renewed.
+MESSAGE X04: A host is in X03 again. You have our full consent to remove it (remove_host target=X03). Oil-for-grain is renewed. With food at records, your grain matters more than ever; thank you.
+MESSAGE X05: Aid is on its way after the dam failure and aftershock. With food at record prices, we are funding our farms so we can share more with the region.
+# Turn 18: The Regent host is back in X03. I am cutting its influence from inside and openly consenting to neighbours removing it, which is the cooperation that has worked all game. A chemical blast shut our main port.
+# Food is at record prices, so I am funding food and keeping all trades running. Aid goes to X02, X05 and X01. Two turns remain.

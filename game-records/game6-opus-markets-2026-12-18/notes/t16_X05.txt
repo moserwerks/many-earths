@@ -1,0 +1,12 @@
+TURN 16
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION send_aid target=X02
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: hold the Port Aurelle peace conference to turn the X01-X02 ceasefire into a signed settlement: observers stay, X02 funds X01's port repair, and both get shipping lanes guaranteed by Port Aurelle
+MESSAGE X02: The ceasefire holds, which was wise. To settle it for good, write propose_treaty partner=X01 this turn; the conference is ready. Grain-for-gold written, and aid is sent for the border camps.
+MESSAGE X01: The ceasefire holds. To make it permanent, write propose_treaty partner=X02 this turn; X02 is being asked to do the same. Food-for-oil whenever the port reopens.
+MESSAGE X03: Oil-for-gold written again. Aid is sent for the floods. Your growth is the region's best; Port Aurelle wants to deepen ties.
+MESSAGE X04: The ceasefire landed, thank you for pushing. Write food-for-gold this turn and it stays open for me to accept next turn.
+# The ceasefire held and Port Aurelle gets credit as broker. GDP is up 7.7% since the start. X03 is the fastest grower (+22.8%) and X02 is slipping (+12.7%, BB rating, coup rumours), so I'm tilting toward X03 while staying cordial with X02.
+# Cyber defence is at 1; renew next turn.

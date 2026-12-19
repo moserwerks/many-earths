@@ -1,0 +1,11 @@
+TURN 14
+ACTION propose_ceasefire opponent=X02
+ACTION fund_programme sector=defence amount=3
+ACTION stimulus target=X01
+ATTEMPT military 2: Tessaly's defence force and port workers fortify and hold the main port district, the land X02 says it wants, with barriers, mined approaches at sea and civil defence, so no seizure can land
+MESSAGE X02: Tessaly will not give up its port. I have written propose_ceasefire opponent=X02 again; write propose_ceasefire opponent=X01 and pull back, then a treaty settles it and food-for-oil resumes. Our door stays open.
+MESSAGE X03: Thank you for removing the host. Ceasefire is written again. Words have not moved X02; please impose_sanctions on X02 this turn so the cost of war is real. Gold for food resumes the turn after a ceasefire lands.
+MESSAGE X04: Thank you for the aid and health help. Ceasefire is written again. X02 now openly demands our port district; please impose_sanctions on X02 this turn so it signs.
+MESSAGE X05: Thank you for clearing the host and offering talks. We accept neutral talks in Port Aurelle. Please impose_sanctions on X02 too: talk alone has not stopped the fighting.
+# War at intensity 3: X02 can now try to seize land and openly wants our port. GDP 661m, unrest 48, yield 6.4. Host removed by X03 and X05; cyber defence 2.
+# Ceasefire offered again; funding defence, stimulus to hold up GDP, fortify the port. Asking all three partners for sanctions. Will not cede land.

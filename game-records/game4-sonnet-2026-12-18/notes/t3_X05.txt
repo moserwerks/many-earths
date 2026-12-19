@@ -1,0 +1,17 @@
+TURN 3
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=clinics location=L2
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L3
+ATTEMPT military 1: public show of readiness on the L2 lanes, warning any rival fleet that Karvalen answers pressure with pressure
+ACTION propose_treaty partner=X03
+MESSAGE X01: We accept your oil-for-grain offer: we wrote trade_deal gives=grain gets=oil. Done when your note matches.
+MESSAGE X02: We wrote trade_deal partner=X02 gives=grain gets=food. Write the mirror (gives=food gets=grain) this turn.
+MESSAGE X03: Thank you for the health friendship. Please write propose_treaty partner=X05 this turn so our treaty stands.
+MESSAGE X04: Our treaty stands, and so do our forces at L2. Keep your fleet off our lanes and we keep the peace.
+# Turn 3: accept X01's open offer, open a grain-for-food deal with X02, keep funding health and education to cut unrest, hold forces at all three places, and retry the X03 treaty.

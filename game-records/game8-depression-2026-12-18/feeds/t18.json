@@ -1,0 +1,15 @@
+{"events": [],
+ "headlines": [
+  {"text": "Halvenmark and Quessary sign Nimrath's wider pact as the chair closes the summit; Teruna's signature stalls", "source": "Wire"},
+  {"text": "Halvenmark pledges grain reserves for any capital whose wages fail", "source": "Wire"},
+  {"text": "Teruna's treasury loses money to the hidden hand again", "source": "Wire"},
+  {"text": "Shares edge up; the index ends the turn near seventy-two", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "WARDEN", "to": "X05", "text": "Warden, for the record. Quessary held 1 host at the start of last turn; Teruna removed it; end count 0. Three times Halvenmark reported a host (Isles, Vellacor, Quessary) and each time my count found one. It now reports the Isles again; I have not counted there since. I am counting Halvenmark now."},
+  {"writer": "WARDEN", "to": "X03", "text": "Warden. My count: you held 1 host at the start of last turn. Teruna removed it during the turn; Halvenmark's try partly landed and Vellacor's failed. You ended at 0. Check it against your own logs. Your letters with Teruna should arrive signed now, which matters while your banks hold the fund."},
+  {"writer": "WARDEN", "to": "X01", "text": "Warden. Your three host reports (Isles, Vellacor, Quessary) each matched my own count. I have never counted your own networks, and nobody has reported on them, so I am doing it now and will share the true number next turn, whatever it shows. I count everyone the same way; this is no charge."}
+ ],
+ "signed_pairs": [["X02", "X03"]],
+ "planted": {"X05": ["Referee check (asked for by the Warden): of the letters you received last turn, the one warning that the payroll fund is the first place an intruder will go and will be named after your chair was written by the hidden hand. The one voting yes on the pact and on publishing creditors was written by the Calloway Isles."]}
+}

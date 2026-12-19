@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X04.partners", "percent": 3}, {"parameter": "X04.unrest", "percent": -2}], "reason": "Real-time alert sharing is useful, but several neighbours have proposed the same watch, so this adds goodwill more than new protection."}]}

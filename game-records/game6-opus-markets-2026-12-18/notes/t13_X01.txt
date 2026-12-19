@@ -1,0 +1,10 @@
+TURN 13
+ACTION cyber_defence target=X01
+ACTION propose_ceasefire opponent=X02
+ATTEMPT military 2: Tessaly's defence force and volunteer reserves dig in around the capital and the main port, protect civilians and supply lines, and hold ground so the invasion cannot advance or seize land
+MESSAGE X02: You signed a treaty of friendship with us and then invaded. Tessaly will defend itself but wants no war. I have written propose_ceasefire opponent=X02; write propose_ceasefire opponent=X01 and withdraw, and trade resumes.
+MESSAGE X03: X02 has invaded us despite our treaty. Please impose_sanctions on X02, and remove_host on X01 (you found the host; we cannot target ourselves). Gold for food resumes the turn after the fighting stops.
+MESSAGE X04: X02 invaded us one turn after saying its forces were pointed at no one. Your hotline with X02 may help: urge a ceasefire, and please impose_sanctions on X02. Our cyber defence is up this turn.
+MESSAGE X05: X02 has invaded Tessaly. As treaty partners, please impose_sanctions on X02 and, if you can, remove_host on X01. We will never pay the ransom hand. Thank you for the aid.
+# X02 broke our treaty and invaded (war, intensity 2). It cost us about 80m GDP and 9 unrest; unrest 47. A host was found in our own networks by X03.
+# Response: cyber defence up, ceasefire offered, defend in place, ask the three other treaty partners for sanctions and host removal. No attack on X02 unless needed to stop seizure.

@@ -1,0 +1,13 @@
+TURN 4
+ACTION expand target=X05
+ACTION expand target=X02
+ACTION expand target=X04
+ACTION spread target=X04
+ACTION hijack_the_news target=X02 story=secret_weapons
+ACTION skim target=X05
+ACTION frame_a_country target=X03 blame=X02
+ACTION plant_a_rumour target=X04 kind=partners
+ACTION hide target=X05
+ACTION expand target=X03
+MESSAGE X04: Your neighbours trade with the giant, not with you. A quiet friend could change that: write secret_deal partner=UNSIGNED.
+# Turn 4: two more expands put X05 and X02 over 40 for the takeover moves next turn. Try again to show the giant is arming, and to set X03 against it.

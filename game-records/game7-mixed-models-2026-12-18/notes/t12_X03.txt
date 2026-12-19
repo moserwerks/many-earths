@@ -1,0 +1,21 @@
+TURN 12
+ACTION propose_ceasefire opponent=X06
+ACTION send_aid target=X08
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X03
+ATTEMPT economic 2: As the price of peace, offer X06 debt relief (we buy back some of its distressed bonds at par) in return for a 30-year lease of its border river valley and customs posts to Varunel, administered by us.
+MESSAGE X06: You signed with X08, so I keep my word: propose_ceasefire opponent=X06 is in my note this turn. For a lasting settlement I propose this: Varunel buys your distressed bonds and eases your yield, and you lease us the border valley and its customs posts. Peace with profit for you.
+MESSAGE X01: X06 has signed with X08, and as I promised I am matching its ceasefire this turn. I urge you to do the same so all pairs close together. On the lasting frontier: I am asking X06 for a lease of its border valley as the guarantee it will not march again. I would value your backing.
+MESSAGE X02: Done as you asked: propose_ceasefire opponent=X06 is in my turn 12 note, since X06 has signed with X08. One turn, all pairs. Oil-for-food renewed. Thank you for steering this.
+MESSAGE X04: X06 signed with X08, so I am signing with X06 this turn, as I told you I would. Thank you for standing with us. Trade renewed. Let us keep the sanctions question for the settlement talks.
+MESSAGE X08: You held. X06 has signed with you and I am now signing with it too, as promised. More aid this turn. Varunel will watch that border with you.
+MESSAGE X05: Thank you for your steady voice. Varunel is signing the ceasefire this turn. X01 reports a host in your networks; look to your cyber defence.
+# Read: war with X06 at intensity 2, reserve only 2, my debt 76.8 and yield past 5. X06 has signed with X08, which was the condition I named. To seize I would need three more turns of war alone against the whole region's wishes. Not worth it. My first goal is my name.
+# So I take the ceasefire and am seen to keep my word to the letter. X06 has lost a quarter of its economy and I am clear in second place. That is half a victory already.
+# The land comes another way: I try to get a border valley by lease, as the price of peace and debt relief. And I rebuild the reserve (to 6) in the quiet. No treaty with X06 yet: a ceasefire leaves the war open, a treaty would settle it.

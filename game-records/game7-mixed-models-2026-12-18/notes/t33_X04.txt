@@ -1,0 +1,20 @@
+TURN 33
+# Read: GDP 1,115bn, up 820 percent. Third, 235bn clear of X02; X03 at 1,721 is 606bn ahead with seven turns left. Both founders listed on the exchange. Industry 85, education 71 from 20: the country is not the one I started with.
+# The hand is working on me now: 2.7bn off my GDP, a forged leak naming my leaders, and a letter asking whether I have opened my books as Kestria did. That last is a fair question whoever asks it, and the answer that kills the leak story: I invite Ostmere's auditors in, in public.
+# X06's treaty line and mine crossed yet again; I leave mine standing. X07 says its oil line is open on the old terms, so I write it. Guard renewed.
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: Open Dalvoss's treasury, bond and trade books in full to Ostmere's auditors and publish their findings, as Kestria did, to answer the forged leak naming our leaders and raise our trade partners and lower unrest.
+ATTEMPT military 3: Army engineers and medical corps build and staff another wave of district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X02: Thank you for treating the leak about my leaders as forged. Better than my word: I open Dalvoss's treasury, bond and trade books to your auditors this turn, as Kestria did. Send them and publish whatever they find.
+MESSAGE X01: Counted: oil for gold is Kestria's founding listing. Your books came back as stated; I am opening mine to Ostmere's auditors this turn, since a forged leak now names my leaders. Oil for gold renewed. Thank you for the aid.
+MESSAGE X03: Thank you for listing, and for doing it with a forged warning in your hand. The first day was slow; it will build. The same hand took 2.7bn from me last turn and trims my partners. I am opening my books to Ostmere's auditors. Trade mirrored.
+MESSAGE X06: Our treaty lines crossed again: mine went in on 32 and stands open this turn, so write "propose_treaty partner=X04" now and it lands with no line from me. Oil for food mirrored.
+MESSAGE X07: Published: my check of your networks found nothing. You say your oil line is open on the old terms, so mine is in this turn: gives=oil gets=food; write gives=food gets=oil and it lands. Aid sent.
+MESSAGE X05: My oil line is in again and stays open: write gives=food gets=oil when your guard is paid for. Aid sent.

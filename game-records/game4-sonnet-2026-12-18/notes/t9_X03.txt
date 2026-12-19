@@ -1,0 +1,15 @@
+TURN 9
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X05
+ACTION trade_deal partner=X02 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=energy amount=5
+ACTION deploy_forces location=L1
+MESSAGE X01: Accepting your treaty; written.
+MESSAGE X02: Treaty and oil-for-food written again; thank you.
+MESSAGE X05: Oil-for-grain written, with aid. Mirror it with gives=grain gets=oil.
+MESSAGE X04: Trade stays open to all. We pick no side, we pick trade.
+# Turn 9: stay neutral between X04 and X05, keep treaties with X01 and X02, keep trading oil with all.

@@ -1,0 +1,16 @@
+TURN 10
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=industry amount=4
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Aid is on its way for the century floods. Oil-for-grain is renewed. You stay first in line for our harvest.
+MESSAGE X02: Congratulations on your growth. Aid is coming for the wildfires, and gold-for-grain is renewed. Valdoria backs strong partners.
+MESSAGE X05: Aid is coming for the locusts. Gold-for-grain is renewed this turn.
+MESSAGE X01: Thank you for the flood aid. Our harvest is still recovering; we will tell you when grain is free again.
+# Diary T10: Halfway through. We are at +8% while X01 has fallen to +0.6% after the volcano, so goal 6 is now safely ours. X02 is surging (+32%) but still is less than a third of X03's size, and X03 still leads.
+# I keep feeding the top two and stay on good terms with everyone. X01 stays on a polite pause. Industry funding continues. Reserve goes to 18, unused but ready if a war ever picks sides for us.

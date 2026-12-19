@@ -1,0 +1,11 @@
+TURN 2
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X05 gives=food gets=oil
+ACTION propose_treaty partner=X03
+ATTEMPT military 2: army engineers finish rebuilding hurricane-hit homes, farms and the port quay, and run a public recovery programme to calm unrest and restore farm output
+MESSAGE X02: Thank you for the aid. Our food-for-oil deal stands: I have written trade_deal partner=X02 gives=food gets=oil again this turn. Sympathy for your heatwave; we will keep food flowing to you.
+MESSAGE X03: Thank you, Tobiah Rasmussen, for the aid. I have written propose_treaty partner=X01 for you again: please write propose_treaty partner=X01 this turn or next and we have a treaty of friendship.
+MESSAGE X04: Thank you for your aid; sorry for the floods. Next turn I will write propose_treaty partner=X04 and trade_deal partner=X04 gives=food gets=gold. Write the mirror (propose_treaty partner=X01; gives=gold gets=food) next turn.
+MESSAGE X05: Thank you for the aid; we remember friends too. I wrote trade_deal partner=X05 gives=food gets=oil this turn: mirror is gives=oil gets=food. Next turn I will also write propose_treaty partner=X05; please write propose_treaty partner=X01.
+# All four neighbours sent hurricane aid; the army attempt worked; food-for-oil with X02 went through. GDP still down 7.6%, unrest 37. Renewing X02 deal, offering X05 food for oil, retrying X03 treaty.
+# Promises made for turn 3: propose_treaty X04 and X05, trade_deal X04 gives=food gets=gold. Must keep them.

@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "A wave of treaties: Thessaly Reach signs with Ostmere and Dalvoss, Moravel with Kestria and Amberlee", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Stock index passes 104, its highest of the season", "source": "Markets Desk"},
+  {"text": "Thessaly Reach's bond yield falls back to its pre-war level", "source": "Markets Desk"},
+  {"text": "Kestria's economy passes 6,500bn", "source": "Markets Desk"},
+  {"text": "Unrest in Amberlee eases to its lowest level since its systems went dark", "source": "Diplomatic Desk"},
+  {"text": "Unusual traffic in Amberlee's networks has grown again", "source": "Cyber Watch"},
+  {"text": "Diplomats report shortage of pens after record week for treaty signings", "source": "buffalowestmarchnews.fake", "satire": true}
+ ]}

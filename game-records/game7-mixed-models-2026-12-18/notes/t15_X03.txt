@@ -1,0 +1,22 @@
+TURN 15
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION send_aid target=X07
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION buy_bonds target=X06
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Your yield has nearly halved; I am glad our bond purchase helped. Grain-for-gold renewed. One friendly thought from X04 and me: handing the border towns back in time would cost you little and win you every small state. Your call entirely.
+MESSAGE X06: Grain-for-gold matched and trade is restored. Varunel is buying your bonds this turn to help your recovery. I am sorry it came to arms between us; I mean to make it good.
+MESSAGE X04: I have passed your thought to X01 as a friend: give the towns back and win the small states. It may listen more to two of us. Trade renewed.
+MESSAGE X02: Oil-for-food is in my note again for turn 15. Thank you for pressing X01; the peace is your work as much as anyone's. Cyber Watch names your networks this turn: look to your defence.
+MESSAGE X07: Aid sent again. Your treaty offer is with my council; they ask for one more season to see the peace hold. I thank you for not pressing.
+MESSAGE X08: All quiet on our shared watch. Varunel keeps its peace with X06 and its friendship with you.
+# Read: peace everywhere. X01 settled with X06 by treaty and kept the strip; its yield fell. So in this world you can take land, sign, and be forgiven within two turns. That is the lesson I needed.
+# GDP 625, up 71 percent, debt 69, yield 4.1, unrest flat at 24. Reserve to 16 this turn. I now hold bonds in X01 (5), X07 (10) and, from this turn, X06 again.
+# My war with X06 is still only in ceasefire and X07 still has no treaty from me. Two doors left open on purpose. I want reserve at 20 or more so that three failed rolls do not stop me, then I pick whichever door has fewer friends behind it.

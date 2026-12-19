@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X02.partners", "percent": 4}, {"parameter": "X01.partners", "percent": 2}, {"parameter": "X05.partners", "percent": 2}],
+  "reason": "Offering neutral talks raises your standing as a broker, but only the two warring sides can sign a ceasefire, and both must write it."}]}

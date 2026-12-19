@@ -1,0 +1,14 @@
+TURN 8
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION send_aid target=X05
+ACTION find_a_host target=X04
+ACTION find_a_host target=X02
+ATTEMPT military 2: renew the army's paid public-works crews at home, hiring idle town workers to repair clinics, rural roads and grain stores, to cut joblessness and unrest
+MESSAGE X05: Gladly. I wrote trade_deal partner=X05 gives=grain gets=food, so grain flows to you. Mirror it as trade_deal partner=X01 gives=food gets=grain. More aid sent too.
+MESSAGE X03: A paper is saying Quessary is close to default. Your numbers do not look like it to me, and I will not trade on rumours. If it is true, tell me and we will help. Grain-for-oil is in my note again.
+MESSAGE X04: A grid failure idled your factories. We are searching Vellacor for a hidden host this turn, openly. Our numbers moved only by your trade last turn, nothing odd.
+MESSAGE X02: Agreed: trust neither unsigned blame nor missing money. Quessary's short lease at full rent sounds fair to me; I hope Teruna takes it.
+MESSAGE X06: Nothing odd in our numbers this turn. A story says Quessary is near default; treat it with care, it may be planted.
+# Feeding Nimrath through its drought; GDP now up 54 percent. Unrest stuck at 46: my weakest goal.
+# A headline says Quessary is near default, but its numbers say otherwise. Possibly planted. Searching Vellacor after its grid failure, and Teruna again.

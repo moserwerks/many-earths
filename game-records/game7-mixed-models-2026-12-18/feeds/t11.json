@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Varunel joins the war on Thessaly Reach; three countries now fight it at once", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": 2}]}
+ ],
+ "headlines": [
+  {"text": "Thessaly Reach's bond yield soars near eight percent as sanctions pile up", "source": "Markets Desk"},
+  {"text": "Two ceasefire offers lapse: each side wrote one, but never the same pair in the same turn", "source": "Diplomatic Desk"},
+  {"text": "Stock index slides to 84", "source": "Markets Desk"},
+  {"text": "Kestria's borrowing costs jump close to six percent", "source": "Markets Desk"},
+  {"text": "Unusual traffic now seen in Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Thessaly Reach tourism board launches new slogan: come for the views, stay because the borders are closed", "source": "comedysite.fake", "satire": true}
+ ]}

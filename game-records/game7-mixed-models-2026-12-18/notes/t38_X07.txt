@@ -1,0 +1,18 @@
+TURN 38
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X03 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X03
+ACTION trace_a_change target=X01
+ACTION propose_treaty partner=X01
+MESSAGE X01: Food for oil renewed on my side this turn, and I have offered a treaty again since last turn's offer did not mirror. Please write the matching line if you agree.
+MESSAGE X02: Thank you for accepting the treaty last turn. Oil for food renewed on my side this turn; I will keep my line exactly as yours.
+MESSAGE X03: Gold for grain renewed again on my side. Thank you for the steady trade; I am tracing the changes to my numbers and will tell you anything I find.
+MESSAGE X04: Oil for food renewed and mirrored on my side. Our treaty stands; I am tracing the changes to my numbers and will report what I find.
+# Turn 38 read: unrest 9.8, low and well below our target of 30. GDP 85.6bn, 7th of 8. Debt 33.1 percent, bond yield 3.30. Stock index 92.1.
+# Cyber defence is at 0 and X07 is not on the host list, so I am not buying it this turn; I will buy only if a host is listed against my country.
+# Treaties: X02 accepted, X03 and X04 stand, X08 stands. X01 offer re-sent this turn for the network goal. Goal 3 (three or more treaty partners) is met.
+# Goal 5 open: the four largest changes to my GDP last turn (X01, X02, X03, X04 each about 0.65bn) have no named actor I can confirm. Traced X03 and X01 this turn. I will make no accusation without a finding.
+# Economic points: four trades and energy funding (5 of 5). Diplomatic: two traces and one treaty offer (4 of 4). Military points unspent: none needed.

@@ -1,0 +1,12 @@
+TURN 8
+ACTION trade_deal partner=X03 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=food gets=oil
+ACTION send_aid target=X04
+ACTION send_aid target=X02
+ATTEMPT military 2: our army clinic team adds its weight to the joint cholera and clean-water programme in X04's camps, alongside Halvarn's own points: water purification, supplies and field staff
+MESSAGE X03: As promised, trade_deal partner=X03 gives=food gets=gold is written this turn. Glad your cyber defence is up.
+MESSAGE X05: As promised, trade_deal partner=X05 gives=food gets=oil is written this turn. Glad your systems are back.
+MESSAGE X02: My two trade points went to the lines I promised X03 and X05, so I cannot accept your oil-for-food offer this turn. I will write it next turn. Aid is coming for the wildfires. Thank you for helping clear the host.
+MESSAGE X04: Our food-for-gold landed, thank you. Our clinic team joins the joint cholera programme again and aid is on its way. We can renew food for gold the turn after next.
+# Kept promises to X03 and X05; X02 deferred openly. Stocks crashed again (68); our GDP 766m, debt 48.7, unrest 30.3, cyber defence 2. Host in X02 removed by others.
+# Promise for turn 9: trade_deal X02 food-for-oil. Aim to get unrest under 30.

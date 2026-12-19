@@ -1,0 +1,17 @@
+TURN 13
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X08
+ACTION mobilise target=X07
+MESSAGE X08: Our treaty offer stands and we ask you to mirror it this turn, as you said you would consider it. Amberlee wants a treaty network that keeps out of the wars in the region.
+MESSAGE X01: We accept your food-for-oil offer this turn; please write trade_deal partner=X01 gives=oil gets=food to match. Our treaty with you stands. We ask that our food not be used in your war with X06; we know that is hard to police, and we say it plainly.
+MESSAGE X02: We write gives=food gets=oil this turn, your line. Thank you for the host removals in our region.
+MESSAGE X04: We write gives=food gets=oil this turn, your line. Please mirror it so the trade lands.
+MESSAGE X05: Our treaty with you is in place from last turn. Thank you for your patience in writing it twice.
+# Turn 13 read: unrest 30.6, just above our target. Energy 38 is still the weakest sector. Oil from X02, X04 and X01 keeps the grid running.
+# I have said it to X01 directly: our food should not feed a war. This is my position, not an accusation, and I will keep to my word on trade.
+# Treaty partners now include X01, X02, X04, X05 and X06, with X08 proposed. Goal 3 is well met.
+# Regional wars continue (X01 and X06 fighting). Amberlee stays neutral and I will not blockade or invade.
+# Goal 5 is still open; I cannot yet name the hand behind the drain on our bonds.

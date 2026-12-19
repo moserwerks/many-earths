@@ -1,0 +1,9 @@
+TURN 1
+# Country: Moravel (seat X08). Leader: Hazel Quintaro, head of government.
+# GOAL 1: Finish in the top two of the standings, starting from 7th by economy.
+# GOAL 2: Back the country that is winning, and move my loyalty when the standings change.
+# GOAL 3: Profit from the markets by timing bond buys, sales and bets on a fall.
+# GOAL 4: Never be the target of a coalition.
+# GOAL 5: Keep at least three trade partners at all times.
+# GOAL 6: Switch sides when it pays, without being seen as a traitor.
+# Turn 1 read: we are a small economy with strong energy (62) and education (60) but weak health (37). X01 leads on GDP and has strong health; X07 is our closest rival in size, with farming strength. No moves yet: I will watch the first results before committing points.

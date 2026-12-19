@@ -1,0 +1,11 @@
+{"events": [
+  {"headline": "Central banks freeze every account traced to the controller; the drains stop", "source": "Markets Desk",
+   "effects": [{"parameter": "X03.gdp", "percent": 1}, {"parameter": "X04.gdp", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Joint team removes controller hosts in X01 and X04; traces cover all five networks", "source": "Cyber Watch"},
+  {"text": "Banks: the freeze covers the controller's known accounts; some hosts remain and are being watched", "source": "Markets Desk"},
+  {"text": "Stock index climbs to 68, its best level in months", "source": "Markets Desk"},
+  {"text": "Final turn: governments review the year of seizures, war and the chip scare", "source": "Diplomatic Desk"},
+  {"text": "Hunt cell asked to find region's missing socks next", "source": "buffalogrovenews.fake", "satire": true}
+ ]}

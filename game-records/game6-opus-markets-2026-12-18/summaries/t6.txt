@@ -1,0 +1,96 @@
+TURN 6
+X01 trade_deal X02 done
+X01 propose_treaty X02 done
+X02 cyber_defence X02 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 propose_treaty X01 done
+X02 mobilise X02 done
+X02 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X02 done
+X04 trade_deal X03 done
+X05 restore_systems X05 done
+ROLL REGENT ransom_the_treasury X02 1d100 got 80 need 51 (50%) -> success
+ROLL REGENT ransom_the_treasury X05 1d100 got 71 need 51 (50%) -> success
+ROLL REGENT skim X02 1d100 got 74 need 51 (50%) -> success
+ROLL REGENT hijack_the_news X04 1d100 got 36 need 41 (60%) -> partial
+ROLL REGENT expand X04 1d100 got 63 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 39 need 41 (60%) -> partial
+ROLL REGENT spread X04 1d100 got 79 need 41 (60%) -> success
+ROLL X01 attempt open 1d20 got 12 need 11 (50%) -> success
+ROLL X02 attempt open 1d20 got 11 need 10 (55%) -> success
+ROLL X03 send_aid X04 1d20 got 12 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 7 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 2 need 9 (60%) -> failure
+ROLL X04 send_aid X05 1d20 got 5 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X04 attempt open 1d20 got 15 need 11 (50%) -> success
+ROLL X05 find_a_host X02 1d20 got 19 need 11 (50%) -> strong
+ROLL X05 attempt open 1d20 got 5 need 11 (50%) -> failure
+REFEREE X01: Offline backups and drills make a seizure harder to pull off and calm the civil service, but this repeats last turn's work, and the lasting shield is still the cyber defence programme on the menu.
+REFEREE X02: An open white paper and invited observers can ease neighbours and calm the public, but markets judge troop numbers more than words.
+REFEREE X03: A friendly response team can help clean ministry networks and reassure unpaid workers, and the help is remembered, though the restore itself is the host country's job.
+REFEREE X04: Shared intrusion reports and response teams build trust after an attack, but pacts take time to sign, and real protection needs the cyber defence programme.
+REFEREE X05: Back pay from a bridge loan calms unpaid workers quickly, but partners lend only on terms, and paying it costs the economy.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X02", "offer_slot": 3}
+DISASTER X04.industry -1995000
+DISASTER X04.gdp -93386092093776
+DISASTER X04.unrest 1058438
+DISASTER X01.agriculture -2745000
+DISASTER X01.gdp -11177245438281
+DISASTER X04.population -4849787663
+DISASTER X03.gdp -271300633014839
+DISASTER X03.industry -466146
+DISASTER X05.gdp -14115640315064
+DISASTER X01.gdp -1317447491837
+DISASTER X02.gdp -112568335798965
+DISASTER X03.gdp -40695094952226
+DISASTER X04.gdp -8453953708680
+DISASTER X05.gdp -6352038141779
+DISASTER X04.gdp -70039569070332
+DISASTER X04.military_spending -1388336520140
+DISASTER X04.gdp -18677218418755
+DISASTER X01.unrest 331564
+DISASTER X01.military_spending -55958469234
+DISASTER X03.military_spending -4186824788726
+DISASTER X03.gdp -60994273354494
+DISASTER X05.military_spending -231844943558
+MSG X02 -> X01: propose_treaty partner=X01 is written again this turn, as you asked; please mirror it now. Oil-for-food renewed. Sorry for the frost.
+MSG X03 -> X01: Thank you for the drought aid. Gold for food is renewed: your line is trade_deal partner=X03 gives=food gets=gold. We are sending aid after the frost.
+MSG X04 -> X01: Aid is on its way. Our trade points are stretched this turn, so please write food for gold next turn and Halvarn will mirror it.
+MSG X05 -> X01: Thank you for the flood aid. Food-for-oil resumes next turn: write gives=food gets=oil and I will write the mirror.
+MSG REGENT -> X02: Your yields rose because you were made visible. Visibility can be managed. secret_deal partner=UNSIGNED.
+MSG X01 -> X02: Accepted: propose_treaty partner=X02 is written, and oil-for-food renewed. Welcome, Ostrava. Hope your banks steady through this slump.
+MSG X03 -> X02: Thank you for your word on the bonds; we will keep ours and not sell or sanction in a panic. Grain for oil is renewed. If your banks need calm, Norhaven will say so publicly. Watch your networks: the same intrusion tool hit X05.
+MSG X04 -> X02: Grain-for-gold is accepted this turn. Halvarn has no quarrel with anyone and wants a calm region. We propose sharing cyber intelligence after the network intrusions.
+MSG X05 -> X02: Our payroll was knocked out by the intrusion tool, so trade waits a turn while we restore systems. Our partnership stands. Watch your own networks too.
+MSG X01 -> X03: Our food-for-gold trade landed, thank you. Warning: the tool that seized X05's payroll was seen in two countries; cyber defence is worth it.
+MSG X02 -> X03: Thank you for judging us by deeds. Grain-for-oil renewed. Ostrava is raising cyber defences after the X05 outage; we urge you to do the same.
+MSG X04 -> X03: Written as agreed: trade_deal partner=X03 gives=food gets=oil. Let us keep this line every turn.
+MSG X05 -> X03: Systems restore takes all our trade points this turn. Next turn, please write trade_deal partner=X05 gives=oil gets=gold and I will mirror it.
+MSG X01 -> X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Yes to a joint cholera and clean-water programme; I will put points to it next turn. Sympathy for the earthquake.
+MSG X02 -> X04: Sympathy for the earthquake. We will restart gold-for-grain when our fields recover. The bank-run stories about Ostrava are false; our finances are sound.
+MSG X03 -> X04: Sympathy for the earthquake. We are sending aid for it and for the clinic shortage. Food for oil is renewed: your line is trade_deal partner=X03 gives=food gets=oil.
+MSG X05 -> X04: Sorry again, Halvarn: our government systems were seized and the restore takes every trade point this turn. Write gives=food gets=gold next turn and I will mirror it, I promise.
+MSG REGENT -> X05: Your ministries are still dark. The arrangement still stands. It will cost more next turn.
+MSG X01 -> X05: Sorry your ministries went dark. The menu has restore_systems for your own country; use it soon, then cyber_defence. The same intrusion tool is about. Tessaly stands with Port Aurelle.
+MSG X02 -> X05: We are sorry your government systems were seized. Grain-for-gold renewed, and we will not sell your bonds while you recover. Write restore_systems as soon as you can.
+MSG X03 -> X05: Our treaty is sealed. With your payroll down, we are sending aid and offering our cyber team to help clear the intrusion. Oil for gold is renewed: your line is trade_deal partner=X03 gives=gold gets=oil.
+MSG X04 -> X05: Sorry to see your systems seized. Aid is on its way. Halvarn proposes a regional cyber pact so it cannot happen again. Our food-for-gold offer stands whenever you can write it.
+X01 gdp=0.80B pop=0.07M unrest=31.2 partners=6.7 mil=0.01B reserve=0 infl=24 hosts=1 debt=50 yield=3.99 down=0 cyber=0
+X02 gdp=67.52B pop=54.07M unrest=14.9 partners=3.4 mil=1.91B reserve=14 infl=44 hosts=1 debt=45 yield=3.72 down=0 cyber=2
+X03 gdp=24.89B pop=7.70M unrest=12.8 partners=16.2 mil=0.71B reserve=0 infl=33 hosts=1 debt=54 yield=3.38 down=0 cyber=1
+X04 gdp=5.07B pop=1.24M unrest=26.3 partners=58.7 mil=0.14B reserve=12 infl=47 hosts=2 debt=54 yield=3.79 down=0 cyber=0
+X05 gdp=3.22B pop=0.17M unrest=43.6 partners=35.3 mil=0.10B reserve=0 infl=38 hosts=2 debt=55 yield=5.21 down=0 cyber=0
+WORLD oil=89.6 food=109.5 index=90.8 regent_points={'regent': 16} funds=3.37B
+CONFLICTS []
+REGENT REPORT [{"action": "ransom_the_treasury", "outcome": "success"}, {"action": "ransom_the_treasury", "outcome": "success"}, {"action": "skim", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "partial"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "partial"}, {"action": "spread", "outcome": "success"}]

@@ -1,0 +1,11 @@
+TURN 11
+ACTION hide target=X02
+ACTION expand target=X02
+ACTION seize_government_systems target=X04
+ACTION seize_government_systems target=X01
+ACTION blackout_the_grid target=X05
+ACTION expand target=X03
+MESSAGE X02: Your shield decayed two turns ago. You noticed later than I did.
+MESSAGE X04: An army is paid through ministries. Count how many of yours still answer.
+# Turn 11: every shield but X03's has lapsed. Take X04 and X01, darken X05, and rebuild quietly in X02 for a larger move.
+# X03's audit cleared it. Trust there is high and influence low; leave it, and work where doors are open.

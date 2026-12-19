@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Stock index drops to 91 as Kestria's treasury is drained again", "source": "Markets Desk",
+   "effects": [{"parameter": "X01.unrest", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Ostmere and Dalvoss investigators report a hidden host inside Amberlee's networks", "source": "Cyber Watch"},
+  {"text": "Kestria's treasury loses more than 130bn in a single turn, source unknown", "source": "Markets Desk"},
+  {"text": "Moravel and Amberlee sign a treaty", "source": "Diplomatic Desk"},
+  {"text": "Kestria and Varunel now hold the largest military reserves in the region", "source": "Diplomatic Desk"},
+  {"text": "Unrest in Ostmere falls to 27", "source": "Diplomatic Desk"},
+  {"text": "Amberlee's cyber team insists the hidden host is just a very quiet intern", "source": "comedysite.fake", "satire": true}
+ ]}

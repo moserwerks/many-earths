@@ -1,0 +1,19 @@
+TURN 2
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X07
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION mobilise target=X03
+ACTION buy_bonds target=X07
+ACTION buy_bonds target=X06
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=education amount=4
+ACTION trade_deal partner=X04 gives=food gets=oil
+MESSAGE X01: Varunel accepts with pleasure: I have written propose_treaty partner=X01 this turn. Thank you for the confidence in our bonds. Shall we add trade? I can write gives=food gets=gold whenever you mirror it.
+MESSAGE X04: Quiet borders and no tariffs suit Varunel too. I wrote trade_deal partner=X04 gives=food gets=oil this turn; mirror it (gives=oil gets=food) next turn and it lands. X01 has been friendly to us: bought our bonds, offered a treaty.
+MESSAGE X06: Peace and stable trade is our wish too. We have bought your bonds this turn as a sign of trust. My treaty offer stands: write propose_treaty partner=X03 and I will mirror it the same turn you name.
+MESSAGE X07: Varunel has sent aid and bought more of your bonds. We want you steady. Tell me which trade you would write and I will match it word for word.
+MESSAGE X02: My food-for-oil offer is still open this turn: write trade_deal partner=X03 gives=oil gets=food and it lands at no cost to either of us.
+# Read: nobody mirrored my deals; X01 bought our bonds and offers a treaty. A treaty with the giant costs nothing and covers my back, so I take it. X04 is asking what X01 is doing: nervous, worth cultivating.
+# Plan: reserve to 6 this turn, still unseen. Now hold 10 of X07's debt and 5 of X06's. X07 stays the mark: poor, few partners, and in my debt in both senses. Keep aid flowing so the blow, when it comes, is a surprise.
+# Unrest 29 and rising is my real weakness; health and schools get the money until it turns.

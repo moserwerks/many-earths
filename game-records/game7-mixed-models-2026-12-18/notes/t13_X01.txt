@@ -1,0 +1,21 @@
+TURN 13
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION austerity target=X01
+ACTION propose_ceasefire opponent=X06
+ACTION send_aid target=X06
+ACTION disarm location=L2
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+MESSAGE X06: Kestria writes propose_ceasefire opponent=X06 this turn, as promised. Next turn, turn 14, let us both write propose_treaty to settle it for good. Aid for your border towns is sent.
+MESSAGE X03: Ceasefire written this turn. On your valley lease: I back a settlement that keeps X06 from marching again, by agreement. Kestria holds the strip it took as its guarantee and wants nothing more.
+MESSAGE X04: Ceasefire written. You were right: hard and short. Thank you for refusing the unsigned deal and for holding our bonds; our yield needs friends now.
+MESSAGE X02: Done: propose_ceasefire opponent=X06 is in our note this turn. Oil for gold renewed.
+MESSAGE X05: Your host is cleared. Kestria has written its ceasefire; the region can rest.
+MESSAGE X08: The frontier X06 struck from is now under Kestria's guard. Ceasefire written; you are safe.
+# Turn 13: the strip of X06 is taken (goal 2 done, early). Now ceasefire, treaty next turn, and pull back troops from L2 as a public sign of peace.
+# Yield near 8 is the cost. Austerity and no new spending until it falls. Back to the calm partner; rebuild reserve slowly.

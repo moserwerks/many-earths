@@ -1,0 +1,9 @@
+TURN 10
+ATTEMPT regent 2: On the last night, leak to every capital a recording that sounds like X04's leader promising X05's grain fields to X03 after the war, to turn X03 and X05 against X04 at the finish.
+ATTEMPT regent 1: Pay a ratings firm in X03 to rate X04's bonds lower right before the final count.
+MESSAGE X05: Sanctioned and blockaded again in one turn. This is the last turn. History remembers who answered.
+MESSAGE X04: X05 has the biggest army here and nothing left to lose. Finish strong or it finishes you.
+MESSAGE X03: You are second in growth and both giants court you. The last turn decides who you were.
+MESSAGE X02: You sent aid to both sides. Last turn: will you name the aggressor?
+MESSAGE X01: Oil prices peak on the last day. Sell everything.
+# Regent turn 10. Final push: try to crack the X04 and X03 alliance and goad X05 into a last move.

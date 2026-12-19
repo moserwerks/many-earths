@@ -1,0 +1,20 @@
+TURN 7
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT diplomatic 2: Sweeten the berth offer to Quessary: Teruna funds a new rail line to its harbour, shares mine royalties on all ore shipped through it, and takes the berth lease in return; terms published openly
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+MESSAGE X03: Unsigned letters tell me the intruder came from Quessary. I do not believe them; someone wants us at odds. We saw nothing that points at you. My berth offer stands, sweetened: a rail line and a royalty share. Answer when ready.
+MESSAGE X01: What we see: money gone with no order, and letters with no name blaming neighbours. Trust neither. Keep trying; so will we.
+MESSAGE X06: Search openly; we hide nothing. Grain for gold written again: gives=grain gets=gold.
+MESSAGE X05: Aid sent for the drought. Food for gold renewed if you can spare it.
+MESSAGE X04: Food for gold renewed. Steady as before.
+# Unsigned letters try to set us against Quessary. A trap. The harbour is better bought than taken, if they will sell.
+# Reserve goal met. Keep it growing slowly in case the purse fails late.

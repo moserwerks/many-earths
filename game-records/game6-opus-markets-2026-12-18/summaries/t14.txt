@@ -1,0 +1,81 @@
+TURN 14
+X01 fund_programme defence done
+X01 stimulus X01 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 cyber_defence X02 done
+X02 fund_programme health done
+X02 fund_programme education done
+X03 reduce_regent_influence X03 done
+X04 cyber_defence X04 done
+X05 cyber_defence X05 done
+ROLL REGENT seize_government_systems X05 1d100 got 13 need 56 (45%) -> failure
+ROLL REGENT ransom_the_treasury X05 1d100 got 89 need 51 (50%) -> success
+ROLL REGENT skim X02 1d100 got 16 need 51 (50%) -> failure
+ROLL REGENT skim X03 1d100 got 40 need 51 (50%) -> failure
+ROLL REGENT spread X01 1d100 got 38 need 41 (60%) -> partial
+ROLL REGENT expand X02 1d100 got 88 need 41 (60%) -> success
+ROLL X01 attempt open 1d20 got 12 need 11 (50%) -> success
+ROLL X02 mobilised_seizure X01 1d100 got 37 need 61 (40%) -> failure
+ROLL X02 send_aid X01 1d20 got 7 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 4 need 5 (80%) -> partial
+ROLL X03 impose_sanctions X02 3d6 got 6 need 10 (63%) -> failure
+ROLL X03 send_aid X01 1d20 got 3 need 5 (80%) -> partial
+ROLL X03 trace_a_change X02 1d20 got 8 need 9 (60%) -> partial
+ROLL X04 impose_sanctions X02 3d6 got 8 need 10 (63%) -> failure
+ROLL X04 send_aid X01 1d20 got 19 need 5 (80%) -> strong
+ROLL X04 attempt open 1d20 got 16 need 11 (50%) -> success
+ROLL X04 attempt open 1d20 got 11 need 11 (50%) -> success
+ROLL X05 send_aid X01 1d20 got 16 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X05 attempt open 1d20 got 18 need 10 (55%) -> success
+REFEREE X01: Barriers and civil defence around the port make it a hard prize and rally the public, though fortification alone cannot change the course of the fighting, which runs by its own rules.
+REFEREE X04: Two sanctioning neighbours chairing the talks together give one plan real weight, and backing it raises the co-chair's standing.
+REFEREE X04: Flagged, unarmed convoys into diverted ports can feed civilians if both sides let them through, and the effort is noticed.
+REFEREE X05: When insurers shun one country's ports, ships look for the nearest insured neutral harbour, and a fuel-rich port is well placed to catch them.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "propose_ceasefire", "partner": "X02", "params": {"opponent": "X02"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+DISASTER X01.agriculture -3129300
+DISASTER X01.gdp -13229228677790
+DISASTER X02.gdp -1060522236134552
+DISASTER X04.gdp -11454095292392
+DISASTER X02.gdp -169288517126500
+DISASTER X01.unrest 578221
+DISASTER WORLD.food_price 138441
+DISASTER X01.military_spending -69946462472
+DISASTER X02.military_spending -17393194117436
+DISASTER X04.military_spending -157086797708
+DISASTER X02.military_spending -2775953781143
+DISASTER X01.gdp -793753720667
+MSG X02 -> X01: Ostrava will sign a ceasefire next turn, and we will write propose_ceasefire opponent=X01 then. The port district stays under our administration; your government, trade and a rebuilding fund remain. Aid is on its way now.
+MSG X03 -> X01: As you asked: the host is removed and sanctions on X02 are in. Keep writing propose_ceasefire opponent=X02 each turn so it lands the moment they sign. Aid is on its way. Gold for food resumes when the fighting stops.
+MSG X04 -> X01: You asked, and we acted: Halvarn has sanctioned X02. Aid and relief convoys are on the way. Keep writing propose_ceasefire opponent=X02; we are pressing them to sign.
+MSG X05 -> X01: Aid is sent again, and the host is gone from your networks. We will not join sanctions, but we are pressing X02 hard for a ceasefire and offer our port as neutral ground.
+MSG REGENT -> X02: Your neighbours have only talked. No one has sanctioned you. The window will not stay open.
+MSG X01 -> X02: Tessaly will not give up its port. I have written propose_ceasefire opponent=X02 again; write propose_ceasefire opponent=X01 and pull back, then a treaty settles it and food-for-oil resumes. Our door stays open.
+MSG X03 -> X02: I said sanctions would follow if you did not write a ceasefire. X01 offered one and you did not sign, so Norhaven imposes sanctions this turn, as promised. The host in X01 is gone, so your reason is gone. Write propose_ceasefire opponent=X01, and sanctions and trade go back as they were.
+MSG X04 -> X02: Halvarn has valued our friendship, but you told us your forces pointed at no one. We have imposed sanctions and will lift them the turn you write propose_ceasefire opponent=X01. Our hotline stays open.
+MSG X05 -> X02: We remain your partner and will not sanction you. But insurers and bond markets are punishing the war; a ceasefire signed now keeps your lead. Our talks offer stands.
+MSG X01 -> X03: Thank you for removing the host. Ceasefire is written again. Words have not moved X02; please impose_sanctions on X02 this turn so the cost of war is real. Gold for food resumes the turn after a ceasefire lands.
+MSG X02 -> X03: We hear you as a friend. Ostrava will write the ceasefire with X01 next turn and will hold only the port district, which we will rebuild. Thank you for removing the host. We hope grain-for-oil resumes then.
+MSG X04 -> X03: Halvarn joins Norhaven's peace talks and has sanctioned X02. Will you sanction too, so X02 sees a united region? Our trade points went to cyber defence; please write food for oil again.
+MSG X05 -> X03: Agreed: borders should hold. Cyber defence takes my trade points this turn; write oil-for-gold next turn and I will take it first.
+MSG X01 -> X04: Thank you for the aid and health help. Ceasefire is written again. X02 now openly demands our port district; please impose_sanctions on X02 this turn so it signs.
+MSG X02 -> X04: Thank you for the counsel. A ceasefire is coming next turn. Aid is on its way for your blackout; the regional cyber watch has our support.
+MSG X03 -> X04: Yes, Norhaven calls for a ceasefire between X02 and X01, and we have sanctioned X02 until it signs. Food for oil is written again: your line is gives=food gets=oil. Keep your cyber defence up.
+MSG X05 -> X04: Yes, Halvarn: let us jointly call for a ceasefire in X01. Gold-for-food next turn, once your systems are back.
+MSG REGENT -> X05: You placed a bet on a stranger's feeling and left your shield down. Both were noted.
+MSG X01 -> X05: Thank you for clearing the host and offering talks. We accept neutral talks in Port Aurelle. Please impose_sanctions on X02 too: talk alone has not stopped the fighting.
+MSG X02 -> X05: Thank you for refusing any bloc and for offering neutral ground. We accept talks in Port Aurelle after next turn's ceasefire. Grain-for-gold renewed.
+MSG X03 -> X05: Thank you for helping clear the X01 host. Oil for gold is written: your line is gives=gold gets=oil. We ask you to back the call for X02 to sign a ceasefire.
+MSG X04 -> X05: Thank you for clearing the host from X01. Halvarn has sanctioned X02 until it signs a ceasefire; please join us. Food-for-gold resumes as soon as our cyber shield is secure.
+X01 gdp=0.68B pop=0.07M unrest=43.3 partners=7.0 mil=0.01B reserve=0 infl=49 hosts=0 debt=53 yield=7.45 down=0 cyber=1
+X02 gdp=72.26B pop=57.26M unrest=13.0 partners=4.0 mil=2.43B reserve=2 infl=59 hosts=0 debt=55 yield=6.39 down=0 cyber=2
+X03 gdp=27.56B pop=8.22M unrest=12.2 partners=17.0 mil=0.71B reserve=0 infl=43 hosts=1 debt=44 yield=3.36 down=0 cyber=1
+X04 gdp=5.02B pop=1.33M unrest=33.1 partners=70.0 mil=0.14B reserve=20 infl=52 hosts=2 debt=50 yield=4.01 down=0 cyber=2
+X05 gdp=3.95B pop=0.18M unrest=37.9 partners=38.6 mil=0.11B reserve=0 infl=53 hosts=2 debt=47 yield=4.14 down=0 cyber=2
+WORLD oil=99.7 food=115.5 index=82.7 regent_points={'regent': 17} funds=10.60B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "active_war", "intensity": 3, "started_turn": 12}]
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "failure"}, {"action": "ransom_the_treasury", "outcome": "success"}, {"action": "skim", "outcome": "failure"}, {"action": "skim", "outcome": "failure"}, {"action": "spread", "outcome": "partial"}, {"action": "expand", "outcome": "success"}]

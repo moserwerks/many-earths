@@ -1,0 +1,12 @@
+TURN 1
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=energy amount=6
+ACTION deploy_forces location=L1
+MESSAGE X01: Greetings from X02. We seek a treaty of peace and shared prosperity. Write the mirror propose_treaty line this turn and we will pursue energy cooperation together.
+MESSAGE X04: X02 proposes a treaty of friendship. Write the mirror propose_treaty partner=X02 this turn. We admire your schools and want to learn from them.
+MESSAGE X03: X02 offers peace and open trade. We will not join any blockade against you. Let us talk about oil and food.
+MESSAGE X05: X02 seeks friendly relations with the great grain power. We propose talks on a trade deal next turn.
+# Country: Veridia, a small republic. Leader: President Amara Solis.
+# Goals: 1) Grow GDP and keep unrest below 25. 2) Raise education (31) and energy (46), our weak sectors. 3) Build treaties with X01 and X04, the neighbours of our size and strength, so no big power picks on us. 4) Be the idealist of the world: push peace, ceasefires and aid. 5) Stay out of wars and deter attack with modest forces.

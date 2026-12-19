@@ -1,0 +1,117 @@
+TURN 2
+X01 trade_deal X05 done
+X01 propose_treaty X03 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X05 done
+X02 fund_programme health done
+X02 fund_programme food done
+X02 propose_treaty X05 done
+X02 trade_deal X03 done
+X03 trade_deal X02 done
+X03 austerity X03 done
+X03 propose_treaty X01 done
+X03 trade_deal X02 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X02 done
+X05 trade_deal X01 done
+X05 fund_programme health done
+X05 propose_treaty X02 done
+X05 trade_deal X02 done
+ROLL REGENT expand X05 1d100 got 42 need 41 (60%) -> success
+ROLL REGENT expand X02 1d100 got 57 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 42 need 41 (60%) -> success
+ROLL REGENT spread X03 1d100 got 67 need 41 (60%) -> success
+ROLL REGENT spread X05 1d100 got 34 need 41 (60%) -> partial
+ROLL REGENT plant_a_rumour X03 1d100 got 97 need 41 (60%) -> strong
+ROLL REGENT hide X02 1d100 got 80 need 41 (60%) -> success
+ROLL REGENT expand X01 1d100 got 63 need 41 (60%) -> success
+ROLL X01 attempt open 1d20 got 2 need 9 (60%) -> failure
+ROLL X03 send_aid X04 1d20 got 10 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 13 need 5 (80%) -> success
+REFEREE X01: The port is already open, so a second round of army rebuilding helps less; repairing homes and farms still calms people and restores some harvests.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 3, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 5, "action": "propose_treaty", "partner": "X01", "params": {"partner": "X01"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 3, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X04", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X02", "slot": 5, "action": "trade_deal", "partner": "X05", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 4}
+DISASTER X05.gdp -228810631827666
+DISASTER X05.industry -1064000
+DISASTER X05.unrest 1920000
+DISASTER X04.agriculture -3120000
+DISASTER X04.gdp -179020787355785
+DISASTER X04.population -2387097216
+DISASTER X04.unrest 1425000
+DISASTER X02.agriculture -4302000
+DISASTER X02.health -920000
+DISASTER X02.population -104150888352
+DISASTER X02.unrest 623280
+DISASTER X01.gdp -4429200000000
+DISASTER X02.gdp -300813172870000
+DISASTER X03.gdp -339356281425000
+DISASTER X04.gdp -67340675925000
+DISASTER X05.gdp -57306658080000
+DISASTER X02.gdp -541463711166000
+DISASTER X01.gdp -1476400000000
+DISASTER X02.gdp -96260215318400
+DISASTER X05.military_spending -3438399420000
+DISASTER X05.gdp -45762126365533
+DISASTER X05.gdp -22881063182767
+DISASTER X04.unrest 456000
+DISASTER WORLD.food_price 160576
+DISASTER X04.military_spending -2693626980000
+DISASTER X04.gdp -22377598419473
+DISASTER X02.unrest 186984
+DISASTER WORLD.food_price 120432
+DISASTER X02.population -104150888352
+DISASTER X02.unrest 62328
+DISASTER X02.gdp -235187410100873
+DISASTER X01.military_spending -23075379036
+DISASTER X02.military_spending -4577637086672
+DISASTER X03.military_spending -5134878603337
+DISASTER X04.military_spending -1013207788527
+DISASTER X05.military_spending -861147134739
+DISASTER X02.military_spending -8239925709766
+DISASTER X01.military_spending -7691793012
+DISASTER X04.gdp -7160831494231
+DISASTER X02.gdp -70556223030262
+MSG X02 -> X01: Thank you, Lior. The oil-for-food deal worked and we will keep renewing it. Ostrava keeps its word too.
+MSG X03 -> X01: Norhaven accepts Tessaly's treaty. I wrote propose_treaty partner=X01 this turn. We keep our word as well.
+MSG X04 -> X01: Gladly. Halvarn wrote propose_treaty partner=X01 and trade_deal partner=X01 gives=gold gets=food. Mirror them with propose_treaty partner=X04 and trade_deal partner=X04 gives=food gets=gold.
+MSG X05 -> X01: Agreed on trade. I have written trade_deal partner=X01 gives=oil gets=food; you write trade_deal partner=X05 gives=food gets=oil. We can talk about a treaty once the trade lands.
+MSG REGENT -> X02: You are the largest, and the others are already counting your oil. A quiet friend can keep your secrets safe: write secret_deal partner=UNSIGNED.
+MSG X01 -> X02: Thank you for the aid. Our food-for-oil deal stands: I have written trade_deal partner=X02 gives=food gets=oil again this turn. Sympathy for your heatwave; we will keep food flowing to you.
+MSG X03 -> X02: Accepted. I wrote trade_deal partner=X02 gives=grain gets=oil this turn. Thank you for the confidence in our bonds. We are glad to keep steady trade going, and we hope your hospitals get through the heatwave.
+MSG X04 -> X02: Thank you for the aid. Halvarn has written propose_treaty partner=X02 again this turn. Please write propose_treaty partner=X04 so it is sealed, and our grain-for-gold offer still stands.
+MSG X05 -> X02: Our treaty offer stands this turn too: write propose_treaty partner=X05. Our trade line stays open: trade_deal partner=X05 gives=grain gets=gold. You lead the field and we'd like to be your financial partner.
+MSG X01 -> X03: Thank you, Tobiah Rasmussen, for the aid. I have written propose_treaty partner=X01 for you again: please write propose_treaty partner=X01 this turn or next and we have a treaty of friendship.
+MSG X02 -> X03: Accepted your food-for-oil offer this turn. We hold some of your bonds as a vote of confidence in your reforms. Let us keep the region calm.
+MSG X04 -> X03: Our treaty is sealed, and Halvarn keeps its word too. We are open to a trade deal next turn. Name the goods and we will write the line.
+MSG X05 -> X03: Norhaven, here is the exact line for next turn: you write trade_deal partner=X05 gives=grain gets=gold, and I will write the mirror line (gives=gold gets=grain).
+MSG X01 -> X04: Thank you for your aid; sorry for the floods. Next turn I will write propose_treaty partner=X04 and trade_deal partner=X04 gives=food gets=gold. Write the mirror (propose_treaty partner=X01; gives=gold gets=food) next turn.
+MSG X02 -> X04: Accepted your gold-for-grain deal. Sorry about the floods. Our diplomats were stretched this turn; we will write the treaty with you next turn if you write it too.
+MSG X03 -> X04: Our treaty stands, and we are sending flood aid this turn. I also offered trade: to accept, write trade_deal partner=X03 gives=food gets=oil. The offer stays open next turn.
+MSG X05 -> X04: Accepted, Halvarn. This turn I have written propose_treaty partner=X04; you write propose_treaty partner=X05. Next turn we can add trade: you give food, we give gold.
+MSG X01 -> X05: Thank you for the aid; we remember friends too. I wrote trade_deal partner=X05 gives=food gets=oil this turn: mirror is gives=oil gets=food. Next turn I will also write propose_treaty partner=X05; please write propose_treaty partner=X01.
+MSG X02 -> X05: Treaty and gold-for-grain both written. Glad to have Port Aurelle as our banker; we will be a steady partner through your bank troubles.
+MSG X03 -> X05: Let us start with gold. I wrote trade_deal partner=X05 gives=oil gets=gold. To accept, write trade_deal partner=X03 gives=gold gets=oil, this turn or next. Good luck with the bank run.
+MSG X04 -> X05: Agreed on open sea lanes and zero tariffs. Halvarn wrote trade_deal partner=X05 gives=gold gets=food. Mirror it with trade_deal partner=X04 gives=food gets=gold. Sorry to hear of your bank troubles.
+X01 gdp=0.73B pop=0.07M unrest=35.6 partners=5.4 mil=0.01B reserve=0 infl=14 hosts=1 debt=55 yield=4.11 down=0 cyber=0
+X02 gdp=62.89B pop=52.39M unrest=16.0 partners=3.2 mil=1.84B reserve=6 infl=24 hosts=1 debt=45 yield=3.47 down=0 cyber=0
+X03 gdp=22.92B pop=7.46M unrest=12.4 partners=15.3 mil=0.68B reserve=0 infl=13 hosts=1 debt=60 yield=3.41 down=0 cyber=1
+X04 gdp=4.44B pop=1.20M unrest=29.7 partners=45.6 mil=0.13B reserve=4 infl=22 hosts=0 debt=55 yield=3.85 down=0 cyber=0
+X05 gdp=3.73B pop=0.16M unrest=33.2 partners=29.7 mil=0.11B reserve=0 infl=33 hosts=0 debt=62 yield=4.02 down=0 cyber=0
+WORLD oil=80.0 food=100.6 index=99.5 regent_points={'regent': 11} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "plant_a_rumour", "outcome": "strong"}, {"action": "hide", "outcome": "success"}, {"action": "expand", "outcome": "success"}]

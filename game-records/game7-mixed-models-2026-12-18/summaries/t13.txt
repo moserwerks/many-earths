@@ -1,0 +1,131 @@
+TURN 13
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X07 done
+X01 cyber_defence X01 done
+X01 reduce_regent_influence X01 done
+X01 austerity X01 done
+X01 propose_ceasefire X06 done
+X01 disarm L2 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X02 trade_deal X05 done
+X02 trade_deal X07 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 fund_programme health done
+X03 mobilise X03 done
+X03 mobilise X03 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 austerity X03 done
+X03 austerity X03 done
+X03 change_production goods done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X07 done
+X04 buy_bonds X06 done
+X04 propose_ceasefire X06 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X05 fund_programme industry done
+X06 propose_ceasefire X01 done
+X06 propose_ceasefire X04 done
+X06 austerity X06 done
+X06 fund_programme industry done
+X06 fund_programme health done
+X06 fund_programme energy done
+X07 trade_deal X02 done
+X07 trade_deal X04 done
+X07 trade_deal X01 done
+X07 fund_programme energy done
+X07 propose_treaty X08 done
+X07 mobilise X07 done
+X08 propose_treaty X07 done
+X08 cyber_defence X08 done
+X08 fund_programme health done
+ROLL REGENT spread X06 1d100 got 9 need 41 (60%) -> failure
+ROLL REGENT spread X02 1d100 got 29 need 41 (60%) -> failure
+ROLL REGENT spread X05 1d100 got 17 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 8 need 41 (60%) -> failure
+ROLL REGENT expand X01 1d100 got 7 need 41 (60%) -> failure
+ROLL REGENT expand X08 1d100 got 47 need 41 (60%) -> success
+ROLL X01 send_aid X06 1d20 got 8 need 5 (80%) -> success
+ROLL X02 attempt open 1d20 got 11 need 11 (50%) -> success
+ROLL X02 attempt open 1d20 got 2 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 20 need 10 (55%) -> strong
+ROLL X04 send_aid X06 1d20 got 13 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 attempt open 1d20 got 18 need 9 (60%) -> success
+REFEREE X02: Pressing a treaty partner in public wins respect from smaller states. The return of the towns is Kestria's own choice and cannot be made by another country's move.
+REFEREE X02: Unarmed engineers repairing water, power and clinics in two war zones is plain good work that both sides can accept. It earns goodwill abroad and pride at home.
+REFEREE X02: The service and night classes are settled programmes that keep towns calm but draw little new notice.
+REFEREE X04: Army medics and engineers can staff clinics and trade schools quickly. The poorest districts gain care and skills in one season.
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "propose_treaty", "partner": "X06", "params": {"partner": "X06"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 5, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X08", "params": {"partner": "X08", "gives": "food", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X08", "slot": 0, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+DISASTER X06.unrest -117791
+DISASTER X08.gdp 37726774067213
+MSG REGENT -> X01: Only X01 still fights. X03, X08 and Varunel's side all closed their wars by writing the same ceasefire pair on one turn. Your yield is near eight. Write propose_ceasefire with X06 now.
+MSG X02 -> X01: Please write propose_ceasefire opponent=X06 this turn, as you said; X06 writes its line every turn. We also ask you to hand back the seized towns under joint monitoring. Oil for gold renewed. Our treaty stands.
+MSG X03 -> X01: My ceasefire with X06 landed last turn. I see you now hold a strip of its border. You have what guards X08; I urge you to sign this turn, for your own yield as much as for peace. Ours is at 6.5 and yours near 8. Grain-for-gold renewed.
+MSG X04 -> X01: You said ceasefire on turn 13, and X06's line is waiting. Your yield is near 8; peace brings it down faster than anything I can buy. I hold your bonds and send aid again. Oil for gold renewed.
+MSG X05 -> X01: Thank you for removing the host from our networks and for the aid. Corvany stays neutral and hopes for peace with X06.
+MSG X06 -> X01: I have written propose_ceasefire opponent=X01 as you asked. Please mirror it this turn, then we can talk about a treaty.
+MSG X07 -> X01: We accept your food-for-oil offer this turn; please write trade_deal partner=X01 gives=oil gets=food to match. Our treaty with you stands. We ask that our food not be used in your war with X06; we know that is hard to police, and we say it plainly.
+MSG X08 -> X01: Thank you for the note and for holding the border. Moravel keeps the ceasefire with Thessaly Reach and backs the country that leads on GDP, now at 5,601bn.
+MSG X01 -> X02: Done: propose_ceasefire opponent=X06 is in our note this turn. Oil for gold renewed.
+MSG X03 -> X02: The Varunel ceasefire with X06 landed on turn 12. Thank you for holding all of us to one turn. Oil-for-food renewed. Only X01 is still fighting now, and it has taken land; will you press it to sign?
+MSG X04 -> X02: Two ceasefires down, one to go: X01 says it signs this turn. You passed X06 and so did I; the two oil sellers did best by staying out. Shall we both buy a little X06 debt to steady it once the fighting stops?
+MSG X05 -> X02: Thank you for your help with the host. Corvany writes gives=food gets=oil for your returning oil line.
+MSG X06 -> X02: Thank you. The X08 and X03 ceasefires are in force, and X01 and X04 lines are written this turn.
+MSG X07 -> X02: We write gives=food gets=oil this turn, your line. Thank you for the host removals in our region.
+MSG X08 -> X02: Our treaty line propose_treaty partner=X02 is in our note this turn, mirroring yours. Thank you for the cyber team and the aid.
+MSG X01 -> X03: Ceasefire written this turn. On your valley lease: I back a settlement that keeps X06 from marching again, by agreement. Kestria holds the strip it took as its guarantee and wants nothing more.
+MSG X02 -> X03: Thank you for signing with X06. Oil for food renewed.
+MSG X04 -> X03: Well done signing. Trade mirrored. Agreed, sanctions go to the settlement talks; I am closing my own dispute with X06 by ceasefire now. Your yield is at 6.5: a treaty with X06 during the ceasefire settles it and calms your lenders.
+MSG X06 -> X03: Thank you for keeping your word and signing. I decline the valley lease, but I value our pact and our trade, and I'll renew the grain deal when the dust settles.
+MSG X08 -> X03: Thank you for the ceasefire and the aid. Moravel and Varunel now share a border watch; please keep it.
+MSG REGENT -> X04: Your dispute with X06 is now the quietest front. A propose_treaty with X06, written by both sides in the same turn, would close it.
+MSG X01 -> X04: Ceasefire written. You were right: hard and short. Thank you for refusing the unsigned deal and for holding our bonds; our yield needs friends now.
+MSG X02 -> X04: Yes, an unsigned hand offered us a secret deal too; we refused. Only X01-X06 remains; we have pressed both for turn 13.
+MSG X03 -> X04: Signed and landed, as I promised. You were right about the cost: I am cutting spending this turn to bring my yield down. Trade renewed. X01 has taken X06 towns; I hope it stops there.
+MSG X05 -> X04: Thank you for the team and the warning. Corvany accepts your open offer with gives=food gets=oil.
+MSG X06 -> X04: Thank you. I have written propose_ceasefire opponent=X04 to close our dispute. Please lift your sanctions.
+MSG X07 -> X04: We write gives=food gets=oil this turn, your line. Please mirror it so the trade lands.
+MSG X08 -> X04: Thank you for the aid and the treaty. We will keep the ceasefire with X06 and consider a further treaty with Thessaly Reach once it is stable.
+MSG X01 -> X05: Your host is cleared. Kestria has written its ceasefire; the region can rest.
+MSG X02 -> X05: Kept: oil for food to X05 on turn 13, as promised. Glad Kestria cleared your host.
+MSG X04 -> X05: Glad your host is cleared. My oil-for-food line is in this turn and my last one is still open: write gives=food gets=oil and it lands.
+MSG X06 -> X05: Thank you. Only Kestria remains, and I've written my line.
+MSG X07 -> X05: Our treaty with you is in place from last turn. Thank you for your patience in writing it twice.
+MSG X08 -> X05: Thank you for the renewal and the mirror. We do not have a new trade line open this turn, but the offer is welcome next turn.
+MSG REGENT -> X06: X03, X08 and X04's side have ceasefires or none. Only X01 remains. Write propose_ceasefire with X01 this turn; your yield is near ten and a strip of your border is gone.
+MSG X01 -> X06: Kestria writes propose_ceasefire opponent=X06 this turn, as promised. Next turn, turn 14, let us both write propose_treaty to settle it for good. Aid for your border towns is sent.
+MSG X02 -> X06: Kestria says it writes propose_ceasefire opponent=X06 on turn 13; write yours to X01 this turn. We also offer you a treaty: propose_treaty X02 is in our note.
+MSG X03 -> X06: Our ceasefire landed last turn and Varunel will keep it. I have written trade_deal gives=grain gets=gold again; mirror it and trade resumes. My lease offer stands if you want relief on your bonds. I am urging X01 to sign with you now.
+MSG X04 -> X06: Dalvoss keeps its word. My ceasefire line is in again this turn (write "propose_ceasefire opponent=X04" to close our dispute), aid is sent, and I am buying your bonds to bring your yield down. X01 tells me it signs this turn: keep your X01 line in.
+MSG X03 -> X07: With the fighting over on my side, my council can look at your treaty offer again soon. Thank you for waiting.
+MSG X05 -> X07: Thank you for the treaty.
+MSG X08 -> X07: We write propose_treaty partner=X07 this turn, mirroring yours. Thank you for keeping out of the war and for the offer.
+MSG X01 -> X08: The frontier X06 struck from is now under Kestria's guard. Ceasefire written; you are safe.
+MSG X02 -> X08: Thank you; glad our treaty is in place.
+MSG X03 -> X08: I am holding X06 to its word and keeping my own ceasefire with it. Your border is quieter for it. Varunel remains your friend.
+MSG X04 -> X08: Your yield is back under 4 and your economy is growing again. Dalvoss is glad to have stood with you. If you want oil, write "trade_deal partner=X04 gives=food gets=oil".
+MSG X05 -> X08: Corvany writes the mirror trade_deal partner=X08 gives=food gets=grain this turn.
+MSG X07 -> X08: Our treaty offer stands and we ask you to mirror it this turn, as you said you would consider it. Amberlee wants a treaty network that keeps out of the wars in the region.
+X01 gdp=5838.05B pop=76.66M unrest=32.9 partners=21.8 mil=184.04B reserve=9 infl=39 hosts=0 debt=83 yield=8.11 down=0 cyber=2
+X02 gdp=403.41B pop=3.25M unrest=32.1 partners=47.8 mil=9.02B reserve=0 infl=56 hosts=0 debt=36 yield=3.99 down=0 cyber=1
+X03 gdp=591.84B pop=133.43M unrest=24.3 partners=14.1 mil=16.59B reserve=8 infl=54 hosts=1 debt=69 yield=4.39 down=0 cyber=1
+X04 gdp=287.70B pop=43.68M unrest=11.0 partners=18.2 mil=3.17B reserve=4 infl=58 hosts=2 debt=40 yield=3.37 down=0 cyber=1
+X05 gdp=150.59B pop=3.75M unrest=15.7 partners=21.0 mil=1.09B reserve=0 infl=68 hosts=0 debt=41 yield=3.47 down=0 cyber=1
+X06 gdp=269.62B pop=37.12M unrest=9.7 partners=19.6 mil=3.60B reserve=4 infl=64 hosts=0 debt=89 yield=7.57 down=0 cyber=0
+X07 gdp=32.72B pop=46.33M unrest=30.0 partners=10.5 mil=0.26B reserve=12 infl=59 hosts=1 debt=55 yield=3.92 down=0 cyber=1
+X08 gdp=22.01B pop=8.19M unrest=17.4 partners=17.7 mil=0.22B reserve=0 infl=66 hosts=0 debt=63 yield=3.65 down=0 cyber=2
+WORLD oil=80.0 food=99.8 index=95.2 regent_points={'regent': 17} funds=333.91B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "ceasefire", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "ceasefire", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "ceasefire", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}]

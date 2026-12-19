@@ -1,0 +1,11 @@
+TURN 14
+ACTION cyber_defence target=X05
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: with insurers shunning X02's ports, offer Port Aurelle as the region's insured neutral transshipment and refuelling hub, using our strong energy sector, to win the diverted shipping trade
+MESSAGE X02: We remain your partner and will not sanction you. But insurers and bond markets are punishing the war; a ceasefire signed now keeps your lead. Our talks offer stands.
+MESSAGE X01: Aid is sent again, and the host is gone from your networks. We will not join sanctions, but we are pressing X02 hard for a ceasefire and offer our port as neutral ground.
+MESSAGE X03: Agreed: borders should hold. Cyber defence takes my trade points this turn; write oil-for-gold next turn and I will take it first.
+MESSAGE X04: Yes, Halvarn: let us jointly call for a ceasefire in X01. Gold-for-food next turn, once your systems are back.
+# The war in X01 is at intensity 3. X02 still leads (+17.5%) but bond markets and insurers are hurting it. I'm staying neutral-friendly to X02, no sanctions, and pushing for a ceasefire.
+# Cyber defence is renewed (it was at 0). The 'X01 secretly building weapons' story is probably planted; I'm ignoring it.

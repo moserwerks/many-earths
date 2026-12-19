@@ -1,0 +1,12 @@
+TURN 37
+# GDP is $410 billion and debt is 26. Cyber defence is at 2, so all four economic points go to trade. I am accepting X04's open offer and writing X02, X08 and X06.
+# X03 has the wording backwards. We give food and want oil, and X03 has none to give. I have suggested a grain-for-food pair for next turn instead.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+MESSAGE X03: Thank you for checking. X03 has no oil to give, so a better pair is for you to write gives=grain gets=food next turn, and we write gives=food gets=grain.
+MESSAGE X04: Corvany accepts your open offer with gives=food gets=oil. Thank you for the aid.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain. Thank you for the mirror.
+MESSAGE X06: Corvany writes gives=food gets=gold. Thank you for the mirror.

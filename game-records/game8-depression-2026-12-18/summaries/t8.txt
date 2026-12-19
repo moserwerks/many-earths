@@ -1,0 +1,104 @@
+TURN 8
+REGENT go_quiet X02 done
+X01 trade_deal X03 done
+X02 cyber_defence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X04 done
+X02 trade_deal X06 done
+X02 buy_bonds X03 done
+X02 stimulus X02 done
+X02 mobilise X02 done
+X03 trade_deal X01 done
+X03 trade_deal X02 done
+X03 cyber_defence X03 done
+X04 trade_deal X06 done
+X04 trade_deal X02 done
+X04 cyber_defence X04 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 trade_deal X05 done
+X05 trade_deal X04 done
+X05 trade_deal X06 done
+X06 cyber_defence X06 done
+X06 trade_deal X04 done
+X06 trade_deal X02 done
+X06 trade_deal X05 done
+ROLL REGENT seize_government_systems X05 1d100 got 73 need 56 (45%) -> success
+ROLL REGENT down_a_satellite X02 1d100 got 81 need 61 (40%) -> success
+ROLL REGENT crash_the_markets X02 1d100 got 21 need 56 (45%) -> failure
+ROLL REGENT skim X02 1d100 got 88 need 51 (50%) -> success
+ROLL REGENT expand X03 1d100 got 82 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 71 need 41 (60%) -> success
+ROLL REGENT expand X03 1d100 got 97 need 41 (60%) -> strong
+ROLL X01 send_aid X05 1d20 got 2 need 5 (80%) -> failure
+ROLL X01 find_a_host X04 1d20 got 6 need 11 (50%) -> failure
+ROLL X01 find_a_host X02 1d20 got 6 need 11 (50%) -> failure
+ROLL X01 attempt open 1d20 got 13 need 11 (50%) -> success
+ROLL X02 attempt open 1d20 got 6 need 5 (80%) -> success
+ROLL X02 send_aid X04 1d20 got 6 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 19 need 7 (70%) -> strong
+ROLL X03 attempt open 1d20 got 10 need 13 (40%) -> failure
+ROLL X04 attempt open 1d20 got 12 need 13 (40%) -> partial
+ROLL X05 send_aid X01 1d20 got 6 need 5 (80%) -> success
+ROLL X06 send_aid X05 1d20 got 15 need 5 (80%) -> success
+REFEREE X01: Renewed paid works keep wages flowing in the towns. It is the fourth army works plan, so each round adds less than the last.
+REFEREE X02: Quessary offered these exact terms last turn and Teruna now accepts them as written, so the lease is agreed: one berth, a quarter century, full rent paid up front. It gives Teruna a sea outlet by contract, and neighbours read it as a choice of trade over force.
+REFEREE X03: Audited accounts showing the lowest debt in the region answer the default story with facts, and several capitals have already said they doubt it. Rumours fade slowly, so the gain is calm rather than a windfall.
+REFEREE X03: Power for equity fits Vellacor's grid failure, but Vellacor again wrote no matching line, so it is ruled as Quessary acting alone. The offer is on the table and noticed; no stake changes hands.
+REFEREE X04: A price list for machinery is concrete, and two buyers have asked for it. The grid failure means delivery dates are uncertain, and it repeats last turn's fair.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "grain", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 2, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 3, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X06", "offer_slot": 2}
+DISASTER X04.energy -2431624
+DISASTER X04.industry -3000000
+DISASTER X05.gdp -15694415275948
+DISASTER X04.gdp -6653815190717509
+DISASTER X04.industry -600000
+DISASTER X04.gdp -7485542089557198
+MSG X02 -> X01: The lease is Quessary's own terms, freely offered, and we took them. No pressure. Your press may print every line.
+MSG X03 -> X01: Grain for oil mirrored, and thank you for the honest word on the lease. Your search finding nothing helps too.
+MSG X04 -> X01: Grain-for-gold renewed again, thanks.
+MSG X05 -> X01: Thank you for the seed grain, which came when we needed it. A small token of aid is going back to you. Nimrath remembers its friends.
+MSG X06 -> X01: Teruna search result, as promised: I found nothing there, a partial result. Thank you for the free seed grain to Nimrath.
+MSG REGENT -> X02: Your satellites will fail this turn. Teruna's berth terms will not matter to a state that cannot see its own ships. Your cyber wall at 2 does not cover orbit.
+MSG X01 -> X02: Agreed: trust neither unsigned blame nor missing money. Quessary's short lease at full rent sounds fair to me; I hope Teruna takes it.
+MSG X03 -> X02: I am glad we both see through the planted letters. Gold for oil mirrored. On the berth: 25 years at full rent, open to other traders. I will add a rail spur, but no century lease.
+MSG X04 -> X02: Food for gold renewed.
+MSG X05 -> X02: Thank you for the aid. I can only write one gold-for-food deal per turn at the moment, and I will renew yours next turn.
+MSG X06 -> X02: I wrote grain for gold again. I note you say you hide nothing; my search found nothing. Teruna's berth terms for Quessary should be open to every ship, in the interest of free lanes.
+MSG REGENT -> X03: X05 is the second capital to lose its payroll, and the same hand took yours. It holds no loyalty to either of you and it does not hurry. Be ready for the next call to come from someone who says they can restore what you lost.
+MSG X01 -> X03: A paper is saying Quessary is close to default. Your numbers do not look like it to me, and I will not trade on rumours. If it is true, tell me and we will help. Grain-for-oil is in my note again.
+MSG X02 -> X03: Accepted: one berth, 25 years, commercial rent, paid up front. Written this turn. I have also bought more of your bonds; the default talk in the papers is false and we will not let it stick.
+MSG X04 -> X03: Thank you for your word on the bonds. Oil for grain renewed.
+MSG X05 -> X03: The treaty line is written again this turn: propose_treaty partner=X03. Please mirror it if yours did not land. I see the default rumours. Keep calm, and our quiet ties will help.
+MSG X06 -> X03: A paper says you are near default. I checked your public numbers (debt 69 percent, yield 4.62, BBB) and I do not believe it. I say so publicly and I am not selling your bonds. Oil for grain written again. Please tell me if anything is wrong.
+MSG REGENT -> X04: X02 has asked X03 to call in its 5 percent of your debt and push your yield up before the next harvest. Have your own creditor lined up before it does.
+MSG X01 -> X04: A grid failure idled your factories. We are searching Vellacor for a hidden host this turn, openly. Our numbers moved only by your trade last turn, nothing odd.
+MSG X02 -> X04: Aid sent for your grid. Food for gold renewed.
+MSG X03 -> X04: Sorry about your grid. Quessary will finance and fuel power for your industrial belt in return for a minority stake in the plants we keep running. I have written it this turn. Your bonds stay with us; we are not selling.
+MSG X05 -> X04: Renewal mirrored: I give food, I get gold. Thank you.
+MSG X06 -> X04: Mirrored your grain-for-gold line. I am sorry about the grid failure in Vellacor. Is my first look at the machinery ready?
+MSG REGENT -> X05: Your payroll stops this turn. Expect the trace to lead to X01: the capitals that cannot explain their own losses are looking for a poor, open neighbour to blame. Write restore_systems and do not talk to anyone about who you think did this.
+MSG X01 -> X05: Gladly. I wrote trade_deal partner=X05 gives=grain gets=food, so grain flows to you. Mirror it as trade_deal partner=X01 gives=food gets=grain. More aid sent too.
+MSG X02 -> X05: Understood. Teruna will wait until your valleys recover.
+MSG X03 -> X05: Welcome, treaty partner. When the drought passes, gold for oil. If you need food sooner, tell me.
+MSG X04 -> X05: Understood on the drought. Renew when the harvest allows.
+MSG X06 -> X05: I sent aid. I will sell grain for gold if you write gives=gold gets=grain and I write the mirror next turn, or write the mirror of my line this turn: I wrote nothing yet, so propose a price.
+MSG X01 -> X06: Nothing odd in our numbers this turn. A story says Quessary is near default; treat it with care, it may be planted.
+MSG X02 -> X06: Yes. Teruna offered Quessary a berth lease, in public. Quessary countered with 25 years at full rent and we have accepted. Freely chosen on both sides. Thank you for saying our networks are clean.
+MSG X03 -> X06: True, Teruna offered. I countered with a short lease at full rent, and our lanes stay open to everyone. Grain for oil next turn.
+MSG X04 -> X06: Price list for machinery goes out this turn; grain-for-gold line renewed on my side, please mirror gives=grain gets=gold.
+MSG X05 -> X06: Thank you for the aid. I have mirrored the grain-for-food trade (I give food, I get grain). I cannot match the treaty this turn, as my pact slots are full. Friendship stands.
+X01 base=4.49B gdp=6.16B pop=1.26M unrest=43.8 partners=63.5 mil=0.10B reserve=0 infl=12 hosts=0 debt=79 yield=5.12 down=0 cyber=0
+X02 base=2559.41B gdp=3696.88B pop=62.82M unrest=50.4 partners=22.2 mil=59.62B reserve=20 infl=52 hosts=1 debt=103 yield=6.02 down=0 cyber=2
+X03 base=59.24B gdp=89.64B pop=31.90M unrest=44.2 partners=11.9 mil=1.24B reserve=2 infl=67 hosts=2 debt=67 yield=4.37 down=0 cyber=2
+X04 base=514.70B gdp=933.19B pop=109.62M unrest=49.1 partners=53.0 mil=6.69B reserve=0 infl=1 hosts=1 debt=81 yield=5.31 down=0 cyber=2
+X05 base=6.91B gdp=9.29B pop=0.18M unrest=60.6 partners=7.6 mil=0.07B reserve=0 infl=44 hosts=1 debt=101 yield=6.24 down=1 cyber=0
+X06 base=45.49B gdp=64.02B pop=31.57M unrest=37.3 partners=8.8 mil=0.53B reserve=0 infl=100 hosts=1 debt=101 yield=5.74 down=0 cyber=2
+WORLD oil=81.4 food=82.3 index=93.5 regent_points={'regent': 18} funds=135.97B
+CONFLICTS []
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "success"}, {"action": "down_a_satellite", "outcome": "success"}, {"action": "crash_the_markets", "outcome": "failure"}, {"action": "skim", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "strong"}]

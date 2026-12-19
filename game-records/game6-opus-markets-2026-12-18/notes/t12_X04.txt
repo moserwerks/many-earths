@@ -1,0 +1,13 @@
+TURN 12
+# Decision year. GDP is up 25%, best in the region by far, and partners stand at 63. The reserve is 20 and could open a war, but every gain so far came from trade and trust. A strike on X05 or X01 would break four treaties, draw X02's eye and cost us people and growth. Goal 1 outranks goal 2.
+# For now, the forces stay a deterrent and not a spear: we hold and watch. Our cyber defence has lapsed, and attacks hit lapsed defences in the same turn, so restoring it comes first. Trades go on hold for one turn. Aid to X01 and X03, and a joint cyber watch.
+ACTION cyber_defence target=X04
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X03
+ATTEMPT diplomatic 3: Halvarn sets up a regional cyber watch with all treaty partners, sharing alerts in real time so no government's defences lapse unseen, to raise our cyber defence and trust
+MESSAGE X01: Thank you for the warning; our defences are back up this turn. Aid is coming for your payroll troubles. Join our regional cyber watch so none of us is caught with defences down.
+MESSAGE X03: Aid is on its way for the drought. This turn all our trade points go to cyber defence; please write food for oil again and Halvarn will take it next turn.
+MESSAGE X05: This turn we must rebuild our cyber defence, sorry. Please write gold-for-food again and we will accept it next turn. Congratulations on the fuel contracts.
+MESSAGE X02: The hotline is a good start. Halvarn proposes a regional cyber watch next; attacks hit whoever lets defences lapse. Sympathy for the refinery fire.

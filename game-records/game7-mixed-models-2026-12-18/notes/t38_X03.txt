@@ -1,0 +1,20 @@
+TURN 38
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X04
+ACTION send_aid target=X08
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION fund_programme sector=other amount=4
+MESSAGE X05: Your pair it is: trade_deal partner=X05 gives=grain gets=food is in my note this turn. Write gives=food gets=grain and it lands. Sorry for the muddle last turn.
+MESSAGE X02: Thank you for the second team and for publishing the audit in full. A note now hints that those who set the audit schedule profit from the index. You set it, in the open, and everyone gained; I bin the note. Oil-for-food renewed.
+MESSAGE X01: Our pact is renewed and recorded. Grain-for-gold renewed. If no auditor has yet taken up your farm-belt invitation, Varunel will send observers gladly; say the word.
+MESSAGE X04: Aid sent back this turn, trade renewed. A fine race for us both, and yours the faster. Whatever the hand took from either of us, it did not take the trade line.
+MESSAGE X07: Gold-for-grain renewed. Congratulations on your treaty with X02's renewal and your new one with X04. You are well guarded now, and rightly.
+MESSAGE X08: Mirrored again: propose_treaty partner=X08. Aid sent this turn. Top of the scale in partners: Moravel has earned it.
+# Read: GDP 2,563, six times where I began. Unrest under 15, debt 49. My books have been audited by X02 and published in full; nothing came of the leaked-files forgery.
+# Two turns after this. I keep every line renewed, fix the trade wording with X05, and answer each unsigned note by forwarding it to the friend it targets.
+# For the record, since this diary is published: Felix Ondraway came to office meaning to take a neighbour's land and built a reserve to do it. He tried twice, failed, joined one war and left it when he had said he would. After that he found he had more to lose than to take. The reserve of 20 was never fired again.

@@ -1,0 +1,17 @@
+TURN 6
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION remove_host target=X01
+ACTION remove_host target=X07
+ACTION send_aid target=X07
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+MESSAGE X01: Our investigators found a hidden host in your networks. This turn we spend our own forces to remove it, and renew oil for gold. We ask nothing for it.
+MESSAGE X07: A hidden host was found in your networks; it is likely behind your locked systems. We try to remove it this turn, send aid, and renew oil for food. Write restore_systems for yourself.
+MESSAGE X03: Plainly: no points left for our oil renewal to you this turn; it returns on turn 7. We are looking for a hidden host in your country and sent aid. A rumour says you build banned weapons; we do not act on unsourced rumours.
+MESSAGE X04: Treaty in force, thank you. Hidden hosts were found in Kestria and Amberlee; keep your cyber defence up. We will share what we find.
+MESSAGE X05: Accepted: gives=oil gets=grain this turn. Hosts found in X01 and X07; guard your networks.
+# Five treaties now (X01, X03, X04, X05, X07). Hidden hosts found in Kestria and Amberlee: I spend my military points removing them.
+# Owed: oil renewal to X03 on turn 7. Unrest 39.7, edging up; next turn back to domestic spending.

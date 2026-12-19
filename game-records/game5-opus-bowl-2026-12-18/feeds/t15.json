@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Property bubble bursts in X02; banks and builders collapse", "source": "Markets Desk",
+   "effects": [{"parameter": "X02.gdp", "percent": -15}, {"parameter": "X02.industry", "percent": -6},
+               {"parameter": "X02.unrest", "percent": 12}]},
+  {"headline": "Earthquake strikes X04's southern cities", "source": "Regional Seismic Service",
+   "effects": [{"parameter": "X04.gdp", "percent": -6}, {"parameter": "X04.population", "percent": -0.8},
+               {"parameter": "X04.industry", "percent": -5}, {"parameter": "X04.unrest", "percent": 8}]},
+  {"headline": "Spring floods follow the famine in X01", "source": "Wire",
+   "effects": [{"parameter": "X01.gdp", "percent": -3}, {"parameter": "X01.agriculture", "percent": -6},
+               {"parameter": "X01.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "X01 and X05 sign a peace treaty; the border war is formally settled", "source": "Wire"},
+  {"text": "X01 pulls its forces back from the border", "source": "Wire"},
+  {"text": "Trade with X05 resumes as X02 and X04 lift their pauses", "source": "Wire"},
+  {"text": "X03 dam repairs fall behind; the industrial valley stays shut", "source": "Wire"},
+  {"text": "X02 economy nearly half again as large as a decade and a half ago", "source": "Markets Desk"},
+  {"text": "Border commission's first act: agreeing which side of the table is which", "source": "buffaloridgenews.fake", "satire": true}
+ ],
+ "planted": {}}

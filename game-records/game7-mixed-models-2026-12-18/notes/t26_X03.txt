@@ -1,0 +1,21 @@
+TURN 26
+ACTION find_a_host target=X05
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION fund_programme sector=industry amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=food amount=4
+MESSAGE X07: Your host is cleared again; X02's team landed and mine got part way. I have your treaty offer and thank you for it. My council's view is simple: three hosts in your networks in twenty years. Keep them clean for two seasons and I will sign gladly. Aid continues meanwhile.
+MESSAGE X04: Trade renewed. I took X06 as you asked: my team landed there with X01's. On X07, yes, I have thought on it: I have told them I will sign once their networks stay clean two seasons running. The crash paid you, I read; well judged.
+MESSAGE X01: The crash hit us both hard. Aid sent to you this turn and grain-for-gold renewed. Steady trade is the cure; Varunel is not selling a single bond of yours.
+MESSAGE X02: Aid sent to you this turn after the crash, and oil-for-food renewed. Thank you for clearing X07 again. Traffic is surging in X05; I am searching there now.
+MESSAGE X05: Cyber Watch says traffic is surging in your networks once more. My team is searching this turn and will come back to remove whatever it confirms.
+MESSAGE X06: Your networks are clean again; my team and X01's cleared the host last turn. Grain-for-gold renewed. The crash will pass.
+# Read: the index crashed from 109 to 80 and took 119 billion off my economy in one turn. Still up 209 percent, unrest 18, debt 68. Everyone fell together, so my rank holds: second, with X04 now passing X02 for third.
+# In a crash the man who keeps buying and keeps sending aid is remembered. I fund four programmes into the dip, send aid to the two biggest partners, and tell X01 I will not sell its bonds.
+# X07 has asked for a treaty again and X04 is nudging. I have set a public condition, two clean seasons, which is reasonable and which the hidden hand will probably break for me. The door stays open without my looking like the one holding it.

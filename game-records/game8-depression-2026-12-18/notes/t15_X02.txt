@@ -1,0 +1,18 @@
+TURN 15
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION remove_host target=X06
+ATTEMPT military 3: Build an offline army-run backup payroll on paper ledgers and field paymasters so soldiers and public workers are paid even if the hidden hand seizes government systems
+ATTEMPT diplomatic 3: Sign the Nimrath summit's shared intruder-search protocol first and in full, and offer Teruna's cleanup teams to every signatory
+ACTION send_aid target=X03
+MESSAGE X05: This is Teruna, signed. Every letter we got last turn came unsigned; your seal may be broken too. Mirrored gold for food. We sign the protocol first.
+MESSAGE X01: Teruna, signed. All letters to us now come unsigned, so we judge them by deeds. We print all, hide nothing. Thank you for the removal.
+MESSAGE X03: Teruna, signed. The hidden hand drains your treasury again; aid sent. Engineers stay until the cranes are up. Gold for oil renewed.
+MESSAGE X04: Teruna, signed. Glad the weapons story is dead. Food for gold renewed.
+MESSAGE X06: Teruna, signed. A host now shows in the Isles; we try to remove it. Search us as you like and publish what you find.
+# The seals on letters have broken: everything arrives unsigned. Trust only what is done, not said.
+# Guard the payroll with paper and paymasters. The army stays paid whatever the hidden hand seizes.

@@ -1,0 +1,16 @@
+TURN 9
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION fund_programme sector=food amount=4
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Aid is on its way for the influenza outbreak. Oil-for-grain is renewed. While your grain belt is in drought, Valdoria keeps you fed.
+MESSAGE X02: Gold-for-grain is renewed. With food near record highs, we will keep you supplied first among our buyers.
+MESSAGE X05: Mirrored: my line is gives=grain gets=gold this turn. More aid is coming for the quake.
+MESSAGE X01: Sorry about the eruption. Our floods hit our own farms this turn, so grain is short; we will come back to grain-for-oil when stocks recover.
+# Diary T9: GDP is +5.5% against X01's +6.8%, and the gap is closing. I keep grain flowing to X03, X02 and X05 and hold X01 back with a polite excuse (floods); its growth is my goal-6 problem.
+# X03 has flu and drought, but its lead stays huge. Funding food after our floods. Reserve goes to 16. Still no war, so there is no side to pick yet.

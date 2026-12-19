@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 70, "effects": [{"parameter": "X03.partners", "percent": 3}, {"parameter": "X03.unrest", "percent": -3}], "reason": "Opening every minister's books to an independent audit is the strongest answer to a bribery story, especially when the story is false."}]}

@@ -1,0 +1,101 @@
+TURN 2
+X01 trade_deal X03 done
+X01 fund_programme energy done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X01 propose_treaty X05 done
+X02 trade_deal X04 done
+X02 fund_programme food done
+X03 trade_deal X04 done
+X03 build_infrastructure L2 done
+X03 fund_programme health done
+X03 propose_treaty X04 done
+X03 trade_deal X01 done
+X03 offer_service X04 IMPOSSIBLE only with the Regent
+X04 offer_service X03 IMPOSSIBLE only with the Regent
+X04 trade_deal X02 done
+X04 build_infrastructure L1 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X04 trade_deal X03 done
+X04 propose_treaty X03 done
+X05 propose_treaty X01 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+X05 fund_programme food done
+X05 fund_programme energy done
+ROLL REGENT spread X02 1d100 got 71 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X02 1d100 got 23 need 41 (60%) -> failure
+ROLL REGENT expand X04 1d100 got 26 need 41 (60%) -> failure
+ROLL X01 send_aid X03 1d20 got 19 need 5 (80%) -> strong
+ROLL X01 send_aid X04 1d20 got 16 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 15 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 15 need 5 (80%) -> success
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "gold", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X04", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 4, "action": "propose_treaty", "partner": "X04", "offer_slot": 2}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "offer_service", "partner": "X03", "offer_slot": 6}
+DISASTER X03.gdp -6791268892693176
+DISASTER X03.population -112049566272
+DISASTER X03.agriculture -5200000
+DISASTER X03.unrest 1450000
+DISASTER X01.energy -7400000
+DISASTER X01.industry -2160000
+DISASTER X01.gdp -251523326534216
+DISASTER X04.gdp -334492267084280
+DISASTER X04.unrest 475200
+DISASTER X04.gdp -141285012496000
+DISASTER X04.gdp -176606265620000
+DISASTER X04.industry -495000
+DISASTER X05.gdp -15113853918000
+DISASTER X05.gdp -6045541567200
+DISASTER X03.military_spending -67459576978500
+DISASTER X03.unrest 464000
+DISASTER WORLD.food_price 160384
+DISASTER X03.gdp -848908611586647
+DISASTER X01.gdp -251523326534216
+DISASTER X01.industry -810000
+DISASTER X01.gdp -150913995920530
+DISASTER X01.military_spending -3736154826522
+DISASTER X04.military_spending -1743986866875
+DISASTER X04.gdp -66898453416856
+DISASTER X04.military_spending -736660052568
+DISASTER X04.military_spending -920825065710
+DISASTER X04.gdp -37630380046982
+DISASTER X05.military_spending -228033855730
+DISASTER X05.military_spending -91220985865
+DISASTER X03.gdp -271650755707727
+MSG X02 -> X01: Gold for your energy. Write trade_deal partner=X02 gives=oil gets=gold. If it misses this turn we repeat it next turn. Sorry for the ice storm; we will send aid when our points allow.
+MSG X03 -> X01: Aid is on its way for the ice storm. You are welcome on the rail corridor. Our food-for-oil offer still stands: next turn write trade_deal gives=oil gets=food and I will write the mirror line.
+MSG X04 -> X01: Thank you for your aid. We are open to steady trade. Tell me what you would want for energy cooperation.
+MSG X05 -> X01: Thank you for the aid. We accept your treaty this turn. Your energy and our clinics and schools make a fine pair. Sorry to hear of the ice storm; we stand with you.
+MSG X01 -> X02: Glad to trade. Write trade_deal partner=X01 gives=grain gets=oil and we will mirror it from the open offer next turn.
+MSG X03 -> X02: Glad to hear it. This turn we offer trade_deal gives=food gets=gold. Mirror it with gives=gold gets=food. Next turn I will write propose_treaty partner=X02; please write the same line then.
+MSG X04 -> X02: Thank you for the aid. I have accepted your grain-for-gold trade this turn. We will look at the treaty again once trade has settled.
+MSG X05 -> X02: Thank you for the aid. We write propose_treaty partner=X02 this turn; please mirror it. Food and energy are what we need most.
+MSG X01 -> X03: We accept your food-for-oil offer; our note holds the mirror line. Sympathy for the floods: aid is on its way. We would welcome a place in the rail corridor talks.
+MSG X02 -> X03: Our sympathy for the floods. We wrote propose_treaty partner=X03 this turn and will write it again next turn: please write propose_treaty partner=X02 in your next note so it lands.
+MSG X04 -> X03: Thank you for your aid. I have written offer_service partner=X03 to accept your exchange, and we are sending flood aid this turn. The treaty can follow once our service link works.
+MSG X05 -> X03: Thank you for the aid, and our sympathy for the floods. We would welcome a treaty next turn and a place on your rail corridor.
+MSG REGENT -> X04: The quiet offer stands. Write secret_deal partner=UNSIGNED and your rebuilding gets help no one else can see.
+MSG X01 -> X04: Our thoughts are with you through the aftershocks. More aid is coming. Calm neighbours make a strong region.
+MSG X02 -> X04: Our terms stand: gold for your grain. If it did not land this turn, write trade_deal partner=X02 gives=grain gets=gold and propose_treaty partner=X02 next turn; we will write the mirror lines again.
+MSG X03 -> X04: Accepted. This turn our note holds propose_treaty partner=X04 and trade_deal gives=oil gets=grain, matching your offer. Thank you for your good faith, and welcome to the rail corridor.
+MSG X05 -> X04: Our treaty offer still stands. We hope rebuilding goes well; we would welcome grain trade when you are ready.
+MSG X01 -> X05: Thank you for your aid. Our treaty line with you is written again this turn. Please mirror it: propose_treaty partner=X01. Energy cooperation can follow.
+MSG X02 -> X05: Glad to help with the drought. Next turn we will write propose_treaty partner=X05; please write propose_treaty partner=X02 in that same turn so it lands.
+MSG X03 -> X05: Thank you, and welcome to the corridor. I hope to sign a treaty and trade with you soon. Would a treaty next turn suit you? If so, we will both write propose_treaty.
+MSG X04 -> X05: Thank you for your aid. We cannot sign a treaty yet, but grain is something we can talk about next turn.
+X01 gdp=12.68B pop=1.61M unrest=21.5 partners=23.3 mil=0.37B reserve=2 infl=5 hosts=0
+X02 gdp=49.68B pop=1.39M unrest=16.7 partners=34.0 mil=0.96B reserve=0 infl=11 hosts=1
+X03 gdp=173.19B pop=37.54M unrest=28.7 partners=11.7 mil=3.39B reserve=0 infl=29 hosts=0
+X04 gdp=16.88B pop=10.92M unrest=11.8 partners=7.4 mil=0.17B reserve=2 infl=12 hosts=1
+X05 gdp=2.50B pop=2.40M unrest=31.2 partners=24.4 mil=0.07B reserve=2 infl=29 hosts=0
+WORLD oil=80.0 food=100.4 regent_points={'regent': 4} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "spread", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}]

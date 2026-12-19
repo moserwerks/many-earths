@@ -1,0 +1,15 @@
+TURN 17
+# Verified, and said publicly: the Warden's count (two hosts in the Isles at the start of last turn, none at the end) matches my own table. The hosts_found_in list no longer names X06, and removals by X01, X03 and X02 are on record. So its first claim checks out. That does not prove who it is or that it is honest on the rest, so I keep checking each claim it makes against my own numbers. Its claim that the washed-money story is planted agrees with Teruna's statement that its logs name none of my partners. Teruna says it will publish the lines, so I wait for the lines.
+# I vote yes on the chair's pact: equal inspections, a shared watch roster and a payroll fund, with every capital publishing its creditors. I will publish mine in any case: X02 and X03, 5 percent each.
+# The farm machine is paid separately at 40 gold, so I use an open move to buy one from X04. No menu line exists for it.
+ATTEMPT economic 1: buy one farm machine from X04 at 40 gold each, paid from the gold earned in grain trade, to lift my farm output
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+MESSAGE X05: Thank you, Chair. I vote yes on the wider pact (equal inspections, shared watch roster, payroll fund) and yes on publishing every capital's creditors. Mine: X02 and X03 hold 5 percent each, nobody else. I sent aid.
+MESSAGE X04: Signed, Milo Ravensby of the Calloway Isles. I confirm one farm machine at 40 gold, paid separately, and I wrote an open move for the purchase. Grain for gold is mirrored as before.
+MESSAGE X01: Thank you for clearing my host twice and for not believing the washed-money story. I will sign every letter. I vote yes on the summit pact.
+MESSAGE X02: Signed, Milo Ravensby. Thank you for publishing the logs. I vote yes on the pact. Grain for gold written again.
+MESSAGE X03: Signed, Milo. I skip oil for grain this turn to match your every-other-turn pattern; tell me if you would rather I write it every turn. I sent aid and vote yes on the pact.

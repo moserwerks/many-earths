@@ -1,0 +1,14 @@
+{"events": [
+  {"headline": "A cyclone strikes X04's coast, flooding farms and the main port", "source": "Regional Weather Service",
+   "effects": [{"parameter": "X04.agriculture", "percent": -6}, {"parameter": "X04.gdp", "percent": -3}, {"parameter": "X04.unrest", "percent": 5}]},
+  {"headline": "Measles outbreak spreads in X01's schools", "source": "Health Desk",
+   "effects": [{"parameter": "X01.health", "percent": -5}, {"parameter": "X01.unrest", "percent": 3}]}
+ ],
+ "headlines": [
+  {"text": "Independent audit clears X03's ministers; the bribery story is called a fabrication", "source": "Diplomatic Desk"},
+  {"text": "Ministry clerks in X01 report payroll glitches and locked accounts for a day", "source": "Port Desk"},
+  {"text": "Cyber Watch sees intrusion traffic surge again inside X02's networks", "source": "Cyber Watch"},
+  {"text": "Oil nears 100 as producers hold their cut; importers feel the squeeze", "source": "Markets Desk"},
+  {"text": "Troop totals in X02 and X04 together now exceed the rest of the region several times over", "source": "Defence Analysts"},
+  {"text": "Cyclone politely declines to comment", "source": "buffalobaynews.fake", "satire": true}
+ ]}

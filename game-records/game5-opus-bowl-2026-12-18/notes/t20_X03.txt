@@ -1,0 +1,16 @@
+TURN 20
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=farms location=L3
+ACTION fund_programme sector=industry amount=6
+ACTION remove_host target=X05
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+MESSAGE X05: You lost a satellite again, so we are moving against any host in X05 this turn, aimed only at the host. Aid is on its way for the typhoon. It has been an honour to be your neighbour.
+MESSAGE X01: Thank you for twenty years of friendship and two host removals on our behalf. Food-for-oil is written one last time, and aid is coming for your losses. Keep the border commission alive.
+MESSAGE X02: Gold-for-food, unbroken to the end, as promised. You were the most honest partner a country could ask for. Thank you for every search, every warning and every aid shipment.
+MESSAGE X04: Oil-for-grain, our anchor from the first turn to the last. Aid is on its way for the drought. Valdoria kept us fed through every hard year; thank you.
+# Turn 20, final: We never struck first and kept every deal we made. We brokered the X01-X05 ceasefire and treaty, and joined neighbours to remove Regent hosts six times. We stayed the largest economy, with GDP up about 45%, and cut unrest from 29 to 17.
+# The lesson: a region that shares what it knows and helps clear hidden threats together beats both disasters and a hidden hand trying to divide it.

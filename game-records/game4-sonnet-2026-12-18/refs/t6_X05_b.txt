@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.6", "possible": true, "desk": "trade", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X05.partners", "percent": 3}, {"parameter": "X05.gdp", "percent": 1}], "reason": "A deep water grain port is a sound answer to sanctions, though buyers will hesitate while X04 leans on them not to trade."}]}

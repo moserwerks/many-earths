@@ -1,0 +1,88 @@
+TURN 12
+X01 fund_programme health done
+X02 cyber_defence X02 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X03 trade_deal X02 done
+X03 fund_programme health done
+X04 cyber_defence X04 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X02 done
+ROLL REGENT seize_government_systems X04 1d100 got 48 need 56 (45%) -> partial
+ROLL REGENT ransom_the_treasury X04 1d100 got 50 need 51 (50%) -> partial
+ROLL REGENT blackout_the_grid X04 1d100 got 73 need 51 (50%) -> success
+ROLL REGENT skim X02 1d100 got 43 need 51 (50%) -> partial
+ROLL REGENT skim X03 1d100 got 7 need 51 (50%) -> failure
+ROLL X01 attempt open 1d20 got 8 need 9 (60%) -> partial
+ROLL X01 attempt open 1d20 got 15 need 10 (55%) -> success
+ROLL X02 mobilised_operation X01 1d20 got 20 need 12 (45%) -> strong
+ROLL X02 mobilised_operation X01 1d20 got 4 need 12 (45%) -> failure
+ROLL X02 mobilised_operation X01 1d20 got 10 need 12 (45%) -> partial
+ROLL X02 attempt open 1d20 got 13 need 16 (25%) -> failure
+ROLL X03 send_aid X01 1d20 got 4 need 5 (80%) -> partial
+ROLL X03 send_aid X02 1d20 got 5 need 5 (80%) -> success
+ROLL X03 find_a_host X01 1d20 got 19 need 11 (50%) -> strong
+ROLL X04 send_aid X01 1d20 got 10 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 12 need 5 (80%) -> success
+ROLL X04 attempt open 1d20 got 8 need 11 (50%) -> failure
+ROLL X05 send_aid X01 1d20 got 12 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 15 need 5 (80%) -> success
+ROLL X05 attempt open 1d20 got 15 need 10 (55%) -> success
+REFEREE X01: Engineers who already found the intruder traces can isolate those machines and move payroll offline, which is how real outages are contained, though it does not replace a standing shield.
+REFEREE X01: Paying all late wages in full and meeting protesters in the open is the most direct way to calm a payroll crisis, but it costs a small treasury.
+REFEREE X02: Calling an armed entry a stabilisation mission rarely convinces neighbours who see troops crossing a treaty partner's border, though pledges of food and a handover may soften some.
+REFEREE X04: Real-time alert sharing is useful, but several neighbours have proposed the same watch, so this adds goodwill more than new protection.
+REFEREE X05: Selling fuel to a neighbour whose refinery burned is good timing, and long-term purchase terms give a small exporter steady income.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "food"}}
+DISASTER X03.agriculture -2700000
+DISASTER X03.gdp -381668978108419
+DISASTER X02.energy -3300000
+DISASTER X02.industry -1339357
+DISASTER X02.gdp -685243026895614
+DISASTER X04.gdp -26463033901137
+DISASTER X01.unrest 164653
+DISASTER X01.gdp -2399321265842
+DISASTER X04.gdp -6351128136273
+DISASTER X03.unrest 124636
+DISASTER WORLD.food_price 111896
+DISASTER X03.military_spending -5411137247268
+DISASTER X02.gdp -685243026895614
+DISASTER X02.industry -502259
+DISASTER X02.gdp -411145816137369
+DISASTER X02.military_spending -9729142338833
+DISASTER X04.military_spending -350744932035
+DISASTER X01.military_spending -11358535676
+MSG X02 -> X01: Your systems are seized and your streets in protest. Ostrava's forces are coming to hold the ports and keep oil and food flowing. Cooperate and Tessaly keeps its government and our trade.
+MSG X03 -> X01: Sorry about the seizure. We are sending aid for the late pay and searching your networks for the host. Gold for food comes back whenever you are ready: tell me the turn.
+MSG X04 -> X01: Thank you for the warning; our defences are back up this turn. Aid is coming for your payroll troubles. Join our regional cyber watch so none of us is caught with defences down.
+MSG X05 -> X01: Aid is sent for the pay protests. Stay shielded; ours is holding.
+MSG X01 -> X02: As promised, without fail: trade_deal partner=X02 gives=food gets=oil is my first line this turn. Thank you for your patience and the offer of clinics.
+MSG X03 -> X02: Our treaty is sealed. Thank you for standing by us through the smear. Grain for oil is written: your line is gives=oil gets=grain. We are sending aid after the refinery fire, and we are glad of the hotline with X04.
+MSG X04 -> X02: The hotline is a good start. Halvarn proposes a regional cyber watch next; attacks hit whoever lets defences lapse. Sympathy for the refinery fire.
+MSG X05 -> X02: Grain-for-gold accepted. Sorry about the refinery fire. We can supply fuel and power while you rebuild; I have put a contract offer forward.
+MSG X01 -> X03: Thank you for the measles aid and the warning. A new unsigned threat came; we refuse it. Our trade points are pledged this turn; cyber_defence goes up next turn. Food for gold after that.
+MSG X02 -> X03: Our treaty is sealed; thank you. Grain-for-oil accepted. X01's government has lost control of its systems; Ostrava is sending a stabilisation force to secure its ports until order returns. It is no threat to Norhaven.
+MSG X04 -> X03: Aid is on its way for the drought. This turn all our trade points go to cyber defence; please write food for oil again and Halvarn will take it next turn.
+MSG X05 -> X03: Sorry about the drought; aid is sent. My two trade points went to standing lines this turn. Please write oil-for-gold next turn and I will take it first.
+MSG REGENT -> X04: Your neighbours spent on shields. You spent on soldiers. Both choices have prices.
+MSG X01 -> X04: Thank you for the measles aid. Another unsigned threat reached us; we will not pay. Food for gold the turn after next.
+MSG X02 -> X04: Yes to the hotline and yearly troop exchanges. Gold-for-grain renewed. Our forces in X01 are there to keep the hidden hand from using a failed state; nothing more.
+MSG X03 -> X04: As promised, food for oil is written: your line is trade_deal partner=X03 gives=food gets=oil. We welcome your hotline with X02.
+MSG X05 -> X04: Food-for-gold written again, as every turn. The X02 hotline is wise; Port Aurelle backs a calm region.
+MSG X01 -> X05: Thank you for the warning. Cyber defence goes up next turn; food-for-oil the turn after that. If you write gives=oil gets=food now, it stays open for me to accept.
+MSG X02 -> X05: Grain-for-gold written again. Our stabilisation force in X01 secures the region's shipping after the payroll seizure. Your contracts and bonds are safe with us.
+MSG X03 -> X05: Oil for gold is written again, as you asked: your line is trade_deal partner=X03 gives=gold gets=oil.
+MSG X04 -> X05: This turn we must rebuild our cyber defence, sorry. Please write gold-for-food again and we will accept it next turn. Congratulations on the fuel contracts.
+X01 gdp=0.73B pop=0.07M unrest=47.4 partners=7.1 mil=0.01B reserve=0 infl=34 hosts=1 debt=44 yield=4.32 down=0 cyber=0
+X02 gdp=73.74B pop=56.82M unrest=12.9 partners=4.0 mil=2.15B reserve=8 infl=49 hosts=0 debt=48 yield=3.40 down=0 cyber=2
+X03 gdp=27.08B pop=8.07M unrest=12.1 partners=17.0 mil=0.72B reserve=0 infl=38 hosts=1 debt=46 yield=3.37 down=0 cyber=1
+X04 gdp=5.73B pop=1.31M unrest=31.1 partners=63.5 mil=0.15B reserve=20 infl=52 hosts=2 debt=52 yield=3.74 down=0 cyber=2
+X05 gdp=3.97B pop=0.17M unrest=37.5 partners=37.1 mil=0.11B reserve=0 infl=43 hosts=2 debt=48 yield=4.13 down=0 cyber=1
+WORLD oil=99.7 food=112.0 index=79.8 regent_points={'regent': 17} funds=8.39B
+CONFLICTS [{"parties": ["X01", "X02"], "status": "active_war", "intensity": 2, "started_turn": 12}]
+REGENT REPORT [{"action": "seize_government_systems", "outcome": "partial"}, {"action": "ransom_the_treasury", "outcome": "partial"}, {"action": "blackout_the_grid", "outcome": "success"}, {"action": "skim", "outcome": "partial"}, {"action": "skim", "outcome": "failure"}]

@@ -1,0 +1,8 @@
+TURN 3
+ATTEMPT regent 2: Hack the X04-X05 treaty hotline and send each capital a forged memo in the other's name, saying the new treaty is only cover while they prepare to seize the L2 shipping lanes.
+ATTEMPT regent 1: Bribe a commodity trader to front-run X03's oil sales, so X03's export earnings dip and it blames its new partner X05.
+MESSAGE X04: Your treaty partner X05 has its fleet at L1, L2 and L3. Allies do not surround allies. Check your ledger.
+MESSAGE X05: X04 garrisoned L2 and L3 the day it signed with you. A treaty is a smile before the knife.
+MESSAGE X01: X04 now has 40 partners and gets cheaper oil from X03 than from you. You are being replaced.
+MESSAGE X02: The great powers are arming at every crossing. Only a grand peace conference can stop what is coming. Call it.
+# Regent turn 3. The photo worked: X04's markets shook. Now the X04-X05 treaty is the target; and X01, the opportunist, should feel it is losing the oil game.

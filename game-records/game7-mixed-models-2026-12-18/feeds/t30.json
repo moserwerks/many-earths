@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere's open-audit invitation to Amberlee is welcomed across the region", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X07.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Ostmere finds a hidden host in Amberlee's networks", "source": "Cyber Watch"},
+  {"text": "Dalvoss confirms a hidden host in Corvany's networks", "source": "Cyber Watch"},
+  {"text": "Kestria's economy passes ten trillion as markets recover to 66", "source": "Markets Desk"},
+  {"text": "Dalvoss passes 820 billion, its best yet", "source": "Markets Desk"},
+  {"text": "Forged letters keep circulating; several leaders who received one have said so openly", "source": "Cyber Watch"},
+  {"text": "Region's leaders now receive more forged letters than real ones, postal service reports", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

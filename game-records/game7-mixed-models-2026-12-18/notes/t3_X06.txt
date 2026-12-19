@@ -1,0 +1,16 @@
+TURN 3
+# The stock index fell and my GDP is down. The treaty with X03 is in force.
+# X05 asked for the mirror trade line, so I'm writing it.
+# An unsigned message points at X02 for the odd network traffic. It could be planted, so I'm raising cyber defence as cheap insurance and not blaming anyone.
+# The reserve is 4. I'm adding 3 more, keeping it quiet.
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+MESSAGE X05: Done. I have written trade_deal partner=X05 gives=gold gets=food, the mirror of yours. Happy to keep trading.
+MESSAGE X07: Thanks. Tell us when your stock allows the grain-for-gold deal and I will mirror it the same turn.
+MESSAGE X03: Thank you for the bond purchase. Our pact is in force, and I want it to last.

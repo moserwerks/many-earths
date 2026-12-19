@@ -1,0 +1,16 @@
+TURN 14
+ACTION propose_treaty partner=X06
+ACTION remove_host target=X02
+ACTION reduce_regent_influence target=X04
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ATTEMPT diplomatic 3: Broadcast a public denial of the banned-weapons rumour and invite a joint regional inspection of our factories at the summit, to quash the planted story.
+MESSAGE X01: Yes, Vellacor will come to your summit. The weapons story is false.
+MESSAGE X02: The weapons story is false and I thank you for ignoring it. Food for gold renewed. A host was shown in your own networks, so please search there too.
+MESSAGE X03: Thanks for the smaller stake; send the final papers and I will review them. The weapons story is false.
+MESSAGE X05: The weapons story is false. I welcome a joint inspection at the summit, not one capital alone.
+MESSAGE X06: The weapons rumour is false, and I accept your treaty line this turn. Farm machine price: 40 gold each, offered to you first.
+# A planted weapons story and a crash hit our GDP (1180 to 1045 billion). I deny it openly and offer a joint inspection, not a single-capital visit. A host was reported in X02, so I try remove_host again. Reduce regent influence again.

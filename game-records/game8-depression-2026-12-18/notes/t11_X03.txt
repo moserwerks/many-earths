@@ -1,0 +1,15 @@
+TURN 11
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION trade_deal partner=X01 gives=oil gets=grain
+ACTION cyber_defence target=X03
+ACTION remove_host target=X04
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: Quessary sends Vellacor's (X04) team a full term sheet as asked: a 10 percent stake in the grid plants, oil supplied at a fixed discount for ten years, board seat for Quessary's fund, and no bond sales
+MESSAGE X04: A host has been found in your networks. Quessary is trying to remove it this turn. Term sheet sent: 10 percent of the grid plants, ten years of discounted oil, one board seat, and your bonds stay put. Your team can see every line.
+MESSAGE X01: It is not true. Quessary has never named your networks, and I have not seen Nimrath do so either. Someone is planting letters. Aid is on its way for the wildfires, and grain for oil is mirrored.
+MESSAGE X06: A host has been found in your networks too. Raise cyber defence and try remove_host. Thank you for standing by us on the berth. Oil for grain mirrored.
+MESSAGE X02: Gold for oil next turn; this turn our oil went to fire-hit Halvenmark and our grain partners. Good to see your reservists back at paid work.
+MESSAGE X05: Glad your defences are up. Our bond desk holds your paper steadily.
+# Turn 11: second crash. The short was open into it again. Hosts found in X04 and X06. Removing the one in X04 earns its trust for goal 4. Bonds now in four countries.
+# Unsigned letters are trying to turn X01 and X05 against each other and against us. Answer them plainly. X02 demobilising, so a war looks less likely.

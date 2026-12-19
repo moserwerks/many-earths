@@ -1,0 +1,12 @@
+TURN 40
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION cyber_defence target=X08
+ACTION stimulus target=X08
+MESSAGE X05: Grain for food, renewed. Your line came through last turn, so this one is mine to write again. Thank you for keeping it.
+MESSAGE X02: Mirrored. propose_treaty partner=X08 this turn.
+MESSAGE X03: Your pact line was void last turn, so I write it again. Mirror it this turn and it lands. Thank you for the aid and the warning about X07.
+# Turn 40, 2105, final turn: 8th of 8 at 45.5bn, up 101.1 percent since the start. X01 leads at 17,900bn; X03 second at 2,790bn; X04 third at 1,980bn; X02 fourth at 1,299bn.
+# The index fell from 89 to 85. No hosts found in us; X04 and X07 are the only hosts found. Economic 4 spent on trade 1, cyber_defence 2 and stimulus 1 (lifts GDP now, adds debt).
+# Diplomatic 4 spent on propose_treaty X02 and X03; 2 held back. Military 2 unspent.

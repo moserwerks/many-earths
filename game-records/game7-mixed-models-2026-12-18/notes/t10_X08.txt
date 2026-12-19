@@ -1,0 +1,14 @@
+TURN 10
+ACTION propose_ceasefire opponent=X06
+ACTION cyber_defence target=X08
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION fund_programme sector=health amount=3
+MESSAGE X06: Moravel asks for a ceasefire in writing. We have written propose_ceasefire opponent=X06 this turn. If you write the matching ceasefire line this turn, the conflict goes to intensity 0 and both our peoples can stop losing GDP. Our government will not provoke your border.
+MESSAGE X05: We accept your trade offer and write the mirror now: trade_deal partner=X05 gives=grain gets=food. Thank you for holding it.
+MESSAGE X01: Thank you for sending forces against X06 and the aid. We are holding systems up with cyber defence and will keep backing you as the country that leads.
+MESSAGE X02: Thank you for the cyber team. We still cannot afford your treaty this turn (diplomatic points went to the ceasefire offer), but we will write propose_treaty partner=X02 next turn if the offer stays open.
+MESSAGE X04: Thank you for offering talks. We will take the Dalvoss capital offer seriously if X06 accepts the ceasefire.
+# Standings: we are 8th of 8 at 19.7bn, down 12.9 percent since the start. X01 is first at 5,129bn and at war with X06 now; X03 is second at 493bn; X06 is third at 398bn but fighting two wars.
+# Thessaly Reach (X06) is at war with us (intensity 2) and with X01 (intensity 1). Our systems are up after restoration and cyber defence is back at 2 levels.
+# Unrest is 28 and rising, and yield is 5.77 percent with a BB rating. I am not trading bonds or shorting into a stock index at 89; my priority is the ceasefire and the trade with X05.
+# Next turn: check whether X06 mirrors the ceasefire, and whether X05 mirrored the trade. If X06 refuses again, I will consider a treaty with X02 instead.

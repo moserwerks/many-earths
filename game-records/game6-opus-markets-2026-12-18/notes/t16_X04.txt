@@ -1,0 +1,12 @@
+TURN 16
+# The ceasefire holds and X02 is withdrawing. Our pressure, the hotline and X03's sanctions worked even though our own package failed. Treasuries in three countries, ours among them, bled on the same day, so the hidden hand is still at work. Unrest is 32 and growth +10%.
+# Keep the cyber shield from lapsing, since a seizure would cost far more than one turn of trade. Send aid to X01, and to X02 for its camp outbreak, to heal the rift. Join X03's monitors at X01's port and help turn the ceasefire into a settling treaty.
+ACTION cyber_defence target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+ATTEMPT diplomatic 3: Halvarn brokers a settlement treaty between X01 and X02 under the ceasefire, with rebuilding pledges for X01 and lifted sanctions for X02, to end the dispute for good and raise our standing as peacemaker
+ATTEMPT military 2: Halvarn sends unarmed civilian monitors and relief engineers with Norhaven's team to X01's port, to watch the withdrawal and rebuild the docks
+MESSAGE X02: The ceasefire is wise, and Halvarn's sanctions end with it. Aid is on its way for the camp outbreak. Now sign a treaty with X01 by writing propose_treaty partner=X01, and full trade returns.
+MESSAGE X01: The ceasefire holds, our monitors join Norhaven's at your port, and aid is coming. Consider writing propose_treaty partner=X02 to settle it for good; we will guard the terms.
+MESSAGE X03: Yes, Halvarn's monitors will join yours at X01's port. Our points must go to cyber defence again after the treasury attacks, so please keep food for oil open next turn.
+MESSAGE X05: Thank you for pushing at the talks; it worked. Please write trade_deal partner=X04 gives=gold gets=food next turn and Halvarn will take it.

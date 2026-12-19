@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Ostmere begins an open health and schools exchange, with visiting staff in its clinics", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X02.unrest", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Ostmere's fourth search of Varunel's networks gets through and finds a hidden host there", "source": "Cyber Watch"},
+  {"text": "Stock index climbs to 99 as the long peace lifts every market", "source": "Markets Desk"},
+  {"text": "Dalvoss's plan for a regional oil exchange fails to draw listings", "source": "Trade Desk"},
+  {"text": "Kestria's joint cyber exercise falls through before it begins", "source": "Security Desk"},
+  {"text": "Varunel's economy passes nine hundred billion, second only to Kestria", "source": "Markets Desk"},
+  {"text": "Hidden host found in Varunel says it was only house-sitting", "source": "comedysite.fake", "satire": true}
+ ]}

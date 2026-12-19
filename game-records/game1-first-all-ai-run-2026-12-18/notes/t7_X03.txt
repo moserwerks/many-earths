@@ -1,0 +1,5 @@
+# Turn 7 goals unchanged: unrest is still the top problem (19.99, falling about 2.3 points a turn). All four programmes went through automatically last turn, and energy has started to rise (60.42) under the energy programme, so I keep the same four. Infrastructure has still never gone through, so I leave it out.
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=energy amount=2

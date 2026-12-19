@@ -1,0 +1,12 @@
+TURN 14
+# X02 broke its word and is now at intensity 3 in X01, enough to seize land, and it refused X01's ceasefire. The blackout hit our grid and industry, so growth fell to +13%, unrest is 33 and our yield is up. X01, our first friend, asks for sanctions.
+# Halvarn will not be a bystander. We sanction X02 alongside the peace talks X03 is hosting, keep our cyber shield up, escort relief to X01, and hold the reserve of 20 as a quiet deterrent so X02 does not look our way. No land grab of our own: our standing is the prize.
+ACTION cyber_defence target=X04
+ACTION impose_sanctions target=X02
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: Halvarn joins and co-chairs Norhaven's peace talks on X01, uniting X03, X05 and X01 behind one ceasefire plan and a pledge of no seized land, to isolate the invasion and raise our standing
+ATTEMPT military 2: Halvarn's relief corps escorts food and medical convoys by sea into X01's diverted ports, unarmed and flagged, to keep civilians fed and show calm strength without fighting
+MESSAGE X02: Halvarn has valued our friendship, but you told us your forces pointed at no one. We have imposed sanctions and will lift them the turn you write propose_ceasefire opponent=X01. Our hotline stays open.
+MESSAGE X01: You asked, and we acted: Halvarn has sanctioned X02. Aid and relief convoys are on the way. Keep writing propose_ceasefire opponent=X02; we are pressing them to sign.
+MESSAGE X03: Halvarn joins Norhaven's peace talks and has sanctioned X02. Will you sanction too, so X02 sees a united region? Our trade points went to cyber defence; please write food for oil again.
+MESSAGE X05: Thank you for clearing the host from X01. Halvarn has sanctioned X02 until it signs a ceasefire; please join us. Food-for-gold resumes as soon as our cyber shield is secure.

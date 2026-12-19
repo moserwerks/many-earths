@@ -1,0 +1,20 @@
+TURN 32
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION propose_treaty partner=X08
+ATTEMPT diplomatic 2: send Ostmere auditors through Kestria's opened treasury, bond books and cyber staff, and publish the findings in full to the whole region
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+ATTEMPT military 2: expand the army-built greenhouses and irrigation with the agronomy school's graduates, run by local cooperatives, since the first harvest rose
+MESSAGE X07: In writing: Ostmere searched your networks on turns 29, 30 and 31 and found no host each time. Any report that our team found one is wrong. Your clean record stands. Oil for food renewed, aid sent.
+MESSAGE X03: Please correct this with X07: our searches of X07 on turns 29, 30 and 31 all found nothing. We reported no host there; the headline was false.
+MESSAGE X04: Our searches of Amberlee found nothing, three times. Nothing unknown touched Ostmere last turn that we can see. A leaked-files story now names your leaders; we treat it as forged, like the one on X01.
+MESSAGE X01: Thank you for opening your books; our auditors go in this turn and will publish in full. Oil for gold renewed.
+MESSAGE X08: Mirrored: propose_treaty partner=X08 again.
+MESSAGE X05: Oil for food renewed this turn.
+# Confirmed to Amberlee in writing: three searches, no host. The hidden hand now plants reports and forged leaks to set friends at odds; answer with records.
+# Greenhouses lifted agriculture to 31. Unrest 18.9, GDP 821bn.

@@ -1,0 +1,10 @@
+TURN 32
+# GDP is $299 billion and debt is 28. Cyber defence is at 1, so I am renewing it on schedule.
+# X02 says its oil line is in its note this turn, so I am writing the mirror. The last point goes to X08.
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+MESSAGE X02: Corvany writes gives=food gets=oil, the mirror of your line this turn. Thank you for the plain answer.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X04: Corvany skips the oil line this turn for cyber defence and writes it again next turn.
+MESSAGE X06: Corvany skips the gold line this turn and will write it again soon.

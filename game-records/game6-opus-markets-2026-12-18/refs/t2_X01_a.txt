@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.agriculture", "percent": 3}, {"parameter": "X01.unrest", "percent": -3}],
+  "reason": "The port is already open, so a second round of army rebuilding helps less; repairing homes and farms still calms people and restores some harvests."}]}

@@ -1,0 +1,24 @@
+TURN 4
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION trace_a_change target=X03
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X07
+MESSAGE X03: Sealed and renewed: trade_deal partner=X03 gives=gold gets=grain is in our note again. Both our treasuries lost money to an unknown hand; let us share what our auditors find rather than suspect each other.
+MESSAGE X04: Oil for gold renewed as you wrote. A second bond purchase would be welcome and remembered.
+MESSAGE X02: Our treaty is in place, thank you. Oil for gold renewed. On health: we will send clinic expertise once our budget allows.
+MESSAGE X07: Food for oil renewed, and I have written propose_treaty partner=X07 this turn; mirror it if you can.
+MESSAGE X06: Food for gold renewed this turn, as before.
+# Turn 4: an unknown hand drained 82B from us and also hit X03; unsigned notes try to blame X03. Likely the hidden Regent stirring a quarrel. I trace it and cut its influence.
+# Reserve 18 to 24. A plausible grievance against X03 may be useful later, but not on a planted story. Stay the calm partner for now.

@@ -1,0 +1,12 @@
+TURN 6
+# X02's note held oil for food last turn, so my grain-for-oil line went void. I am accepting its open offer with the line it asked for. X04 and X08 are renewed.
+# X07's government systems have been seized, which fits goal 4, so I am sending it aid. The fourth economic point goes into energy.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION send_aid target=X07
+ACTION fund_programme sector=energy amount=1
+MESSAGE X02: Corvany accepts your open offer with trade_deal gives=food gets=oil.
+MESSAGE X04: Corvany renews gives=food gets=oil. Please hold the mirror line, gives=oil gets=food.
+MESSAGE X08: Corvany writes trade_deal partner=X08 gives=food gets=grain, the mirror of your line. Please hold gives=grain gets=food.
+MESSAGE X07: Corvany has sent aid after the seizure of your government systems. We wish you a quick recovery.

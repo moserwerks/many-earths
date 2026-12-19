@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "resources", "dice": "1d20", "odds": 65, "effects": [{"parameter": "X01.gdp", "percent": 1.5}, {"parameter": "X01.unrest", "percent": -3}], "reason": "Army engineers repairing roads, port and power lines is ordinary disaster work that small states do well, and it gets farms and trade moving again."}]}

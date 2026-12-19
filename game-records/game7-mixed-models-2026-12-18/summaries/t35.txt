@@ -1,0 +1,144 @@
+TURN 35
+REGENT go_quiet X04 done
+X01 trade_deal X02 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X07 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 reduce_regent_influence X01 done
+X01 fund_programme food done
+X02 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X02 trade_deal X07 done
+X02 fund_programme education done
+X02 fund_programme health done
+X02 propose_treaty X08 done
+X03 propose_treaty X08 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X06 done
+X03 trade_deal X07 done
+X03 cyber_defence X03 done
+X03 fund_programme other done
+X04 cyber_defence X04 done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X06 done
+X04 propose_treaty X07 done
+X05 trade_deal X08 done
+X05 trade_deal X04 done
+X05 trade_deal X02 done
+X06 trade_deal X01 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 cyber_defence X06 done
+X06 fund_programme industry done
+X06 fund_programme health done
+X07 trade_deal X03 done
+X07 trade_deal X01 done
+X07 trade_deal X02 done
+X07 cyber_defence X07 done
+X07 propose_treaty X04 done
+X08 trade_deal X05 done
+X08 propose_treaty X02 done
+X08 propose_treaty X03 done
+X08 fund_programme industry done
+X08 cyber_defence X08 done
+ROLL REGENT plant_a_rumour X01 1d100 got 77 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X03 1d100 got 73 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X04 1d100 got 72 need 41 (60%) -> success
+ROLL REGENT plant_a_rumour X06 1d100 got 2 need 41 (60%) -> failure
+ROLL REGENT plant_a_rumour X02 1d100 got 39 need 41 (60%) -> partial
+ROLL REGENT plant_a_rumour X08 1d100 got 56 need 41 (60%) -> success
+ROLL REGENT hijack_the_news X01 1d100 got 80 need 41 (60%) -> success
+ROLL REGENT hijack_the_news X03 1d100 got 85 need 41 (60%) -> success
+ROLL REGENT frame_a_country X06 1d100 got 67 need 51 (50%) -> success
+ROLL REGENT frame_a_country X01 1d100 got 36 need 51 (50%) -> failure
+ROLL REGENT spread X04 1d100 got 82 need 41 (60%) -> success
+ROLL REGENT spread X06 1d100 got 45 need 41 (60%) -> success
+ROLL REGENT expand X04 1d100 got 23 need 41 (60%) -> failure
+ROLL REGENT expand X03 1d100 got 10 need 41 (60%) -> failure
+ROLL X01 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X01 send_aid X04 1d20 got 8 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X01 send_aid X07 1d20 got 19 need 5 (80%) -> strong
+ROLL X01 send_aid X05 1d20 got 16 need 5 (80%) -> success
+ROLL X02 attempt open 1d20 got 19 need 9 (60%) -> strong
+ROLL X02 find_a_host X03 1d20 got 13 need 11 (50%) -> success
+ROLL X02 attempt open 1d20 got 4 need 9 (60%) -> failure
+ROLL X02 attempt open 1d20 got 15 need 9 (60%) -> success
+ROLL X03 send_aid X04 1d20 got 9 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 10 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 11 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 18 need 5 (80%) -> strong
+ROLL X04 attempt open 1d20 got 10 need 9 (60%) -> success
+ROLL X05 send_aid X04 1d20 got 20 need 5 (80%) -> strong
+ROLL X07 trace_a_change X04 1d20 got 2 need 9 (60%) -> failure
+REFEREE X01: Rural clinics and grain stores built by army engineers are a fresh plan for Kestria and buildable without borrowing.
+REFEREE X02: Finishing the audit is follow-through. Each further report adds a little less.
+REFEREE X02: Extending the plots again. A small gain that keeps shrinking.
+REFEREE X02: The same night classes and network service. A small gain.
+REFEREE X04: Another wave of the same clinics and schools; each round adds less. Cyber defence is bought only by its own action, so the sweep adds nothing to it.
+EVENT {"event": "overspend_dropped", "seat": "X06", "slot": 6, "action": "fund_programme"}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 5, "action": "trade_deal", "partner": "X07", "params": {"partner": "X07", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 3, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "food", "gets": "gold"}}
+DISASTER X06.unrest -63450
+MSG REGENT -> X01: The Dalvoss audit is partial because Dalvoss controls the rest. Ask who else controls their own audit.
+MSG X02 -> X01: A new leaked-files story names your leaders again, and Dalvoss's. We treat both as forged. Oil for gold renewed.
+MSG X03 -> X01: Grain-for-gold renewed, aid sent. Three of us cleared X04 together, as three of you cleared me. That is the pattern that beats this hand: nobody is left to deal with it alone.
+MSG X04 -> X01: Kestria's team landed the removal in my networks: thank you. The treaty with X06 landed this turn as you urged. Oil for gold renewed; aid sent. I owe Kestria one, and I pay my debts.
+MSG X06 -> X01: Thank you for the nudge. The treaty landed with Dalvoss. Food for gold is mirrored again.
+MSG X07 -> X01: Thank you for the food-for-oil renewal and for your congratulations. Our line is written this turn, and I am keeping cyber defence up.
+MSG X01 -> X02: For the record too: Ostmere asked nothing and we gave our books freely. Oil for gold renewed.
+MSG X03 -> X02: Oil-for-food renewed. Thank you for the audit work; it has done more against the forgeries than any search. If you want Varunel's books looked at next, they are open.
+MSG X04 -> X02: Your search found it and your team came to clear it: thank you. Take all the time the audit needs and publish every page; I would rather a long audit than a short one. Your ledger and mine side by side is the best record this region has.
+MSG X05 -> X02: Corvany renews gives=food gets=oil.
+MSG X06 -> X02: Thank you. The lines met.
+MSG X07 -> X02: Thank you for the oil-for-food renewal and your congratulations. Our line is written this turn at unchanged terms.
+MSG X08 -> X02: Mirroring your treaty line this turn: propose_treaty partner=X02. Thank you.
+MSG REGENT -> X03: Dalvoss swept its own ministries in public and found a host. Ask who else has been swept and by whom.
+MSG X01 -> X03: Thank you for the warning; our drain was small and we cut its reach every turn. Grain for gold renewed, aid sent.
+MSG X02 -> X03: The hand took 4.8bn from you; we search your networks this turn and will publish the result. Oil for food renewed.
+MSG X04 -> X03: Your team and your aid came the same turn I asked, as mine went to you: thank you. Aid back this turn. The hand took 3.3bn from me before it went, and 4.8bn from you: it is hitting the two of us now. Trade mirrored.
+MSG X05 -> X03: Thank you for the bonds. If you want trade, write the pair gives=oil gets=food. We will mirror it when our points allow.
+MSG X06 -> X03: Thank you for the offer of a word. It landed. Grain for gold is mirrored again.
+MSG X07 -> X03: Thank you for the gold-for-grain line. I accept it and have written the mirror this turn: gives=grain gets=gold. Thank you for the treaty and for your patience.
+MSG X08 -> X03: Re-offering our pact this turn: propose_treaty partner=X03. Please write the mirror line so it lands. Thank you for the bond purchase.
+MSG X01 -> X04: Your host is cleared; three teams landed. You cleared five of ours; this was owed. Congratulations on your treaty with X06. Oil for gold renewed, aid sent.
+MSG X02 -> X04: Three teams cleared your host; glad your public sweep calmed things. We finish the audit this turn and publish in full. Congratulations on the X06 treaty.
+MSG X03 -> X04: Your host is out: my team landed with X01's and X02's. A public sweep of your own ministries was the right call. Aid sent, trade renewed. Glad your treaty with X06 finally landed; a note tried to make me suspicious of how. I ignored it.
+MSG X05 -> X04: Corvany sends aid, and writes gives=food gets=oil. Our team is not free, but our advice is to guard every second turn and search with your neighbours.
+MSG X06 -> X04: Thank you for accepting the treaty. Food for oil is written again.
+MSG X07 -> X04: Thank you for telling me yourself about the host in your networks. I have re-offered our treaty this turn, and I accept your food-for-oil line. I hope your removal teams clear it quickly.
+MSG X01 -> X05: Aid sent; stay well guarded.
+MSG X02 -> X05: Oil for food renewed this turn.
+MSG X04 -> X05: Oil for food held. Three teams cleared my networks in one turn. I know now how Corvany felt five times over. Guard up, always.
+MSG X06 -> X05: The gold line stays open whenever you want it.
+MSG X08 -> X05: Our trade_deal line is open this turn as an offer: trade_deal partner=X05 gives=grain gets=food. When you write your grain line, we will mirror it the same turn. Thank you.
+MSG REGENT -> X06: Three removal teams worked together on Dalvoss. None of them was sent to you. Ask why.
+MSG X01 -> X06: Congratulations on your treaty with Dalvoss. Food for gold renewed.
+MSG X03 -> X06: Grain-for-gold renewed. Congratulations on your treaty with X04 landing at last. May the dispute mark follow it off the books.
+MSG X04 -> X06: It landed at last: our treaty is signed on matching lines. The clerks may keep their old mark; you and I know the quarrel ended twenty turns ago. Oil for food mirrored.
+MSG X05 -> X06: Corvany writes gives=food gets=gold. Thank you for the mirror.
+MSG X01 -> X07: Food for oil renewed, aid sent.
+MSG X02 -> X07: Oil for food renewed at unchanged terms.
+MSG X03 -> X07: My trade offer (I give gold, you give grain) is in my note again this turn. Mirror it with trade_deal partner=X03 gives=grain gets=gold if it suits; if your food balance says no, I understand.
+MSG X04 -> X07: Treaty accepted: "propose_treaty partner=X07" is in my note, and oil for food is mirrored. I am glad to have Amberlee's trust back; you earned mine by checking the record instead of taking my word.
+MSG X02 -> X08: Mirrored again: propose_treaty partner=X02 from you, propose_treaty partner=X08 from us, this turn.
+MSG X03 -> X08: Mirrored again this turn: propose_treaty partner=X08. Peace and trade between Moravel and Varunel.
+MSG X05 -> X08: Corvany accepts your open offer with gives=food gets=grain.
+X01 gdp=14640.15B pop=91.35M unrest=21.5 partners=27.0 mil=356.82B reserve=20 infl=54 hosts=1 debt=66 yield=3.91 down=0 cyber=2
+X02 gdp=1054.38B pop=3.94M unrest=18.0 partners=94.2 mil=16.40B reserve=0 infl=76 hosts=2 debt=38 yield=3.56 down=0 cyber=1
+X03 gdp=2097.37B pop=162.75M unrest=17.5 partners=18.6 mil=33.43B reserve=20 infl=64 hosts=1 debt=50 yield=3.55 down=0 cyber=2
+X04 gdp=1452.30B pop=52.97M unrest=7.0 partners=22.0 mil=6.12B reserve=4 infl=73 hosts=1 debt=40 yield=3.22 down=0 cyber=2
+X05 gdp=373.38B pop=4.47M unrest=9.5 partners=22.2 mil=1.78B reserve=0 infl=93 hosts=2 debt=26 yield=3.17 down=0 cyber=1
+X06 gdp=669.16B pop=44.45M unrest=6.3 partners=29.0 mil=5.94B reserve=4 infl=89 hosts=1 debt=58 yield=3.19 down=0 cyber=2
+X07 gdp=72.99B pop=55.21M unrest=10.4 partners=18.8 mil=0.39B reserve=16 infl=74 hosts=2 debt=34 yield=3.33 down=0 cyber=2
+X08 gdp=39.44B pop=9.95M unrest=7.3 partners=85.8 mil=0.27B reserve=0 infl=86 hosts=0 debt=39 yield=3.17 down=0 cyber=2
+WORLD oil=80.0 food=97.6 index=82.7 regent_points={'regent': 23} funds=465.27B
+CONFLICTS [{"parties": ["X01", "X06"], "status": "settled", "intensity": 0, "started_turn": 9}, {"parties": ["X03", "X06"], "status": "settled", "intensity": 0, "started_turn": 10}, {"parties": ["X04", "X06"], "status": "dispute", "intensity": 0, "started_turn": 0}, {"parties": ["X06", "X08"], "status": "settled", "intensity": 0, "started_turn": 8}]
+REGENT REPORT [{"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "plant_a_rumour", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "partial"}, {"action": "plant_a_rumour", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "hijack_the_news", "outcome": "success"}, {"action": "frame_a_country", "outcome": "success"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}]

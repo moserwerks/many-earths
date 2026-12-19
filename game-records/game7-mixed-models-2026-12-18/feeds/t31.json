@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Dalvoss opens its oil and commodities exchange at the third try, so far in its own name only", "source": "Markets Desk",
+   "effects": [{"parameter": "X04.partners", "percent": 1}]}
+ ],
+ "headlines": [
+  {"text": "Correction: Ostmere's search of Amberlee found no host. Last season's report that it had was wrong", "source": "Cyber Watch"},
+  {"text": "Varunel clears a hidden host from Thessaly Reach's networks", "source": "Cyber Watch"},
+  {"text": "Ostmere and Moravel seal their treaty", "source": "Diplomatic Desk"},
+  {"text": "Markets hold at 66 after a quiet season", "source": "Markets Desk"},
+  {"text": "Kestria passes ten and a half trillion; Varunel passes 1.39 trillion", "source": "Markets Desk"},
+  {"text": "Local man reads his own ledger aloud to neighbours, finds it mostly correct", "source": "buffalofennwicknews.fake", "satire": true}
+ ]}

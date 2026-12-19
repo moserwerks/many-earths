@@ -1,0 +1,7 @@
+TURN 27
+ACTION hide target=X07
+ACTION hide target=X05
+ACTION expand target=X03
+ACTION expand target=X03
+# A second crash in two turns: 109 to 80 to 64. Neither is mine. Someone is shorting the index and pushing it down, or a plain correction compounds. I note the pattern: the index sinks every economy, mine included.
+# X07's and X05's hosts are marked; hiding both. Two expands on X03. No population is touched.

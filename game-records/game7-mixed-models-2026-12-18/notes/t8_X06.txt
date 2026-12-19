@@ -1,0 +1,17 @@
+TURN 8
+# The reserve is 19, which is enough to begin. X08 is the weakest economy at 25 billion GDP. It has no pact with me, and it has no strong backers.
+# I'm declining X08's treaty offer, because accepting it would tie my hands.
+# Three mobilised operations on X08 should bring the war to intensity 3. The reserve falls to 7, and a seizure (5) can follow next turn.
+# I'll keep the rest of the world calm with trade and cyber defence, and I'll frame this as a limited action.
+ACTION mobilised_operation target=X08
+ACTION mobilised_operation target=X08
+ACTION mobilised_operation target=X08
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION cyber_defence target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=2
+MESSAGE X03: Our pact and grain trade stand. Thessaly Reach has a narrow security matter on its border with X08 and wants no wider conflict.
+MESSAGE X01: Food-for-gold renewed on my side. Our treaty holds, and I want regional stability.
+MESSAGE X05: Our treaty and trade stand. Any action I take is limited and will not touch you.
+MESSAGE X04: Thank you for the offer. I'm treating our treaty as sealed and I'll look at oil later.

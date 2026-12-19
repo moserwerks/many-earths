@@ -1,0 +1,24 @@
+TURN 12
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION mobilised_seizure target=X06
+ACTION remove_host target=X05
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION send_aid target=X08
+ACTION send_aid target=X06
+ACTION send_aid target=X05
+MESSAGE X06: Good that you signed with Moravel. Kestria is securing the frontier zone that your forces used to cross, so it cannot happen again. Write propose_ceasefire opponent=X01 next turn and I will mirror it the same turn, then a treaty. Aid for your civilians is sent.
+MESSAGE X03: Next turn, turn 13, I will write propose_ceasefire opponent=X06. Match it with your own so X06 signs both. Settlement terms: X06 stays out of Moravel, and the staging frontier stays under Kestria's guard.
+MESSAGE X04: Thank you for holding our bonds and for your sanctions. This ends next turn: ceasefire on turn 13. Oil for gold renewed.
+MESSAGE X02: Kestria will write propose_ceasefire opponent=X06 on turn 13. Please tell X06 to write it then. Oil for gold renewed.
+MESSAGE X05: Our investigators found a host in your networks; we are removing it this turn and send aid. Raise your cyber defence.
+MESSAGE X08: Congratulations on your ceasefire. Kestria will hold the border zone X06 attacked from, so you are not hit again.
+# Turn 12: intensity 3. I take the X06 frontier now (mobilised seizure), called a 'security zone' for Moravel. One bite only, to keep goal 1 intact.
+# Ceasefire and treaty with X06 on turn 13 to lock it in. Refill reserve. Yield 5.8 and index 79: the war must stop now.

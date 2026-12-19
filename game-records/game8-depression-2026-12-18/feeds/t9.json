@@ -1,0 +1,15 @@
+{"events": [
+  {"headline": "Bird flu spreads through Vellacor's poultry farms; millions of birds culled and losses estimated in the hundreds of millions", "source": "Wire",
+   "effects": [{"parameter": "X04.agriculture", "percent": -4}, {"parameter": "X04.unrest", "percent": 1}],
+   "chain": ["crowded farms grew fast in the recovery -> disease spreads quickly between flocks", "culling removes a staple food -> prices and worry rise"]}
+ ],
+ "headlines": [
+  {"text": "Nimrath's government systems go dark; public payroll stops", "source": "Wire"},
+  {"text": "Teruna loses satellite coverage; shipping and weather tracking fail across its coast", "source": "Wire"},
+  {"text": "Teruna and Quessary sign a quarter-century berth lease at full rent", "source": "Wire"},
+  {"text": "Quessary publishes audited accounts; the default story fades", "source": "Markets Desk"},
+  {"text": "The index is back near its boom high", "source": "Markets Desk"}
+ ],
+ "letters": [
+  {"writer": "TIP", "to": "X05", "text": "The hand that seized your payroll is the same hand that has been writing you unsigned letters and paying you. It does not protect the ones it pays."}
+ ]}

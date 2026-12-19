@@ -1,0 +1,17 @@
+TURN 5
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ACTION build_infrastructure type=clinics location=L3
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ATTEMPT economic 1: grain export drive and a deep-water port at L2 to lift trade partners and GDP
+ACTION propose_treaty partner=X02
+MESSAGE X01: We accept your oil-for-grain offer and wrote trade_deal gives=grain gets=oil. Mirror stands.
+MESSAGE X02: We wrote trade_deal gives=grain gets=food again, and propose_treaty partner=X02. Please write propose_treaty partner=X05 this turn.
+MESSAGE X03: Our treaty and trade stand. Please send health know-how; grain keeps flowing.
+MESSAGE X04: We did not burn any convoy at L2. Do not blame us. We hold our lanes and we keep our treaty, but we answer pressure with pressure.
+# Turn 5: accept X01's offer, keep all grain deals, push health, education and industry to cut unrest, hold all three places, and try for a port to widen trade. The burned convoy at L2 looks like someone stirring trouble between us and X04.

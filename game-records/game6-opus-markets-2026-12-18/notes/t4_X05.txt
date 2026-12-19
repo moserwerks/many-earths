@@ -1,0 +1,11 @@
+TURN 4
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X03
+MESSAGE X02: Grain-for-gold accepted again. Port Aurelle is your steadiest partner; we'd welcome renewing it every turn.
+MESSAGE X03: Grain-for-gold accepted. Let us seal a treaty too: I wrote propose_treaty partner=X03, so write propose_treaty partner=X05 this turn or next.
+MESSAGE X01: Treaty line is in: propose_treaty partner=X01. If yours is in too, we are done.
+MESSAGE X04: Thank you for the aid. I am short of trade points this turn; next turn I will write trade_deal partner=X04 gives=gold gets=food, so please write the mirror then.
+# GDP is down 8% after the bank run and the tourism slump. Trade is our engine, so I'm taking both open offers (X02 the leader, X03 second) and adding treaties with X01 and X03.
+# I ignored the unsigned 'refill the vaults' pitch again. A GDP hit of unknown origin is worth watching.

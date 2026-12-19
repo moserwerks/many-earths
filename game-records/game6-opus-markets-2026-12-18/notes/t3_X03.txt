@@ -1,0 +1,13 @@
+TURN 3
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+ACTION trace_a_change target=X01
+MESSAGE X01: Our propose_treaty lines matched last turn, so our treaty of friendship stands. Norhaven is sending aid for the dengue outbreak this turn.
+MESSAGE X02: Thank you. Our grain-for-oil trade went through, and our debt is now under 60 percent. We will keep the region calm and keep trading with you.
+MESSAGE X04: Since the floods ruined your farms, we offer food. I wrote trade_deal partner=X04 gives=food gets=gold. To accept, write trade_deal partner=X03 gives=gold gets=food, this turn or next.
+MESSAGE X05: As agreed, I wrote trade_deal partner=X05 gives=grain gets=gold this turn. We are also sending aid for the tourism slump.
+# Turn 3: debt is 59.5%, under the 60% target, with unrest at 12. I am pausing austerity and only holding the line. Grain for oil with X02 went through, and the treaties with X04 and X01 stand.
+# I am renewing cyber defence before it lapses and taking the exact trade X05 named. I am offering food to flood-hit X04 and sending aid to X01 and X05. Next turn I will rebuild the mountain roads cut by our mine collapse.

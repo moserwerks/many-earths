@@ -1,0 +1,18 @@
+TURN 8
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ATTEMPT economic 1: break the X04 blockade by opening grain convoys and new export lanes through allied ports
+ACTION propose_treaty partner=X01
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION deploy_forces location=L2
+MESSAGE X01: Gold-for-grain and treaty accepted. Both lines written.
+MESSAGE X02: Grain-for-food written again. Please hold your mirror.
+MESSAGE X03: Oil-for-grain written again. Please hold your mirror.
+MESSAGE X04: Your blockade is an act of war. We hold L2 and we do not withdraw under threat. Lift both sanctions and the blockade and we talk.
+# Turn 8: accept X01 offers, keep grain deals with X01, X02, X03, keep funding health, education and industry, hold all lanes in strength, and try to break the X04 blockade with convoys.

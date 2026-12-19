@@ -1,0 +1,20 @@
+TURN 34
+# Read: GDP 1,253bn, up 934 percent. Third, 304bn clear of X02; X03 at 1,850 is 596bn ahead with six turns left.
+# A hidden host has been found inside Dalvoss, in my own networks, most likely by the Ostmere search I invited. That explains the shaved partners and the nudged unrest. I cannot send a team against my own house, so I do the two things I can: cut its influence at home whatever it costs, and ask my friends, in the open, to come and remove it. Having cleared hosts for five neighbours, I am owed that.
+# I say it first and loudly. A host found is a nuisance; a host hidden is a scandal. X06's treaty line is open to me at last and I take it.
+ACTION reduce_regent_influence target=X04
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X01
+ACTION send_aid target=X07
+ATTEMPT military 3: Army signals and engineer units sweep Dalvoss's own government networks, isolate the hidden host's machines and harden every ministry, raising cyber_defence and lowering unrest.
+MESSAGE X02: A host is found in Dalvoss's own networks, I take it by the search I invited. Thank you. I say so openly. I cannot remove a host at home: please send a removal team this turn. My books stay open to your auditors until the findings are complete.
+MESSAGE X01: Plain news: a hidden host has been found inside Dalvoss's networks. I am cutting its influence at home this turn but cannot remove it myself. I cleared hosts for five neighbours; I ask Kestria's team to clear mine. Oil for gold renewed; aid sent.
+MESSAGE X03: A host has been found in my own networks, as one was in yours on turn 21. I am cutting its reach at home and ask your team to come and remove it, as mine went to you. Well done signing with Amberlee. Trade mirrored.
+MESSAGE X06: Your treaty line reached me as an open offer and I accept it this turn: "propose_treaty partner=X06" is in my note, so it lands at last. Oil for food mirrored. A host has been found in my networks; I am dealing with it openly.
+MESSAGE X07: Varunel has signed with you: its set of pacts is whole and so is yours. A host has now been found in my own networks; I tell you myself so you hear it from the record's owner. I am cutting it out and have asked for removal teams.
+MESSAGE X05: Oil for food landed, thank you. A host is found in Dalvoss now, after five in Corvany: it spares nobody. If you have a team free, I would welcome it. Keep your guard up.

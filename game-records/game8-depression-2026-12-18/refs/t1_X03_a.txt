@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X03.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.partners", "percent": 3}],
+  "reason": "Waiving tolls draws tankers bound for two neighbours through the port, and banking follows the cargo. The holiday gives up toll income first, so the gain is goodwill and traffic, not money.",
+  "chain": [{"link": "oil is dear and shippers want cheaper routes -> a toll holiday pulls cargo through the port -> easier", "push": "up"},
+            {"link": "the slump has cut cargo volumes -> fewer ships to attract -> harder", "push": "down"}]},
+ {"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.unrest", "percent": -1}, {"parameter": "X03.partners", "percent": 2}],
+  "reason": "Escorts make the port safer and some traders will follow. In a calm sea there is little piracy to cut, so the patrols mostly buy reputation.",
+  "chain": [{"link": "no war at sea -> insurance is already low -> little to cut", "push": "down"},
+            {"link": "a busy energy port -> visible patrols reassure traders -> easier", "push": "up"}]}
+]}

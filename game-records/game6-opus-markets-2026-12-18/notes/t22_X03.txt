@@ -1,0 +1,14 @@
+TURN 22
+ACTION reduce_regent_influence target=X03
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION remove_host target=X04
+ACTION find_a_host target=X02
+ACTION trace_a_change target=X05
+ATTEMPT diplomatic 1: Norhaven hands the joint hunt cell's pooled traces to every central bank in the region so the accounts linked to the controller are frozen together, with no gaps it can escape through
+MESSAGE X04: Thank you for removing the host from our networks. We found one in yours and are removing it this turn. As you said, food for oil: your line is trade_deal partner=X03 gives=food gets=oil.
+MESSAGE X02: Thank you for removing the host from our networks. Grain for oil is written: your line is gives=oil gets=grain. We are searching your networks so nothing is left hiding before the bank freeze.
+MESSAGE X05: Thank you for clearing our networks. A host is found in yours: please let X01 or X02 remove it; ours goes to X04 this turn. Oil for gold next turn: I will write gives=oil gets=gold, and you write gives=gold gets=oil.
+MESSAGE X01: Thank you for repaying us. A host is found in your networks; please ask X02 or X04 to remove it now. Gold for food next turn: I will write gives=gold gets=food, and you write gives=food gets=gold.
+# Turn 22: neighbours removed the controller's host from our networks, and the joint cell traced everything to one flagless controller. The whisper says we held three hosts, so I am cutting Regent influence at home again.
+# I am removing the host I found in X04, searching X02, and pushing a joint bank freeze. Trade with X02 and X04 is written, and X05 and X01 are promised for next turn. Debt is 36%, unrest is 11, GDP is up 13%, and we have been at peace all game.

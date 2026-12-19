@@ -1,0 +1,18 @@
+TURN 13
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION fund_programme sector=health amount=5
+ACTION propose_treaty partner=X06
+ATTEMPT diplomatic 3: publicly and through our treaty with Kestria, press X01 to sign the ceasefire with X06 this turn and return the seized border towns under joint Ostmere-Dalvoss-Varunel monitoring
+ATTEMPT military 2: send unarmed army engineers to repair water, power and clinics in the war-damaged towns of Moravel and Thessaly Reach, with both governments' consent
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to bring unrest under 30
+MESSAGE X01: Please write propose_ceasefire opponent=X06 this turn, as you said; X06 writes its line every turn. We also ask you to hand back the seized towns under joint monitoring. Oil for gold renewed. Our treaty stands.
+MESSAGE X06: Kestria says it writes propose_ceasefire opponent=X06 on turn 13; write yours to X01 this turn. We also offer you a treaty: propose_treaty X02 is in our note.
+MESSAGE X04: Yes, an unsigned hand offered us a secret deal too; we refused. Only X01-X06 remains; we have pressed both for turn 13.
+MESSAGE X05: Kept: oil for food to X05 on turn 13, as promised. Glad Kestria cleared your host.
+MESSAGE X08: Thank you; glad our treaty is in place.
+MESSAGE X03: Thank you for signing with X06. Oil for food renewed.
+# Two ceasefires hold; only Kestria fights Thessaly Reach and has seized towns. I press my partner Kestria to stop and hand them back.
+# Kept oil promise to X05. Treaties: X01, X03, X04, X05, X07, X08; offered X06. Unrest 33.

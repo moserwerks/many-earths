@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.3", "possible": true, "desk": "budget", "dice": "1d20", "odds": 30, "effects": [{"parameter": "X05.gdp", "percent": 4}, {"parameter": "X05.partners", "percent": 2}], "reason": "Tax-neutral fund schemes can pull money in, but investors are wary of a small state whose systems were just seized, and a market slump keeps cruise lines cautious."}]}

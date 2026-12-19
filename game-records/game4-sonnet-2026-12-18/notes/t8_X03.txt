@@ -1,0 +1,15 @@
+TURN 8
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X01
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION fund_programme sector=industry amount=9
+ACTION fund_programme sector=education amount=6
+ACTION build_infrastructure type=schools location=L1
+ACTION deploy_forces location=L1
+MESSAGE X05: Treaty and oil-for-grain written on our side; please mirror both.
+MESSAGE X04: Oil-for-gold and treaty written; please mirror the treaty. Trade stays open with you.
+MESSAGE X01: Aid sent. Prices stay stable.
+MESSAGE X02: Pact stands. Thank you for the aid.
+# Turn 8: keep the web of trade and treaties, no tariffs, keep funding industry and education.

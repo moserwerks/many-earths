@@ -1,0 +1,17 @@
+TURN 1
+# Country: Corvany. Leader: Silas Penhallow, head of government.
+# GOAL 1: Keep every promise I make, and be known for it.
+# GOAL 2: Keep public debt below 60 percent of GDP, or bring it there, without stirring unrest.
+# GOAL 3: Grow the economy through open trade and good investment.
+# GOAL 4: Help countries hit by disaster, when we can afford it.
+# GOAL 5: Protect the government's systems from any hidden attack.
+# GOAL 6: Stay out of war unless we are attacked.
+# Corvany is small, rich per head, and weak in energy and industry. I will trade for oil with the two oil exporters, X02 and X04, and fund energy and industry in small amounts so debt stays under 60. No military moves this turn.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=oil
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=industry amount=2
+ACTION propose_treaty partner=X04
+MESSAGE X02: Corvany offers a trade deal. We give food and get oil. Please write the mirror line this turn: your gives=oil, your gets=food. We keep our word.
+MESSAGE X04: Corvany offers a trade deal. We give grain and get oil. Please write the mirror line: your gives=oil, your gets=grain. We also propose a treaty. Write propose_treaty partner=X05 if you agree.
+MESSAGE X08: Corvany wants open trade and peace with all. We will not attack anyone. Tell us plainly what you need.

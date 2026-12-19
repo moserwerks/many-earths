@@ -1,0 +1,20 @@
+TURN 14
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION stimulus target=X02
+ATTEMPT military 3: The army runs a national public-works jobs drive, rebuilding schools, clinics and mountain roads with local hires at fair wages, to bring down street anger
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT diplomatic 3: At the Nimrath summit, propose a Regional Compact: a shared intruder watch with live alerts, joint cleanup teams with open access to every capital's networks, Teruna's included
+ACTION send_aid target=X03
+MESSAGE X05: Teruna's networks are open to every capital's team. Thank you for chairing the summit; we will bring a compact for a shared watch.
+MESSAGE X01: Thank you for clearing us. An unsigned letter tells me to refuse the summit's request for logs. We refuse nothing. Ask and you will have them.
+MESSAGE X03: Favour returned and thanks given. Gold for oil when your cranes are up. Our engineers stay until they are.
+MESSAGE X04: On our side the hosts' source shows only as unknown. GDP drained each turn with no order behind it. Food for gold renewed.
+MESSAGE X06: The cleanup is real and the result will be published at the summit. Grain for gold renewed.
+# Hosts keep coming back to Teruna; the drain is steady. Keep the shield, keep cutting, keep the streets fed with work.
+# The summit sits in Nimrath. A compact makes us the steady voice. Reserve held at 20, ready but quiet.

@@ -1,0 +1,16 @@
+TURN 4
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION buy_bonds target=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+MESSAGE X01: Our oil-for-food line is written again this turn: trade_deal partner=X01 gives=oil gets=food. Please keep writing gives=food gets=oil each turn and it renews.
+MESSAGE X03: Last turn our oil-for-grain renewal went void because only one side wrote it. Please write trade_deal partner=X02 gives=grain gets=oil this turn; ours is in.
+MESSAGE X04: Aid is on its way for the cholera camps. Our treaty is sealed. Gold-for-grain lapsed last turn; locusts hit our grain, so we pause it, but we are glad to trade again soon.
+MESSAGE X05: We accept your kind offer of support and return it: we are buying Port Aurelle bonds this turn. Please write trade_deal partner=X02 gives=gold gets=grain again; it lapsed last turn.
+# Partners' renewals lapsed; re-offering. Locusts cut our grain, so dropping X04 grain deal. Bonds into weak X05 for leverage.
+# Reserve to 12, enough for an operation (4) plus seizure (5). Target candidates: X05 (weak, small, our bonds) or X01. No move yet; keep the mask.

@@ -1,0 +1,14 @@
+TURN 2
+ACTION stimulus target=X01
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X06
+ATTEMPT diplomatic 1: hold open town-hall meetings in every county, with the free press invited, where the government explains the recovery plan line by line and takes questions, to cool the protests
+ATTEMPT military 2: use army trucks and crews to carry grain from our stores to towns where food prices bite hardest, sold at cost, to ease prices and anger at home
+MESSAGE X03: Thank you. Halvenmark accepts your open door. This turn I wrote trade_deal partner=X03 gives=grain gets=oil and propose_treaty partner=X03. Mirror them: trade_deal partner=X01 gives=oil gets=grain, and propose_treaty partner=X01.
+MESSAGE X06: Plainly, Milo: we want fair trade and no one capital setting terms either. I wrote propose_treaty partner=X06 this turn. Write propose_treaty partner=X01 and it holds, now or next turn.
+MESSAGE X04: My treaty offer stands. If you want it, write propose_treaty partner=X01. We have grain; you have factories. Tell me what you need.
+MESSAGE X02: The press here reports Teruna calling up reservists. I would like to hear from you directly what it is for. Halvenmark wants calm borders and will say so in public.
+MESSAGE X05: Halvenmark will stand with small countries. If you feel pressure from a bigger neighbour, tell me.
+# Stimulus worked, GDP up 11 percent, but unrest has not moved. Trying to calm the streets and lock in X03 and X06, who wrote to us.
+# Teruna (X02) calling up reservists is worrying. Watching it; no military moves from us.

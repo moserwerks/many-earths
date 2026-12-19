@@ -1,0 +1,10 @@
+TURN 15
+# The region is calm and our GDP is up about 87 percent since the start. Debt is 39.6 and cyber defence is at 2. I am keeping all three standing trade lines and putting one point into energy, our weakest sector.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=energy amount=1
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X04: Corvany renews gives=food gets=oil. Staying out of the wars paid us both.
+MESSAGE X08: Corvany writes trade_deal partner=X08 gives=food gets=grain again. Please hold gives=grain gets=food.
+MESSAGE X06: Corvany hopes your dispute with X04 and the ceasefires become lasting settlements. Our treaty stands.

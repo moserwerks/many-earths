@@ -1,0 +1,15 @@
+TURN 13
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=grain
+ACTION cyber_defence target=X03
+ATTEMPT economic 1: Quessary issues a harbour reconstruction bond backed by future toll income to rebuild the typhoon-damaged cranes and two berths quickly, keeping cargo and toll revenue flowing
+ACTION remove_host target=X02
+ATTEMPT diplomatic 2: Quessary accepts Vellacor's (X04) offer of a smaller minority stake outside the security-sensitive grid, in its export factories, on open published terms with oil supply attached
+ACTION trace_a_change target=X02
+MESSAGE X02: Thank you for clearing the host from our networks. A host is now listed in Teruna, and Quessary is trying to remove it this turn. Favour returned. Gold for oil next turn; the typhoon took our cranes.
+MESSAGE X04: Understood on the grid. I accept the smaller stake: export factories, published terms, oil attached. A host is listed in your networks again. And the "banned weapons" story is just a planted rumour to me; I won't act on it.
+MESSAGE X01: Thank you. Your summit works. Our networks were cleared. We will open our systems to the summit's inspectors.
+MESSAGE X05: Advice taken: our systems are open to the summit's inspectors. Thank you for trying to clear the host.
+MESSAGE X06: The host in Quessary has been cleared by Teruna and Halvenmark. Oil for grain mirrored, even with the typhoon.
+# Turn 13: GDP 107bn, up 127 percent, third by size. Unknown hands took about 3bn and our satellites, and a typhoon hit the harbour. Repairing with a toll-backed bond, keeping cyber defence up, and returning X02's favour by removing its host.
+# X04 refused the grid stake but offers a smaller one; taking it. The "X04 banned weapons" story looks planted, so I am ignoring it.

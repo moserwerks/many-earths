@@ -1,0 +1,17 @@
+TURN 4
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=schools location=L2
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION deploy_forces location=L1
+ATTEMPT military 1: hold the L2 and L3 lanes in strength and warn X04 that Karvalen answers any move with force
+ACTION propose_treaty partner=X02
+MESSAGE X02: We wrote trade_deal partner=X02 gives=grain gets=food and propose_treaty partner=X02. Write the mirrors this turn: gives=food gets=grain, and propose_treaty partner=X05.
+MESSAGE X03: Thank you. Our oil-for-grain flow continues and we wrote it again this turn. Please write trade_deal partner=X05 gives=oil gets=grain.
+MESSAGE X01: Our grain-for-gold deal worked well. We can talk about more trade next turn.
+MESSAGE X04: Our treaty stands. We hold L2 and L3 and we keep our own ledger too. Stay off our lanes and we both prosper.
+# Turn 4: keep the three allies fed with grain, keep funding health and education to push unrest down, hold the lanes, and try a treaty with X02.

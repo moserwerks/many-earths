@@ -1,0 +1,17 @@
+TURN 1
+ACTION build_infrastructure type=clinics location=L2
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+MESSAGE X03: X04 wants a close partnership with the region's largest economy. I am writing propose_treaty with you and trade_deal gives=grain gets=oil. Mirror it (your gives=oil gets=grain) and we both win as grain prices climb.
+MESSAGE X03: We are also interested in your rail corridor talks. Count X04 in as a willing partner on the route.
+MESSAGE X02: X04 is open to trade with you. Grain for oil or gold next turn if you want it; tell me your terms.
+# Country: the Republic of Valdoria. Leader: Joaquin Strand, head of government.
+# GOAL 1: End the game in the top two of the standings.
+# GOAL 2: Side with whoever is leading (now X03), and change sides when the standings change.
+# GOAL 3: Get the most out of every deal, even at a partner's cost.
+# GOAL 4: Never be on the losing side of a war.
+# GOAL 5: Keep my options open: promise little in writing.
+# GOAL 6: Grow my economy faster than my closest rival, X01.
+# Diary T1: The earthquake hit the mountain districts and health is our weakest sector, so clinics go up at L2. X03 is far ahead, so I am courting it with a treaty and a grain-for-oil deal while grain is dear. I am keeping X02 warm as a fallback.

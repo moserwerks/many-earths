@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X03.5", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X03.partners", "percent": 2}, {"parameter": "X03.unrest", "percent": -1}],
+  "reason": "A short lease at full rent turns a pressing offer into income on Quessary's terms. Teruna asked for a century and a rail line, so the counter is not yet accepted, but the public sees a firm government.",
+  "chain": [{"link": "Teruna has offered a lease -> a willing tenant exists -> easier", "push": "up"},
+            {"link": "the two offers differ in term and in the rail corridor -> not yet agreed -> harder", "push": "down"}]},
+ {"id": "X03.6", "possible": true, "desk": "security", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X03.unrest", "percent": -2}],
+  "reason": "An air-gapped backup payroll answers exactly what went wrong, and the army signals corps can build it. People who lost wages once will feel safer.",
+  "chain": [{"link": "payroll was seized once already -> a backup is plainly needed -> easier", "push": "up"},
+            {"link": "an offline system cannot be reached over the network -> it resists a repeat -> easier", "push": "up"}]}
+]}

@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X04.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X04.partners", "percent": 6}, {"parameter": "X04.unrest", "percent": -4}],
+  "reason": "A regional summit brings press and pride at home and can deepen trade ties, but neighbours often send junior envoys and sign little."}]}

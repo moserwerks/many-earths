@@ -1,0 +1,20 @@
+TURN 23
+# Read: GDP 560bn, up 362 percent. X02 is 38bn ahead and slowing: its building and farm plans both stalled. I should take third next turn or the one after. X03 passed a trillion, 464bn ahead.
+# The index did slip, 102 to 97, as I guessed; I had no points for the bet. No bet now from 97.
+# Host confirmed in X05: my team clears it. X01 wants a joint cyber exercise with X02; I say yes. Standing beside the first and third economies in public costs me nothing. Five trade lines and schools again.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION remove_host target=X05
+ACTION send_aid target=X07
+ACTION send_aid target=X05
+ATTEMPT diplomatic 2: Join Kestria and Ostmere in a joint cyber defence exercise, sharing logs and training Dalvoss network staff alongside theirs, to raise our cyber_defence and trade partners.
+MESSAGE X01: Dalvoss joins the cyber exercise with you and Ostmere this turn; my staff are ready. Oil for gold renewed. The host in Corvany is confirmed by all three of us and my team goes in to remove it now.
+MESSAGE X02: I published it: Ostmere searched, nothing found. I join the exercise with you and Kestria this turn. All three of us confirmed the Corvany host; I am removing it now. Sorry your greenhouses stalled.
+MESSAGE X03: Thank you for the aid. A trillion: the region's second great economy, and my best food seller. Your team reached Corvany one turn early; the host is confirmed now and mine goes in this turn. Trade mirrored.
+MESSAGE X05: Host confirmed in Corvany and my team removes it this turn; aid sent. Oil for food is back in my note: write gives=food gets=oil. Buy cyber_defence every second turn without fail; you are its favourite house.
+MESSAGE X07: You asked my advice: buy cyber_defence now, before a host shows. Drop one oil line for a turn to pay for it if you must; I will hold mine open for you. Aid is sent to help. A dark ministry costs far more than one trade.
+MESSAGE X06: Oil for food mirrored. Past 400bn. Good to see it.

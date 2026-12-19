@@ -1,0 +1,16 @@
+TURN 4
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION build_infrastructure type=schools location=L2
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L3
+MESSAGE X01: Accepting your treaty line this turn. The bloc is made.
+MESSAGE X03: Our treaty stands. Aid is on its way. Keep the oil and know-how flowing.
+MESSAGE X05: The treaty holds only while your ships stay off our lanes. We note every move at L1, L2 and L3.
+# Turn 4: accept the X01 treaty. Keep funding health and education. Forces on all three places because X05 ships are reported at each. Watch X05 as the rival: GDP 459B against our 504B.

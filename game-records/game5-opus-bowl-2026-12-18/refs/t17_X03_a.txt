@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X03.5", "possible": true, "desk": "security", "dice": "1d20", "odds": 65,
+  "effects": [{"parameter": "X03.industry", "percent": 4}, {"parameter": "X03.energy", "percent": 3}, {"parameter": "X03.unrest", "percent": -3}],
+  "reason": "Army engineers can clear rubble and restore power and roads quickly, which lets shut factories reopen and calms the displaced."}]}

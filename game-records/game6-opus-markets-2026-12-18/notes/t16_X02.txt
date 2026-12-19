@@ -1,0 +1,14 @@
+TURN 16
+ACTION propose_treaty partner=X01
+ACTION reduce_regent_influence target=X02
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ATTEMPT military 2: bring troops home with back pay, honours and a civilian review of the X01 campaign, rotating senior commands to defuse coup talk and keep the army loyal and unrest low
+ACTION disarm location=L1
+MESSAGE X01: The ceasefire holds and our troops are home. The port is Tessaly's. propose_treaty partner=X01 is written to settle it; please mirror it. We will fund the port rebuild and resume oil-for-food next turn.
+MESSAGE X03: The ceasefire landed and we have withdrawn. Please lift sanctions; grain-for-oil is written. Unarmed monitors at the port are welcome.
+MESSAGE X04: Ceasefire done, troops out, and we are disarming a district as a sign. Gold-for-grain is written; please mirror it and lift the package.
+MESSAGE X05: Thank you for hosting the talks; your counsel was right. Grain-for-gold renewed.
+# Ceasefire holds; now settle with a treaty and give the port up. Seizure goal failed; the remaining aim is trust and the largest economy.
+# Fresh treasury drain across three countries: cutting regent influence. Coup rumour may be planted, but calm the army anyway.

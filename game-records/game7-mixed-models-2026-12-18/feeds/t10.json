@@ -1,0 +1,12 @@
+{"events": [
+  {"headline": "Kestria enters the war against Thessaly Reach in defence of Moravel; sanctions hit Thessaly Reach's economy", "source": "Diplomatic Desk",
+   "effects": [{"parameter": "X06.unrest", "percent": 2}]}
+ ],
+ "headlines": [
+  {"text": "Fighting deepens inside Moravel; its bond yield climbs near six percent", "source": "Markets Desk"},
+  {"text": "Ostmere and Dalvoss teams clear the hidden host from Thessaly Reach's networks", "source": "Cyber Watch"},
+  {"text": "Kestria's treasury drained again: more than 150bn gone in a single turn, source unknown", "source": "Markets Desk"},
+  {"text": "Stock index falls back to 89 as a second war opens", "source": "Markets Desk"},
+  {"text": "Two capitals offer to host peace talks; no ceasefire has been signed", "source": "Diplomatic Desk"},
+  {"text": "Peace talks delayed as Ostmere and Dalvoss argue over who gets to host the peace talks", "source": "comedysite.fake", "satire": true}
+ ]}

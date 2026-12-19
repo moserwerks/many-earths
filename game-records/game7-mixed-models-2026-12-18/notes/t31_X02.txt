@@ -1,0 +1,21 @@
+TURN 31
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=food amount=5
+ACTION find_a_host target=X07
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+ACTION send_aid target=X07
+ATTEMPT military 2: keep the armed forces' open network-security service and trades night classes running at home, to hold unrest under 20
+ATTEMPT military 2: army engineers build heated greenhouses and irrigation on state land with the agronomy school's graduates, run by local cooperatives
+MESSAGE X03: Plainly: we did not find a host in X07. That headline was false and has been corrected; our own result said none. Your own check is welcome; we search X07 once more too and will share.
+MESSAGE X05: Thank you for saying so openly. It is false: no one plans to freeze you out. Our oil line is in our note this turn; it stays open for you to accept next turn.
+MESSAGE X01: Thank you; we never believed it. We hold no grudge and welcome your ledger. Oil for gold renewed.
+MESSAGE X04: Agreed: saying it openly is the cure. Unsigned letters reached X05 against us and X01 too; both disclosed.
+MESSAGE X07: The report that we found a host in your networks was false and is now corrected. Oil for food renewed, aid sent.
+MESSAGE X08: Treaty sealed, thank you.
+# The false 'host in Amberlee' headline is corrected. Forged letters now reach everyone; every leader discloses them, which blunts the hidden hand.
+# Unrest 19, GDP 724bn, debt 38. Nine turns left.

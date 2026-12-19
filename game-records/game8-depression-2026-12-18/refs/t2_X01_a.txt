@@ -1,0 +1,12 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X01.unrest", "percent": -2}],
+  "reason": "Open meetings with a free press let people see the plan and vent in a room instead of the street. Words calm anger only while prices are still high, so the effect is modest.",
+  "chain": [{"link": "a small country with a free press -> the meetings reach most towns -> easier", "push": "up"},
+            {"link": "food prices are still high -> talk does not fill plates -> no change", "push": "even"}]},
+ {"id": "X01.5", "possible": true, "desk": "resources", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.unrest", "percent": -3}, {"parameter": "X01.agriculture", "percent": -1}],
+  "reason": "Army trucks moving grain at cost ease prices where they bite hardest. The stores are thin after a weak harvest, so every load sold now is a load not held for later.",
+  "chain": [{"link": "food prices are high in the towns -> grain at cost eases anger quickly -> easier", "push": "up"},
+            {"link": "a weak harvest at home -> stores run down fast -> harder", "push": "down"}]}
+]}

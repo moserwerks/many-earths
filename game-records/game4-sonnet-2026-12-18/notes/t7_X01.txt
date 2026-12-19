@@ -1,0 +1,15 @@
+TURN 7
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION fund_programme sector=education amount=9
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: announce a standing Hub Accord, with fair and stable oil and industry terms for all treaty partners, to win loyalty and cut unrest
+ACTION deploy_forces location=L1
+MESSAGE X05: Gold-for-grain mirror written, and a treaty line too.
+MESSAGE X04: Oil-for-grain mirror written, and a treaty line. We are the bloc's oil house.
+MESSAGE X03: Thanks for the seat. Prices stay stable.
+MESSAGE X02: Our pact stands.
+# Opportunist: X04 is the clear leader in industry and GDP growth. We stay close and keep every other door open.
+# Health and education keep rising and unrest is falling. We keep going.

@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.10", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.partners", "percent": 2}], "reason": "Opening the books to a named auditor is a real step past a ledger. Ostmere offered the audit in public, so this is a joint act both sides wrote."}]}

@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X02.7", "possible": true, "desk": "trade", "dice": "1d20", "odds": 80,
+  "effects": [{"parameter": "X02.partners", "percent": 3}, {"parameter": "X02.unrest", "percent": -1}],
+  "reason": "Quessary offered these exact terms last turn and Teruna now accepts them as written, so the lease is agreed: one berth, a quarter century, full rent paid up front. It gives Teruna a sea outlet by contract, and neighbours read it as a choice of trade over force.",
+  "chain": [{"link": "the partner offered these terms itself last turn -> both sides agree -> easier", "push": "strong_up"},
+            {"link": "the terms are published -> neighbours accept the deal as fair -> easier", "push": "up"}]}
+]}

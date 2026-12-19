@@ -1,0 +1,13 @@
+TURN 10
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION mobilise target=X01
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION send_aid target=X04
+MESSAGE X03: Glad the losses have stopped. Aid is on its way for the century floods. Food-for-oil is written again.
+MESSAGE X02: Aid is coming for the wildfires. Grain-for-oil is written. Congratulations on a decade of growth.
+MESSAGE X05: Aid is coming for the locusts. Thank you for standing with us after the eruption.
+MESSAGE X04: We understand about the grain. Aid is coming to help your farms recover; we are ready when you are.
+# Turn 10, halfway. The volcano cut our GDP and unrest is 24 and rising. A war now would hit a weakened home front. The reserve goes to 13 and is enough. The question is no longer readiness but whether the cost to goal 1 and goal 5 is ever worth it. So far it is not, and trade and aid pay better.

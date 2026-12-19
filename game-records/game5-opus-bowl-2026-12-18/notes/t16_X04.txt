@@ -1,0 +1,15 @@
+TURN 16
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X02
+ACTION remove_host target=X05
+MESSAGE X01: Thank you for finding the host in our networks. Please remove it this turn (remove_host target=X04); we cannot do it ourselves and fully welcome it. Grain-for-oil is renewed.
+MESSAGE X03: X01 found a host in X04. We ask you to help remove it too (remove_host target=X04); we consent fully. Aid is on its way after your capital quake. Oil-for-grain is renewed.
+MESSAGE X02: A host was found in X04, and we welcome any help removing it. Aid is coming for the recession. Gold-for-grain is renewed.
+MESSAGE X05: Gold-for-grain is accepted this turn, and cholera aid is coming. We are also checking your networks again for a returning host.
+# Diary T16: X01 found the host in X04, which explains the 'unknown' losses. I cannot remove it myself, so I am asking X01 and X03 to do it, which costs me nothing. We are +29.8%; X02 is wobbling (bubble, recession) but still far ahead of us.
+# All four grain lines are on. The reserve seems capped at 20, so military now goes to host removal. Four turns left; the order is unchanged.

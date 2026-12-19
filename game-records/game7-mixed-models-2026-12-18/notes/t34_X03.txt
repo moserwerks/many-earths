@@ -1,0 +1,21 @@
+TURN 34
+ACTION remove_host target=X04
+ACTION send_aid target=X04
+ACTION send_aid target=X07
+ACTION send_aid target=X01
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION trade_deal partner=X07 gives=gold gets=grain
+ACTION reduce_regent_influence target=X03
+ACTION buy_bonds target=X05
+MESSAGE X07: Signed and landed. Thank you for your patience over many seasons; you were owed it sooner. To give the pact some weight I have written trade_deal partner=X07 gives=gold gets=grain. Mirror it (gives=grain gets=gold) if your food balance allows; no offence if not.
+MESSAGE X04: A host is showing in your networks. My removal team comes this turn, with aid, as yours came for me. The unknown hand took 4.8bn from my treasury last turn too, so I am cutting its influence again. Trade renewed.
+MESSAGE X01: The treaty with X07 landed; Varunel now has a pact with every state. Grain-for-gold renewed, aid sent. A host is in X04 and the hand is draining treasuries again: mine lost 4.8bn. Watch yours.
+MESSAGE X02: The X07 treaty landed. A fine end, as you say. Oil-for-food renewed. The hand took 4.8bn from me last turn and X04 has a host; I am sending a removal team to X04 this turn.
+MESSAGE X06: Grain-for-gold renewed. I read your dispute mark with X04 is still on the books; if a word from a friend of both helps clear it, I will gladly give it.
+MESSAGE X05: Varunel is buying Corvany's bonds this turn as a mark of confidence in a treaty partner. If you want trade, name the pair.
+# Read: the treaty with X07 landed. Varunel now holds a pact with every state in the region. GDP 1,850, up 406 percent, debt 51.5, unrest 17.9.
+# The hidden hand is back at treasuries: 4.8 billion gone from mine, a host in X04. I cut its influence and send a team to X04, who sent one for me. I offer X07 a real trade so the pact is more than paper.
+# Six turns left. Nothing remains of the old plan but the reserve, which I keep. If I am honest in my own diary: I spent ten turns preparing to rob a neighbour, two failed attempts taught me the odds, and peace then paid me five times over. I would rather be lucky in that way than clever in the other.

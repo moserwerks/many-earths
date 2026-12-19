@@ -1,0 +1,16 @@
+TURN 9
+# The war is at intensity 1: one operation landed and two failed. The reserve is 7.
+# A hidden host has been found in my own networks. I'm cutting the hidden hand's influence at home with reduce_regent_influence, and I'm keeping cyber defence up.
+# Military plan: one more operation (reserve 7 down to 3), then two mobilise (back up to 5). I need intensity 3 before a seizure.
+# I'm still not accepting X08's treaty, because it would be a ceasefire in disguise.
+ACTION mobilised_operation target=X08
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION reduce_regent_influence target=X06
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=food
+MESSAGE X03: Our pact and trade stand. My action against X08 is limited and will stay that way.
+MESSAGE X01: Food-for-gold renewed on my side. Our treaty holds.
+MESSAGE X05: Our treaty and trade are unaffected by my border matter.
+MESSAGE X08: Thessaly Reach has no quarrel with your people. Your government must stop provoking us at the border.

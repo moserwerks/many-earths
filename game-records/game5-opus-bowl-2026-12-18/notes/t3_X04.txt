@@ -1,0 +1,14 @@
+TURN 3
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X05
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+MESSAGE X03: Our treaty and oil-for-grain deal worked well. I am writing trade_deal gives=grain gets=oil again this turn. Mirror it (gives=oil gets=grain) and we keep it flowing. Valdoria stands with you on the rail corridor.
+MESSAGE X02: Accepted. This turn I am writing propose_treaty partner=X02 and trade_deal partner=X02 gives=grain gets=gold. Please mirror both. Sorry to hear about your banks.
+MESSAGE X05: We are sending aid for the cholera outbreak. Grain trade is possible later; tell me what you can offer.
+MESSAGE X01: Thank you for your continued aid. We are open to an energy partnership; propose terms.
+# Diary T3: The treaty and oil-for-grain deal with X03, the leader, landed. Now I am locking in a treaty with X02, number two, so we are tied to both top seats. X01 and X05 have paired off, which is fine because they are the bottom.
+# Note: the 'X03 service offer' I accepted was flagged as Regent-only. The hidden hand may be impersonating seats. I am still refusing the unsigned deal and will watch for it. Reserve goes to 4.

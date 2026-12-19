@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.11", "possible": true, "desk": "special", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X03.partners", "percent": 2}], "reason": "Amberlee wrote no line asking for technicians, so this is Varunel's own offer. Goodwill only; Amberlee restores its own systems."}]}

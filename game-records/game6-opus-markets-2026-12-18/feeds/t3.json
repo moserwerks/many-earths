@@ -1,0 +1,19 @@
+{"events": [
+  {"headline": "Dengue outbreak spreads through X01's towns", "source": "Health Desk",
+   "effects": [{"parameter": "X01.health", "percent": -8}, {"parameter": "X01.population", "percent": -0.3},
+               {"parameter": "X01.unrest", "percent": 5}, {"parameter": "X01.gdp", "percent": -3}]},
+  {"headline": "Mine collapse and landslides cut X03's mountain roads", "source": "Wire",
+   "effects": [{"parameter": "X03.industry", "percent": -6}, {"parameter": "X03.gdp", "percent": -3},
+               {"parameter": "X03.population", "percent": -0.1}, {"parameter": "X03.unrest", "percent": 5}]},
+  {"headline": "Tourism slump hits X05 as cruise lines cancel", "source": "Markets Desk",
+   "effects": [{"parameter": "X05.gdp", "percent": -5}, {"parameter": "X05.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "X02 signs grain and oil deals with X03, X04 and X05", "source": "Markets Desk"},
+  {"text": "X03's spending cuts bring its debt down to 60 percent of GDP", "source": "Markets Desk"},
+  {"text": "X04 and X03 sign a treaty of friendship", "source": "Wire"},
+  {"text": "Bank run in X05 eases, but deposits stay frozen", "source": "Markets Desk"},
+  {"text": "Floods recede in X04, leaving farms ruined", "source": "Wire"},
+  {"text": "Economists predict the economy 'will do something, eventually'", "source": "buffalobaynews.fake", "satire": true}
+ ],
+ "planted": {}}

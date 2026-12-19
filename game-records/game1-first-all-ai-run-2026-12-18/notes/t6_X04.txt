@@ -1,0 +1,4 @@
+# Turn 6 diary: the three programmes went through again. Unrest is falling (28.45), and energy (42.5), industry (72.4) and education (78.7) are all rising. Treaty proposals still do not show in the results, so I do not spend the diplomatic pool on them this turn. Same goals: lower unrest, fix energy, lift industry, keep the military in reserve.
+ACTION fund_programme sector=education amount=400000000
+ACTION fund_programme sector=energy amount=300000000
+ACTION fund_programme sector=industry amount=300000000

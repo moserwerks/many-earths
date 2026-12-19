@@ -1,0 +1,15 @@
+TURN 3
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=industry amount=8
+ACTION fund_programme sector=energy amount=6
+ACTION fund_programme sector=health amount=3
+ACTION build_infrastructure type=power location=L2
+ACTION propose_treaty partner=X05
+ATTEMPT diplomatic 2: Run a televised "Vellacor Builds" investor road show that invites Quessary and Teruna capital into our factories on open terms.
+MESSAGE X05: I wrote the mirror of your food-for-gold deal (I give gold, I get food) and a treaty line. Please write both this turn.
+MESSAGE X06: I wrote gives=gold gets=grain again. Please write gives=grain gets=gold this turn so it holds.
+MESSAGE X03: Welcome, Quessary capital in Vellacor industry on open terms, no strings. Send details.
+MESSAGE X02: Glad to keep the two largest steady. Our deals stand.
+MESSAGE X01: Thanks for the treaty. Tell me which grain deal you want and I will mirror it.
+# Industry is 79, near double the depression low. Keep funding it and the grid. X03 holds 5 percent of our debt; useful but watch it. The unsigned notes read like nudges from the Regent; take them as information only.

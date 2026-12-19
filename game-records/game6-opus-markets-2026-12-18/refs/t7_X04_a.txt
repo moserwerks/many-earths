@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X04.6", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X04.health", "percent": 6}, {"parameter": "X04.unrest", "percent": -4}], "reason": "With a partner's clinic teams now on the ground, resupplied camps can turn the outbreak, though last turn's stall shows supplies stay tight."}]}

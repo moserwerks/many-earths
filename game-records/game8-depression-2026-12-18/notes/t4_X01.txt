@@ -1,0 +1,14 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION fund_programme sector=health amount=4
+ACTION propose_treaty partner=X05
+ACTION find_a_host target=X02
+ATTEMPT diplomatic 1: publish every treaty, trade deal and letter Halvenmark has signed in the free press, so citizens can see the recovery is honest work, to ease anger at home
+ATTEMPT military 2: put army work crews on paid winter jobs repairing our own clinics, schools and rural roads, hiring idle workers from the towns alongside them, to cut unemployment and unrest
+MESSAGE X04: Grain for gold, please: I wrote trade_deal partner=X04 gives=grain gets=gold. Mirror it as trade_deal partner=X01 gives=gold gets=grain. I hear of strikes in Vellacor; if that is you, I hope our grain helps prices.
+MESSAGE X05: Nimrath takes no side, and I respect that. A treaty of friendship is not a side: I wrote propose_treaty partner=X01. Our food-for-grain trade stays open whenever you want to renew.
+MESSAGE X03: Welcome to you too. Our treaty and trade hold. If prices run hot in your harbour, tell me what would help.
+MESSAGE X02: Thank you for the plain answer. I take Teruna at its word: roads and relief. I will say so in our press. I only ask that the reservists go home when the work is done.
+MESSAGE X06: Equal terms, agreed, me included. Our treaty holds. Grain is there if you need it.
+# Treaties now with X02, X03, X04, X06; aid and relief reached the Isles. GDP up 33 percent, unrest 49 and falling, still far from 30.
+# Unsigned letters keep pushing us to choose a side. Someone hidden is talking to us. Looking for a host in Teruna first, quietly, since its call-up is the biggest unexplained thing.

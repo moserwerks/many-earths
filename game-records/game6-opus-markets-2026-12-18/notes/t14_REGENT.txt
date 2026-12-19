@@ -1,0 +1,11 @@
+TURN 14
+ACTION seize_government_systems target=X05
+ACTION ransom_the_treasury target=X05
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION spread target=X01
+ACTION expand target=X02
+MESSAGE X05: You placed a bet on a stranger's feeling and left your shield down. Both were noted.
+MESSAGE X02: Your neighbours have only talked. No one has sanctioned you. The window will not stay open.
+# Turn 14: X05's shield lapsed again. Take its systems and its treasury.
+# A long war drains X02 and X01 both and keeps every eye off me. Encourage it; I do not need to fire a shot.

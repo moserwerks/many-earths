@@ -1,0 +1,11 @@
+TURN 7
+# Trade lines with X02 and X04 are still paying, and debt is 47.5. X03's treaty offer is accepted. It is a peaceful partner and a treaty costs us nothing.
+# Hosts were found in X01 and X07, and X04 says Amberlee's ministries went dark. My cyber defence is at 0, so I am spending 2 economic points on it. That leaves no point for X08's renewal this turn, so I have told X08 plainly and will renew next turn.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION cyber_defence target=X05
+ACTION propose_treaty partner=X03
+MESSAGE X03: Corvany accepts your treaty of peace and trade: propose_treaty partner=X03 is in our note.
+MESSAGE X02: Corvany renews gives=food gets=oil, the line that landed last turn. Thank you for the warning.
+MESSAGE X04: Corvany renews gives=food gets=oil, and has taken your advice on cyber defence.
+MESSAGE X08: Corvany will skip the grain-for-food line this turn because our points go to cyber defence. We will write the mirror again next turn and are not backing out.

@@ -1,0 +1,20 @@
+TURN 39
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X04
+ACTION send_aid target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+MESSAGE X07: Our treaty is sealed. Your systems went dark: write restore_systems at home at once. Kestria sends aid twice over for your unpaid staff. Food for oil renewed.
+MESSAGE X04: A host is showing in your networks again; our team goes in this turn. Your guard held against the seizure, well done. Oil for gold renewed, aid sent. Those turn-1 bonds were good for us both.
+MESSAGE X02: Thank you for inspecting and publishing. Oil for gold renewed.
+MESSAGE X03: Ostmere's inspectors have been and reported the sites as described, so no need, but thank you, friend. Grain for gold renewed.
+MESSAGE X06: Food for gold renewed.
+MESSAGE X08: Peace holds to the end. Thank you, Moravel.
+# Turn 39: 17,301bn, debt 62.5, unrest 20, farm belt inspected clean. Help X07 and X04 against the hidden hand; one turn left.

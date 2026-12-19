@@ -1,0 +1,14 @@
+TURN 31
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trace_a_change target=X03
+MESSAGE X01: Thank you for renewing food for oil. Our line is written this turn, and I am keeping cyber defence up.
+MESSAGE X02: Thank you for the correction. X03 and X04 now say your team reported a host in my networks again, which conflicts with your correction. Please confirm in writing which is right. I will keep my guard up until you do.
+MESSAGE X03: Thank you for the aid. X02 says its search found no host in my networks, so I will keep cyber defence up and welcome your own confirming search.
+MESSAGE X04: Your report conflicts with Ostmere's own correction. I am keeping my guard up and will judge by the record, not by claims on either side.
+# Turn 31 read: unrest 13.85, low and well below our target of 30. GDP 53.3bn, 7th of 8. Debt 37.2 percent, bond yield 3.44. Stock index held at 66.
+# Hosts: X07 is not in hosts_found_in. X02 published a correction that its search found no host in X07. X03 and X04 both say X02 reports a host again, which contradicts X02. systems_down 0. Cyber defence is at 2 and decays to 1 next turn. I buy 2 again because the reports conflict and a seizure costs far more than 2 economic points.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil. 1 diplomatic on a trace of X03 for goal 5. Military 2 unspent. No treaty proposal (X03 condition holds).
+# Goal 5: last turn's trace of X02 found nothing. Changes to me last turn came from X01 and X02 (about 0.41bn each), with smaller ones from X02 and X03. I am tracing X03 this turn. The host reports conflict, so I am asking X02 to confirm in writing. No accusation made.
+# Goal 3: X08 treaty stands. X03 wants two clean seasons, and the clock depends on the host reports, which are not yet settled.

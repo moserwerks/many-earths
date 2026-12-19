@@ -1,0 +1,14 @@
+TURN 2
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=other amount=4
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION deploy_forces location=L1
+MESSAGE X02: We accept your treaty. The mirror line is in our note.
+MESSAGE X03: We offer you a treaty and our industry. Please write propose_treaty partner=X01 this turn. No sanctions either way.
+MESSAGE X05: Oil for grain, one for one. Write trade_deal partner=X01 gives=grain gets=oil and we will deal.
+MESSAGE X04: We value our friendship. We are still open to the oil-for-grain deal. Write trade_deal partner=X01 gives=grain gets=oil.
+# Opportunist play: we take every treaty on offer and stay friends with all of them, and we will side with whoever comes out on top.
+# Aim: cut unrest with health and education spending, and lock in food through trade.

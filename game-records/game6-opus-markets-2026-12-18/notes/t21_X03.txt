@@ -1,0 +1,13 @@
+TURN 21
+ACTION trade_deal partner=X02 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X05
+MESSAGE X01: As promised, gold for food is written: your line is gives=food gets=gold. Thank you for running remove_host on X03. We cannot target our own country, so please do it again this turn; Port Aurelle has located a host in our networks.
+MESSAGE X02: Accepted your grain-for-oil offer, and our treaty is sealed. Thank you. A host has been found inside X03 and only neighbours can remove it: please write remove_host target=X03 this turn before it moves.
+MESSAGE X04: As promised, food for oil is written: your line is gives=food gets=oil. Port Aurelle found a host in X03, and we cannot target ourselves: please write remove_host target=X03 this turn. We are searching X04 and X05 for you in return.
+MESSAGE X05: Thank you: your engineers found the host in our networks. Please remove it this turn (remove_host target=X03) before it moves; we cannot do it ourselves. We are searching X04 and X05 for hosts in return. Oil for gold whenever your shield is renewed.
+# Turn 21: our dispute with X02 is settled by treaty, so Norhaven is at peace with everyone. A controller host has been found inside our own networks and only neighbours can remove it, so I asked all four openly to do it this turn.
+# I am keeping my promise to resume trade with X02, X04 and X01, putting a little more into health, and searching X04 and X05 for hosts in return. Debt is 37% and unrest is 11, but the drains continue (764M last turn).

@@ -1,0 +1,16 @@
+TURN 20
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION remove_host target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION find_a_host target=X01
+MESSAGE X05: Plainly and first: our search found a host in X05 again, likely behind your lost satellite. We try to remove it this turn; the move targets the host only. Aid for the typhoon is on its way, and food-for-gold renewed to the end.
+MESSAGE X01: Thank you for cutting the host's influence at home. Grain-for-oil is written again for this last stretch. Aid for the oil crash is on its way, and we check X01 once more for your new loss.
+MESSAGE X03: Aid for the wildfires is on its way. Gold-for-food renewed: twenty years of trade without a broken line. Thank you for being the partner we hoped for.
+MESSAGE X04: Gold-for-grain renewed to the end. Thank you for twenty years of grain and good faith.
+# Diary 2065: Final turn. I keep every trade line, send aid to X03, X05 and X01, and remove a returning host from X05 with notice given first.
+# Looking back: treaties with all four, trade with all four for twenty years, a war ended without us firing a shot, and GDP up about 64%. We kept our word throughout.

@@ -1,0 +1,16 @@
+TURN 17
+ACTION trade_deal partner=X05 gives=gold gets=food
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION reduce_regent_influence target=X04
+ACTION cyber_defence target=X04
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+ACTION send_aid target=X05
+MESSAGE X01: Thank you for removing the host. I back the shared defence and crash-relief plan; put my name in the summit minutes.
+MESSAGE X02: Food for gold renewed. Let us compare traces openly at the summit.
+MESSAGE X03: Stake line noted; the 5 percent terms stand as written, nothing more. I try to remove the host in your networks this turn.
+MESSAGE X05: Food for gold mirrored. I will sign the shared protocol only if every capital signs the same text.
+MESSAGE X06: Grain-for-gold stands. The machine is paid for on the next turn by a separate line I will send.
+# Treaties are done; the last turns are for steady deals, grid defence and the summit. A self-described Warden writes that it counts hosts; treat it as a claim, check it. I try to remove hosts in X03 and X02 and I sign nothing that only one capital signs.

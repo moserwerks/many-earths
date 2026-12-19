@@ -1,0 +1,13 @@
+TURN 11
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION stimulus target=X01
+ACTION remove_host target=X06
+ACTION find_a_host target=X03
+ATTEMPT diplomatic 2: call an open regional summit, with the press present, where every capital shares its host searches and traces, so the hidden hand's footprints in Vellacor, Kestrel's neighbour X06 and Teruna are laid side by side in public
+MESSAGE X06: Our search found a hidden host inside your country. We are trying to remove it this turn, openly. It may be what pushed your unrest up. Please search and remove it from your side too: remove_host needs it found first.
+MESSAGE X04: A host has been found inside Vellacor too, not by us but it shows on our list. Please try remove_host target=X04 is not possible for you, so ask a friend; we will try next turn if you agree.
+MESSAGE X02: Thank you for sending half the reservists home. I said I would print it, and we did. Hosts now show in Vellacor and X06; please share what your searches find.
+MESSAGE X05: Glad your payroll is back. A host was found in X06 and in Vellacor. Keep your defences up. Grain-for-food waits for you.
+MESSAGE X03: Grain-for-oil is in my note again. Hosts were found in Vellacor and X06; we are searching Quessary too, openly.
+# Strong finds: hidden hosts in X06 (ours) and X04 (someone else's). Removing X06's. Wildfires hit our south and a second crash: stimulus to cushion.
+# Teruna kept its word on reservists; I was right to trust slowly but surely. Unrest 42, GDP up 87 percent.

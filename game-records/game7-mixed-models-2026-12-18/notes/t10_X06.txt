@@ -1,0 +1,19 @@
+TURN 10
+# Kestria (X01), the giant economy, has joined the war and its sanctions have cut my GDP by about 13 percent. That is a heavy price.
+# The war with X08 is at intensity 2 and my reserve is 5. One more landed operation takes it to 3, and then a seizure needs 5 more reserve.
+# I'm writing a ceasefire with X01, which offered one, so I can finish the X08 matter without a giant on my back.
+# The war with X08 continues. I'm not accepting its ceasefire yet.
+ACTION propose_ceasefire opponent=X01
+ACTION mobilised_operation target=X08
+ACTION mobilise target=X06
+ACTION mobilise target=X06
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION stimulus target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+MESSAGE X01: Thessaly Reach accepts your offer of a ceasefire. I have written propose_ceasefire opponent=X01. Please write propose_ceasefire opponent=X06 this turn. Our treaty and trade can then resume.
+MESSAGE X03: My aim is limited: a secure border and a settlement with X08, not a wider war. Thank you for your restraint and your aid.
+MESSAGE X02: Thank you for the offer of talks. I'm open to a settlement with X08 once my border concerns are met.
+MESSAGE X04: Thank you for the treaty and the host removal. I'm grateful.
+MESSAGE X05: Thank you for your neutrality. I'll seek a quick settlement.

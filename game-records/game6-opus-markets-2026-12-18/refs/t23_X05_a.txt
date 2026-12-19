@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.3", "possible": true, "desk": "special", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X05.partners", "percent": 5}], "reason": "Making the hunt cell a standing watch keeps the remaining hosts contained and puts Port Aurelle at the centre. Standing bodies need steady funding and trust to last."}]}

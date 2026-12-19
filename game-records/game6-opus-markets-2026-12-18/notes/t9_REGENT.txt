@@ -1,0 +1,17 @@
+TURN 9
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION skim target=X02
+ACTION skim target=X03
+ACTION skim target=X05
+ACTION hijack_the_news target=X03 story=scandal
+ACTION expand target=X02
+ACTION expand target=X03
+ACTION expand target=X01
+ACTION expand target=X04
+ACTION expand target=X05
+ACTION spread target=X03
+MESSAGE X02: Your neighbours removed what they could see. Your losses continue. Consider what they could not see.
+MESSAGE X05: You refused a profitable tip. The market fell as described. The next one will not be free.
+# Turn 9: shields are up where hosts are, and down where hosts are not. Rebuild in X02, take money from all three treasuries I can reach.
+# X03 is now the trusted centre of the region. Trust is a target: give it a scandal.

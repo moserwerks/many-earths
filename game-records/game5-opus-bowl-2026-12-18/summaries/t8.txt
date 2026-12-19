@@ -1,0 +1,117 @@
+TURN 8
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 build_infrastructure L1 done
+X03 fund_programme food done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 fund_programme industry done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 trade_deal X04 done
+X05 fund_programme health done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT skim X04 1d100 got 38 need 51 (50%) -> failure
+ROLL REGENT frame_a_country X02 1d100 got 22 need 51 (50%) -> failure
+ROLL REGENT spread X03 1d100 got 4 need 41 (60%) -> failure
+ROLL REGENT plant_a_rumour X02 1d100 got 44 need 41 (60%) -> success
+ROLL X01 send_aid X05 1d20 got 13 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 18 need 5 (80%) -> strong
+ROLL X01 find_a_host X03 1d20 got 2 need 11 (50%) -> failure
+ROLL X02 send_aid X05 1d20 got 14 need 5 (80%) -> success
+ROLL X02 send_aid X03 1d20 got 10 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 12 need 5 (80%) -> success
+ROLL X02 find_a_host X03 1d20 got 17 need 11 (50%) -> success
+ROLL X03 send_aid X05 1d20 got 13 need 5 (80%) -> success
+ROLL X03 send_aid X01 1d20 got 10 need 5 (80%) -> success
+ROLL X03 send_aid X04 1d20 got 14 need 5 (80%) -> success
+ROLL X04 send_aid X03 1d20 got 19 need 5 (80%) -> strong
+ROLL X04 send_aid X05 1d20 got 12 need 5 (80%) -> success
+ROLL X04 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 13 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 4 need 5 (80%) -> partial
+ROLL X05 send_aid X02 1d20 got 8 need 5 (80%) -> success
+ROLL X05 send_aid X04 1d20 got 3 need 5 (80%) -> partial
+EVENT {"event": "void_deal", "seat": "X02", "slot": 2, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "gold"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 2}
+DISASTER X05.population -48933126946
+DISASTER X05.gdp -319086025265825
+DISASTER X05.health -5765760
+DISASTER X05.unrest 3769135
+DISASTER X01.health -2744320
+DISASTER X01.gdp -533107180847182
+DISASTER X01.unrest 1723808
+DISASTER X03.agriculture -8773856
+DISASTER X03.gdp -7856034460968612
+DISASTER X03.unrest 1564197
+DISASTER X04.gdp -333214384472011
+DISASTER X04.gdp -222142922981340
+DISASTER X02.gdp -676225099706403
+DISASTER X02.gdp -338112549853201
+DISASTER X02.gdp -202867529911921
+DISASTER X01.gdp -46019083203271
+DISASTER X02.gdp -202867529911921
+DISASTER X03.gdp -670911968869455
+DISASTER X04.gdp -66642876894402
+DISASTER X05.gdp -9152327852909
+DISASTER X05.military_spending -4530386027564
+DISASTER X05.population -9786625389
+DISASTER X05.unrest 251276
+DISASTER X05.gdp -31908602526582
+DISASTER X01.population -6722807601
+DISASTER X01.unrest 172381
+DISASTER X01.military_spending -7378636310257
+DISASTER X01.gdp -106621436169436
+DISASTER X03.unrest 729959
+DISASTER WORLD.food_price 327214
+DISASTER X03.military_spending -69655276230821
+DISASTER X03.gdp -1178405169145292
+DISASTER X04.military_spending -1600650630797
+DISASTER X04.military_spending -1067129318880
+DISASTER X02.military_spending -5995879028224
+DISASTER X02.military_spending -2997939514112
+DISASTER X02.military_spending -1798862114491
+DISASTER X01.military_spending -636960779483
+DISASTER X02.military_spending -1798862114491
+DISASTER X03.military_spending -5948560590112
+DISASTER X04.military_spending -320164804178
+DISASTER X05.military_spending -129946572557
+DISASTER X03.gdp -549922412267803
+MSG X02 -> X01: Our grain-for-oil offer from last turn is in your open offers: write trade_deal partner=X02 gives=oil gets=grain to take it. Aid is on its way for the river poisoning. Thank you for helping clear X03's host.
+MSG X03 -> X01: Thank you, friend. Your help removing the hidden host from our networks will not be forgotten. Aid is coming for the chemical spill. Food-for-oil is renewed.
+MSG X04 -> X01: Thank you for the aid. Sorry for the river disaster. We will talk grain again soon.
+MSG X05 -> X01: Sorry for the river poisoning. Aid on its way. We look forward to oil again when you are ready.
+MSG X01 -> X02: Grain-for-oil is accepted. Thank you for the joint work on X03. We see no unexplained losses here so far, and we will share anything we find.
+MSG X03 -> X02: Thank you for helping to remove the host, and for telling me openly beforehand. That is exactly the trust this region needs. Gold-for-food is renewed as always.
+MSG X04 -> X02: Thank you for the quake aid. Gold-for-grain is renewed. Good work helping clear X03's networks.
+MSG X05 -> X02: Thank you. No unexplained losses here beyond the weather. We would welcome food-for-gold again next turn.
+MSG X01 -> X03: Losses continue, so we are searching your networks again this turn. Aid is coming for the grain-belt drought. Food-for-oil is written again. We refuse all unsigned offers, as you advise.
+MSG X02 -> X03: Aid is on its way for the drought, and gold-for-food is renewed. Your losses continue, so we search X03 again this turn; if we find another host we will remove it next turn and tell you first.
+MSG X04 -> X03: Aid is coming for the drought in your grain belt. Oil-for-grain is renewed. We refuse every unsigned offer, as you advised. With food prices up, our grain is yours first.
+MSG X05 -> X03: Glad the host was removed. We refuse all unsigned offers. Aid is on its way for your grain-belt drought.
+MSG X01 -> X04: Grain-for-oil next turn (2043): we will write gives=oil gets=grain then. Please hold the matching line.
+MSG X02 -> X04: Gold-for-grain renewed as always. Food prices are rising; your grain matters to the whole region.
+MSG X03 -> X04: Thank you for sharing what you saw, and for refusing the unsigned offers. Oil-for-grain is renewed, and more aid is on its way as you rebuild the capital.
+MSG X05 -> X04: We write gold-for-grain this turn (gives=gold gets=grain); please mirror with gives=grain gets=gold. An earthquake has hit us too, so grain matters greatly.
+MSG X01 -> X05: Our hearts are with you after the earthquake. Aid is on its way. Friendship holds.
+MSG X02 -> X05: Our sympathy for the earthquake; aid is on its way. Food-for-gold written again.
+MSG X03 -> X05: Our sympathy for the earthquake; aid is on its way. Thank you for being open about the secret offers. If a host turns up in any of our countries, let us all help remove it, as X01 and X02 did for us.
+MSG X04 -> X05: Aid is on its way after your earthquake. Gold-for-grain is renewed this turn.
+X01 gdp=13.33B pop=1.69M unrest=22.0 partners=27.8 mil=0.37B reserve=10 infl=5 hosts=0
+X02 gdp=57.96B pop=1.45M unrest=15.8 partners=41.7 mil=1.00B reserve=0 infl=11 hosts=1
+X03 gdp=199.03B pop=39.44M unrest=25.3 partners=13.1 mil=3.48B reserve=0 infl=34 hosts=0
+X04 gdp=18.63B pop=11.34M unrest=12.1 partners=8.8 mil=0.18B reserve=14 infl=32 hosts=1
+X05 gdp=2.41B pop=2.42M unrest=32.7 partners=29.0 mil=0.07B reserve=14 infl=29 hosts=0
+WORLD oil=92.0 food=116.9 regent_points={'regent': 6} funds=9.40B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "failure"}, {"action": "frame_a_country", "outcome": "failure"}, {"action": "spread", "outcome": "failure"}, {"action": "plant_a_rumour", "outcome": "success"}]

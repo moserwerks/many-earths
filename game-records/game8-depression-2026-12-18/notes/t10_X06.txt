@@ -1,0 +1,13 @@
+TURN 10
+# Verified from my own briefing, said openly: unrest rose 1.12 by an unknown hand last turn. Nobody signed it. Everything else credited to others (X02, X03, X04) was a gain in GDP. I read the unknown change as the likeliest trace of the hidden hand. I am cutting hidden influence in my own country, at a cost of 1 percent of GDP, and tracing the change.
+# Rumours checked this turn: Nimrath's restored systems, the index passing its high and the rate rises all appear in my table or the wires. The wire says Teruna's army is raising coastal radar and a rail spur to its leased berth, which is odd next to "open to every ship". I will watch it and not act on it.
+ACTION reduce_regent_influence target=X06
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trace_a_change target=X02
+MESSAGE X01: Something unsigned pushed my unrest up 1.12 last turn. I am tracing it and will tell you the result. If your numbers show changes nobody ordered, tell me too.
+MESSAGE X02: Thanks for opening the berth to every ship. I read on the wire that Teruna is raising coastal radar and building a rail spur to it. Is that defensive only? I will take your word, and I will watch it.
+MESSAGE X03: Thank you, Quessary. Oil for grain again. If anyone presses you on the berth or the bonds, tell me and I will say so publicly.
+MESSAGE X04: Grain for gold again. Still waiting for the machinery list, with first look as agreed.
+MESSAGE X05: I am glad your payroll is back. Still happy to sell grain for gold when you are ready; write the line and I will mirror it.

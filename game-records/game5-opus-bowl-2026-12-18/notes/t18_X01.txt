@@ -1,0 +1,13 @@
+TURN 18
+ACTION trade_deal partner=X02 gives=oil gets=grain
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION remove_host target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+MESSAGE X03: We found a host in your networks, likely behind the $6.8B loss. Our forces move to remove it this turn. Aid is coming for the port explosion, and food-for-oil is written.
+MESSAGE X02: Grain-for-oil is accepted. Aid is coming for the cyclone. Thank you for the blizzard aid.
+MESSAGE X05: Aid is on its way for the valley towns. The farms we share must not be lost.
+MESSAGE X04: Aid is coming for the locusts. Grain-for-oil resumes next turn.
+# Turn 18: Our search found a host in X03, and our forces go to remove it. The reserve built for conquest has spent the last decade guarding neighbours instead. Two turns left: hold the trade lines, keep the aid flowing and keep unrest near 22.

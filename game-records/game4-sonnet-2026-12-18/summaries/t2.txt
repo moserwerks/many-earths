@@ -1,0 +1,68 @@
+TURN 2
+X01 propose_treaty X02 done
+X01 propose_treaty X03 done
+X01 fund_programme health done
+X01 fund_programme education done
+X01 fund_programme other done
+X01 deploy_forces L1 done
+X01 trade_deal X04 done
+X02 propose_treaty X04 done
+X02 fund_programme education done
+X02 fund_programme health done
+X02 deploy_forces L1 done
+X02 propose_treaty X01 done
+X03 trade_deal X05 done
+X03 propose_treaty X01 done
+X03 fund_programme industry done
+X03 fund_programme food done
+X03 fund_programme education done
+X03 build_infrastructure L2 done
+X03 deploy_forces L1 done
+X03 trade_deal X05 done
+X03 trade_deal X04 done
+X04 trade_deal X01 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 propose_treaty X02 done
+X04 propose_treaty X05 done
+X04 fund_programme health done
+X04 fund_programme education done
+X04 fund_programme industry done
+X04 deploy_forces L2 done
+X04 deploy_forces L3 done
+X05 trade_deal X03 done
+X05 fund_programme health done
+X05 fund_programme education done
+X05 fund_programme industry done
+X05 build_infrastructure L1 done
+X05 deploy_forces L2 done
+X05 deploy_forces L1 done
+X05 deploy_forces L3 done
+X05 trade_deal X03 done
+X05 trade_deal X04 done
+X05 propose_treaty X04 done
+ROLL REGENT attempt open 1d100 got 77 need 61 (40%) -> success
+ROLL REGENT nudge X02 1d100 got 15 need 31 (70%) -> failure
+ROLL X05 attempt open 1d20 got 7 need 7 (70%) -> success
+REFEREE REGENT: A doctored image can spark a news panic, and markets in X04 would wobble, but analysts may spot the fake before it spreads.
+REFEREE X05: A visible exercise is easy for a large military to stage and reassures a nervous public, though it wins no friends.
+EVENT {"event": "overspend_dropped", "seat": "X04", "slot": 5, "action": "propose_treaty"}
+EVENT {"event": "overspend_dropped", "seat": "X04", "slot": 9, "action": "build_infrastructure"}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 5, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "oil", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 1, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 2, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 10, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "propose_treaty", "partner": "X02", "offer_slot": 0}
+EVENT {"event": "offer_accepted", "seat": "X03", "slot": 0, "action": "trade_deal", "partner": "X05", "offer_slot": 4}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "trade_deal", "partner": "X01", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 1, "action": "trade_deal", "partner": "X03", "offer_slot": 3}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X05", "offer_slot": 5}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 4, "action": "propose_treaty", "partner": "X05", "offer_slot": 9}
+EVENT {"event": "offer_accepted", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X03", "offer_slot": 2}
+X01 gdp=34.25B unrest=45.4 partners=38.0 mil=1.02B
+X02 gdp=12.83B unrest=22.1 partners=24.6 mil=0.38B
+X03 gdp=301.44B unrest=29.8 partners=22.0 mil=5.86B
+X04 gdp=494.34B unrest=33.6 partners=40.1 mil=4.96B
+X05 gdp=436.66B unrest=40.8 partners=7.1 mil=13.17B
+WORLD oil=80.0 food=99.7

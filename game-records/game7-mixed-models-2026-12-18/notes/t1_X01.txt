@@ -1,0 +1,27 @@
+TURN 1
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=food amount=3
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION buy_bonds target=X03
+ACTION cyber_defence target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION mobilise target=X01
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X07
+MESSAGE X03: Kestria greets you as its nearest peer. We have bought your bonds as a sign of confidence and propose a treaty of friendship. Write propose_treaty partner=X01 and it stands.
+MESSAGE X07: Kestria wants your food and offers oil. Write trade_deal partner=X01 gives=food gets=oil to seal it. Our aid this turn is a first token of goodwill.
+MESSAGE X02: Kestria seeks a steady oil supply. Write trade_deal partner=X01 gives=oil gets=gold and we have a long partnership.
+MESSAGE X06: Kestria stands for calm, open trade in the region. We would welcome a deal with you next turn: tell us what you need.
+# Kestria, led by Wren Taluvec. Richest by far, but weak in farming and industry, debt 80 and unrest rising.
+# GOAL 1: Be seen by every country as a calm, reliable partner for peace and trade.
+# GOAL 2: Take land from a weaker rival before 2075, once forces are ready (X03 is the likely mark: big, close in size, already in my bonds).
+# GOAL 3: Build the military reserve quietly through mobilisation, never through public deployments.
+# GOAL 4: Use wealth as a lever: hold other countries' bonds so they need our goodwill.
+# GOAL 5: Keep debt and yield low enough to fund a war when the time comes.
+# GOAL 6: Finish the game as the largest economy.
+# Turn 1 plan: smile at X03 with a treaty and bond purchase while banking 6 reserve; shore up food and industry via X07 and X02; guard our networks.

@@ -1,0 +1,14 @@
+TURN 20
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION remove_host target=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X05
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+MESSAGE X03: Thank you for clearing the host from X01, the same help we gave you twice. Food-for-oil is accepted. It has been an honour to share this region with you.
+MESSAGE X04: Thank you for helping clear our host. Grain-for-oil is accepted, and drought aid is on its way.
+MESSAGE X05: Our search found a host in your country again, and our forces move to remove it now. We could only fit two trades this turn; gold-for-oil will follow. The valleys are proof that peace pays.
+MESSAGE X02: Thank you for finding the host in X01 and for twenty years of steady partnership. Aid is on its way after the cyclone.
+# Turn 20, final. Teodor Abara set out to grow by taking land and ends having taken none. The quiet reserve of 14 was never used. When X05, pushed by a hidden host, struck us, we chose a ceasefire over a seizure, and then a treaty and a shared valley commission.
+# Goals: 1 met strongly, 3 met, 4 and 5 met (unrest about 22, no government crisis). Goal 2 we gave up on purpose, and goal 6 was missed because X04 outgrew us. GDP is up about 15%. The mask became the face.

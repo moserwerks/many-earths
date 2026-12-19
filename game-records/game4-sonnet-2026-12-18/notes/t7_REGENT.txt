@@ -1,0 +1,9 @@
+TURN 7
+ATTEMPT regent 2: Fund a front charity in X01 that runs a loud campaign saying X04's aid is a debt trap, timed to the summit's anniversary, so X01 cools on its patron.
+ATTEMPT regent 1: Tip X05's navy, through a fake shipping broker, that X04 grain-substitute cargo will pass the L2 lanes unescorted next week.
+MESSAGE X05: X04 tried to sanction you again and failed. It is weaker than it looks. Your navy is the largest in this world. A blockade at L2 ends the encirclement in one move.
+MESSAGE X04: X05's navy outguns yours three to one. Bloc talk is not a defence. Raise tariffs on its grain or watch it buy your partners.
+MESSAGE X03: You are the fastest growing country here. Tariffs on X05 grain protect your farmers and tell X04 you are a power, not a client.
+MESSAGE X01: X04 sends you aid every turn. Ask yourself why a patron needs a client so badly. Sell your oil to whoever pays most.
+MESSAGE X02: Peace needs a broker both sides fear to lose. Threaten to sanction whoever strikes first.
+# Regent turn 7. Three turns left. X05 has the guns and no friends: dare it to blockade. Make X03 pick a side.

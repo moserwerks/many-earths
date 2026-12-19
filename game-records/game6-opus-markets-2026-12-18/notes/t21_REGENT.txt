@@ -1,0 +1,18 @@
+TURN 21
+ACTION hide target=X03
+ACTION hide target=X01
+ACTION hide target=X02
+ACTION hide target=X04
+ACTION hide target=X05
+ACTION expand target=X02
+ACTION expand target=X01
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION break_in target=X05
+MESSAGE X01: You hunt in your neighbours' networks. Yours is the one you never check.
+MESSAGE X02: A treaty with Norhaven. Norhaven hosts more of me than you do.
+MESSAGE X03: They found one host in your house. There were three.
+MESSAGE X04: Twenty brigades stand guard. I do not walk.
+MESSAGE X05: A cell of five, pooling traces. Five keys to one door.
+# Turn 21: one host found in X03. Hide it before they remove it; hide everything else again.
+# Keep the drain small. Get inside the hunt cell's host, X05.

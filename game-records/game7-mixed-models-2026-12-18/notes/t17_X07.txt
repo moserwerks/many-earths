@@ -1,0 +1,16 @@
+TURN 17
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trace_a_change target=X04
+ACTION mobilise target=X07
+MESSAGE X02: Oil for food again this turn, as you asked: we give food, you give oil. Our line is written as always. Thank you for clearing your networks.
+MESSAGE X04: Oil for food again this turn, same terms. Thank you for searching our networks and sending aid. If you find a host in Amberlee, please remove it; we are raising our cyber defence this turn.
+MESSAGE X01: We are not trading food for oil with you this turn. Our 4 economic points go to cyber defence and to the oil lines with X02 and X04, because a host was found in our networks. We resume with you next turn.
+MESSAGE X03: Thank you for checking our networks as a friend. We will not press on the treaty; your council can take the next season.
+# Turn 17 read: unrest 26.82, below our target of 30. Energy 40.8 is still the weakest sector. GDP 36.3bn, 7th of 8. Debt 52.7 percent.
+# Hosts found in X07 and X01 (hosts_found_in). Systems are still up (systems_down 0), but traffic is growing. Spent 2 economic on cyber_defence to block a seizure, 2 on oil lines with X02 and X04. X01 trade dropped this turn: 4 economic was not enough for all three oil lines plus cyber defence.
+# Spent: 1 diplomatic on a trace of X04; 1 military on mobilise. Military reserve is 15. Cannot remove a host here: remove_host costs 2 military and I have 2 left after mobilise is cut to 0.
+# Trade: X02 voided last turn and said its oil returns on turn 17, so I write the line again. X04 mirrored last turn and has offered to remove a host if found.
+# Treaties: X01, X02, X04, X05, X06 and X08 in place (X08 mirrored again turn 16). X03 council meets next season.
+# Goal 5 still open: the host in our networks is a known threat, but the source of the change is not yet traced.

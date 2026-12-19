@@ -1,0 +1,11 @@
+TURN 29
+# Debt is 29.7, which is under half of the 60 mark, and cyber defence is at 2. I am accepting X08's open offer and renewing X04, X02 and X06 with all four economic points.
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=gold
+MESSAGE X08: Corvany accepts your open offer with gives=food gets=grain.
+MESSAGE X04: Corvany renews gives=food gets=oil. Thank you for the invitation. We will look at it when our points allow.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X06: Corvany writes gives=food gets=gold again. Please hold gives=gold gets=food in the same turn.
+MESSAGE X03: Thank you. We keep our guard up every second turn.

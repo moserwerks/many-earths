@@ -1,0 +1,6 @@
+TURN 8
+ACTION skim target=X04
+ACTION frame_a_country target=X02 blame=X03
+ACTION spread target=X03
+ACTION plant_a_rumour target=X02 kind=partners
+# Turn 8: they found and pulled my host in X03. Bleed X04 instead, pin X02's next loss on X03, and creep back into X03.

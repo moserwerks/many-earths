@@ -1,0 +1,13 @@
+TURN 15
+ACTION cyber_defence target=X01
+ACTION remove_host target=X06
+ACTION find_a_host target=X03
+ACTION find_a_host target=X04
+ACTION trace_a_change target=X03
+MESSAGE X03: Every letter reaching me this turn came unsigned, even ones that sound like friends. One says Quessary bought our bonds; the numbers agree, so thank you if so. Your treasury is bleeding again; we search Quessary this turn. Please sign your next letter if you can.
+MESSAGE X04: An unsigned letter in your voice says Vellacor will come and that a weapons story is false. I never heard a weapons story from you or anyone; I will not repeat it. Please confirm by signed letter. We search Vellacor this turn, openly.
+MESSAGE X05: An unsigned letter in your voice says you mirrored grain-for-food. If it was you, thank you. Letters can no longer be trusted by name alone; I will trust what shows in the trade records.
+MESSAGE X06: Our search found a new host in your country; we remove it this turn. An unsigned letter says it thanks us for clearing you. If that was you, you are welcome; please sign next time.
+MESSAGE X02: All the letters I received this turn arrived unsigned, written in friends' voices. The hidden hand may be copying us. From now on I judge by deeds in the records, not by names on letters. Halvenmark's word on our treaty is unchanged.
+# All five letters this turn came unsigned in friends' voices. Signatures can no longer be trusted; judge deeds, not names. One mentions a weapons story I never heard: likely planted.
+# New host in X06: removing. Quessary bleeding again: searching. Raising our cyber defence. Unrest 37, GDP up 82 percent.

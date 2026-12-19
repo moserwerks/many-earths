@@ -1,0 +1,14 @@
+TURN 5
+ACTION reduce_regent_influence target=X03
+ACTION cyber_defence target=X03
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION remove_host target=X02
+ACTION propose_treaty partner=X06
+ACTION trace_a_change target=X04
+MESSAGE X02: A host of the hidden hand has been found inside Teruna. Quessary is moving to remove it this turn, for your sake as much as ours. Check your own systems. Gold-for-oil resumes next turn.
+MESSAGE X04: Oil for grain mirrored. Our stake offer stands; your industry is the best in the region and I want a piece of it on fair terms.
+MESSAGE X06: Milo, I wrote propose_treaty partner=X06 again. Please write propose_treaty partner=X03 this turn so it holds. Grain renewal next turn.
+MESSAGE X05: Understood. When oil firms up I will mirror your food-for-oil. Our quiet arrangement holds.
+MESSAGE X01: Thank you. What would help: grain at a fair price next turn. Write gives=grain gets=oil and I will mirror it.
+# Turn 5: a second unexplained treasury loss (1.9bn), and a host has been found in X02. Cutting influence at home, raising cyber defence, trying to remove the X02 host. Short still open on a frothy index (93.5).
+# Unsigned notes point at X04 and at our own systems; trust neither blindly. Tracing again.

@@ -1,0 +1,12 @@
+TURN 3
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X03
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+MESSAGE X03: As promised: we accepted your gold-for-food deal and wrote propose_treaty partner=X03 this turn. If yours missed, write propose_treaty partner=X02 next turn and it lands from our open offer.
+MESSAGE X05: We accepted your treaty this turn. We also offer food: write trade_deal partner=X02 gives=gold gets=food to take it. Sorry for the cholera; aid will follow when our points allow.
+MESSAGE X01: Done as you asked: we wrote trade_deal partner=X01 gives=grain gets=oil. Mirror it from the open offer next turn (gives=oil gets=grain). Sorry for the wildfires.
+MESSAGE X04: Thank you for the grain trade. Our treaty offer stays open whenever you are ready; tell us the turn and we will write propose_treaty partner=X04 that same turn.
+# Diary 2031: The first trade with X04 landed. This turn I accept X03's food deal and X05's treaty, and I keep my word to X03 by writing the treaty line I promised. Two treaties could land.
+# A banking crisis hits us at home ($4B). X04 is named as the source of a +0.38B change to our GDP, which looks like the grain deal, so no need to trace it. Aid to X05 waits for next turn.

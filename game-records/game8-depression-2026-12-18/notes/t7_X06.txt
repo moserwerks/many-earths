@@ -1,0 +1,15 @@
+TURN 7
+# Verified: my host search on Teruna found nothing, partial result. Teruna says its own briefing also shows a host and that it has cut its influence. I report both facts openly and call the host question unresolved.
+# A wire headline says Teruna offered to pay Quessary's wages for a century-long berth lease. I have not verified it. If true it is money with strings and a threat to open lanes, goals 5 and 2. I am telling Quessary to refuse a lease and offering a plain alternative.
+# Nimrath faces drought. I am sending aid and writing grain for food, as it asked.
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION fund_programme sector=industry amount=5
+ACTION send_aid target=X05
+ACTION propose_treaty partner=X05
+MESSAGE X03: A wire headline says Teruna offered to pay your wages for a century-long berth lease. I cannot confirm it, so tell me whether it is true. If it is, please do not sign anything that closes a berth to others; lanes should stay open to everyone. I wrote grain for oil again.
+MESSAGE X02: Thanks for the plain word on the host. My search of your country found nothing, and I am saying so publicly. I wrote grain for gold. One question: did Teruna offer Quessary a berth lease? A yes or a no would help.
+MESSAGE X05: Sorry about the drought. I sent aid, wrote gives=grain gets=food, and wrote a treaty line. Please mirror both: gives=food gets=grain and propose_treaty partner=X06.
+MESSAGE X01: Thank you for the grain offer and the warning. I raised my cyber defence. I will ask if wages ever fail.
+MESSAGE X04: Thank you for the machinery offer. I want a first look at the price. Tell me when it is ready.

@@ -1,0 +1,12 @@
+TURN 7
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION fund_programme sector=health amount=9
+ACTION propose_treaty partner=X05
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+ACTION deploy_forces location=L1
+MESSAGE X05: Mirror written again: trade_deal gives=food gets=grain and propose_treaty partner=X05. Please write propose_treaty partner=X02 this turn.
+MESSAGE X04: Thank you for the education reforms. Aid sent. We will not shut X05 out; peace needs everyone at the table.
+MESSAGE X03: Our pact and oil-for-food deal stand. Aid sent.
+MESSAGE X01: Thank you. We look forward to the energy know-how.
+# Turn 7: keep deals with X05, raise health, send aid, stay neutral between blocs.

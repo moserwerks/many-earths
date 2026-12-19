@@ -1,0 +1,15 @@
+TURN 3
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=4
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X02
+ACTION deploy_forces location=L1
+MESSAGE X04: Treaty line written. Let us form the bloc. We keep your oil flowing.
+MESSAGE X05: We accepted your grain-for-gold deal. Mirror line written.
+MESSAGE X03: Treaty line written again. Stable oil prices, as we agreed.
+MESSAGE X02: Aid sent, neighbour. Our treaty stands.
+# Opportunist: treaties with everyone, and we lean toward whichever bloc is winning (X04 is the largest).
+# Keep spending on health and education to bring unrest down.

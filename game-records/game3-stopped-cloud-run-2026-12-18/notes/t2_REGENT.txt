@@ -1,0 +1,7 @@
+TURN 2
+# REGENT DIARY: The oil leak worked; traders believed a memo nobody signed. Every deal last turn died unmirrored.
+# They all want X02 (food, energy). So X02 is the hinge. Loosen the hinge.
+ATTEMPT regent 2: spread a market rumour that X02's grain harvest failed, so food buyers panic and X02's government looks weak
+ACTION nudge target=X03
+MESSAGE X02: X03 and X04 both asked you for food on the same turn. They are coordinating. Ask yourself who they plan to squeeze next.
+MESSAGE X01: X02 is selling the same grain to three countries. Your treaty offer will be the last one they honour.

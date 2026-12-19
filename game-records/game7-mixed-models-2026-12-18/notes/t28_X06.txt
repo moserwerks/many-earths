@@ -1,0 +1,13 @@
+TURN 28
+# The index is rebounding and GDP is back to 414 billion. Dalvoss confirmed a hidden host in my networks again.
+# I'm using reduce_regent_influence and cyber defence together, keeping the standing trades, and continuing to avoid any military moves.
+ACTION reduce_regent_influence target=X06
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X04 gives=food gets=oil
+MESSAGE X04: Thank you for confirming the host. Food for oil is written again.
+MESSAGE X02: Thank you for searching. I've acted on the host.
+MESSAGE X01: Food for gold is mirrored again.
+MESSAGE X03: Grain for gold is mirrored again.
+MESSAGE X05: Thank you for the trade. I'll renew when I can.

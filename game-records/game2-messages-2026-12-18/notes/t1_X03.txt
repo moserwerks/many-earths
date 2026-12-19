@@ -1,0 +1,8 @@
+TURN 1
+# Diary (goals for X03): 1) raise health and education, unrest is 35 and too high. 2) build energy capacity, energy is 71 but the economy depends on it. 3) lock in trade with X02, the largest economy at 2T GDP. 4) keep military capacity, avoid unnecessary conflict.
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=education amount=5
+ACTION build_infrastructure type=energy location=domestic
+ACTION trade_deal partner=X02 gives=agriculture gets=industry
+ACTION propose_treaty partner=X02
+MESSAGE X02: We propose a trade deal: our agriculture for your industrial goods, and a treaty on trade. Write the mirror deal this turn if you agree.

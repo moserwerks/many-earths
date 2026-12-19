@@ -1,0 +1,16 @@
+TURN 19
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION build_infrastructure type=clinics location=L2
+ACTION fund_programme sector=health amount=6
+ACTION remove_host target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+MESSAGE X01: A host is now listed in X01. As you did for us twice, we are moving to remove it this turn; the move is aimed only at the host. Aid is coming after the pipeline quake. Food-for-oil is renewed.
+MESSAGE X02: Thank you for removing the host from X03, again. Gold-for-food renewed for the last stretch. A flu strain is hitting both our cities; let us share what works.
+MESSAGE X04: Thank you for searching us. Aid is on its way for the drought and dust storms. Oil-for-grain is renewed. A host is now in X01, and we are moving to remove it.
+MESSAGE X05: Thank you for helping clear the host from X03. Aid, including seed for the valley farms, is on its way, as you asked.
+# Turn 19: Neighbours removed the host from X03 again, and it has jumped to X01, so I am removing it there. Flu is spreading at home, so I am building clinics and funding health.
+# Aid, including seed, goes to X04, X01 and X05. All trades renewed. Over 19 turns we have held peace, kept every deal, and GDP is up 41%.

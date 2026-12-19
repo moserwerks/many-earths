@@ -1,0 +1,9 @@
+{"rulings": [
+ {"id": "X03.2", "possible": true, "desk": "trade", "dice": "1d20", "odds": 30,
+  "effects": [{"parameter": "X03.partners", "percent": 3}],
+  "reason": "Vellacor invited the money in words but wrote no matching line, so this is ruled as Quessary acting alone. Strikes are hitting the target firms and Quessary's own systems are down this turn.",
+  "chain": [{"link": "no matching line from the partner -> the stake is not agreed -> harder", "push": "down"},
+            {"link": "strikes across the partner's rail and docks -> the assets look risky -> harder", "push": "down"},
+            {"link": "Quessary already holds partner debt -> it has a seat at the table -> easier", "push": "up"},
+            {"link": "Quessary's own government systems are down this turn -> the fund cannot move cleanly -> harder", "push": "down"}]}
+]}

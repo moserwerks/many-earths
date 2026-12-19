@@ -1,0 +1,17 @@
+TURN 2
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=oil
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X06
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=energy amount=3
+ACTION mobilise target=X07
+MESSAGE X02: Accepted. We write trade_deal gives=food gets=oil and the treaty line this turn. Please hold your mirror lines as you sent them.
+MESSAGE X01: Accepted your food-for-oil offer, the same line as before. We will talk about a treaty once it is sealed.
+MESSAGE X04: Your trade mirror is grain for oil, as you proposed. We write gives=grain gets=oil this turn and propose a treaty. Please write the matching lines.
+MESSAGE X06: We accept the treaty. The grain-for-gold deal waits until we see our food stock after the other trades, and we will tell you next turn if we can do it.
+MESSAGE X03: Thank you for the bond purchase. We will consider a grain-for-food deal once our food balance is clear. We do not promise it yet.
+# Turn 2 read: our energy is still weak (31) and unrest is 34, so I am buying oil and funding energy rather than cutting spending. Trade with X01, X02 and X04 pays for oil and builds the treaty network.
+# I keep my word. I will only sign what I can supply, so I am offering grain and food in measured amounts, not all our surplus.
+# Still no sign of who moved our unrest and bond pressure last turn. I will trace it when diplomatic points allow.

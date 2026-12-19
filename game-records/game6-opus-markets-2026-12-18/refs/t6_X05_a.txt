@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.2", "possible": true, "desk": "budget", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X05.unrest", "percent": -9}, {"parameter": "X05.gdp", "percent": -2}], "reason": "Back pay from a bridge loan calms unpaid workers quickly, but partners lend only on terms, and paying it costs the economy."}]}

@@ -1,0 +1,109 @@
+TURN 14
+X01 trade_deal X03 done
+X01 trade_deal X02 done
+X01 disarm L1 done
+X01 propose_treaty X05 done
+X02 trade_deal X05 done
+X02 trade_deal X04 done
+X02 trade_deal X03 done
+X02 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 fund_programme food done
+X04 trade_deal X03 done
+X04 trade_deal X02 done
+X04 trade_deal X05 done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 propose_treaty X01 done
+X05 trade_deal X02 done
+X05 trade_deal X04 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+ROLL REGENT spread X01 1d100 got 54 need 41 (60%) -> success
+ROLL REGENT spread X03 1d100 got 39 need 41 (60%) -> partial
+ROLL REGENT hide X02 1d100 got 37 need 41 (60%) -> partial
+ROLL REGENT skim X04 1d100 got 13 need 51 (50%) -> failure
+ROLL REGENT expand X02 1d100 got 71 need 41 (60%) -> success
+ROLL X01 send_aid X05 1d20 got 7 need 5 (80%) -> success
+ROLL X01 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+ROLL X02 send_aid X03 1d20 got 15 need 5 (80%) -> success
+ROLL X02 send_aid X01 1d20 got 11 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20 got 12 need 5 (80%) -> success
+ROLL X02 find_a_host X04 1d20 got 10 need 11 (50%) -> partial
+ROLL X03 attempt open 1d20 got 4 need 10 (55%) -> failure
+ROLL X03 attempt open 1d20 got 3 need 6 (75%) -> failure
+ROLL X03 find_a_host X04 1d20 got 4 need 11 (50%) -> failure
+ROLL X03 send_aid X05 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 send_aid X03 1d20 got 1 need 5 (80%) -> failure
+ROLL X04 send_aid X05 1d20 got 6 need 5 (80%) -> success
+ROLL X04 send_aid X01 1d20 got 7 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20 got 7 need 5 (80%) -> success
+ROLL X05 send_aid X03 1d20 got 3 need 5 (80%) -> partial
+REFEREE X03: Dam repairs and spillways restore power and protect the valley, though full rebuilding takes longer than one turn.
+REFEREE X03: Army engineers have done this work before; visible rescue and repairs calm the public and restart factories.
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+DISASTER X03.gdp -15840942018523935
+DISASTER X03.population -199666347461
+DISASTER X03.energy -5493666
+DISASTER X03.unrest 1595023
+DISASTER X01.agriculture -4447872
+DISASTER X01.population -8641477419
+DISASTER X01.gdp -522442582807613
+DISASTER X01.unrest 1769746
+DISASTER X05.agriculture -4303988
+DISASTER X05.population -19972868891
+DISASTER X05.gdp -123973076526416
+DISASTER X05.unrest 2268324
+DISASTER X04.population -46661131166
+DISASTER X03.gdp -2644472073529349
+DISASTER X03.gdp -1101863363970562
+DISASTER X05.gdp -15626858385683
+DISASTER X05.gdp -5208952795228
+DISASTER X03.military_spending -125736740259660
+DISASTER X03.gdp -3620786747091185
+DISASTER X03.industry -916965
+DISASTER X03.gdp -1810393373545593
+DISASTER X01.unrest 530924
+DISASTER WORLD.food_price 277095
+DISASTER X01.military_spending -7145056077207
+DISASTER X01.gdp -104488516561523
+DISASTER X05.unrest 680497
+DISASTER WORLD.food_price 277095
+DISASTER X05.military_spending -1946979091291
+DISASTER X05.gdp -19835692244227
+DISASTER X03.military_spending -20990850666777
+DISASTER X03.military_spending -8745888404633
+DISASTER X05.military_spending -245436184248
+DISASTER X05.military_spending -81812061416
+DISASTER X01.gdp -31346554968457
+DISASTER X05.gdp -5950707673268
+MSG X02 -> X01: Thank you for offering peace first and refusing the unsigned offer. Please write propose_treaty partner=X05 next turn to settle it. Aid for the famine is on its way; grain-for-oil renewed.
+MSG X03 -> X01: Well done on holding firm and making peace. To settle it, write propose_treaty partner=X05 next turn; X05 is being asked to do the same. Food-for-oil is written again, and our food can help with the famine warnings.
+MSG X04 -> X01: Grain-for-oil is renewed and famine aid is coming. Settle the ceasefire with a treaty with X05 so the war is closed for good.
+MSG X05 -> X01: The ceasefire holds. We write propose_treaty partner=X01 this turn to settle it for good, and we welcome the valley commission at X03's table. Famine aid is on its way.
+MSG X01 -> X02: The ceasefire landed and the treaty is written this turn. We welcome your border valley commission with X03. Grain-for-oil is mirrored.
+MSG X03 -> X02: The ceasefire held; thank you for the food pause and the support. Gold-for-food renewed. With the war over, please consider lifting the pause on X05 and backing a treaty between X01 and X05.
+MSG X04 -> X02: Gold-for-grain is renewed. Our pressure worked together. Support the border commission.
+MSG X05 -> X02: The ceasefire with X01 is signed and we seek a treaty with X01 this turn. We gladly accept the valley commission. Food-for-gold is written again; please mirror it.
+MSG X01 -> X03: Thank you for the talks and for standing firm. The ceasefire landed, and we are writing the treaty with X05 now. Food-for-oil is accepted, which helps with our famine warnings. Aid is coming for the dam failure.
+MSG X02 -> X03: The ceasefire held, thanks in good part to your talks. Our deepest sympathy for the dam failure; aid is on its way. Gold-for-food renewed. Let us set up the valley commission once X01 and X05 sign their treaty.
+MSG X04 -> X03: Your path worked: ceasefire, then aid. Grain to X05 resumes and famine aid goes to X05 and X01. Aid for the dam disaster too. Oil-for-grain is renewed. Note that we took an unexplained hit last turn as well (GDP, industry, a lost satellite).
+MSG X05 -> X03: Ceasefire signed, treaty with X01 offered this turn, commission accepted. Thank you for holding the door open. Aid is on its way after the dam failure.
+MSG X01 -> X04: Thank you for pressing X05. You lost a satellite, the same sign X03 and X05 showed before their hosts were found. Have your networks searched.
+MSG X02 -> X04: You lost a satellite, the same sign we saw before hosts in X03 and X05. We search X04 this turn and will tell you first if we find one. Gold-for-grain renewed.
+MSG X03 -> X04: You lost a satellite, as we and X05 did before our hosts were found. We are searching X04 this turn; if we find a host, we will tell you before we act. Oil-for-grain is renewed. With the ceasefire signed, please consider resuming grain to X05.
+MSG X05 -> X04: The ceasefire is signed as you asked, and we are settling with X01 by treaty. Gold-for-grain is written again; famine is reaching our valleys.
+MSG X01 -> X05: The ceasefire holds, thank you. Our note holds propose_treaty partner=X05 to close this for good. We pull back our border deployment and send famine aid to the valleys. We welcome the valley commission.
+MSG X02 -> X05: You signed the ceasefire, so as promised food-for-gold resumes this turn, and aid is on its way for the famine. Please sign the treaty with X01 next turn to settle the war for good.
+MSG X03 -> X05: Thank you for signing. That took courage. As promised, aid is on its way for the famine. Please now write propose_treaty partner=X01 to settle the war for good; I am asking X01 to write it too. The border commission is ready.
+MSG X04 -> X05: Ceasefire signed, which is good. As promised, grain resumes: I am accepting your gold-for-grain this turn, and famine aid is coming. Now sign a treaty with X01 to settle it.
+X01 gdp=13.36B pop=1.73M unrest=22.7 partners=29.9 mil=0.33B reserve=14 infl=5 hosts=2
+X02 gdp=74.54B pop=1.49M unrest=14.0 partners=42.5 mil=1.09B reserve=0 infl=21 hosts=1
+X03 gdp=227.81B pop=40.17M unrest=20.5 partners=13.7 mil=3.58B reserve=0 infl=34 hosts=0
+X04 gdp=23.15B pop=11.84M unrest=12.0 partners=8.3 mil=0.19B reserve=20 infl=42 hosts=1
+X05 gdp=2.47B pop=2.50M unrest=29.0 partners=29.1 mil=0.08B reserve=6 infl=44 hosts=0
+WORLD oil=81.0 food=115.9 regent_points={'regent': 8} funds=9.40B
+CONFLICTS [{"parties": ["X01", "X05"], "status": "settled", "intensity": 0, "started_turn": 11}]
+REGENT REPORT [{"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "hide", "outcome": "partial"}, {"action": "skim", "outcome": "failure"}, {"action": "expand", "outcome": "success"}]

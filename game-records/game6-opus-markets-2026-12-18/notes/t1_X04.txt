@@ -1,0 +1,15 @@
+TURN 1
+# Country: the Republic of Halvarn. Leader: Prime Minister Kenji Halloran.
+# Situation: we are a small, open trading nation (43 partners) that relies on imported food, with weak health and rising unrest. X02 is the giant, X01 is tiny and hit by a hurricane, and X05 is our size and a rival.
+# Plan: in public, show calm and generosity with aid, treaties and a grain deal. In private, build reserve every turn through mobilise and grow faster than X05 and X01.
+ACTION mobilise target=X04
+ACTION mobilise target=X04
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION fund_programme sector=health amount=3
+ACTION send_aid target=X01
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+MESSAGE X02: Halvarn wants steady trade and peace. We offer gold for your grain. Write trade_deal partner=X04 gives=grain gets=gold, and propose_treaty partner=X04. Our sympathies on the drought.
+MESSAGE X03: Halvarn proposes a treaty of friendship and trade. If you write propose_treaty partner=X04 this turn, it is sealed. We are a reliable partner.
+MESSAGE X01: Our thoughts are with you after the hurricane. Halvarn is sending aid now, and we would welcome closer trade once you have rebuilt your port.
+MESSAGE X05: Halvarn wishes you a peaceful decade. We are open to a treaty and to trade whenever you are ready.

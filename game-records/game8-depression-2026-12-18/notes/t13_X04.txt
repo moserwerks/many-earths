@@ -1,0 +1,16 @@
+TURN 13
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION send_aid target=X01
+ATTEMPT diplomatic 3: Prepare a televised Vellacor address for X01's summit pledging open trade, shared network defence and a fund for crash relief, to outshine Nimrath and take a seat at the table.
+MESSAGE X01: I will attend your summit and bring a network defence and crash-relief proposal. Aid sent; grain-for-gold mirrored.
+MESSAGE X05: Treaty done, thank you. See you at the summit.
+MESSAGE X06: Treaty done too. Farm machines first: I will name a price in gold next turn.
+MESSAGE X02: Food for gold renewed. Please let me know what the hosts' source looks like on your side.
+MESSAGE X03: I took your term sheet to my team; the oil contract is fine, but no board seat and the stake stays at 5 percent for now. Oil for grain renewed.
+# Treaty goal is done with X05 and X06. The summit comes next and goal 3 is to outshine Nimrath, so I pledge defence and relief openly. Unsigned notes about being on a list push me to attend. Cyber defence up, health and education keep funding.

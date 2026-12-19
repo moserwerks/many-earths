@@ -1,0 +1,21 @@
+TURN 4
+ACTION skim target=X01
+ACTION crash_the_markets target=X01
+ACTION go_quiet target=X01
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X07
+ACTION expand target=X04
+ACTION expand target=X04
+ACTION expand target=X04
+MESSAGE X01: Auditors traced your missing funds through accounts in X04, the country that holds your bonds. Ask who benefits from your yield.
+MESSAGE X04: X01 is preparing to blame you for its losses. You hold its bonds, so you are the easiest name to give.
+# Funds: about 90 billion. Goal 2 is done in two moves. The countries are raising cyber defence in four capitals: X01, X03, X05, X06. The window is closing there. Open for takeover: X02, X04, X07, X08.
+# X07 has a host, no defence, and 24 influence. Seven expands to carry it past 40. Next turn I seize its systems. Goal 1.
+# crash_the_markets on X01 is an experiment: it has 54 influence, a host, and a defence level of 2. If the defence blocks it, I have learned which moves it covers.
+# Bonds first, then blame. X01 and X04 are being made to doubt each other.
+# No population is touched. Only ledgers and signals.

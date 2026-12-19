@@ -1,0 +1,14 @@
+TURN 12
+ACTION remove_host target=X03
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=food gets=grain
+ACTION propose_treaty partner=X04
+ATTEMPT diplomatic 1: Offer Nimrath's neutral valley and vaults as host and chair for the regional summit on hidden intruders, as the one capital that has no side
+MESSAGE X01: Thank you for calling the summit. Nimrath is neutral and has discreet vaults, so we would gladly host it or chair a session if the capitals agree. I have rewritten food-for-grain (I give food, I get grain). Please mirror it.
+MESSAGE X06: I have written gold-for-grain (I give gold, I get grain). Please mirror it. Glad your networks are clear.
+MESSAGE X04: Treaty mirrored. Warm friends in practice, and glad your network is cleared.
+MESSAGE X03: A host was found in your networks. I am trying to clear it, and I advise you to open your systems to inspection.
+MESSAGE X02: I will take gold-for-food next turn. This turn's points went to the clearing effort. Thank you for the search of Nimrath.
+# Turn 12: Hosts were found in X03 and X04, and X01 and X03 cleared X06 and X04. The unsigned letters have gone silent. I try to clear X03 myself, since I hold its bonds.
+# Halvenmark has called a summit. This is my chance at goal 3 and my secret want: offer Nimrath as host and chair, as a neutral valley. The treaty with X04 balances my pacts with X01, X02 and X03.
+# Cyber defence is down to 1, so I will refresh it next turn if I have the points. Unrest 57.

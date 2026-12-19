@@ -1,0 +1,12 @@
+TURN 39
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Grain for food stands. I write the grain line again next turn as well; if yours lands, we are square.
+MESSAGE X02: Mirrored. propose_treaty partner=X08 this turn.
+MESSAGE X03: Mirrored. propose_treaty partner=X08 this turn. Thank you for the aid.
+# Turn 39, 2103: 8th of 8 at 45.1bn, up 99.2 percent since the start. X01 leads at 17,301bn; X03 second at 2,686bn; X04 third at 1,895bn; X02 fourth at 1,279bn.
+# The index slipped from 92 to 89. No hosts found in us (X04 only). Economic 4 spent on trade 1, industry 3 and cyber_defence 2 (fund_programme amount 3 on industry; no bond buy or short).
+# Diplomatic 4 spent on propose_treaty X02 and X03; 2 held back. Military 2 unspent.

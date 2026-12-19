@@ -1,0 +1,12 @@
+TURN 25
+# GDP has nearly tripled since the start, to $252 billion, and debt is 32. Cyber defence is at 2, so no renewal is needed this turn.
+# All four economic points go to trade. I am accepting the open offers from X02 and X06, and writing X04 and X08.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+MESSAGE X02: Corvany accepts your open offer with gives=food gets=oil. Thank you.
+MESSAGE X06: Corvany accepts your open offer with gives=food gets=gold. Thank you.
+MESSAGE X04: Corvany renews gives=food gets=oil. We will keep our guard up every second turn.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X01: Thank you. We are glad too.

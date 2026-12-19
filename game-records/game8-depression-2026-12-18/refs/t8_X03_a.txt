@@ -1,0 +1,14 @@
+{"rulings": [
+ {"id": "X03.3", "possible": true, "desk": "budget", "dice": "1d20", "odds": 70,
+  "effects": [{"parameter": "X03.unrest", "percent": -1}, {"parameter": "X03.partners", "percent": 1}],
+  "reason": "Audited accounts showing the lowest debt in the region answer the default story with facts, and several capitals have already said they doubt it. Rumours fade slowly, so the gain is calm rather than a windfall.",
+  "chain": [{"link": "the lowest debt in the region -> the audit contradicts the story -> easier", "push": "up"},
+            {"link": "neighbours have already said in public they doubt the rumour -> the audit is believed -> easier", "push": "up"}]},
+ {"id": "X03.4", "possible": true, "desk": "trade", "dice": "1d20", "odds": 30,
+  "effects": [{"parameter": "X03.partners", "percent": 2}],
+  "reason": "Power for equity fits Vellacor's grid failure, but Vellacor again wrote no matching line, so it is ruled as Quessary acting alone. The offer is on the table and noticed; no stake changes hands.",
+  "chain": [{"link": "no matching line from the partner -> nothing is signed -> harder", "push": "down"},
+            {"link": "the partner's grid has just failed -> it needs power badly -> easier", "push": "up"},
+            {"link": "the same stake was offered twice before without an answer -> the partner is wary -> harder", "push": "down"},
+            {"link": "Quessary is cheap oil's main seller -> it can fuel the plants -> no change", "push": "even"}]}
+]}

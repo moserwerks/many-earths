@@ -1,0 +1,16 @@
+TURN 11
+# The gamble failed. Three countries now fight me: X01, X03 and X08. My GDP is down about 25 percent, my yield is near 8 percent and my debt is 82.
+# Ceasefires only count when both sides write the pair in the same turn. I'm writing the one X08 offered, plus one with X03, who urged it and is the closest economy.
+# I can afford only two ceasefires this turn: 4 diplomatic points at 2 each. X01 says it wants me out of Moravel first, so that comes next turn.
+# Austerity to steady the debt. Land is off the table for now. Reputation and recovery come first.
+ACTION propose_ceasefire opponent=X08
+ACTION propose_ceasefire opponent=X03
+ACTION austerity target=X06
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=health amount=2
+ACTION mobilise target=X06
+MESSAGE X08: Accepted. I have written propose_ceasefire opponent=X08. Please keep yours the same this turn.
+MESSAGE X03: I hear you. I have written propose_ceasefire opponent=X03. Please write propose_ceasefire opponent=X06 this turn so we can restore our pact and trade.
+MESSAGE X01: I want a ceasefire with Kestria too. I'll write propose_ceasefire opponent=X01 next turn once X08 is settled. Please be ready to mirror it.
+MESSAGE X04: Thank you for your counsel. Ceasefires are written. Please press X03 and X01 to mirror.
+MESSAGE X02: Thank you for the joint table. I'm ready to sign ceasefires, starting with X08 and X03.

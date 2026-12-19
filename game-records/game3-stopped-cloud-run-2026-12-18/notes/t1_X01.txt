@@ -1,0 +1,10 @@
+TURN 1
+# X01 diary, turn 1 goals: (1) fix our energy shortfall (28) before it limits industry; (2) lift education (38) to stop it dragging growth; (3) keep unrest low and our national honour intact; (4) sell surplus oil for gold and food security; (5) build a durable partnership with X02, the strongest energy and education partner nearby.
+ACTION fund_programme sector=energy amount=6
+ACTION fund_programme sector=education amount=4
+ACTION build_infrastructure type=power location=L1
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X04
+MESSAGE X04: We will sell you oil for gold. Write the mirror trade deal this turn (your gives=gold, your gets=oil) and we will both be on record.
+MESSAGE X02: Our two nations are the largest in this region. We propose a treaty of mutual respect and open trade; sign the mirror line this turn and we will talk tariffs next.

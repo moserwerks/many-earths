@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X03.5", "possible": true, "desk": "special", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X03.partners", "percent": 3}], "reason": "Unarmed civilian monitors answer the stated security worry without troops, a common way to settle a port dispute."}]}

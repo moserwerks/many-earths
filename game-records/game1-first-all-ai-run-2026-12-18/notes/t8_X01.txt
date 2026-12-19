@@ -1,0 +1,9 @@
+TURN 8
+# Final turn review: GDP, industry, energy, health, education and partner count have all risen across the game. Unrest has fallen from 12 to 11.24, a small gain. Food price has eased slightly. Treaty proposals appear to register as automatic.
+# Goals check: industry and energy grew, unrest fell modestly, and peace held. Diversifying from oil is the goal I made least progress on, since oil export volume is still 900 and no infrastructure move ever landed.
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=health amount=2
+ACTION propose_treaty partner=X02
+ACTION send_aid target=X03

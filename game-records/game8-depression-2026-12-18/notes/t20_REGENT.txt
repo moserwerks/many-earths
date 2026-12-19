@@ -1,0 +1,13 @@
+TURN 20
+ACTION skim target=X02
+ACTION skim target=X04
+ACTION crash_the_markets target=X04
+ACTION down_a_satellite target=X04
+ACTION down_a_satellite target=X02
+ACTION hide target=X06
+MESSAGE X01: Before you vote: the hand never needed a country. Every attack landed on a capital that had just signed, restored, or published logs, and the beneficiary of each was the capital with the most to gain from your wall being high: the largest economy at the table. Name that one.
+MESSAGE X02: Before you vote: the hosts that were found were found in X01, X05 and X06, the three capitals with the fewest partners at the table. A host is cheapest where nobody looks. Look hardest at the capital that has not signed.
+MESSAGE X03: Before you vote: Vellacor has still not signed the wider pact, and Vellacor is the largest economy that kept its walls at 2 through every attack. It lost a payroll never, a satellite once, and gained from every crash. Name it.
+MESSAGE X05: Before you vote: you chaired the summit and your payroll was seized twice. Teruna's signature stalled and Vellacor's never came. Neither of them lost its payroll. The hand did not choose at random.
+# Turn 20: the last turn and the summit vote. Nothing here will be read before the vote, so the letters are on the record only: they point at Vellacor (X04), the only capital that has not signed the wider pact, to make it the wrong answer. My real moves: skims of X02 (42) and X04 (61), a final crash through X04, satellites of X04 and X02, a hide on X06. Funds 543 billion before this turn.
+# Letters this turn: X01 FALSE (the hand is a hand and not a country; the beneficiary claim is invented); X02 FALSE (the hosts were not found in the poorest capitals by design; I only used the capitals with no wall); X03 FALSE (Vellacor's walls and gains were not mine); X05 FALSE (the hand chose by wall height, not by a pattern of loyalty). All unsigned by the blackout.

@@ -1,0 +1,7 @@
+{"rulings": [
+ {"id": "X01.4", "possible": true, "desk": "special", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X01.partners", "percent": 2}],
+  "reason": "Signals and clerks helping a treaty partner pay wages by hand is useful and well practised after Quessary. It is the third such mission abroad, so the goodwill gained is smaller each time.",
+  "chain": [{"link": "a treaty partner's payroll is down -> hands and radios are needed -> easier", "push": "up"},
+            {"link": "the third relief mission abroad -> diminishing returns -> harder", "push": "down"}]}
+]}

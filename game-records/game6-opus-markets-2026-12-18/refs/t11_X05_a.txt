@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X05.3", "possible": true, "desk": "trade", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X05.gdp", "percent": 3}, {"parameter": "X05.energy", "percent": 2}], "reason": "With oil near its highs, long-term fuel and power contracts to importing neighbours are a natural earner for an energy-strong state."}]}

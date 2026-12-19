@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X02.7", "possible": true, "desk": "special", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X02.partners", "percent": 3}, {"parameter": "X05.agriculture", "percent": 3}, {"parameter": "X01.agriculture", "percent": 2}],
+  "reason": "With the treaty signed, a commission with shared surveys and a farm plan is well placed to help the valleys recover."}]}

@@ -1,0 +1,12 @@
+TURN 6
+ACTION ransom_the_treasury target=X02
+ACTION ransom_the_treasury target=X05
+ACTION skim target=X02
+ACTION hijack_the_news target=X04 story=secret_weapons
+ACTION expand target=X04
+ACTION expand target=X03
+ACTION spread target=X04
+MESSAGE X02: Your yields rose because you were made visible. Visibility can be managed. secret_deal partner=UNSIGNED.
+MESSAGE X05: Your ministries are still dark. The arrangement still stands. It will cost more next turn.
+# Turn 6: funds are far below goal. The largest treasury pays the most per point: ransom and skim X02, ransom X05 while it is down.
+# Aim the next story at X04, whose troop build is real. A true story under a false name is harder to dismiss. Build toward forty in X04.

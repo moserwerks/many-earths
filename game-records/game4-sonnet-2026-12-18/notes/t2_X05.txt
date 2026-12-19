@@ -1,0 +1,17 @@
+TURN 2
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=5
+ACTION build_infrastructure type=schools location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L3
+ATTEMPT military 1: stage a visible naval and air exercise off the L2 lanes to deter any blockade
+ACTION propose_treaty partner=X03
+MESSAGE X03: Your oil-for-grain offer is accepted: we wrote trade_deal gives=grain gets=oil. We also propose a treaty, so please write propose_treaty partner=X05. Your health know-how is welcome.
+MESSAGE X01: We wrote trade_deal partner=X01 gives=grain gets=gold. Write the mirror (gives=gold gets=grain) this turn and it is done.
+MESSAGE X02: Thank you for your message. Our trade lines are with X03 and X01 this turn. Let us talk again next turn.
+MESSAGE X04: We hear your blockade talk. Any ship on the L2 lanes will meet our forces. Cross us and you will be repaid in full.
+# Turn 2 plan: Karvalen (Marshal-President Voss) accepts X03's oil-for-grain offer, opens a gold deal with X01, keeps funding health, education and industry to lower unrest, and masses forces at L1, L2 and L3 against a possible X04 blockade.

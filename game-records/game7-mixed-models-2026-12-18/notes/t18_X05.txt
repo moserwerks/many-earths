@@ -1,0 +1,9 @@
+TURN 18
+# All four wars are settled or in ceasefire. Cyber defence is at 1, so I am renewing it every second turn, as X04 suggests.
+# That leaves points for two trade lines. I am writing X02 and X08 and skipping X04 this turn. Debt is 37.5.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION cyber_defence target=X05
+MESSAGE X02: Thank you for keeping your word. Corvany writes gives=food gets=oil.
+MESSAGE X04: Corvany skips the oil line this turn for cyber defence, and writes it again next turn. Our trade is steady, and we agree.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain. Thank you for the mirror.

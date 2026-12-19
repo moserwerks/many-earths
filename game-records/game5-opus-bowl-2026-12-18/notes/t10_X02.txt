@@ -1,0 +1,15 @@
+TURN 10
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+ACTION find_a_host target=X05
+MESSAGE X03: Our sympathy for the century floods on top of the flu; aid is on its way. Gold-for-food renewed. Glad the losses stopped once the host was gone.
+MESSAGE X04: Gold-for-grain renewed. Thank you for putting us first; we will keep paying fairly. If X01 needs grain while yours is short, we can pass some on.
+MESSAGE X01: Grain-for-oil written fresh this turn, and aid for the ash-covered farms. Glad the fresh line works; we will keep writing it every turn.
+MESSAGE X05: Aid is on its way for the locusts, and food-for-gold is written again. We are also checking X05 for a hidden host, as a precaution only.
+# Diary 2045: GDP up 32% since the start, on open trade with all four. Wildfires cost us $3.1B, but we can still afford aid to X03, X05 and X01.
+# The host is gone from X03 and losses stopped there. I check X05 as a precaution, the only country we have not searched.

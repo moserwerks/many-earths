@@ -1,0 +1,11 @@
+TURN 6
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION propose_treaty partner=X02
+ATTEMPT military 2: army signals unit runs a full cyber defence drill: isolates payroll and ministry systems, offline backups, and sweeps for the intrusion tool that seized X05's government, so our systems cannot be taken
+MESSAGE X02: Accepted: propose_treaty partner=X02 is written, and oil-for-food renewed. Welcome, Ostrava. Hope your banks steady through this slump.
+MESSAGE X04: As promised, trade_deal partner=X04 gives=food gets=gold is written. Yes to a joint cholera and clean-water programme; I will put points to it next turn. Sympathy for the earthquake.
+MESSAGE X05: Sorry your ministries went dark. The menu has restore_systems for your own country; use it soon, then cyber_defence. The same intrusion tool is about. Tessaly stands with Port Aurelle.
+MESSAGE X03: Our food-for-gold trade landed, thank you. Warning: the tool that seized X05's payroll was seen in two countries; cyber defence is worth it.
+# Treaty with X02 accepted: four treaties if it lands. Kept promise to X04 (food for gold). Stocks fell a seventh; X05 government seized by the intrusion tool. Unrest 33, debt 51.6.
+# Promise for turn 7: points to the joint cholera programme with X04. Next turn try cyber_defence (2 econ) if no promises compete.

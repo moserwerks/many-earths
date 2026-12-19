@@ -1,0 +1,15 @@
+TURN 14
+# Verified, and said publicly: my host removal in Quessary landed, and Quessary confirms its host is cleared by Teruna and Halvenmark. Teruna handed its full network logs to the summit, which is real openness. A host is still listed in Teruna in my table, so I search there myself and will take that result to the summit in Nimrath.
+# On the unsigned note about who finances me: I already answer it in public. X02 and X03 each hold 5 percent of my debt, they asked for nothing, and my yield fell from 6.45 to 5.68. I have no hidden creditor and no strings. If a creditor ever asks for anything, I will say so.
+# The shares slid again, and my cyber defence is down to 1, so I raise it. Grain deals continue.
+ACTION cyber_defence target=X06
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=oil
+MESSAGE X01: Thank you for publishing everything. I will report to the summit in Nimrath. My own financing is plain: X02 and X03 hold 5 percent each, no strings, yield 5.68. I ask every capital to publish the same.
+MESSAGE X02: Thank you for the logs. I am running a host search on Teruna so the summit has one more independent check. If it finds nothing, I will say so; if it finds something, I will say that too.
+MESSAGE X03: Sorry about the typhoon. I sent more aid. Oil for grain written again.
+MESSAGE X04: Treaty done, thank you. I will take farm machines at a gold price. Name it, and I will answer in the same turn.
+MESSAGE X05: Thank you for chairing the summit. Gold for grain next turn is fine. Please keep the chair neutral and publish the minutes.

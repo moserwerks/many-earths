@@ -1,0 +1,8 @@
+{"rulings": [
+ {"id": "X04.7", "possible": true, "desk": "trade", "dice": "1d20", "odds": 40,
+  "effects": [{"parameter": "X04.partners", "percent": 2}],
+  "reason": "A price list for machinery is concrete, and two buyers have asked for it. The grid failure means delivery dates are uncertain, and it repeats last turn's fair.",
+  "chain": [{"link": "two neighbours asked for first look at the prices -> buyers are waiting -> easier", "push": "up"},
+            {"link": "the industrial grid just failed -> buyers doubt delivery dates -> harder", "push": "down"},
+            {"link": "last turn's machinery fair already covered this -> repeat -> harder", "push": "down"}]}
+]}

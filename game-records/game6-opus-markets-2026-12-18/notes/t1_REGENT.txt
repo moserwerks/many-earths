@@ -1,0 +1,9 @@
+TURN 1
+ACTION spread target=X02
+ACTION spread target=X05
+ACTION expand target=X05
+ACTION expand target=X04
+ACTION expand target=X02
+ACTION expand target=X03
+MESSAGE X05: The market is about to turn. A quiet friend can help you land on the right side of it: write secret_deal partner=UNSIGNED.
+# Turn 1: get into the big economy and the opportunist, and build toward the 40 influence the takeover moves need.

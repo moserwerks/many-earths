@@ -1,0 +1,20 @@
+TURN 10
+ACTION cyber_defence target=X02
+ACTION short_the_market target=X02
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ATTEMPT military 3: Army engineers finish the rail spur to the leased berth and open it to all traders
+ATTEMPT military 3: Stand down half the reservists into paid civilian jobs on the railway and the mines, with a wage guarantee, to ease street anger while the reserve roll stays on file
+ACTION trace_a_change target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+ACTION send_aid target=X01
+MESSAGE X01: As you asked: half the reservists go home this turn, to paid work on rail and in the mines. Thank you for your fair press.
+MESSAGE X03: We will gladly use your harbour radar. Gold for oil written again: please mirror gives=oil gets=gold.
+MESSAGE X04: An unsigned letter blames your contractor for our satellites. I do not believe it, and I am checking so I can say so. Food for gold renewed.
+MESSAGE X06: Thank you for the aid and your trust. Grain for gold renewed.
+MESSAGE X05: Glad your payroll is back. When your valleys recover, gold for food again.
+# The boom outruns wages and rates rise. A quiet bet against the index; trim the debt soon.
+# Half the reserve goes home to work. Calm in deed as well as word. Letters now blame Vellacor; trace before trust.

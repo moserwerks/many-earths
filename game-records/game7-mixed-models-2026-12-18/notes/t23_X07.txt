@@ -1,0 +1,17 @@
+TURN 23
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION fund_programme sector=energy amount=1
+ACTION trace_a_change target=X04
+MESSAGE X01: Food for oil written this turn, same terms. Thank you for the renewed line.
+MESSAGE X02: Oil for food written this turn, same terms. I have read your farming and power exchange proposal. Amberlee would like to look at it: please write the exact line you want us to mirror, and we will answer it on our side.
+MESSAGE X04: Oil for food written this turn, every turn as agreed. Thank you for the mirror last turn. Cyber defence is still at 0 for us, and I am watching for a host.
+MESSAGE X03: Thank you for the note that your networks are clear. We will say so if our trace shows anything from your side.
+MESSAGE X08: Thank you for mirroring the treaty last turn. Amberlee keeps the line written with you.
+# Turn 23 read: unrest 21.19, well below our target of 30. Energy 42.2 is still the weakest sector (industry 60). GDP 47.4bn, 7th of 8. Debt 45.5 percent, bond yield 3.63. Stock index 96.5.
+# Hosts: X07 is not in hosts_found_in; X01 and X05 are. systems_down 0. Cyber defence is 0. I did not buy it again: 3 economic went to the three oil lines, 1 to energy. I will buy cyber as soon as Cyber Watch or a partner shows a host in Amberlee.
+# Spent: 1 economic each on X01, X02 and X04 oil; 1 on energy funding. 1 diplomatic on a trace of X04. No military spent: mobilise adds debt. Treaties with X08 mirrored last turn and stand.
+# Treaties: X01, X02, X04, X05, X06, X08 in place; X03 waits for its council. Goal 3 holds.
+# Goal 5: last trace on X01 found a move. The changes from X01, X02 and X04 are the trade and aid lines again; the hidden host in Corvany is not ours. No accusation.
+# Wars: all settled except X04-X06 dispute. Amberlee stays out.

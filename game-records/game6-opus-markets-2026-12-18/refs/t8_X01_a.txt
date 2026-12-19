@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.4", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X04.health", "percent": 3}, {"parameter": "X01.partners", "percent": 1}], "reason": "A third clinic rotation still helps, but the outbreak is already falling, so each new team adds less than the first."}]}

@@ -1,0 +1,7 @@
+TURN 22
+ACTION hide target=X03
+ACTION spread target=X07
+ACTION expand target=X01
+ACTION expand target=X01
+# Index 102, the best since the crash. Kestria passes eight trillion. The region has never been more stable, and I have never been less visible.
+# X03's host is half-marked; one more hide. X07 lost its host and has no defence; one spread there. X01 influence 49; two expands. No population is touched.

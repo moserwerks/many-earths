@@ -1,0 +1,20 @@
+TURN 31
+ACTION propose_treaty partner=X08
+ACTION send_aid target=X07
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION austerity target=X03
+ACTION fund_programme sector=health amount=1
+MESSAGE X07: Correction from me, as from Cyber Watch: the report of a host in your networks was wrong, and my own search found nothing. So your clean-season clock did not restart; I was too quick to say it had. One clean season is behind you. One more and I sign.
+MESSAGE X04: Trade renewed, and I am proud to be a founder of the exchange. A new unsigned note tells me your pledge leaves Varunel out and I should ask why. You named me in it in public, so I throw the note out and tell you instead.
+MESSAGE X01: Grain-for-gold renewed. My press office forges nothing, and thank you for not believing it. Glad to see your ledger published beside X02's and mine. I cleared the host in X06 last turn.
+MESSAGE X02: Oil-for-food renewed. Good of Cyber Watch to correct the X07 report; I have told X07 its clean season stands. Congratulations on your treaty with X08.
+MESSAGE X08: Mirrored once more this turn: propose_treaty partner=X08. Peace and trade between us, on the record three times over.
+MESSAGE X06: My team cleared the host from your networks last turn. Grain-for-gold renewed and aid sent.
+# Read: GDP 1,395, up 282 percent. Every sector is at the top of its scale, so more programmes would only add debt. I switch to trimming debt (66.2) with one round of austerity while unrest is at 16.
+# The host report on X07 was false and has been corrected. I corrected my own message to X07 rather than keep the convenient error: its clean season counts. If the next one is clean too, I sign, and the last door closes by my own condition.
+# Nine turns left. The unsigned hand now tries to split me from X04 over the pledge. I forward each forgery to the friend it targets. That habit has done more for my standing than twenty points of reserve.

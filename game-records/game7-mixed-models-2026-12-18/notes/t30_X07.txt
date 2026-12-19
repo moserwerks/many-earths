@@ -1,0 +1,14 @@
+TURN 30
+ACTION cyber_defence target=X07
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trace_a_change target=X02
+MESSAGE X01: Thank you for the team and the food-for-oil line. I am buying cyber defence this turn while our networks are still being searched, and our line is written.
+MESSAGE X02: Thank you for the open ledger and the invitation to audit it. I will read it. Our oil-for-food line is written this turn at unchanged terms.
+MESSAGE X03: Thank you for the aid and for the caution about forged notes. I have checked my own inbox for them and will keep to our standing terms.
+MESSAGE X04: Thank you for your patience on the oil line. I have taken your published ledger into account and am content that the record is clear.
+# Turn 30 read: unrest 14.58, low and well below our target of 30. GDP 51.7bn, 7th of 8. Debt 38.2 percent, bond yield 3.45. Stock index recovered from 59 to 66.
+# Hosts: X07 is not in hosts_found_in this turn, but this turn's Cyber Watch headline reports a host found in Amberlee, and X01 says its team goes in. systems_down 0. Cyber defence is at 2 and decays to 1 next turn, so I buy 2 again.
+# Spent: 2 economic on cyber defence; 1 each on X01 and X02 food-for-oil. 1 diplomatic on a trace of X02 for goal 5. Military 2 unspent. No treaty proposal (X03 condition holds).
+# Goal 5: last turn's trace of X01 showed a move in X07.gdp with no named actor. Changes to me last turn came from X01 and X02 (about 0.38bn each), with smaller ones from X03 and X04. X02 has offered a public audit; I am tracing X02 to test that record. No accusation made.
+# Goal 3: X08 treaty stands. X03 wants two clean seasons; this is the second.

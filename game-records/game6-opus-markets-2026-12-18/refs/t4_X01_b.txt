@@ -1,0 +1,3 @@
+{"rulings": [{"id": "X01.3", "possible": true, "desk": "security", "dice": "1d20", "odds": 60,
+  "effects": [{"parameter": "X04.health", "percent": 4}, {"parameter": "X01.partners", "percent": 3}],
+  "reason": "An army clinic team with clean water kits can slow cholera in crowded camps, and the help strengthens a new treaty, though one team cannot cover every camp."}]}

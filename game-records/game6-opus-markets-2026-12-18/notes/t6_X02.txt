@@ -1,0 +1,14 @@
+TURN 6
+ACTION cyber_defence target=X02
+ACTION trade_deal partner=X01 gives=oil gets=food
+ACTION trade_deal partner=X03 gives=oil gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION propose_treaty partner=X01
+ACTION mobilise target=X02
+ATTEMPT military 2: publish an open defence white paper and invite neighbours' observers to routine drills, to calm bank-run rumours and investors and bring X02's bond yield and unrest back down
+MESSAGE X01: propose_treaty partner=X01 is written again this turn, as you asked; please mirror it now. Oil-for-food renewed. Sorry for the frost.
+MESSAGE X03: Thank you for judging us by deeds. Grain-for-oil renewed. Ostrava is raising cyber defences after the X05 outage; we urge you to do the same.
+MESSAGE X04: Sympathy for the earthquake. We will restart gold-for-grain when our fields recover. The bank-run stories about Ostrava are false; our finances are sound.
+MESSAGE X05: We are sorry your government systems were seized. Grain-for-gold renewed, and we will not sell your bonds while you recover. Write restore_systems as soon as you can.
+# Markets hit us: yield up to 3.97 on fears over our troops and bond stake, plus a planted bank-run story. Cyber defence up; white paper to calm.
+# X05 is crippled (systems down) and weakest: the natural target, but it is a treaty partner. Reserve 14. Hold one or two more turns, then decide.

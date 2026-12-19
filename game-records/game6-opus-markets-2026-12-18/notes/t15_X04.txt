@@ -1,0 +1,12 @@
+TURN 15
+# 2055 has come, and Halvarn took no land. We chose that, and partners have risen to 70, the most in the region. A hidden hand keeps draining our GDP (minus 5% marked "unknown"), unrest sits at 33, and growth has slipped to +12%. X02's seizure in X01 failed, and its debt and yield are climbing.
+# Cut the hidden hand's grip at home. Press X02 again with sanctions as it promises a ceasefire. Send fuel and relief convoys to X01 in the cold snap, and push both sides to sign at Norhaven's table. The reserve stays at 20 as a deterrent.
+ACTION reduce_regent_influence target=X04
+ACTION impose_sanctions target=X02
+ACTION send_aid target=X01
+ATTEMPT diplomatic 2: At Norhaven's talks, Halvarn offers X02 a face-saving deal: ceasefire now, a joint cyber team to keep X01's networks clean, and our sanctions lifted at once, to get both sides to sign
+ATTEMPT military 2: Halvarn's relief corps runs fuel and heating convoys by sea into X01 during the cold snap, unarmed and flagged, to protect civilians and strengthen our standing
+MESSAGE X02: You promised a ceasefire this turn. Write propose_ceasefire opponent=X01, and Halvarn lifts its sanctions and restores full trade. Your war debt is rising; peace pays better.
+MESSAGE X01: Sanctions on X02 are written again, and fuel convoys are coming for the cold. Keep writing propose_ceasefire opponent=X02. Congratulations on holding the port.
+MESSAGE X03: Halvarn has sanctioned X02 again and backs your talks. This turn we must purge a hidden hand draining our economy, so please write food for oil once more next turn.
+MESSAGE X05: Congratulations on the new shipping. Halvarn will write food for gold next turn; please write your line too. Together we call for a ceasefire.

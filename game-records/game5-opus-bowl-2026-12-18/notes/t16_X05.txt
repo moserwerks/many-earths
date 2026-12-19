@@ -1,0 +1,14 @@
+TURN 16
+ACTION remove_host target=X04
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION send_aid target=X01
+MESSAGE X04: Others helped clear a host from us, so we now help clear the one in your networks with remove_host. Gold-for-grain written this turn as you said.
+MESSAGE X03: Our deepest sympathy for the capital earthquake. Aid is on its way, and our doctors stand ready. Thank you for the commission.
+MESSAGE X02: Thank you for the farm rebuilding. Sorry for the recession; aid is on its way. Food-for-gold written again.
+MESSAGE X01: The valley farms are growing again; good. We would welcome oil for gold next turn. Aid on its way after your floods.
+# Diary T16: Cholera returns at home; trade and aid from friends keep unrest down. Spending military points to clear X04's host earns real goodwill and shows our reserve as a force for good.
+# Reserve holds at 8. The land goal is gone; goals now are survival, friendship, and inching GDP upward.

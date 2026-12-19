@@ -1,0 +1,7 @@
+TURN 14
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION hide target=X02
+ACTION skim target=X04
+ACTION expand target=X02
+# Turn 14: they keep clearing my hosts. Re-seed X01 and X03, bury the X02 host deeper, and keep bleeding X04.

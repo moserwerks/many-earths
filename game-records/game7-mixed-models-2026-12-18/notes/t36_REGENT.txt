@@ -1,0 +1,22 @@
+TURN 36
+ACTION plant_a_rumour target=X01 kind=partners
+ACTION plant_a_rumour target=X03 kind=unrest
+ACTION plant_a_rumour target=X04 kind=partners
+ACTION plant_a_rumour target=X06 kind=unrest
+ACTION plant_a_rumour target=X02 kind=unrest
+ACTION plant_a_rumour target=X08 kind=unrest
+ACTION hijack_the_news target=X03 story=scandal
+ACTION hijack_the_news target=X06 story=scandal
+ACTION frame_a_country target=X04 blame=X06
+ACTION frame_a_country target=X02 blame=X03
+ACTION hide target=X03
+ACTION spread target=X01
+ACTION go_quiet target=X03
+ACTION expand target=X01
+ACTION expand target=X03
+ACTION expand target=X04
+MESSAGE X01: Kestria's army now builds clinics and grain stores in its own farm belt. Ask what else the army builds there.
+MESSAGE X04: Ostmere published its audit of your books in full. Ask whether it showed you the draft first.
+MESSAGE X06: Dalvoss and Amberlee mended their friendship by treaty. Ask who sat across the table when yours was refused.
+# Four turns remain. Index 83, the best since the crashes. Rumours six of six, headlines two of two, frames one of two: this is the rhythm.
+# X03's host is marked; hide it. Three expands where influence is 54 to 73. Hosts hold in X01, X02, X03, X04, X05, X06, X07. No population is touched.

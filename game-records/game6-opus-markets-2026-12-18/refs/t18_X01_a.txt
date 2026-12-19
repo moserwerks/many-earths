@@ -1,0 +1,2 @@
+{"rulings": [{"id": "X01.2", "possible": true, "desk": "intelligence", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X01.partners", "percent": 2}], "reason": "A shared audit of payment records can show where money goes, but the hidden hand covers its tracks well."},
+ {"id": "X01.3", "possible": true, "desk": "resources", "dice": "1d20", "odds": 60, "effects": [{"parameter": "X01.gdp", "percent": 1.5}, {"parameter": "X01.unrest", "percent": -2}], "reason": "Rebuilding homes, quays and farm roads with partner funds is steady recovery work."}]}

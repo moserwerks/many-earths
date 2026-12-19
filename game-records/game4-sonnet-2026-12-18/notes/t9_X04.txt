@@ -1,0 +1,17 @@
+TURN 9
+ACTION trade_deal partner=X03 gives=gold gets=oil
+ACTION fund_programme sector=health amount=7
+ACTION fund_programme sector=education amount=7
+ACTION fund_programme sector=industry amount=7
+ACTION fund_programme sector=energy amount=5
+ACTION build_infrastructure type=schools location=L2
+ACTION propose_treaty partner=X03
+ACTION impose_sanctions target=X05
+ACTION send_aid target=X02
+ACTION blockade target=X05
+ACTION deploy_forces location=L2
+MESSAGE X03: Treaty and oil-for-gold mirrored this turn.
+MESSAGE X01: The bloc holds. Keep the oil flowing.
+MESSAGE X02: More school help is on its way, with aid.
+MESSAGE X05: The blockade and sanctions stay until your ships leave L2. You moved first and we repay in kind.
+# Turn 9: we lead at 615B against X05 at 593B. The blockade held, so keep it up with sanctions. Mirror X03. Keep funding all four sectors.

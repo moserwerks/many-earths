@@ -1,0 +1,16 @@
+TURN 12
+ACTION reduce_regent_influence target=X04
+ACTION cyber_defence target=X04
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X01 gives=gold gets=grain
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+MESSAGE X01: Yes, I agree: please try to remove the host in Vellacor next turn. Grain-for-gold mirrored again.
+MESSAGE X02: Thank you for trying to clear the host. Food for gold renewed.
+MESSAGE X03: Thanks for the term sheet. Grid plants are a security matter now, so no board seat; I can offer a smaller stake later. Oil for grain renewed.
+MESSAGE X05: Inspectors are not needed; my own team is cutting the host influence this turn. Treaty line written again, please mirror it.
+MESSAGE X06: Treaty line written again, please mirror it. Machinery list follows once the host is cleared; aid sent.
+# A hidden host sits inside Vellacor. I cut regent influence and raise cyber defence, and I decline foreign inspectors in the grid and the board seat for X03. Two treaties after turn 10 are still needed; X05 and X06 are the targets. Unsigned note about vendors is a hint to be careful, not an order.

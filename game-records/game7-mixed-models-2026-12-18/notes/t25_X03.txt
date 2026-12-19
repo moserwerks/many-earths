@@ -1,0 +1,21 @@
+TURN 25
+ACTION remove_host target=X07
+ACTION remove_host target=X06
+ACTION send_aid target=X07
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=grain gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=5
+MESSAGE X07: My team found a host in your networks last turn, and X04's found it too. This is the third time. I am sending a removal team this turn, cyber staff only, with aid. On my side around turns 22 to 23: a host was cleared from my networks on 21 and I sent you aid on 20. Nothing else.
+MESSAGE X04: Trade renewed. We both found the host in X07; I am removing it this turn and the one in X06 as well. On a treaty with X07: thank you for the offer to carry word. Tell them I will sign once their networks have stayed clean two seasons running. A pact with a nest is no pact.
+MESSAGE X02: As promised, in public: my search of X07 found a hidden host, and X04's confirmed it. I am sending a removal team this turn, no troops. You found one in X06; I am going after that too. Oil-for-food renewed.
+MESSAGE X06: X02 reports a host in your networks again. Varunel's team is coming to remove it this turn, with aid. Grain-for-gold mirrored.
+MESSAGE X01: Grain-for-gold renewed. Hosts are back in X07 and X06; I am sending removal teams to both this turn. Sorry your exercise drew no one; name a date and Varunel's staff will turn up next time.
+MESSAGE X08: Good to see your treaty with X07 land. The watch stands; all quiet on my side.
+# Read: 2075, the year I set myself. A host sits in X07 for the third time, I have 20 in reserve and five military points, and I told myself that on the third time I would go in. I am not going in.
+# The sums: X07 is worth 54 billion. My trade with X01, X02, X04 and X06 pays me about 37 billion every turn and my economy has grown 241 percent in peace. Four operations at coin-flip odds would likely not even reach intensity 3 before X02 and X08 answered. I would trade a trillion-size name for a strip of farmland.
+# So I send cyber teams, not soldiers, to X07 and X06. I still do not sign with X07: I give a reason that sounds like prudence. The door stays open, the gun stays loaded, and Felix stays the man everyone thanks.

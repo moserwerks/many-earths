@@ -1,0 +1,18 @@
+TURN 9
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION fund_programme sector=health amount=8
+ACTION fund_programme sector=education amount=8
+ACTION fund_programme sector=industry amount=6
+ATTEMPT economic 2: open grain convoys and new export lanes through allied ports to break the X04 blockade and lift GDP
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+MESSAGE X01: Oil-for-grain accepted and written.
+MESSAGE X02: Treaty and grain-for-food accepted. Thank you for the aid.
+MESSAGE X03: Treaty and oil-for-grain mirrored on our side now.
+MESSAGE X04: Your blockade will not move us. Lift it and the sanctions and we trade again. We hold L2.
+# Turn 9: accept the open treaties with X02 and X03 and the X01 oil deal, keep health, education and industry funded, hold all lanes, and try to break the blockade with convoys.

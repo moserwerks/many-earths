@@ -1,0 +1,96 @@
+TURN 1
+X01 stimulus X01 done
+X01 fund_programme industry done
+X02 stimulus X02 done
+X02 fund_programme industry done
+X02 cyber_defence X02 done
+X02 build_infrastructure L1 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 propose_treaty X03 done
+X03 buy_bonds X04 done
+X03 stimulus X03 done
+X03 propose_treaty X02 done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 change_production goods done
+X04 build_infrastructure L1 done
+X06 fund_programme energy done
+X06 fund_programme industry done
+ROLL REGENT spread X04 1d100 got 68 need 41 (60%) -> success
+ROLL REGENT spread X06 1d100 got 9 need 41 (60%) -> failure
+ROLL REGENT expand X02 1d100 got 25 need 41 (60%) -> failure
+ROLL REGENT expand X02 1d100 got 81 need 41 (60%) -> success
+ROLL REGENT expand X06 1d100 got 5 need 41 (60%) -> failure
+ROLL REGENT expand X03 1d100 got 24 need 41 (60%) -> failure
+ROLL X01 attempt open 1d20 got 4 need 9 (60%) -> failure
+ROLL X01 attempt open 1d20 got 16 need 9 (60%) -> success
+ROLL X02 send_aid X03 1d20 got 13 need 5 (80%) -> success
+ROLL X02 send_aid X06 1d20 got 13 need 5 (80%) -> success
+ROLL X03 attempt open 1d20 got 13 need 11 (50%) -> success
+ROLL X03 attempt open 1d20 got 3 need 11 (50%) -> failure
+ROLL X04 attempt open 1d20 got 1 need 13 (40%) -> failure
+ROLL X05 attempt open 1d20 got 15 need 13 (40%) -> success
+ROLL X05 attempt open 1d20 got 12 need 9 (60%) -> success
+REFEREE X01: Soldiers on public works put wages back in idle towns and clear the rail and depot backlog. It costs the army little in a quiet season, though engineers are not factory workers.
+REFEREE X01: An open grain office wins goodwill with neighbours in a hungry year. Stores are thin after a weak harvest, so the office can promise more than it can lend.
+REFEREE X03: Waiving tolls draws tankers bound for two neighbours through the port, and banking follows the cargo. The holiday gives up toll income first, so the gain is goodwill and traffic, not money.
+REFEREE X03: Escorts make the port safer and some traders will follow. In a calm sea there is little piracy to cut, so the patrols mostly buy reputation.
+REFEREE X04: The largest industrial base gives the campaign something real to sell. Investors in a depression wait for proof rather than advertising, and high unrest scares them off.
+REFEREE X05: Discreet vaults draw nervous money in a slump. A small state with heavy debt and high yields looks like a risk to depositors, so the hub starts slowly.
+REFEREE X05: A quiet army reads as neutral and calms the street. It changes nothing abroad, so the effect is small.
+EVENT {"event": "void_deal", "seat": "X01", "slot": 2, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 3, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "gold", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 5, "action": "trade_deal", "partner": "X06", "params": {"partner": "X06", "gives": "gold", "gets": "grain"}}
+EVENT {"event": "void_deal", "seat": "X03", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "oil", "gets": "food"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 4, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 5, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 6, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 7, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 0, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 0, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "food", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 1, "action": "trade_deal", "partner": "X04", "params": {"partner": "X04", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X06", "slot": 4, "action": "propose_treaty", "partner": "X04", "params": {"partner": "X04"}}
+MSG REGENT -> X01: You are the smallest economy and the best connected, 43 trade partners. A shock in any capital reaches you within a turn. Hold reserves.
+MSG X03 -> X01: You have more trade partners than anyone. Quessary's harbour and banks are open to them all. Talk to me about trade and finance.
+MSG X06 -> X01: Milo here. I say plainly that we will not let one capital set the region's terms alone, but we will trade fairly with you. Tell me what you want.
+MSG REGENT -> X02: Two capitals carry public debt above 110 percent of GDP, X05 and X06. Lenders will treat them as the weak links. Whoever holds their bonds holds their risk.
+MSG X01 -> X02: Halvenmark proposes a plain treaty of peace and trade. We are small and say so. We ask only that borders stay where they are. Write propose_treaty partner=X01 and we have a deal.
+MSG X03 -> X02: You are the region's largest economy; Quessary is its best harbour and bank. I have proposed a treaty this turn. Mirror it and you get first claim on our port and our oil.
+MSG X04 -> X02: Vellacor proposes a grain-for-gold deal and a friendship treaty. Please write the matching lines this turn.
+MSG X05 -> X02: Nimrath is neutral and has food to sell. I have written a food-for-gold deal for you this turn, so please write the mirror line (you give gold, you get food). Our vaults are open to all.
+MSG X06 -> X02: Milo here. The Isles want open shipping lanes for everyone and fair terms. Happy to talk trade if you prefer a different good.
+MSG REGENT -> X03: Your energy index, 72, is the highest of any capital, and oil is at 105. The others will notice who gains from this slump. Expect them to ask for a share.
+MSG X01 -> X03: Halvenmark would trade grain for oil. If you will, write next turn: trade_deal partner=X01 gives=oil gets=grain. I will write the mirror line.
+MSG X02 -> X03: Teruna wants calm on our border and trade through your coast. We have written a treaty with you this turn. Write the matching line and we both gain. Aid is on its way.
+MSG X04 -> X03: Vellacor offers grain for oil. Write the mirror line (you give oil, you get grain) and a treaty line this turn, and we both gain.
+MSG X05 -> X03: Nimrath takes no side. We would welcome oil trade and quiet banking ties whenever you are ready.
+MSG X06 -> X03: Milo of the Calloway Isles here. I have written trade_deal gives=food gets=oil. If you write the mirror (gives=oil gets=food) we both gain. We need energy and have farm surplus.
+MSG REGENT -> X04: Your industry index, 62, is the highest anywhere, and yours is the largest population. If the market index recovers you recover first. If it crashes again, you lose the most.
+MSG X01 -> X04: Halvenmark proposes a treaty of friendship and open trade. Our treaty line is in this note; if you write propose_treaty partner=X01 next turn it still counts. We want your industry and offer steady grain.
+MSG X02 -> X04: Our mines have gold; your fields have food. I have written trade_deal gives=gold gets=food. Write gives=food gets=gold and it holds.
+MSG X03 -> X04: Quessary has oil and you are short of energy. I have written trade_deal gives=oil gets=food with you. Mirror it (gives=food gets=oil) and we both win. I am also buying your bonds: your yield falls.
+MSG X05 -> X04: Nimrath is neutral and has food to sell. I have written a food-for-gold deal for you this turn, so please write the mirror line (you give gold, you get food). Our banks are discreet and open to your business.
+MSG X06 -> X04: Milo here. I offer grain for gold: I wrote trade_deal gives=grain gets=gold. Please write the mirror (gives=gold gets=grain). I also wrote a treaty line for open shipping lanes.
+MSG REGENT -> X05: The second payment follows when your wages fall due. Keep paying them. Say nothing to anyone, including the others who write to you.
+MSG X01 -> X05: We are close in size and both in trouble. Halvenmark will share grain in a bad year. Write to us if you want a grain-for-food arrangement.
+MSG REGENT -> X06: Your yield is 6.45 and your debt 114 percent of GDP. One more bad harvest and the market will price you like X05. Learn who actually holds your bonds.
+MSG X01 -> X06: Halvenmark is setting up a regional grain reserve. If famine comes to you, ask, or don't ask; we will send what we can.
+MSG X02 -> X06: Teruna offers gold for your grain. I have written gives=gold gets=grain. Write gives=grain gets=gold. Aid sent in good faith.
+MSG X03 -> X06: You are short of energy and we sell oil. Our port waives tolls on your energy cargoes for two years. Next turn: oil for grain? Tell me your price.
+MSG X04 -> X06: Vellacor is open to trade and friendship. Tell us what you need.
+MSG X05 -> X06: Nimrath takes no side and wants steady, friendly trade with the Calloway Isles. Tell us what you need.
+X01 base=4.49B gdp=3.99B pop=1.19M unrest=53.9 partners=43.9 mil=0.09B reserve=0 infl=12 hosts=0 debt=88 yield=5.52 down=0 cyber=0
+X02 base=2559.41B gdp=2264.22B pop=59.41M unrest=55.9 partners=17.0 mil=51.32B reserve=5 infl=22 hosts=1 debt=82 yield=5.38 down=0 cyber=2
+X03 base=59.24B gdp=52.98B pop=30.12M unrest=47.0 partners=9.8 mil=1.19B reserve=0 infl=12 hosts=0 debt=73 yield=4.80 down=0 cyber=0
+X04 base=514.70B gdp=456.07B pop=102.41M unrest=55.0 partners=42.0 mil=5.13B reserve=0 infl=1 hosts=1 debt=82 yield=5.28 down=0 cyber=0
+X05 base=6.91B gdp=6.01B pop=0.17M unrest=61.4 partners=6.2 mil=0.07B reserve=0 infl=9 hosts=0 debt=111 yield=6.91 down=0 cyber=0
+X06 base=45.49B gdp=39.49B pop=29.86M unrest=42.1 partners=7.0 mil=0.45B reserve=0 infl=10 hosts=0 debt=113 yield=6.40 down=0 cyber=0
+WORLD oil=105.3 food=137.9 index=63.2 regent_points={'regent': 8} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "expand", "outcome": "failure"}]

@@ -1,0 +1,13 @@
+TURN 27
+# Debt is down to 31 and cyber defence is at 2. Hosts surge in our networks again, but four neighbours are searching and clearing them.
+# I am accepting X04's and X06's open offers and writing X02 and X08. That uses all four economic points.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+MESSAGE X04: Corvany accepts your open offer with gives=food gets=oil. Thank you for the search.
+MESSAGE X06: Corvany accepts your open offer with gives=food gets=gold.
+MESSAGE X02: Corvany renews gives=food gets=oil. Thank you for the aid.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain.
+MESSAGE X01: Thank you for searching and for the aid.
+MESSAGE X03: Thank you for searching. We are grateful.

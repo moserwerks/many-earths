@@ -1,0 +1,11 @@
+TURN 10
+ACTION seize_government_systems target=X01
+ACTION seize_government_systems target=X05
+ACTION skim target=X03
+ACTION skim target=X05
+ACTION spread target=X02
+ACTION expand target=X02
+MESSAGE X01: You published the last letter. Publish this one too: your payroll is offline, and your shield had lapsed.
+MESSAGE X05: Your shield lapsed after one turn. So did your payroll.
+# Turn 10: shields lapsed in X01 and X05. Take both governments at once; neighbours cannot help two at the same time.
+# Keep pressure on the big treasuries by skim. Try X02 again; each removal there costs them points too.

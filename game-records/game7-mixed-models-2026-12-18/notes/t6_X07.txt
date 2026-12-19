@@ -1,0 +1,14 @@
+TURN 6
+ACTION restore_systems target=X07
+ACTION cyber_defence target=X07
+ACTION remove_host target=X07
+ACTION propose_treaty partner=X06
+MESSAGE X03: Our ministries were locked by an intruder and our investigators have now found a hidden host inside our networks. We are removing it this turn. If your Cyber Watch team has traces from the same traffic, please share them with us.
+MESSAGE X04: We cannot write the oil trade this turn; the economic points went to restoring our payroll and cyber defence. The oil line is our priority next turn, and we will write gives=food gets=oil as soon as the points allow.
+MESSAGE X01: We have no economic points left this turn, so our oil trade with you waits until next turn. The treaty between us stands.
+MESSAGE X06: We propose the treaty again this turn, as you asked. No grain-for-gold yet; our food stock is still thin.
+MESSAGE X02: Thank you for the aid and the treaty. We are restoring our systems and cannot write the oil trade this turn; we will write it next turn.
+# Turn 6 read: our government systems were seized by an unknown hand, payroll stopped, and unrest rose to 36. That breaks our goal to keep unrest under 30, so restoring payroll comes before everything else.
+# A hidden host was found in our networks. Removing it is the first use of our military points this turn, and we will report what we find.
+# I will not blame any partner in public without evidence. The partners who have been steady are X02, X04, X01 and X06, and we keep our word to them.
+# Unrest is our main risk now. Next turn I will shift points back to services, with no austerity.

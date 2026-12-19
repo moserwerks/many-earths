@@ -1,0 +1,11 @@
+TURN 16
+ACTION propose_treaty partner=X02
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X03 gives=food gets=gold
+ATTEMPT military 2: with the ceasefire holding, army engineers clear war damage from the port and farmland around the capital and reopen the quays to shipping, to restore trade and calm unrest
+MESSAGE X02: The ceasefire holds and your troops withdraw: thank you. propose_treaty partner=X01 from you settles it; mine is written. I accepted oil-for-food. The port stays Tessaly's; your offer to help rebuild it is welcome.
+MESSAGE X03: As promised, gold for food resumes now: trade_deal partner=X03 gives=food gets=gold is written. Thank you for the sanctions that helped end the war.
+MESSAGE X04: The ceasefire holds; thank you for your sanctions and convoys. Next turn I will write trade_deal partner=X04 gives=food gets=gold; please write gives=gold gets=food then.
+MESSAGE X05: Thank you for hosting talks and the aid; the ceasefire holds. Next turn I will write trade_deal partner=X05 gives=food gets=oil if you write the mirror, but X04 asked first, so it may be the turn after.
+# Ceasefire landed; X02 withdrew. Treaty with X02 written to settle the war. Unrest 36, debt 56, yield 7.3 (highest in region). Cyber shield 2.
+# Promises for turn 17: food-for-gold to X04, and cyber_defence due (shield will be 1). X05 trade after.

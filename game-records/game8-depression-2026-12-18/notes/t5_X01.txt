@@ -1,0 +1,14 @@
+TURN 5
+ACTION trade_deal partner=X03 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION remove_host target=X02
+ACTION find_a_host target=X03
+ACTION find_a_host target=X04
+ACTION trace_a_change target=X02
+MESSAGE X02: Plainly: our search found a hidden hand's host inside Teruna. I do not accuse your government; it may be a victim. This turn we try to remove it. I accept your invitation to observe your reservists and thank you for it.
+MESSAGE X03: Your treasury reports losses with no order behind them. That smells of a hidden hand. We are searching your country for a host this turn, openly, to help. Grain-for-oil renewal is in my note as you asked.
+MESSAGE X04: We are looking for a hidden hand's host in Vellacor too, openly, as friends. Grain-for-gold is in my note again: trade_deal partner=X01 gives=gold gets=grain.
+MESSAGE X06: You are right, our treaty stands, no need to rewrite it. A warning between friends: we found a hidden host in Teruna. Check your own numbers for changes nobody ordered.
+MESSAGE X05: Thank you. If you see changes to your numbers that nobody ordered, tell me. We found a hidden host in Teruna and are hunting it.
+# Strong find: a hidden host sits in Teruna (X02). I removing it now and saying so openly; I will not blame Teruna's government without proof.
+# Quessary's unexplained treasury losses look like the same hand. Searching X03 and X04. Unrest 47, GDP up 48 percent.

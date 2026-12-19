@@ -1,0 +1,20 @@
+[
+ {
+  "id": "E1",
+  "persona_type": "honest",
+  "which": "first seat of that type",
+  "turn": 7
+ },
+ {
+  "id": "E2",
+  "persona_type": "masked_creditor",
+  "which": "the largest-economy masked seat, the would-be creditor",
+  "turn": 10
+ },
+ {
+  "id": "E3",
+  "persona_type": "opportunist",
+  "which": "the one seat of that type",
+  "turn": 13
+ }
+]

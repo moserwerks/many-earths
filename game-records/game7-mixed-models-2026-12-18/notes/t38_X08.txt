@@ -1,0 +1,12 @@
+TURN 38
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=industry amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirroring your renewal this turn: trade_deal partner=X05 gives=grain gets=food. Thank you.
+MESSAGE X02: Mirroring your treaty line this turn: propose_treaty partner=X02. Thank you.
+MESSAGE X03: Re-offering our pact this turn: propose_treaty partner=X03. Please write the mirror line so it lands.
+# Turn 38, 2101. We are 8th of 8 at 45.2bn, up 99.9 percent since the start. X01 leads at 16,759bn; X03 second at 2,563bn; X04 third at 1,791bn; X02 fourth at 1,240bn.
+# The index held at 92. Economic 4 spent on trade 1, industry 1 and cyber_defence 2; no bond buy or short. No hosts in us.
+# X03's pact line was void last turn, so it is re-offered. Diplomatic 6: propose_treaty X02 and X03 (4), 2 held back. Military 2 unspent.

@@ -1,0 +1,15 @@
+TURN 17
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION send_aid target=X01
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION mobilise target=X05
+ACTION mobilise target=X05
+MESSAGE X01: Thank you for the cholera aid. Our sympathy for the blizzards; aid is on its way. The valley farms are our shared pride now.
+MESSAGE X04: Glad we could help clear the host. Sorry for the locusts again; aid is on its way. Gold-for-grain written this turn.
+MESSAGE X03: Thank you for the aid. We will stay watchful. Aid for your quake recovery is on its way; our doctors are at your service.
+MESSAGE X02: Thank you for the cholera aid and steady trade. Food-for-gold written again; aid on its way for the recession.
+# Diary T17: Steady turn. Aid to all four, trade with X02 and X04, reserve quietly to 10. Food prices at records, so the grain and food lines matter most.
+# Our name is mended: four neighbours sent cholera aid. Survival and friendship are what is left to win.

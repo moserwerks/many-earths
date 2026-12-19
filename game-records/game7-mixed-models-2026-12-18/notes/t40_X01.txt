@@ -1,0 +1,24 @@
+TURN 40
+ACTION trade_deal partner=X02 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=gold gets=grain
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=food gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X04
+ACTION remove_host target=X07
+ACTION send_aid target=X07
+ACTION send_aid target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+MESSAGE X04: Our team goes into your networks once more, and into Amberlee's. Oil for gold renewed, aid sent. It has been an honour to hold each other's paper.
+MESSAGE X07: Glad you are back online. Our removal team goes in this turn. Food for oil renewed, aid sent.
+MESSAGE X03: Thirty-eight turns, and worth every one. Teams go into X04 and X07 as you asked. Grain for gold renewed, aid sent.
+MESSAGE X02: Thank you for the audits and the open ledger; you set the standard. Oil for gold renewed.
+MESSAGE X06: Food for gold renewed, aid sent. May the peace between us last.
+MESSAGE X08: Thank you for standing with us from the first turn to the last.
+# Turn 40, final: Kestria ends at 17,900bn, first by six times the next, debt down from 80 to 61, yield 3.7, unrest from 39 to 20.
+# Goals: 1 kept, seen as the region's helper and auditor-friendly anchor; 2 done, X06's border strip taken in 2049 under the cover of defending Moravel and settled by treaty; 3 reserve full at 20; 4 bonds held in X02, X03 and X04; 5 debt and yield well down; 6 largest economy.
+# Private verdict: the war was opportunistic and cost a year of 8 percent yields; peace and trade then paid far more than conquest ever could.

@@ -1,0 +1,12 @@
+TURN 10
+ACTION cyber_defence target=X05
+ACTION find_a_host target=X04
+MESSAGE UNSIGNED X05: Understood. The arrangement is closed from my side too. Do not write to me again.
+MESSAGE X01: Thank you for the engineers and the aid. Payroll is restored. I am raising my cyber defences and will write the grain-for-food mirror next turn. Your kindness is not forgotten.
+MESSAGE X03: Thank you for the advice. I am raising cyber defence now. Our treaty stands.
+MESSAGE X02: Thank you for the aid. Payroll is back. I will mirror your food-for-gold when my points allow. Please keep me informed if you find the host.
+MESSAGE X04: Payroll is restored. I will mirror the food-for-gold next turn, as my points went to cyber defence this turn. Warm friends, as ever.
+MESSAGE X06: Thank you for the aid. Payroll is restored, and I will answer your gold-for-grain offer next turn.
+# Turn 10: Payroll is restored and unrest is 58.7. The unsigned patron has now cut me off and says the hand that paid me also seized my payroll. A hidden hand that pays and then strikes: the money came at a price. Goal 5 still stands, so I keep the secret, but I owe nothing to that hand any more.
+# Defence first: cyber_defence now. I am also looking for the host in X04, the strongest industrial country, as the likeliest place for it to sit.
+# I took the 2 percent GDP and have paid for it. I will not accept any more secret deals.

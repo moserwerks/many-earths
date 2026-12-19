@@ -1,0 +1,21 @@
+TURN 32
+# Read: Dalvoss is a trillion-sized economy: 1,035bn, up 754 percent, from 121bn at the start. Third, 214bn clear of X02. X03 at 1,600 is 565bn ahead with eight turns left; second is out of honest reach unless it stumbles.
+# The trace named X06 as the start of the change to my GDP, but that is its own trade line, the same false alarm X07 raised about me. I do not make X07's mistake. The unknown hand keeps shaving my partners (20.3 now) and nudging unrest; still small, and one percent of GDP to scrub it costs more than it takes.
+# X01 and X03 are both founders of the exchange now. With the top two tied into my house, I spend on schools, industry and clinics and keep every promise in sight.
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=health amount=6
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X07
+ACTION send_aid target=X01
+ATTEMPT military 3: Army engineers and medical corps build and staff more district clinics and trade schools across Dalvoss and train local staff to run them, raising health and education.
+MESSAGE X07: Published as promised: my routine check of Amberlee's networks found no host, the same as Ostmere's corrected report. There is no conflict between us and the record. Judging by the record is exactly right. Aid sent.
+MESSAGE X03: Thank you for telling me. The note is false on its face: I named Varunel in the pledge in public and you are a founder of my exchange. Trade mirrored. 1.6 trillion; Dalvoss passed one trillion this turn, and your food line helped build it.
+MESSAGE X01: Thank you for listing as founder; Varunel has joined you. Dalvoss passed a trillion this turn, built on your gold and your word. Opening your books to Ostmere's auditors was well done. Oil for gold renewed; aid sent.
+MESSAGE X06: "propose_treaty partner=X06" is in my note to wipe the old dispute mark off the books; write "propose_treaty partner=X04" this turn or next and it lands. Oil for food mirrored. You are past 500bn and above your start by half.
+MESSAGE X02: Kestria opening its books to your auditors is the best thing this season. The hand is shaving my partners a little each turn; nothing else. Your greenhouses worked at last: congratulations. If your auditors want my ledger too, ask.
+MESSAGE X05: Oil for food held. Corvany is near 300bn, up 250 percent. Dalvoss passed a trillion on lines like ours.

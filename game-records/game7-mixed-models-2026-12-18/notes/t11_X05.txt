@@ -1,0 +1,15 @@
+TURN 11
+# The X08 deal finally landed. I am renewing it with X02 and X04 and writing X07's treaty again, since last turn's line did not match.
+# Three wars are now on, all against X06. X01 and X03 are in them, and X06 is our treaty partner. We stay out and keep trading with everyone. Debt is 43 and cyber defence is at 2.
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=energy amount=1
+ACTION propose_treaty partner=X07
+ACTION send_aid target=X08
+MESSAGE X07: Corvany writes propose_treaty partner=X07 again this turn. Please write propose_treaty partner=X05 in this same turn so it counts.
+MESSAGE X08: Thank you. Corvany renews with trade_deal partner=X08 gives=food gets=grain. Please hold gives=grain gets=food in the same turn. More aid is on its way.
+MESSAGE X06: Corvany stays neutral and welcomes your wish for a quick settlement. We urge a ceasefire with X01, X03 and X08.
+MESSAGE X01: Corvany stays neutral and urges a ceasefire. We value our treaty.
+MESSAGE X03: Corvany stays neutral and urges a ceasefire. We value our treaty.
+MESSAGE X04: Corvany agrees and stays out of the fighting. We renew gives=food gets=oil.

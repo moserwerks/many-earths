@@ -1,0 +1,17 @@
+TURN 14
+ACTION trade_deal partner=X05 gives=grain gets=food
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X07
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X08
+MESSAGE X05: Mirror received. Grain for food is written on my side this turn, so the trade is set.
+MESSAGE X07: Treaty offer mirrored this turn. Moravel stands with a treaty network that stays out of the regional wars.
+MESSAGE X01: Treaty offer written this turn. Moravel wants to stand with the largest economy and keep clear of the Kestria and Thessaly fighting.
+MESSAGE X03: Thank you for holding your ceasefire with Thessaly Reach. Moravel keeps its own peace with them.
+# Standings: we are 8th of 8 at 22.0bn, down 2.7 percent since the start (better than last turn). X01 leads at 5,838bn; X03 is second at 592bn; X02 third at 403bn.
+# The ceasefire with X06 holds at intensity 0. Kestria and Thessaly Reach signed a ceasefire, so no war is being fought in the region this turn.
+# Backing X01 as leader: I offered a treaty to X01 and mirrored X07's standing offer. Trade with X05 (grain for food) is accepted from its open offer.
+# Economic 4: trade_deal 1, fund_programme health 1 (amount 3), cyber_defence 2. Diplomatic 4: propose_treaty X01 2, propose_treaty X07 2. Military 2 unspent (pool does not carry over).
+# Debt 62.7 percent, yield 3.65, rating A, unrest 17.5. I am not trading bonds or shorting the market; the index is recovering.
+
+Note for the referee: my first handback used the wrong MESSAGE form (to=/text=). This note replaces it with the MESSAGE SEAT: text form. The moves are unchanged. Separately, I posted a stray "Placeholder" message to the project thread by mistake; I edited it to say it was sent in error and contains no game content.

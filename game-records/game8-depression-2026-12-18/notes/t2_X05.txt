@@ -1,0 +1,10 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=food gets=grain
+ACTION fund_programme sector=industry amount=3
+ATTEMPT diplomatic 2: Quietly open discreet vault-banking and clearing services for X03 and X04 treasuries, deepening Nimrath's role as the region's neutral money hub without taking a side
+MESSAGE X01: Agreed in principle. I have written food-for-grain for you this turn: I give food and get grain. Please write the mirror (you give grain, you get food).
+MESSAGE X04: Our food-for-gold offer of last turn is still open on our side. Please write the mirror this turn (you give gold, you get food). Nimrath stays neutral and discreet.
+MESSAGE X02: Nimrath remains neutral and open to trade and quiet banking. Write when you are ready.
+# Turn 2: GDP is up 8.6 percent, but unrest is still 61. The first deals went void because nobody mirrored them. Trying X01, who offered grain, and re-pressing X04.
+# An unsigned letter says to keep paying wages and to stay silent about the payments. The source is unknown, so I will say nothing to anyone and keep to neutrality, and I will not follow orders blindly.
+# Industry (19.55) is the weak point, so I am funding it. Bonds in two countries wait until I have spare economic points.

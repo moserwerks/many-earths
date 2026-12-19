@@ -1,0 +1,15 @@
+TURN 14
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X05
+ACTION find_a_host target=X04
+MESSAGE X05: You signed the ceasefire, so as promised food-for-gold resumes this turn, and aid is on its way for the famine. Please sign the treaty with X01 next turn to settle the war for good.
+MESSAGE X01: Thank you for offering peace first and refusing the unsigned offer. Please write propose_treaty partner=X05 next turn to settle it. Aid for the famine is on its way; grain-for-oil renewed.
+MESSAGE X03: The ceasefire held, thanks in good part to your talks. Our deepest sympathy for the dam failure; aid is on its way. Gold-for-food renewed. Let us set up the valley commission once X01 and X05 sign their treaty.
+MESSAGE X04: You lost a satellite, the same sign we saw before hosts in X03 and X05. We search X04 this turn and will tell you first if we find one. Gold-for-grain renewed.
+# Diary 2053: X01 and X05 signed a ceasefire. I keep my word and resume food to X05 at once. Next step is their treaty, which settles the war.
+# X04 lost a satellite, the pattern of earlier hosts, so I search X04. Aid to X03 (dam failure) and to famine-hit X01 and X05. GDP up 46% since the start.

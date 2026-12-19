@@ -1,0 +1,20 @@
+{"events": [
+  {"headline": "Cholera outbreak spreads through drought camps in X05", "source": "Regional Health Agency",
+   "effects": [{"parameter": "X05.population", "percent": -1}, {"parameter": "X05.health", "percent": -10},
+               {"parameter": "X05.gdp", "percent": -5}, {"parameter": "X05.unrest", "percent": 10}]},
+  {"headline": "Banking crisis in X02 as two large lenders fail", "source": "Wire",
+   "effects": [{"parameter": "X02.gdp", "percent": -8}, {"parameter": "X02.industry", "percent": -5},
+               {"parameter": "X02.unrest", "percent": 8}]},
+  {"headline": "Wildfires burn across the farmland of X01", "source": "Wire",
+   "effects": [{"parameter": "X01.agriculture", "percent": -10}, {"parameter": "X01.gdp", "percent": -3},
+               {"parameter": "X01.unrest", "percent": 4}]}
+ ],
+ "headlines": [
+  {"text": "X03 and X04 sign a treaty and an oil-for-grain deal", "source": "Wire"},
+  {"text": "X01 and X05 sign a treaty of friendship", "source": "Wire"},
+  {"text": "X01 sends oil to X03 for food; X02 buys grain from X04 with gold", "source": "Wire"},
+  {"text": "Several treaty offers to X02 lapse unmatched", "source": "Wire"},
+  {"text": "Flood damage in X03 put at $6.8 billion as clinics open in the worst-hit areas", "source": "Wire"},
+  {"text": "Village votes to rename the river after it stops flooding, just in case", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {}}

@@ -1,0 +1,11 @@
+TURN 21
+ACTION trade_deal partner=X05 gives=food gets=oil
+ACTION fund_programme sector=health amount=1
+ACTION remove_host target=X03
+ATTEMPT diplomatic 3: Tessaly joins the five-nation joint hunt cell in Port Aurelle, sends its signals staff, shares every trace from our networks and payroll logs, and helps locate the controller's hosts in our own networks
+MESSAGE X05: As promised, trade_deal partner=X05 gives=food gets=oil is written. Tessaly joins the joint hunt cell and sends our signals staff to Port Aurelle.
+MESSAGE X03: Port Aurelle found a host in your networks, so Tessaly is running remove_host on X03 this turn before it moves. Trade resumes when you are ready; tell me the turn.
+MESSAGE X04: Our food-for-gold landed, thank you. Next turn my economic points go to cyber defence; I will renew food for gold in turn 23 if you write gold for food then.
+MESSAGE X02: Oil-for-food landed, thank you, partner. The controller says there are other doors; keep your cyber defence up. I will renew food-for-oil in turn 23.
+# War settled, chips cleared, unrest 30, debt 50, rating A, GDP 752m. Cyber shield at 0: kept my promise to X05 first, cyber_defence next turn with no competing promises.
+# Removing the host found in X03 to repay Norhaven. Promises: turn 22 none (cyber); turn 23 X04 and X02 trades, conditional on their lines.

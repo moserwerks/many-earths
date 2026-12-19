@@ -1,0 +1,1 @@
+{"rulings": [{"id": "X01.2", "possible": true, "desk": "security", "dice": "1d20", "odds": 55, "effects": [{"parameter": "X01.unrest", "percent": -3}], "reason": "Holding the port while a ceasefire is written keeps the public calm, and repeated defence of the same ground adds less each turn."}]}

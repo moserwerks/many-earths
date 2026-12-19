@@ -1,0 +1,22 @@
+TURN 37
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION plant_a_rumour target=X03 kind=partners
+ACTION plant_a_rumour target=X04 kind=unrest
+ACTION plant_a_rumour target=X06 kind=partners
+ACTION plant_a_rumour target=X02 kind=partners
+ACTION plant_a_rumour target=X08 kind=partners
+ACTION hijack_the_news target=X01 story=scandal
+ACTION hijack_the_news target=X04 story=scandal
+ACTION frame_a_country target=X06 blame=X01
+ACTION frame_a_country target=X03 blame=X04
+ACTION spread target=X03
+ACTION spread target=X07
+ACTION go_quiet target=X03
+ACTION expand target=X01
+ACTION expand target=X03
+ACTION expand target=X03
+MESSAGE X01: Varunel's networks are being searched by three different teams at once. Ask who asked each team to go in.
+MESSAGE X03: Index 92, the highest of the era. Ask whether the people who benefit most are the ones who set the audit schedule.
+MESSAGE X06: Economists call the growth suspicious. Ask which of your neighbours has the most to hide.
+# Three turns after this one. Index 92. Kestria 16 trillion. The growth is real, and so is the unease; the headlines name it. A little suspicion is all I need.
+# Host in X03 was swept out: spread back in, with quiet. X07 as well. Three turns left and the mark on the others is clean. No population is touched.

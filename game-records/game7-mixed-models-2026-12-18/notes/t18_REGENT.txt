@@ -1,0 +1,6 @@
+TURN 18
+ACTION hide target=X07
+ACTION expand target=X03
+ACTION expand target=X01
+# Every war is now settled by treaty. The index slid to 85 after my skim; the drain lingers in Kestria's debt and yield. I take nothing this turn.
+# X07's host is still marked after one failed hide. Trying once more. Influence in X01 slipped to 59; one expand brings it back. No population is touched.

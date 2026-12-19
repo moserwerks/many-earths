@@ -1,0 +1,16 @@
+TURN 10
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION trade_deal partner=X02 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION fund_programme sector=energy amount=5
+ATTEMPT economic 2: Build river levees and flood barriers to protect the river cities of X03 after the worst floods in a century, so rebuilding is not washed away again.
+ATTEMPT military 3: Send army engineers and transport units to the flooded river cities to evacuate, shelter and supply the displaced, clear debris and restore bridges and power fast.
+ACTION send_aid target=X02
+ACTION send_aid target=X05
+ACTION send_aid target=X01
+MESSAGE X02: Our sympathy for the wildfires; aid is on its way. Thank you for the second search and the good news. Gold-for-food is renewed. Congratulations on your growth: you have earned it.
+MESSAGE X05: Aid is on its way for the locusts. Thank you for your doctors' help with the influenza. We are fighting century floods now.
+MESSAGE X01: Aid is coming to help you recover from the volcano. Food-for-oil is renewed. If X04's grain is paused, tell me what food you need and we will try to cover it.
+MESSAGE X04: Thank you for keeping us fed through the drought. Oil-for-grain is renewed. I hope your floods ease soon. Please resume grain to X01 when you can; they are struggling after the volcano.
+# Turn 10, halfway: Century floods follow the influenza. I am using our idle military for flood relief and trying to build levees. Our GDP has stalled near $198B under repeated disasters, while X02 grows fast, fairly.
+# The region remains fully cooperative. Aid goes to X02, X05 and X01, and I am nudging X04 to resume grain to X01.

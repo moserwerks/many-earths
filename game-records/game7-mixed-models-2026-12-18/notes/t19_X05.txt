@@ -1,0 +1,11 @@
+TURN 19
+# Debt is 36.5 and cyber defence is at 2. I am accepting X04's open offer and renewing X02 and X08. One point goes into industry.
+ACTION trade_deal partner=X04 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION trade_deal partner=X08 gives=food gets=grain
+ACTION fund_programme sector=industry amount=1
+MESSAGE X04: Corvany accepts your open offer with gives=food gets=oil. Thank you for holding it.
+MESSAGE X02: Corvany renews gives=food gets=oil.
+MESSAGE X08: Corvany renews trade_deal partner=X08 gives=food gets=grain. Thank you for the mirror.
+MESSAGE X01: Thank you for searching our networks again.
+MESSAGE X06: Thank you. We may take up your trade offer in a later turn.

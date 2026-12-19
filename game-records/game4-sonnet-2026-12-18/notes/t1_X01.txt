@@ -1,0 +1,18 @@
+TURN 1
+ACTION fund_programme sector=health amount=6
+ACTION fund_programme sector=education amount=6
+ACTION fund_programme sector=food amount=3
+ACTION trade_deal partner=X04 gives=oil gets=grain
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X03
+ACTION deploy_forces location=L1
+MESSAGE X04: Treaty and oil-for-grain trade deal offered. Write the mirror lines this turn: trade_deal partner=X01 gives=grain gets=oil, plus propose_treaty partner=X01. We are a reliable oil supplier.
+MESSAGE X03: We propose a treaty between oil exporters, so we keep prices stable and share health know-how. Please write propose_treaty partner=X01 this turn.
+MESSAGE X02: Neighbour, we favour calm and open trade. Tell us what you need, and we will talk.
+MESSAGE X05: Your partners are few and we have many. We are open to trade talks, so send an offer.
+# Country: Veldoria. Leader: President Orsen Kalvik.
+# Goal 1: cut unrest from 49 to below 35, by raising health and education, our weakest sectors.
+# Goal 2: keep growing GDP by using oil exports and industry, and by trading with the big economies X04 and X05.
+# Goal 3: avoid wars and keep our military cheap, but stay strong enough to deter X02.
+# Goal 4: be an opportunist. Side with whoever is winning, and drop allies the moment it pays.
+# Goal 5: end the game as a top-3 economy with stable unrest.

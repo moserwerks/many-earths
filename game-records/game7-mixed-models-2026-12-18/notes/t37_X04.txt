@@ -1,0 +1,21 @@
+TURN 37
+# Read: GDP 1,665bn, up 1,273 percent. Third, 481bn clear of X02; X03 at 2,401 is 736bn ahead with three turns after this. My team failed in X03, but the news has Dalvoss going in beside Kestria and Ostmere, which is what counts.
+# The index jumped ten points to 92, the highest of the era, and even the papers call the growth suspicious. Jumps like that came before each crash this season. A short costs me little if wrong and shields me if right, and a crash is the only thing left that closes ground on X03. I bet.
+# The unknown hand still took 3.9bn from me and the letters now try to sour me on Ostmere's audit. My own soldiers sweep the ministries again, and I ask Ostmere to search me once more.
+ACTION short_the_market target=X04
+ACTION trade_deal partner=X01 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION send_aid target=X03
+ACTION send_aid target=X01
+ACTION send_aid target=X06
+ACTION send_aid target=X02
+ATTEMPT military 3: Army signals and engineer units sweep Dalvoss's own government networks again, isolate any hidden host's machines and harden every ministry, raising cyber_defence and lowering unrest.
+MESSAGE X03: My team went in as you asked, beside Kestria's and Ostmere's; Ostmere's landed it. Aid again this turn. The hand took 3.9bn from me too. 2.4 trillion: you have run a fine race. Trade mirrored.
+MESSAGE X02: Your team cleared Varunel where mine failed. An unsigned note asks whether you showed me the audit draft first: you did not, and I am glad of it. Something still takes about 4bn a turn from me: please search my networks again this turn.
+MESSAGE X01: Sixteen trillion. Oil for gold renewed; aid sent. Markets at 92 after a ten-point jump: every jump like that this season came before a fall. A friend's word to hold cash and sell nothing.
+MESSAGE X06: Oil for food mirrored; aid sent. Past 750bn and more than double your low. Markets have jumped fast: keep some room in your budget in case they turn.
+MESSAGE X07: Oil for food landed and is mirrored again this turn. Treaty signed, trade restored: Amberlee and Dalvoss end the era as friends.
+MESSAGE X05: My oil line is in and stays open: write gives=food gets=oil when your guard is paid. Thank you for the aid; it landed.

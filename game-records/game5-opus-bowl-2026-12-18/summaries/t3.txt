@@ -1,0 +1,103 @@
+TURN 3
+REGENT skim X02 IMPOSSIBLE needs influence 30 or more
+X01 trade_deal X02 done
+X01 trade_deal X03 done
+X01 mobilise X01 done
+X01 mobilise X01 done
+X02 trade_deal X03 done
+X02 propose_treaty X05 done
+X02 propose_treaty X03 done
+X02 trade_deal X01 done
+X02 propose_treaty X04 done
+X03 propose_treaty X02 done
+X03 build_infrastructure L1 done
+X03 fund_programme education done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X04 propose_treaty X02 done
+X04 fund_programme health done
+X04 mobilise X04 done
+X04 mobilise X04 done
+X05 propose_treaty X02 done
+X05 mobilise X05 done
+X05 mobilise X05 done
+X05 fund_programme health done
+X05 fund_programme food done
+ROLL REGENT expand X03 1d100 got 83 need 41 (60%) -> success
+ROLL X01 send_aid X05 1d20 got 9 need 5 (80%) -> success
+ROLL X01 send_aid X02 1d20 got 7 need 5 (80%) -> success
+ROLL X03 send_aid X05 1d20 got 12 need 5 (80%) -> success
+ROLL X04 send_aid X05 1d20 got 3 need 5 (80%) -> partial
+EVENT {"event": "void_deal", "seat": "REGENT", "slot": 2, "action": "secret_deal", "partner": "X05", "params": {"partner": "X05"}}
+EVENT {"event": "void_deal", "seat": "X01", "slot": 6, "action": "propose_treaty", "partner": "X02", "params": {"partner": "X02"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 3, "action": "trade_deal", "partner": "X01", "params": {"partner": "X01", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X02", "slot": 4, "action": "trade_deal", "partner": "X05", "params": {"partner": "X05", "gives": "food", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 2, "action": "trade_deal", "partner": "X03", "params": {"partner": "X03", "gives": "grain", "gets": "oil"}}
+EVENT {"event": "void_deal", "seat": "X04", "slot": 3, "action": "trade_deal", "partner": "X02", "params": {"partner": "X02", "gives": "grain", "gets": "gold"}}
+EVENT {"event": "void_deal", "seat": "X05", "slot": 1, "action": "propose_treaty", "partner": "X03", "params": {"partner": "X03"}}
+EVENT {"event": "offer_accepted", "seat": "X01", "slot": 0, "action": "trade_deal", "partner": "X02", "offer_slot": 1}
+EVENT {"event": "offer_accepted", "seat": "X04", "slot": 0, "action": "propose_treaty", "partner": "X02", "offer_slot": 3}
+DISASTER X05.population -24012894528
+DISASTER X05.health -7700000
+DISASTER X05.gdp -125194178151582
+DISASTER X05.unrest 3118943
+DISASTER X02.gdp -3974060442970416
+DISASTER X02.industry -2148400
+DISASTER X02.unrest 1334013
+DISASTER X01.agriculture -5200000
+DISASTER X01.gdp -380297578243112
+DISASTER X01.unrest 858912
+DISASTER X03.gdp -848908611586647
+DISASTER X01.gdp -251523326534216
+DISASTER X01.industry -810000
+DISASTER X01.gdp -150913995920530
+DISASTER X04.gdp -66898453416856
+DISASTER X04.gdp -37630380046982
+DISASTER X03.gdp -271650755707727
+DISASTER X05.population -12006447264
+DISASTER X05.unrest 311894
+DISASTER X05.military_spending -1866404259784
+DISASTER X05.gdp -25038835630316
+DISASTER X02.military_spending -38427239387247
+DISASTER X02.gdp -745136333056953
+DISASTER X02.gdp -397406044297042
+DISASTER X01.unrest 429456
+DISASTER WORLD.food_price 200801
+DISASTER X01.military_spending -5593023775303
+DISASTER X01.gdp -50706343765748
+DISASTER X03.military_spending -8298972280428
+DISASTER X01.military_spending -3699225924986
+DISASTER X01.gdp -59421496600486
+DISASTER X01.military_spending -2219498268166
+DISASTER X04.military_spending -345051252612
+DISASTER X04.military_spending -194123988408
+DISASTER X01.gdp -25353171882874
+MSG X02 -> X01: Done as you asked: we wrote trade_deal partner=X01 gives=grain gets=oil. Mirror it from the open offer next turn (gives=oil gets=grain). Sorry for the wildfires.
+MSG X03 -> X01: Thank you for the flood aid and the oil. We are renewing food-for-oil this turn (our line: gives=food gets=oil). Sympathy for the wildfires. I would welcome a treaty with you after X05's.
+MSG X04 -> X01: Thank you for your continued aid. We are open to an energy partnership; propose terms.
+MSG X05 -> X01: Glad our treaty is signed. Sorry for the wildfires. We would welcome energy cooperation; tell us the trade line you want.
+MSG X01 -> X02: We accept oil for gold; our note holds the mirror line. Sorry about the banking crisis, aid is coming. We have written propose_treaty partner=X02 this turn. Please mirror it.
+MSG X03 -> X02: Accepted: our note holds propose_treaty partner=X02 this turn. Our sympathy over the bank failures. We are offering trade_deal gives=food gets=gold again; to match it, write trade_deal partner=X03 gives=gold gets=food.
+MSG X04 -> X02: Accepted. This turn I am writing propose_treaty partner=X02 and trade_deal partner=X02 gives=grain gets=gold. Please mirror both. Sorry to hear about your banks.
+MSG X05 -> X02: As agreed, we write propose_treaty partner=X02 this turn. Sorry to hear of the bank failures; we hope the treaty steadies things for both of us.
+MSG X01 -> X03: Thank you for the ice storm aid. Our food-for-oil line is written again this turn. We look forward to the rail corridor.
+MSG X02 -> X03: As promised: we accepted your gold-for-food deal and wrote propose_treaty partner=X03 this turn. If yours missed, write propose_treaty partner=X02 next turn and it lands from our open offer.
+MSG X04 -> X03: Our treaty and oil-for-grain deal worked well. I am writing trade_deal gives=grain gets=oil again this turn. Mirror it (gives=oil gets=grain) and we keep it flowing. Valdoria stands with you on the rail corridor.
+MSG X05 -> X03: Yes, a treaty this turn suits us. We write propose_treaty partner=X03 now. Our clinics can help your flood areas.
+MSG X01 -> X04: We would welcome energy cooperation. Write trade_deal partner=X01 gives=grain gets=oil and we will mirror it next turn.
+MSG X02 -> X04: Thank you for the grain trade. Our treaty offer stays open whenever you are ready; tell us the turn and we will write propose_treaty partner=X04 that same turn.
+MSG X03 -> X04: Our treaty and trade are working well. Thank you for the flood aid. We will keep oil-for-grain going whenever you want it; write it and tell me, and I will mirror it.
+MSG X05 -> X04: Grain would help us greatly after the drought. Tell us what you want in return and we will write the matching trade line next turn.
+MSG REGENT -> X05: Disease and drought at once is too much for one small country. Quiet help is available: write secret_deal partner=UNSIGNED this turn or next.
+MSG X01 -> X05: Our friendship treaty makes us proud. Aid is coming for the cholera outbreak. Count on us.
+MSG X02 -> X05: We accepted your treaty this turn. We also offer food: write trade_deal partner=X02 gives=gold gets=food to take it. Sorry for the cholera; aid will follow when our points allow.
+MSG X03 -> X05: Aid is coming for the cholera outbreak. Next turn I will write propose_treaty partner=X05; please write propose_treaty partner=X03 in the same turn so it lands. Your place on the corridor is assured.
+MSG X04 -> X05: We are sending aid for the cholera outbreak. Grain trade is possible later; tell me what you can offer.
+X01 gdp=12.65B pop=1.63M unrest=22.8 partners=23.3 mil=0.37B reserve=4 infl=5 hosts=0
+X02 gdp=47.89B pop=1.40M unrest=16.7 partners=40.1 mil=0.94B reserve=0 infl=11 hosts=1
+X03 gdp=180.56B pop=37.93M unrest=27.8 partners=12.4 mil=3.44B reserve=0 infl=39 hosts=0
+X04 gdp=17.30B pop=11.05M unrest=11.5 partners=7.9 mil=0.18B reserve=4 infl=12 hosts=1
+X05 gdp=2.43B pop=2.40M unrest=31.8 partners=25.8 mil=0.07B reserve=4 infl=29 hosts=0
+WORLD oil=80.0 food=100.6 regent_points={'regent': 4} funds=0.00B
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "impossible", "why": "needs influence 30 or more"}, {"action": "expand", "outcome": "success"}, {"action": "secret_deal", "partner": "X05", "outcome": "void", "why": "your partner's note did not hold the mirrored deal (same action; for trade, their gives = your gets). It stays open as an offer for one turn: if they write the matching line next turn, it happens then"}]

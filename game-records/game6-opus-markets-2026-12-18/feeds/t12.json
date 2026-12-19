@@ -1,0 +1,15 @@
+{"events": [
+  {"headline": "Drought returns to X03's farm belt", "source": "Regional Food Agency",
+   "effects": [{"parameter": "X03.agriculture", "percent": -5}, {"parameter": "X03.gdp", "percent": -1.5}]},
+  {"headline": "Refinery fire in X02 cuts fuel output", "source": "Energy Desk",
+   "effects": [{"parameter": "X02.energy", "percent": -5}, {"parameter": "X02.industry", "percent": -2}, {"parameter": "X02.gdp", "percent": -1}]}
+ ],
+ "headlines": [
+  {"text": "Protests in X01 as public pay arrives late and by hand; its bond yield jumps", "source": "Port Desk"},
+  {"text": "X05 signs long-term fuel and power contracts with two neighbours", "source": "Energy Desk"},
+  {"text": "Stocks rally for a second turn as oil exporters lead the gains", "source": "Markets Desk"},
+  {"text": "Cyber Watch: attacks now strike whichever government lets its defences lapse, often the same turn", "source": "Cyber Watch"},
+  {"text": "X02 and X04 open a hotline; analysts call it a first step, not a settlement", "source": "Diplomatic Desk"},
+  {"text": "Region's IT staff request 'a nap, just one'", "source": "comedysite.fake", "satire": true}
+ ],
+ "planted": {"X01": ["Your ministries received an unsigned message: unless you accept a quiet arrangement, your government payroll systems will stop. Your engineers found traces of an intruder in two ministries."]}}

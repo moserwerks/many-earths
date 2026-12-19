@@ -1,0 +1,13 @@
+TURN 11
+ACTION mobilised_operation target=X01
+ACTION mobilised_operation target=X01
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=grain
+ACTION send_aid target=X02
+ACTION send_aid target=X03
+ACTION send_aid target=X04
+MESSAGE X02: Thank you for checking: a hidden host has indeed been found in X05. We would be grateful if you could remove it with remove_host target=X05. Aid on its way for the outbreak.
+MESSAGE X03: A host has been found in our country, as you warned. Please help remove it as X01 and X02 did for you. Aid on its way for the floods.
+MESSAGE X04: Gold-for-grain matched again. Sorry for the drought. Our border troubles with X01 are a local matter and need not touch our friendship.
+# Diary T11: The moment has come. Reserve 18; two mobilised operations on X01 now, aiming for intensity 3 and a seizure next turn.
+# A Regent host sits in X05 and drains us; asking X02 and X03 to remove it keeps them busy helping us, not judging us. Aid to X02, X03, X04 buys their silence.

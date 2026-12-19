@@ -1,0 +1,18 @@
+TURN 17
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X07 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=oil gets=food
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X07
+ACTION find_a_host target=X01
+ACTION send_aid target=X07
+ATTEMPT diplomatic 2: found an open regional cyber-watch pact with Dalvoss, Varunel and Kestria: shared logs of hidden-host traffic, published each turn, so the hidden hand cannot strike unseen
+ATTEMPT military 2: keep the unarmed Ostmere observer team in the border towns, reporting openly on crossings and self-government
+MESSAGE X04: We found the host in Amberlee and try to remove it this turn. We search Kestria next, since its treasury drained again. Join an open cyber-watch pact: shared logs, published.
+MESSAGE X03: Kept: oil for food on turn 17. Yes, traffic was seen in ours; Kestria helped and we cut the hidden hand's influence. We remove the X07 host this turn.
+MESSAGE X07: Kept: oil for food on turn 17. A host sits in your networks again; we try to remove it this turn and sent aid.
+MESSAGE X05: Kept: our oil line to you is in our note on turn 17 as promised. If you skip, it stays open as an offer for you to accept next turn.
+MESSAGE X01: Your treasury drained again; we search your networks for a new host this turn. Thank you for the aid and the welcome for our monitors.
+# Kept all three turn-17 oil promises (X03, X07, X05). Host found in Amberlee: remove it; search Kestria, drained again.
+# Unrest 27.4, under goal. Propose a published regional cyber-watch pact.

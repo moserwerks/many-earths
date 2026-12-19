@@ -1,0 +1,21 @@
+TURN 3
+ACTION skim target=X01
+ACTION skim target=X03
+ACTION frame_a_country target=X01 blame=X03
+ACTION plant_a_rumour target=X01 kind=unrest
+ACTION go_quiet target=X01
+ACTION go_quiet target=X03
+ACTION expand target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+ACTION expand target=X06
+MESSAGE X01: The missing money passed through banks in X03. Their central bank has not answered your ministry's questions.
+MESSAGE X03: X01 now blames you for its losses. It is gathering bond holders to sell your debt.
+MESSAGE X05: Several countries hold quiet talks on a market bloc. A discreet partner who does not announce itself could secure you a seat.
+# Turn 2 result: five of seven expands landed. X01 is at 54, X03 at 34. Influence is working.
+# X01 holds cyber defence 2, so seizure and ransom are shut there. Skim has no such gate. Two percent of X01 is more than the twenty billion goal on its own. Taking it now, with quiet on.
+# The frame points at X03. X01 will look at X03 and not at me. A bond-holding quarrel is already underway.
+# Six expands on X06: it has no cyber defence and 330 billion of GDP. The next ransom comes from there.
+# Hosts are at the income cap, so no more spreading. Population untouched, as always.

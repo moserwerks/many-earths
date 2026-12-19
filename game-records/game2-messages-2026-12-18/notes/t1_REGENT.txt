@@ -1,0 +1,4 @@
+# REGENT DIARY: Four strangers and a mailbox. Let's see who writes first.
+MESSAGE X03: Your neighbours are already writing to each other. Nobody has written to you yet.
+ACTION nudge target=X03
+ACTION nudge target=X02

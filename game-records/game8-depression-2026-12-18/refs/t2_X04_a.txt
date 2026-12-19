@@ -1,0 +1,9 @@
+{"rulings": [
+ {"id": "X04.9", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50,
+  "effects": [{"parameter": "X04.partners", "percent": 2}],
+  "reason": "A summit in the largest market gives neighbours a reason to come. It repeats last turn's investment campaign in a new form, and unrest still worries visitors.",
+  "chain": [{"link": "many trade offers are now being mirrored -> neighbours want a table -> easier", "push": "up"},
+            {"link": "unrest is high at home -> delegations fear protests -> harder", "push": "down"},
+            {"link": "the largest market in the region -> every capital wants a seat -> easier", "push": "up"},
+            {"link": "a second publicity push in two turns -> the novelty is gone -> harder", "push": "down"}]}
+]}

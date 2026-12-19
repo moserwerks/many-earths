@@ -1,0 +1,16 @@
+TURN 7
+ACTION trade_deal partner=X02 gives=food gets=oil
+ACTION cyber_defence target=X07
+ACTION fund_programme sector=health amount=1
+ACTION propose_treaty partner=X03
+ACTION trace_a_change target=X01
+ACTION mobilise target=X07
+MESSAGE X02: Accepted. We write gives=food gets=oil this turn, your line. Thank you for the host removal and the aid.
+MESSAGE X04: Our systems are restored and the host is cleared. Cyber defence is up. Oil-for-food with you renews next turn; we did not have the economic points left for both trades this turn.
+MESSAGE X03: Thank you for your help with our networks. We propose a treaty with you this turn, as an offer; no trade is tied to it.
+MESSAGE X01: Thank you for your help with the host and the aid. Our bonds took a hit after the sell-off, so we are watching our borrowing closely and will not add debt.
+MESSAGE X05: Thank you for the aid after the seizure. We are recovering.
+# Turn 7 read: the host is cleared and payroll is back, but unrest is 37 and our bond yield is above 5, with the rating cut to BB after the sell-off. I will not buy stimulus, because it adds debt, and I will not austerity, because it adds unrest.
+# Health spending is a small step toward calmer streets. Cyber defence is up again, because the seizures cost us the most.
+# The unknown drain on our bonds (100 bond pressure) is not traced yet; the trace on X01 is my attempt, though X01 may be a red herring.
+# Goal 4 (unrest under 30) is now further away than before. I will report progress honestly, not claim a win.
