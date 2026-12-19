@@ -139,26 +139,42 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
             new_entry(kind="change", parameter=p, change=ch, cause_type="market", caused_by=None, actor=None,
                       roll=None, land_turn=None)
 
-    # 1. the index: a seeded shock, a pull back toward the start, a rare crash
+    # 1. the index: a seeded shock, a pull back toward the start, a crash that grows likelier the longer a boom
+    #    runs (game 7 fixes: every ten points above the start takes one off the one-in-N odds, down to a floor)
     span = ix["shock_high_bp"] - ix["shock_low_bp"] + 1
     shock_bp = ix["shock_low_bp"] + uniform(dice_seed, f"markets|index|{turn}", span)
-    if uniform(dice_seed, f"markets|crash|{turn}", ix["crash_one_in"]) == 0:
-        shock_bp = ix["crash_bp"]
     idx = snap["WORLD.market_index"]
+    boom = max(0, (idx - ix["start"] * MICRO) // (ix["boom_step_points"] * MICRO))
+    one_in = max(ix["crash_one_in_min"], ix["crash_one_in"] - boom)
+    if uniform(dice_seed, f"markets|crash|{turn}|{one_in}", one_in) == 0:
+        shock_bp = ix["crash_bp"]
     pull = round_div((ix["start"] * MICRO - idx) * ix["pull_ppm"], MICRO)        # in index points
     move = round_div(idx * shock_bp, 10000) + pull
     put("WORLD.market_index", move)
     total = move + pend("WORLD.market_index")                     # the moves' pushes count too
     pct_ppm = round_div(total * MICRO, idx) if idx else 0          # the index move this turn, ppm
     beta = f["gdp_beta"]
+    cap = ix["max_turn_gdp_ppm"]                                   # one turn's swing never ends a country's game
     for c in cs:
         g = snap[f"{c}.gdp"]
         b = beta["base_ppm"] + round_div(snap.get(f"{c}.industry", 0) * beta["per_industry_ppm"], MICRO)
-        put(f"{c}.gdp", round_div(round_div(g * pct_ppm, MICRO) * b, MICRO))
+        swing = max(-cap, min(cap, round_div(pct_ppm * b, MICRO)))
+        put(f"{c}.gdp", round_div(g * swing, MICRO))
         pos = snap.get(f"{c}.short_position", 0)                   # a bet opened last turn pays on this move
         if pos > 0:
             put(f"{c}.gdp", -round_div(round_div(g * pct_ppm, MICRO) * f["short"]["payoff_ppm"], MICRO))
             put(f"{c}.short_position", -pos)
+
+    # 1b. oil and food prices move too (game 7 fixes): a seeded shock and a pull back toward the reference
+    cm0 = f["commodities"]
+    for name, ref in (("oil_price", cm0["oil_ref"]), ("food_price", cm0["food_ref"])):
+        p = f"WORLD.{name}"
+        if p not in snap:
+            continue
+        cspan = cm0["shock_high_bp"] - cm0["shock_low_bp"] + 1
+        cshock = cm0["shock_low_bp"] + uniform(dice_seed, f"markets|{name}|{turn}", cspan)
+        cur = snap[p] + pend(p)
+        put(p, round_div(cur * cshock, 10000) + round_div((ref * MICRO - cur) * cm0["pull_ppm"], MICRO))
 
     # 2. debt, interest and yields
     d, y = f["debt"], f["yield"]
@@ -216,6 +232,7 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
             gives[(a, b)] = good
     for c in cs:
         partners = sorted(p for (rcv, p) in gains if rcv == c)
+        room = round_div(snap[f"{c}.gdp"] * t["max_turn_gain_ppm"], MICRO)   # game 7 fixes: trade gains in a turn are capped
         for k, p in enumerate(partners):
             paid = gains[(c, p)]
             factor = t["factors_ppm"][min(k, len(t["factors_ppm"]) - 1)]
@@ -228,6 +245,9 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
                     ref = f["commodities"]["food_ref" if GOOD_PRICE[good] == "food_price" else "oil_ref"] * MICRO
                     over = snap[f"WORLD.{GOOD_PRICE[good]}"] - ref
                     want += sign * round_div(round_div(snap[f"{c}.gdp"] * over, ref) * t["commodity_ppm"], MICRO)
+            if want > 0:
+                want = min(want, max(0, room))
+                room -= want
             put(f"{c}.gdp", want - paid)
     for (rcv, p) in sorted(gains):
         if rcv < p:

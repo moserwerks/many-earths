@@ -75,11 +75,11 @@ class MarketsTests(unittest.TestCase):
     def test_a_renewed_deal_pays_less_than_the_first(self):
         s = game(markets=True)
         w = s.game.world
-        pay = 10 ** 9 * MICRO
+        pay = w.values["X01.gdp"] // 200          # half a percent: under the turn's trade cap
         ruling = {"seat": "X01", "target": "X02", "action": "trade_deal", "possible": True,
                   "params": {"gives": "gold"}, "entries": [{"parameter": "X01.gdp", "change": pay}]}
 
-        def correction(last):
+        def correction(last, ruling=ruling):
             snap = dict(w.values)
             snap[markets.trade_last("X01", "X02")] = last
             out = []
@@ -88,6 +88,10 @@ class MarketsTests(unittest.TestCase):
         first, renewed = correction(0), correction(1 * MICRO)
         renewal = markets.rules_file()["trade"]["renewal_ppm"]
         self.assertEqual(first - renewed, pay * (MICRO - renewal) // MICRO)   # the same turn, a renewal pays less
+        big = dict(ruling, entries=[{"parameter": "X01.gdp", "change": w.values["X01.gdp"] // 10}])
+        cap = w.values["X01.gdp"] * markets.rules_file()["trade"]["max_turn_gain_ppm"] // MICRO
+        base = correction(0, dict(ruling, entries=[{"parameter": "X01.gdp", "change": 0}]))  # the other market moves
+        self.assertLessEqual(correction(0, big) - base + w.values["X01.gdp"] // 10, cap + 1)  # game 7 fixes: capped
 
     def test_bonds_buy_then_sell_and_never_your_own(self):
         s = game(markets=True)
