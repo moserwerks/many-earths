@@ -40,6 +40,12 @@ Regent changed. `replay` rebuilds the game from its records and checks every has
 Python 3.11 or newer, standard library only. For more seats: `demo --countries 8`
 (any number from 3 to 193).
 
+## See an example
+
+A finished game can be turned into a video by any AI model. One we made, from a practice game:
+https://www.youtube.com/watch?v=gaKXsA2a4as. The show, the game files and more episodes live on the `test` branch
+(`game-records/` and `show/`).
+
 ## Branches
 
 - `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
