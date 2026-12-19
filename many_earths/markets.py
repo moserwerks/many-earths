@@ -26,6 +26,7 @@ from .canon import MICRO, round_div
 from .seeds import uniform
 
 FILE = Path(__file__).parent / "rules" / "markets_rules.json"
+PROFILES = {"game9": Path(__file__).parent / "rules" / "markets_game9.json"}   # game 9 (Todd, Dec 19)
 OWNER = "MARKETS"
 LANDED = ("success", "strong", "automatic")
 GOOD_PRICE = {"food": "food_price", "grain": "food_price", "oil": "oil_price"}
@@ -35,12 +36,33 @@ def _raw():
     return FILE.read_bytes()
 
 
-def rules_file():
-    return json.loads(_raw().decode("utf-8"))
+def profile_file(spec):
+    name = (spec or {}).get("profile") if isinstance(spec, dict) else None
+    return json.loads(PROFILES[name].read_bytes().decode("utf-8")) if name else None
 
 
-def markets_spec():
-    return {"rules_sha256": hashlib.sha256(_raw()).hexdigest()}
+def rules_file(spec=None):
+    """The markets rules, with a profile's overrides laid over them (game 9: small steps, no seeded crash)."""
+    f = json.loads(_raw().decode("utf-8"))
+    pf = profile_file(spec)
+    for k, v in (pf or {}).get("overrides", {}).items():
+        f[k] = dict(f[k], **v)
+    return f
+
+
+def markets_spec(opts=None, turns=None):
+    """{"rules_sha256"}, and for a profile (game 9) its file's hash and the sealed turn the coin cracks."""
+    out = {"rules_sha256": hashlib.sha256(_raw()).hexdigest()}
+    if opts in (None, True):
+        return out
+    if not isinstance(opts, dict) or set(opts) - {"profile", "coin_crack_turn"} or opts.get("profile") not in PROFILES:
+        raise ValueError("markets is true or {profile, coin_crack_turn}")
+    t = opts.get("coin_crack_turn")
+    if t is not None and (not isinstance(t, int) or isinstance(t, bool) or t < 2 or (turns and t > turns)):
+        raise ValueError("coin_crack_turn is a turn from 2 to the last, or null")
+    out.update(profile=opts["profile"], profile_sha256=hashlib.sha256(PROFILES[opts["profile"]].read_bytes()).hexdigest(),
+               coin_crack_turn=t)
+    return out
 
 
 def pair(a, b):
@@ -55,18 +77,19 @@ def trade_last(a, b):
     return f"{OWNER}.{pair(a, b)}_trade_last"
 
 
-def merge_rules(rules):
+def merge_rules(rules, spec=None):
     """The game's rules with the market moves on the menu, trade deals keeping their parameters (for the price
-    of the good) and the lower GDP drift."""
-    f = rules_file()
-    menu = dict(rules["menu"], **f["menu"])
+    of the good) and the lower GDP drift. A profile adds its own moves (game 9: gold and the coin)."""
+    f = rules_file(spec)
+    menu = dict(rules["menu"], **f["menu"], **((profile_file(spec) or {}).get("menu", {})))
     menu["trade_deal"] = dict(menu["trade_deal"], keep_params=True)
     drift = [dict(d, ratio_ppm=f["gdp_drift_ppm"]) if d["id"] == "gdp" else d for d in rules["drift"]]
-    return dict(rules, menu=menu, drift=drift, markets=True)
+    return dict(rules, menu=menu, drift=drift, markets=spec if isinstance(spec, dict) and "profile" in spec else True)
 
 
-def add_params(world, master_seed: bytes):
-    f = rules_file()
+def add_params(world, master_seed: bytes, spec=None):
+    f = rules_file(spec)
+    pf = profile_file(spec)
     cs = world.countries
 
     def add(owner, pid, unit, baseline, lo, hi, vis="public"):
@@ -90,6 +113,13 @@ def add_params(world, master_seed: bytes):
     for i, a in enumerate(cs):
         for b in cs[i + 1:]:
             add(OWNER, f"{pair(a, b)}_trade_last", "turn", 0, 0, 10 ** 6 * MICRO)
+    if pf:    # game 9: a gold price, the coin, and how much of each country's wealth sits in them (public)
+        g, k, sh = pf["gold"], pf["coin"], pf["shares"]
+        add("WORLD", "gold_price", "index", g["start"] * MICRO, g["min"] * MICRO, g["max"] * MICRO)
+        add("WORLD", "coin_price", "index", k["start"] * MICRO, k["min"] * MICRO, k["max"] * MICRO)
+        for c in cs:
+            add(c, "gold_share", "percent of GDP", sh["start"] * MICRO, 0, sh["max"] * MICRO)
+            add(c, "coin_share", "percent of GDP", sh["start"] * MICRO, 0, sh["max"] * MICRO)
     return world
 
 
@@ -148,10 +178,10 @@ def _wars(snap, c):
     return n
 
 
-def step(landed, snap, world, new_entry, turn, dice_seed, pending):
+def step(landed, snap, world, new_entry, turn, dice_seed, pending, spec=None):
     """Write this turn's market entries, after the moves, the feed and propagation, before drift.
     landed: [(ruling, label)]. pending: the entries written so far this turn (read only)."""
-    f = rules_file()
+    f = rules_file(spec)
     cs = world.countries
     ix = f["index"]
 
@@ -170,7 +200,7 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
     idx = snap["WORLD.market_index"]
     boom = max(0, (idx - ix["start"] * MICRO) // (ix["boom_step_points"] * MICRO))
     one_in = max(ix["crash_one_in_min"], ix["crash_one_in"] - boom)
-    if uniform(dice_seed, f"markets|crash|{turn}|{one_in}", one_in) == 0:
+    if ix["crash_one_in"] > 0 and uniform(dice_seed, f"markets|crash|{turn}|{one_in}", one_in) == 0:
         shock_bp = ix["crash_bp"]
     pull = round_div((ix["start"] * MICRO - idx) * ix["pull_ppm"], MICRO)        # in index points
     move = round_div(idx * shock_bp, 10000) + pull
@@ -188,6 +218,29 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
         if pos > 0:
             put(f"{c}.gdp", -round_div(round_div(g * pct_ppm, MICRO) * f["short"]["payoff_ppm"], MICRO))
             put(f"{c}.short_position", -pos)
+
+    # 1a. game 9: gold and the coin. Small seeded steps; the coin drifts up like a bubble and cracks at the sealed
+    #     turn (the encryption break), when gold jumps. Each country's GDP moves by its share in each times the move.
+    pf = profile_file(spec)
+    if pf and "WORLD.gold_price" in snap:
+        crack = spec.get("coin_crack_turn") == turn
+        for name, c0 in (("gold_price", pf["gold"]), ("coin_price", pf["coin"])):
+            p = f"WORLD.{name}"
+            cur = snap[p] + pend(p)
+            sp = c0["shock_high_bp"] - c0["shock_low_bp"] + 1
+            bp = c0["shock_low_bp"] + uniform(dice_seed, f"markets|{name}|{turn}", sp) + c0.get("drift_bp", 0)
+            if crack:
+                bp = c0["crack_bp"]
+            mv = round_div(cur * bp, 10000)
+            if "pull_ppm" in c0 and not crack:
+                mv += round_div((c0["start"] * MICRO - cur) * c0["pull_ppm"], MICRO)
+            mv = max(c0["min"] * MICRO, min(c0["max"] * MICRO, cur + mv)) - cur
+            put(p, mv)
+            ppm = round_div(mv * MICRO, cur) if cur else 0
+            share = "gold_share" if name == "gold_price" else "coin_share"
+            for c in cs:
+                held = round_div(snap[f"{c}.gdp"] * snap.get(f"{c}.{share}", 0), 100 * MICRO)
+                put(f"{c}.gdp", round_div(held * ppm, MICRO))
 
     # 1b. oil and food prices move too (game 7 fixes): a seeded shock and a pull back toward the reference
     cm0 = f["commodities"]
@@ -290,10 +343,11 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
         put(f"{c}.gdp", round_div(round_div(g * tilt, MICRO) * cm["weight_ppm"], MICRO))
 
 
-def block(world, seat):
+def block(world, seat, spec=None):
     """The markets block for a briefing: public numbers only, plus the seat's own short bet."""
     v = world.values
     cs = world.countries
+    pf = profile_file(spec)
     rows = {c: {"debt_pct_gdp": round(v[f"{c}.debt"] / MICRO, 1), "bond_yield_pct": round(v[f"{c}.bond_yield"] / MICRO, 2),
                 "rating": rating(v[f"{c}.bond_yield"]),
                 "its_bonds_held_by": {o: round(v[holds(o, c)] / MICRO) for o in cs if o != c and v[holds(o, c)]}}
@@ -303,7 +357,9 @@ def block(world, seat):
         "countries": rows,
         **({"your_short_bet_open": bool(v.get(f"{seat}.short_position", 0))} if seat in cs else {}),
         "how_it_works": [
-            "The stock index moves every turn: booms, slumps and the odd crash. Every country's GDP follows it, more "
+            ("The stock index moves a little every turn; big moves come only from named events in the news." if pf else
+             "The stock index moves every turn: booms, slumps and the odd crash.")
+            + " Every country's GDP follows it, more "
             "so with more industry.",
             "Debt costs money: interest (debt times yield) drags GDP every turn. Aid, programmes, building, mobilising "
             "and war add debt; so does a small deficit each turn.",
@@ -315,4 +371,10 @@ def block(world, seat):
             "High food and oil prices help countries strong in farming or energy and hurt the rest.",
             "buy_bonds lends to a country (its yield falls, you earn interest); sell_bonds dumps them (its yield jumps, "
             "its GDP and the index dip, you get cash). short_the_market bets on a fall next turn. austerity cuts debt "
-            "but raises unrest; stimulus lifts GDP now and adds debt."]}
+            "but raises unrest; stimulus lifts GDP now and adds debt."]
+        + ([f"Gold and {pf['coin_name']} (a digital coin) have prices. Part of each country's wealth sits in them "
+            "(gold_share, coin_share, public, in percent of GDP); when a price moves, that part of its GDP moves with it. "
+            "buy_gold, sell_gold, buy_coin and sell_coin move your own share by 2 points."] if pf else []),
+        **({"gold_price": round(v["WORLD.gold_price"] / MICRO, 1), f"{pf['coin_name']}_price": round(v["WORLD.coin_price"] / MICRO, 1),
+            "holdings_pct_gdp": {c: {"gold": round(v[f"{c}.gold_share"] / MICRO), pf["coin_name"]: round(v[f"{c}.coin_share"] / MICRO)}
+                                 for c in cs}} if pf and "WORLD.gold_price" in v else {})}

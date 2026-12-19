@@ -1,0 +1,21 @@
+{
+ "about": "Game 9 market profile (Todd, Dec 19): small market moves normally; big moves only from named events. Adds a gold price and a digital coin (Vellcoin, a made-up name) that countries can hold as a share of GDP. The coin runs up like a bubble and cracks at a sealed turn (the encryption break), when gold jumps. No seeded index crash. Draft values.",
+ "overrides": {
+  "index": {"shock_low_bp": -400, "shock_high_bp": 400, "crash_one_in": 0},
+  "commodities": {"shock_low_bp": -400, "shock_high_bp": 400}
+ },
+ "coin_name": "Vellcoin",
+ "gold": {"start": 100, "min": 10, "max": 1000, "shock_low_bp": -200, "shock_high_bp": 250, "pull_ppm": 100000, "crack_bp": 2500},
+ "coin": {"start": 100, "min": 1, "max": 10000, "drift_bp": 300, "shock_low_bp": -400, "shock_high_bp": 400, "crack_bp": -8500},
+ "shares": {"start": 2, "step": 2, "max": 30},
+ "menu": {
+  "buy_gold": {"pool": "economic", "cost": 1, "desk": "trade", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true, "effects": [{"parameter": "{seat}.gold_share", "add_units": 2}]},
+  "sell_gold": {"pool": "economic", "cost": 1, "desk": "trade", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true, "effects": [{"parameter": "{seat}.gold_share", "add_units": -2}]},
+  "buy_coin": {"pool": "economic", "cost": 1, "desk": "trade", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true, "effects": [{"parameter": "{seat}.coin_share", "add_units": 2}]},
+  "sell_coin": {"pool": "economic", "cost": 1, "desk": "trade", "automatic": true, "target_key": "target", "params": ["target"],
+   "own_country_only": true, "effects": [{"parameter": "{seat}.coin_share", "add_units": -2}]}
+ }
+}

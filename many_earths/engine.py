@@ -108,7 +108,7 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     if standings:  # test branch: a public standings table in every briefing
         m["standings"] = True
     if markets:    # test branch (game 6): stock index, debt, yields, bonds, shrewd trade; absent key = off
-        m["markets"] = markets_mod.markets_spec()
+        m["markets"] = markets_mod.markets_spec(markets, turns)
     if referee_chain:   # test branch (game 7 fixes): open-move odds come from a chain of cause and effect
         m["referee_chain"] = True
     if letters is not None:   # test branch (game 8): unsigned letters for anyone, an optional blackout turn
@@ -161,7 +161,7 @@ def game_rules(manifest):
     if manifest.get("map"):
         rules = dict(rules, menu=dict(rules["menu"], port_lease=map_mod.PORT_LEASE))
     if manifest.get("markets"):
-        rules = markets_mod.merge_rules(rules)
+        rules = markets_mod.merge_rules(rules, manifest["markets"])
     else:
         rules = dict(rules, menu={k: v for k, v in rules["menu"].items() if not v.get("needs_markets")})
     return rules
@@ -180,7 +180,7 @@ def game_world(manifest):
         from .regent import add_lich_params
         add_lich_params(w, bool(manifest.get("regent")))
     if manifest.get("markets"):
-        markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
+        markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"), manifest["markets"])
     w.referee_chain = bool(manifest.get("referee_chain"))
     w.letters = manifest.get("letters")
     if manifest.get("map"):
@@ -263,8 +263,15 @@ def check_manifest(manifest, secret):
             raise ReplayMismatch("manifest: unknown conflict setting")
         if cf != want_cf:
             raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
-    if "markets" in manifest and manifest["markets"] != markets_mod.markets_spec():
-        raise ReplayMismatch("manifest: the markets rules differ from this engine's rules file")
+    if "markets" in manifest:
+        mk = manifest["markets"]
+        try:
+            want_mk = markets_mod.markets_spec({k: mk[k] for k in ("profile", "coin_crack_turn")}
+                                               if isinstance(mk, dict) and "profile" in mk else None, manifest["turns"])
+        except (ValueError, KeyError, TypeError):
+            raise ReplayMismatch("manifest: unknown markets setting")
+        if mk != want_mk:
+            raise ReplayMismatch("manifest: the markets rules differ from this engine's rules file")
     if "letters" in manifest:     # game 8 (Dredd F1): {"blackout_turn": null or a turn from 2 to the last}, game 9 keys
         lt = manifest["letters"]
         try:
@@ -696,7 +703,8 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         from .regent import lich_step
         lich_step(snap, world, new_entry, turn, seeds.dice)
     if rules.get("markets"):
-        markets_mod.step(landed, snap, world, new_entry, turn, seeds.dice, pending)
+        markets_mod.step(landed, snap, world, new_entry, turn, seeds.dice, pending,
+                         rules["markets"] if isinstance(rules["markets"], dict) else None)
     for d in rules["drift"]:
         for c in world.countries:
             param = f"{c}.{d['id']}"

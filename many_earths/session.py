@@ -523,7 +523,7 @@ class Session:
             brief["current_events"] = self.current_events(seat)
         if self.manifest.get("markets"):
             from .markets import block as markets_block
-            brief["markets"] = markets_block(w, seat)
+            brief["markets"] = markets_block(w, seat, self.manifest["markets"])
         planted_news = self.hijacked_headlines()
         if planted_news and seat != REGENT:     # the Regent's planted stories read like any other (game 6)
             brief.setdefault("current_events", {}).setdefault("more_headlines", planted_news)
