@@ -3,7 +3,7 @@
  "gdp_drift_ppm": 5000,
  "index": {"start": 100, "min": 10, "max": 1000, "shock_low_bp": -1800, "shock_high_bp": 1500,
            "crash_one_in": 15, "crash_bp": -2500, "pull_ppm": 200000,
-           "boom_step_points": 10, "crash_one_in_min": 5, "max_turn_gdp_ppm": 120000},
+           "boom_step_points": 4, "crash_one_in_min": 5, "max_turn_gdp_ppm": 120000},
  "gdp_beta": {"base_ppm": 250000, "per_industry_ppm": 2000},
  "base_rate": {"start": 3, "max": 20},
  "debt": {"start_low": 30, "start_high": 90, "max": 400, "deficit_per_turn": 1,

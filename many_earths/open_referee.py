@@ -231,7 +231,7 @@ def _chain(chain, mid, digits_free):
     for c in chain:
         if not isinstance(c, dict) or set(c) != {"link", "push"} or c["push"] not in CHAIN_STEPS:
             return None, f"{mid}: each chain link is {{\"link\": text, \"push\": one of {', '.join(CHAIN_STEPS)}}}"
-        text = c["link"].strip() if isinstance(c["link"], str) else ""
+        text = " ".join(c["link"].split()) if isinstance(c["link"], str) else ""   # Dredd N3: no newlines
         if not text or len(text) > LINK_MAX or "->" not in text:
             return None, f"{mid}: a link is 1 to {LINK_MAX} characters of the form cause -> effect"
         if not digits_free(text):

@@ -61,7 +61,7 @@ def _event_chain(chain, world):
     codes = "|".join(re.escape(c) for c in world.countries)
     out = []
     for c in chain:
-        text = c.strip() if isinstance(c, str) else ""
+        text = " ".join(c.split()) if isinstance(c, str) else ""      # Dredd N3: no newlines
         if not text or len(text) > EVENT_LINK_MAX or "->" not in text:
             raise ValueError(f"a chain link is 1 to {EVENT_LINK_MAX} characters of the form cause -> effect")
         if any(ch.isdigit() for ch in re.sub(rf"\b(?:{codes})\b", "", text)):

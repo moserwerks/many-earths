@@ -13,8 +13,8 @@ Game 5's economy was too generous: a renewed trade deal paid both sides in full 
   <C>.short_position          private: a bet on a fall, paid on the next turn's index move.
   MARKETS.<A>_holds_<B>       percent of B's debt held by A (public, like real bond-holding data).
   MARKETS.<A>_<B>_trade_last  the turn the pair last landed a trade deal.
-Interest is a drag on GDP. Trade is shrewder: the first deal with a partner pays in full, a renewal about three quarters,
-and each extra deal in a turn less; a seller of food or oil at a high price gains and the buyer pays. High food
+Interest is a drag on GDP. Trade is shrewder: the first deal with a partner pays in full, a renewal half, and
+each extra deal in a turn less, with all trade gains capped at one percent of GDP a turn; a seller of food or oil at a high price gains and the buyer pays. High food
 and oil prices help exporters and hurt importers. GDP drift drops to the rules file's value. Every number is in
 the ledger (cause_type "market", no actor), so the game replays exactly. All numbers are draft values.
 """
@@ -140,7 +140,7 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
                       roll=None, land_turn=None)
 
     # 1. the index: a seeded shock, a pull back toward the start, a crash that grows likelier the longer a boom
-    #    runs (game 7 fixes: every ten points above the start takes one off the one-in-N odds, down to a floor)
+    #    runs (game 7 fixes: every few points above the start (boom_step_points) takes one off the one-in-N odds, down to a floor)
     span = ix["shock_high_bp"] - ix["shock_low_bp"] + 1
     shock_bp = ix["shock_low_bp"] + uniform(dice_seed, f"markets|index|{turn}", span)
     idx = snap["WORLD.market_index"]
@@ -212,7 +212,7 @@ def step(landed, snap, world, new_entry, turn, dice_seed, pending):
             put(f"{a}.gdp", pay)
             put(f"{b}.gdp", -pay)
 
-    # 4. shrewd trade: correct this turn's trade gains to first deal in full, renewals about three quarters, fewer per turn
+    # 4. shrewd trade: correct this turn's trade gains to first deal in full, renewals half, fewer per turn, capped
     t = f["trade"]
     gains = {}                      # (receiver, partner) -> what the trade rulings paid the receiver
     gives = {}                      # (giver, partner) -> the good given
@@ -285,8 +285,8 @@ def block(world, seat):
             "and war add debt; so does a small deficit each turn.",
             "Yields rise with debt over 60 percent of GDP, unrest, wars and government systems down; bond sales push "
             "them up and purchases pull them down. A higher yield makes all of that debt cost more.",
-            "Trade is shrewd: the first deal with a partner pays in full, renewing a standing deal pays about three "
-            "quarters, and each extra deal in one turn pays less. Selling food, grain or oil at a high world price pays more; the "
+            "Trade is shrewd: the first deal with a partner pays in full, renewing a standing deal pays half, each extra "
+            "deal in one turn pays less, and trade can add at most one percent to GDP in a turn. Selling food, grain or oil at a high world price pays more; the "
             "buyer pays for it.",
             "High food and oil prices help countries strong in farming or energy and hurt the rest.",
             "buy_bonds lends to a country (its yield falls, you earn interest); sell_bonds dumps them (its yield jumps, "
