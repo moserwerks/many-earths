@@ -7,6 +7,8 @@ Each turn the referee may add, before the turn is applied:
   headlines  up to 6 current-events headlines on the two years just played (plain text, no links). A joke line
              must carry a satire source: comedysite.fake or buffalo<place>news.fake.
   planted    a situation for one seat, shown in that seat's next briefing only.
+With the referee_chain setting on (game 7 fixes), every event also names its cause: a chain of one to three
+"cause -> effect" links in words, so an event follows from the world and is never a roll alone.
 The feed is part of the turn record, so replay applies it again and checks it. The manifest entry holds the rules
 file's sha256. Nothing in the feed may touch REGENT or CONFLICT numbers.
 """
@@ -49,6 +51,25 @@ def _source(src, satire, f):
     return src
 
 
+EVENT_CHAIN_MAX, EVENT_LINK_MAX = 3, 160
+
+
+def _event_chain(chain, world):
+    """An event's cause: 1 to 3 plain "cause -> effect" links, words only (seat codes allowed)."""
+    if not isinstance(chain, list) or not 1 <= len(chain) <= EVENT_CHAIN_MAX:
+        raise ValueError(f"an event names its cause: a chain of 1 to {EVENT_CHAIN_MAX} links")
+    codes = "|".join(re.escape(c) for c in world.countries)
+    out = []
+    for c in chain:
+        text = c.strip() if isinstance(c, str) else ""
+        if not text or len(text) > EVENT_LINK_MAX or "->" not in text:
+            raise ValueError(f"a chain link is 1 to {EVENT_LINK_MAX} characters of the form cause -> effect")
+        if any(ch.isdigit() for ch in re.sub(rf"\b(?:{codes})\b", "", text)):
+            raise ValueError("a chain link is in words, with no digits")
+        out.append(text)
+    return out
+
+
 def check_feed(feed, world, seats):
     """Returns the cleaned feed, or raises ValueError. Only numbers of countries and WORLD prices."""
     f = rules_file()
@@ -86,6 +107,8 @@ def check_feed(feed, world, seats):
         out["events"].append({"headline": clean(ev.get("headline", ""), f["headline_chars"]),
                               "source": _source(ev.get("source", "Wire"), satire, f), "satire": satire,
                               "effects": clean_fx})
+        if getattr(world, "referee_chain", False):
+            out["events"][-1]["chain"] = _event_chain(ev.get("chain"), world)
         if not out["events"][-1]["headline"]:
             raise ValueError("an event needs a headline")
     heads = feed.get("headlines", [])

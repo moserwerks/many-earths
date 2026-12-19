@@ -113,13 +113,13 @@ class Session:
     def __init__(self, countries=5, seat="X01", turns=8, master_hex=None, secret_hex=None, game_id="web", ai_seats=(),
                  referee="none", temperaments=False, world="toy", news=False, diary_memory="off",
                  diary_view="off", human_seat=True, regent_rules=None, conflict=None,
-                 measures=False, feed=False, personas=None, standings=False, markets=False):
+                 measures=False, feed=False, personas=None, standings=False, markets=False, referee_chain=False):
         master_hex = master_hex or os.urandom(32).hex()
         self.secret_hex = secret_hex or os.urandom(32).hex()
         self.manifest = make_manifest(game_id, countries, turns, master_hex, self.secret_hex, world=world,
                                       news=news, diary_memory=diary_memory, regent_rules=regent_rules,
                                       conflict=conflict, feed=feed, personas=personas, standings=standings,
-                                      markets=markets)
+                                      markets=markets, referee_chain=referee_chain)
         self.rules = game_rules(self.manifest)
         if seat not in self.manifest["seats"]:
             raise ValueError("no such seat")

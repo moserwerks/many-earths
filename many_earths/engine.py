@@ -61,7 +61,7 @@ class MissingRecord(Exception):
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
                   goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
-                  conflict=None, feed=False, personas=None, standings=False, markets=False):
+                  conflict=None, feed=False, personas=None, standings=False, markets=False, referee_chain=False):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -107,6 +107,8 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         m["standings"] = True
     if markets:    # test branch (game 6): stock index, debt, yields, bonds, shrewd trade; absent key = off
         m["markets"] = markets_mod.markets_spec()
+    if referee_chain:   # test branch (game 7 fixes): open-move odds come from a chain of cause and effect
+        m["referee_chain"] = True
     if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
         m["referee_feed"] = feed_mod.feed_spec()
     if diary_memory not in DIARY_MEMORY:
@@ -155,6 +157,7 @@ def game_world(manifest):
         add_takeover_params(w)
     if manifest.get("markets"):
         markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
+    w.referee_chain = bool(manifest.get("referee_chain"))
     return w
 
 

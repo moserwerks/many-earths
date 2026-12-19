@@ -109,6 +109,33 @@ class FeedTests(unittest.TestCase):
             engine.make_manifest("t", 5, 2, M, S, personas={"REGENT": "x"})
 
 
+class EventChainTests(unittest.TestCase):
+    """Test branch (game 7 fixes): with referee_chain on, every event names its cause."""
+    def test_events_need_a_cause_chain_when_on(self):
+        s = game(referee_chain=True)
+        with self.assertRaises(ValueError):
+            s.set_feed(FEED)                                                  # no chain
+        ev = dict(FEED["events"][0], chain=["heavy rain on a weak harvest -> rivers burst -> farms and towns hit"])
+        for bad in ([], ["no arrow"], ["rain for 3 weeks -> floods"], ["a -> b"] * 4):
+            with self.assertRaises(ValueError):
+                s.set_feed(dict(FEED, events=[dict(ev, chain=bad)]))
+        s.set_feed(dict(FEED, events=[ev]))
+        for _ in range(3):
+            s.play(s.suggest())
+        self.assertEqual(s.game.records[0]["feed"]["events"][0]["chain"], ev["chain"])
+        d = Path(tempfile.mkdtemp()) / "earth"
+        d.mkdir(parents=True)
+        for rec in s.game.records:
+            (d / f"turn_{rec['turn']:03d}.json").write_text(canonical(rec).decode("ascii") + "\n")
+        self.assertEqual(engine.run_game(d.parent, s.manifest, S, None, "earth", 0).ledger.head, s.game.ledger.head)
+
+    def test_off_means_no_chain_key(self):
+        s = game()
+        s.set_feed(FEED)
+        s.play(s.suggest())
+        self.assertNotIn("chain", s.game.records[0]["feed"]["events"][0])
+
+
 class MoveTests(unittest.TestCase):
     def test_seize_needs_a_war_at_intensity_three(self):
         war = {"start": {"parties": ["X02", "X03"], "status": "active_war", "intensity": 3}}

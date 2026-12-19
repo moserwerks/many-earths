@@ -65,3 +65,7 @@ give every player more room for creative moves. Each setting is off by default. 
   - Countries get restore_systems and cyber_defence. Cyber defence blocks the big moves and wears off a level a turn.
   - No move touches population.
 - **Open moves:** the persona frame now says that up to three ATTEMPT lines a turn are welcome.
+
+## Game 7 fixes (test branch)
+- **Disputes settle by treaty.** A treaty between two countries in a dispute that never became a war (made by sanctions or a blockade) settles it, as it settles a ceasefire (`settle_from` in `rules/conflict_rules.json`).
+- **Cause and effect sets the odds** (setting `referee_chain`; off by default, in the manifest only when on). Each open-move request says `"chain": true`, and every ruling that can be tried must carry a chain of 2 to 4 links, each `{"link": "cause -> what it leads to -> what that does to the chance", "push": strong_up | up | even | down | strong_down}`. The odds must be exactly 50, plus 20 for each strong_up and 10 for each up, minus 10 for each down and 20 for each strong_down, kept between 5 and 95. Links are in words with no digits (seat codes are fine). They are kept in the ruling, which is sealed in the turn record and published with the game. Every referee feed event must also name its cause: 1 to 3 "cause -> effect" links in words. The referee's guess is written and sealed before the dice are rolled.
