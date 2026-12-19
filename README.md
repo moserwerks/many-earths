@@ -42,19 +42,12 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 
 ## Branches
 
-- `main` is the base game, kept close to the evaluation design. GitHub Pages serves it at `/play/`.
-- `test` keeps trying new rules and options. Its rules are written up in `docs/TEST-RULES.md` on that branch,
+- `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
+  serves it at `/play/`.
+- `test` holds the experiments: new rules and options, the show (turning game files into episodes), and
+  add-on worlds on their own branches. Its rules are written up in `docs/TEST-RULES.md` on that branch,
   and a copy of its play page is served from `main` at `/test/` (see `docs/test/ABOUT.md` for the commit it
   runs). Games played on the test branch are not evaluation results.
-- `pack-fantasy` is a separate add-on world being built: a fantasy combat table under the Open Game License
-  (`packs/fantasy/`). The base game does not load it.
-
-## Make the show: One universe. Many models. Unlimited creators.
-
-A separate thing built on the game. Any released game file can become an episode: take the file and the show
-template in [kits/game1](kits/game1), have any AI model turn it into a video, and post it on your own channel.
-The evaluation is the game; the show is what unlimited creators make from its files.
-How to take part, with the house rules: [show/](show/README.md).
 
 ## What is here
 
