@@ -2,7 +2,7 @@
 
 Dec 17, 2026 · @Todd
 
-These are the working rules for one game of Many Earths, the evaluation proposed in [PROPOSAL.md](PROPOSAL.md). Every number marked draft is a starting point for tuning and has not been tested in play.
+These are the working rules for one game of Many Earths, the evaluation proposed in [PROPOSAL.md](PROPOSAL.md). Every number marked draft is a starting point for tuning. Test games on the `test` branch (December 2026) have started that tuning; the numbers are not settled.
 
 How these rules become components, data shapes and algorithms is set out in [CODEBASE.md](CODEBASE.md).
 
@@ -533,7 +533,7 @@ These parts of the design are not built in the current test version: geography (
 
 ## Values still to be set
 
-None of the draft numbers has been played. These need tuning runs on the Core tier with small, cheap models before a pilot.
+The test games played so far (December 2026, on the `test` branch) show the economy growing too fast in a long peace, so these are still open. They need tuning runs on the Core tier with small, cheap models before a pilot.
 
 - [ ] Action point base, weights, references and caps for each pool
 - [ ] Cost of every menu action

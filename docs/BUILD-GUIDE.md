@@ -157,6 +157,11 @@ M5 is the first real milestone: a deterministic game that replays to the same ha
 - Settled: The repository name, and the exact copyright holder line. The name is Many Earths AI Model Evaluation Simulation. There is no copyright line.
 - The repository is public at https://github.com/moserwerks/many-earths (December 17, 2026), with M0 to M5 built.
 - The Seed World’s countries are a setting: a count, and countries picked from the seed. There is no fixed list.
+- Since M5 (December 17 to 19, 2026): the play page seats AI models you bring (copy and paste, or an API key
+  typed into the page) and has an AI referee for open moves, reviewed and passed by Dredd. Parts of M6 to M9 are
+  being tried on the `test` branch rather than built in order here: real-country data, end-of-game
+  measures, a conflict record, markets and a rogue Regent with abilities
+  (`docs/TEST-RULES.md` on that branch). Eight test games were played there; they are tuning runs, not results.
 - Dredd passed M0 to M5 as a toy engine. His three fixes are now in: each seat has its own deadline, replay rechecks the manifest and the manifest starts the hash chain, and a model referee cannot change a ruling’s target, occurrence, desk, automatic flag or dice. Still open: seat rotation across models, a setup that is independently fixed before play (the master seed is typed in for now), and applying all changes to a parameter before clamping.
 
 ## Sources

@@ -221,7 +221,8 @@ class Session:
                                 "mobilised_operation spends 4 reserve and mobilised_seizure 5 (each also costs 1 point). "
                                 "Seizing land needs an active war at intensity 3 or more. "
                                 "Landed sanctions or a blockade start a dispute. A ceasefire both sides list sets "
-                                "intensity to 0; a treaty between them during the ceasefire settles it. Each turn "
+                                "intensity to 0; a treaty between them during the ceasefire, or during a dispute that "
+                                "never became a war, settles it. Each turn "
                                 "of active war lowers both sides' population and GDP and raises military spending, "
                                 "more at higher intensity."}
 
