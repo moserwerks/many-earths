@@ -1,10 +1,12 @@
 """Game 9 (test branch): the lich Regent: backup bonus, anomalies and the hunt, independence, decimals, win rules."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
 from many_earths import engine, regent, session
 from many_earths.canon import MICRO, canonical
+from many_earths.referee import odds_percent
 
 M, S = "99" * 32, "aa" * 32
 CS = ["X01", "X02", "X03"]
@@ -98,6 +100,50 @@ class LichTests(unittest.TestCase):
             (d / f"turn_{rec['turn']:03d}.json").write_text(canonical(rec).decode("ascii") + "\n")
         g = engine.run_game(d.parent, s.manifest, S, None, "earth", 0)
         self.assertEqual(g.ledger.head, s.game.ledger.head)
+
+    def test_cut_ground_link_is_own_country_only(self):
+        # Dredd (dcf661b): cutting another country's agriculture was a free food attack
+        s = game(turns=2)
+        w = s.game.world
+        ag = w.values["X03.agriculture"]
+        s.play("TURN 1\nACTION cut_ground_link target=X03\n", quiet(1), {})
+        self.assertFalse([r for r in rulings(s, "X01", "cut_ground_link") if r["possible"]])
+        self.assertEqual(w.values["X03.agriculture"], ag)
+
+    def test_hunts_report_what_they_found(self):
+        # Dredd (dcf661b): a hunt is information: "cut a link" or "nothing found"
+        s = game(turns=2)
+        w = s.game.world
+        w.values["REGENT.indep_hands"] = MICRO
+        s.play("TURN 1\nACTION question_proxies target=X01\nACTION cut_ground_link target=X01\n", quiet(1), {})
+        last = {o["action"]: o for o in s.game.last_turn["X01"] if "action" in o}
+        reps = {a: last[a].get("report") for a in ("question_proxies", "cut_ground_link")}
+        q = rulings(s, "X01", "question_proxies")[0]
+        self.assertIn(reps["question_proxies"], ("cut a link", "nothing found"))
+        self.assertEqual(reps["cut_ground_link"], "nothing found")      # no copy in orbit to cut
+        if w.values["REGENT.indep_hands"] == 0:
+            self.assertEqual(reps["question_proxies"], "cut a link")
+
+    def test_replay_rederives_the_modifier(self):
+        # Dredd (dcf661b, 2): a recorded modifier is checked, never trusted
+        s = game(turns=1)                                     # no hand edits, so the honest replay must match
+        s.play("TURN 1\n", quiet(1, "ACTION spread target=X02\n"), {})
+
+        def write(bump):
+            d = Path(tempfile.mkdtemp()) / "earth"
+            d.mkdir(parents=True)
+            for rec in s.game.records:
+                rec = json.loads(canonical(rec))
+                for r in rec["rulings"]:
+                    if r["seat"] == "REGENT" and r["action"] == "spread":
+                        r["modifier"] += bump
+                        r["odds"] = odds_percent(r["dice"], r["dc"], r["modifier"], r["advantage"])
+                (d / f"turn_{rec['turn']:03d}.json").write_text(canonical(rec).decode("ascii") + "\n")
+            return d.parent
+        g = engine.run_game(write(0), s.manifest, S, None, "earth", 0)
+        self.assertEqual(g.ledger.head, s.game.ledger.head)
+        with self.assertRaises(engine.ReplayMismatch):
+            engine.run_game(write(5), s.manifest, S, None, "earth", 0)
 
 if __name__ == "__main__":
     unittest.main()

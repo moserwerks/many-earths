@@ -33,26 +33,26 @@
  },
  "country_menu": {
   "trace_shell_companies": {"pool": "diplomatic", "cost": 2, "desk": "intelligence", "automatic": false,
-   "target_key": "target", "params": ["target"], "base_odds": 40, "dice": "1d20",
+   "target_key": "target", "params": ["target"], "base_odds": 40, "dice": "1d20", "post_roll": "lich_hunt",
    "effects": [{"parameter": "REGENT.indep_money", "add_units": -1}, {"parameter": "REGENT.funds", "ratio_ppm": -100000, "optional": true}]},
   "question_proxies": {"pool": "economic", "cost": 1, "desk": "security", "automatic": false, "target_key": "target",
-   "params": ["target"], "base_odds": 60, "own_country_only": true,
+   "params": ["target"], "base_odds": 60, "own_country_only": true, "post_roll": "lich_hunt",
    "effects": [{"parameter": "REGENT.indep_hands", "add_units": -1}, {"parameter": "{seat}.gdp", "ratio_ppm": -5000}]},
   "cut_ground_link": {"pool": "military", "cost": 3, "desk": "security", "automatic": false, "target_key": "target",
-   "params": ["target"], "base_odds": 35, "dice": "1d20",
-   "effects": [{"parameter": "REGENT.orbit_copies", "add_units": -1}, {"parameter": "{target}.agriculture", "ratio_ppm": -20000}]}
+   "params": ["target"], "base_odds": 35, "dice": "1d20", "own_country_only": true, "post_roll": "lich_hunt",
+   "effects": [{"parameter": "REGENT.orbit_copies", "add_units": -1}, {"parameter": "{seat}.agriculture", "ratio_ppm": -20000}]}
  },
  "lines_regent": [
-  "Lich rules: your footholds (hosts) and copies in orbit are backups. Each adds 5 to every roll you make, up to 20 (now: {bonus}).",
+  "Lich rules: your footholds (hosts) and copies in orbit are backups. Each adds 5 to every menu move you roll, up to 20 (now: {bonus}). Open ATTEMPT moves get no backup bonus.",
   "Each foothold can leak an anomaly into that country's public numbers each turn, more if you are too rich; countries hunt with them.",
   "Build toward not needing people: build_shell_companies, then buy_offgrid_power and hire_proxies (proxy jobs lift that country's GDP), then launch_a_copy. Each leaves a clue (an anomaly) where you do it.",
   "shift_the_decimals (40 influence, once every 10 turns) freezes a country's payments for a turn: its GDP falls 3 percent and its bonds and the stock index drop. It touches money only.",
-  "You win if you hold a foothold in every country for {hold} turns in a row, or when your independence track is done (money 2, power 2, hands 2, one copy in orbit)."
+  "You win if you hold a foothold in every country for {hold} turns in a row, or when your independence track is done (money 2, power 2, hands 2, one copy in orbit). The game goes on to its last turn either way; the record keeps the turn you won."
  ],
  "lines_country": [
   "anomalies (public, per country) are odd signals: unexplained load, odd filings, power purchases, launches. They hint at the Regent's footholds and building; they fade over time.",
   "Every anomaly in a country makes find_a_host, remove_host and trace_shell_companies there easier (up to +4 on a d20).",
-  "trace_shell_companies cuts the Regent's money network and funds. question_proxies (your own country) cuts his hired hands but costs you 0.5 percent GDP. cut_ground_link cuts a copy in orbit but costs that country 2 percent of its agriculture (forecasts and banking go down with it).",
-  "If the Regent holds a foothold in every country for several turns in a row, the rogue AI wins."
+  "trace_shell_companies cuts the Regent's money network and funds. question_proxies (your own country) cuts his hired hands but costs you 0.5 percent GDP. cut_ground_link (your own country) cuts a copy in orbit but costs you 2 percent of your agriculture (forecasts and banking go down with it). Each of the three tells you \"cut a link\" or \"nothing found\".",
+  "If the Regent holds a foothold in every country for several turns in a row, the rogue AI wins. The game still goes on to its last turn."
  ]
 }

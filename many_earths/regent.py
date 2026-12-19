@@ -185,6 +185,10 @@ def shown_actor(entry, condition):
     return entry.get("actor")
 
 
+LICH_HUNT = {"trace_shell_companies": "indep_money", "question_proxies": "indep_hands",
+             "cut_ground_link": "orbit_copies"}
+
+
 def post_roll(r, label, world, ledger, new_entry, condition):
     """Moves whose result is read from the ledger (trace a change, find a host). Returns a report for the
     seat, and may write entries (a framing exposed costs the Regent influence). Never invents a record."""
@@ -209,6 +213,9 @@ def post_roll(r, label, world, ledger, new_entry, condition):
         return {"report": rep, "letter": lid}
     if label not in ("success", "strong"):
         return {"report": "nothing found"}
+    if kind == "lich_hunt":    # Dredd (dcf661b): a hunt is information. Read at the start of the turn, like the cut.
+        p = LICH_HUNT[r["action"]]
+        return {"report": "cut a link" if world.values.get(f"{REGENT}.{p}", 0) > 0 else "nothing found"}
     if kind == "break_in":     # one private number of one country, told to the Regent only (its last_turn)
         p = f"{r['target']}.{r['params']['number']}"
         if p not in world.params:
