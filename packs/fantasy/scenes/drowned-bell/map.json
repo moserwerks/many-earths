@@ -1,0 +1,63 @@
+{
+ "name": "the Drowned Bell",
+ "background": "drowned-bell.svg",
+ "scene": "A low dockside tavern on a wet night. The bar runs along the north wall with a gap to walk behind it; behind the bar sit the kitchen door and a locked strongbox. A cold hearth stands at the back. A stair climbs the east wall to the rooms. Tables and stools fill the floor, a split ale barrel has flooded two squares, and the rope that holds up the iron chandelier over the middle of the room is tied off at a cleat by the east wall. The street door is in the south wall.",
+ "rows": [
+  "################",
+  "#+..x......F...#",
+  "#BBBBBB.BBB....#",
+  "#..h.h.h....T.S#",
+  "#.............S#",
+  "#..T...T..~~...#",
+  "#.........O...r#",
+  "#..T...T.......#",
+  "#..............#",
+  "######++########"
+ ],
+ "legend": {
+  "#": {
+   "name": "wall",
+   "blocks": true
+  },
+  "+": {
+   "name": "door"
+  },
+  "B": {
+   "name": "bar counter",
+   "difficult": true,
+   "cover": true
+  },
+  "F": {
+   "name": "cold hearth",
+   "blocks": true
+  },
+  "T": {
+   "name": "table",
+   "difficult": true,
+   "cover": true
+  },
+  "h": {
+   "name": "stool",
+   "difficult": true
+  },
+  "~": {
+   "name": "spilled ale",
+   "difficult": true
+  },
+  "O": {
+   "name": "ale barrel",
+   "blocks": true,
+   "cover": true
+  },
+  "S": {
+   "name": "stair",
+   "difficult": true
+  },
+  "x": {
+   "name": "strongbox (locked)"
+  },
+  "r": {
+   "name": "chandelier rope cleat"
+  }
+ }
+}

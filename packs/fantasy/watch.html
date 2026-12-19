@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many Earths: fantasy table (watch a fight)</title>
+<style>
+  :root { --bg:#1b1814; --panel:#26221d; --ink:#eee6d8; --dim:#a89c88; --line:#3d362e; --party:#3f7fd1; --locals:#c4473a; --other:#8a8a8a; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.45 system-ui, sans-serif; }
+  header { padding:12px 18px; border-bottom:1px solid var(--line); display:flex; gap:16px; align-items:baseline; flex-wrap:wrap; }
+  header h1 { font-size:18px; margin:0; font-weight:600; }
+  header .sub { color:var(--dim); font-size:13px; }
+  main { display:grid; grid-template-columns:minmax(0,auto) minmax(300px,1fr); gap:18px; padding:18px; align-items:start; }
+  @media (max-width:1000px) { main { grid-template-columns:1fr; } }
+  .board-wrap { overflow:auto; }
+  #board { position:relative; }
+  #board img { display:block; }
+  #grid { position:absolute; inset:0; }
+  .tok { position:absolute; width:40px; height:40px; margin:4px; border-radius:50%; border:3px solid #fff2; display:flex;
+         align-items:center; justify-content:center; font-weight:700; font-size:17px; color:#fff; transition:left .35s, top .35s;
+         box-shadow:0 2px 5px #0009; }
+  .tok .hp { position:absolute; left:2px; right:2px; bottom:-7px; height:5px; background:#0008; border-radius:3px; overflow:hidden; }
+  .tok .hp i { display:block; height:100%; background:#5fbf5f; }
+  .tok.down { opacity:.45; filter:grayscale(.7); }
+  .tok.now { border-color:#ffd75e; }
+  .controls { display:flex; gap:8px; align-items:center; margin:12px 0; flex-wrap:wrap; }
+  button { background:var(--panel); color:var(--ink); border:1px solid var(--line); border-radius:6px; padding:6px 12px; font:inherit; cursor:pointer; }
+  button:hover { border-color:var(--dim); }
+  input[type=range] { flex:1; min-width:160px; }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:12px 14px; }
+  .panel h2 { font-size:14px; margin:0 0 8px; color:var(--dim); font-weight:600; text-transform:uppercase; letter-spacing:.04em; }
+  #now { min-height:4.5em; }
+  #now .kind { color:var(--dim); font-size:12px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  td, th { text-align:left; padding:3px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--dim); font-weight:500; }
+  .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:5px; }
+  #log { max-height:340px; overflow:auto; font-size:13px; margin:0; padding-left:1.6em; }
+  #log li { margin:0 0 4px; color:var(--dim); cursor:pointer; }
+  #log li.seen { color:var(--ink); }
+  #log li.cur { background:#3a3227; }
+  .side { display:grid; gap:14px; }
+  .scene { color:var(--dim); font-size:13px; max-width:768px; }
+  .foot { color:var(--dim); font-size:12px; padding:0 18px 18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Fantasy table</h1>
+  <span class="sub">Watch a fight from its record, one entry at a time.</span>
+  <label class="sub">Open another record: <input type="file" id="file" accept=".json"></label>
+</header>
+<main>
+  <div>
+    <div class="board-wrap"><div id="board"><img id="bg" alt="The room"><svg id="grid"></svg></div></div>
+    <div class="controls">
+      <button id="first" title="first entry">&#x23EE;</button>
+      <button id="prev" title="back one entry">&#x25C0;</button>
+      <button id="play">Play</button>
+      <button id="next" title="forward one entry">&#x25B6;</button>
+      <input type="range" id="step" min="0" value="0">
+      <span id="pos" class="sub"></span>
+    </div>
+    <p class="scene" id="scene"></p>
+  </div>
+  <div class="side">
+    <div class="panel"><h2>This entry</h2><div id="now"></div></div>
+    <div class="panel"><h2>Who is where</h2><table id="who"></table></div>
+    <div class="panel"><h2>Record</h2><ol id="log"></ol></div>
+  </div>
+</main>
+<p class="foot">The record is the truth: every entry carries the hash of the one before it, and the game rebuilds it from its inputs. This page only draws it. Rules text: the System Reference Document under the Open Game License (see packs/fantasy/LICENSE-OGL.txt).</p>
+<script>
+const S = 48, COLORS = { party: "#3f7fd1", locals: "#c4473a" };
+let data = null, at = 0, timer = null;
+const $ = id => document.getElementById(id);
+const sq = p => p ? String.fromCharCode(65 + p[0]) + (p[1] + 1) : "off the board";
+const color = side => COLORS[side] || "#8a8a8a";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function load(d, base) {
+  data = d; at = 0;
+  const b = d.board, w = b.rows[0].length, h = b.rows.length;
+  $("title").textContent = "Fantasy table: " + (b.name || "a fight");
+  $("scene").textContent = b.scene || "";
+  $("bg").src = (base || "") + (b.background || "");
+  $("bg").width = w * S; $("bg").height = h * S;
+  const g = $("grid"); g.setAttribute("width", w * S); g.setAttribute("height", h * S);
+  let lines = "";
+  for (let c = 0; c <= w; c++) lines += `<line x1="${c*S}" y1="0" x2="${c*S}" y2="${h*S}"/>`;
+  for (let r = 0; r <= h; r++) lines += `<line x1="0" y1="${r*S}" x2="${w*S}" y2="${r*S}"/>`;
+  let labels = "";
+  for (let c = 0; c < w; c++) labels += `<text x="${c*S+3}" y="11">${String.fromCharCode(65+c)}</text>`;
+  for (let r = 1; r < h; r++) labels += `<text x="3" y="${r*S+11}">${r+1}</text>`;
+  g.innerHTML = `<g stroke="#0005" stroke-width="1">${lines}</g><g fill="#fff8" font-size="10" font-family="monospace">${labels}</g>`;
+  document.querySelectorAll(".tok").forEach(e => e.remove());
+  for (const [name, t] of Object.entries(d.frames[0].tokens)) {
+    const e = document.createElement("div");
+    e.className = "tok"; e.dataset.name = name; e.title = name;
+    e.style.background = color(t.side);
+    e.innerHTML = `${esc(t.mark)}<span class="hp"><i></i></span>`;
+    $("board").appendChild(e);
+  }
+  $("step").max = d.record.length - 1;
+  $("log").innerHTML = d.record.map((r, i) => `<li data-i="${i}">${esc(r.text)}</li>`).join("");
+  show(0);
+}
+
+function show(i) {
+  if (!data) return;
+  at = Math.max(0, Math.min(i, data.record.length - 1));
+  const rec = data.record[at], fr = data.frames[at];
+  let now = null;
+  for (let k = at; k >= 0; k--) { if (data.record[k].kind === "turn") { now = data.record[k].actor; break; } }
+  for (const e of document.querySelectorAll(".tok")) {
+    const t = fr.tokens[e.dataset.name];
+    if (!t.pos) { e.style.display = "none"; continue; }
+    e.style.display = "flex";
+    e.style.left = t.pos[0] * S + "px"; e.style.top = t.pos[1] * S + "px";
+    const pct = Math.max(0, Math.min(1, (t.hp - t.nonlethal) / t.max_hp));  // nonlethal counts against what is left
+    e.querySelector("i").style.width = (pct * 100) + "%";
+    e.querySelector("i").style.background = pct > .5 ? "#5fbf5f" : pct > .25 ? "#e0b13a" : "#d0453a";
+    e.classList.toggle("down", t.hp <= 0 || t.nonlethal > t.hp || t.conditions.some(c => /unconscious|dying|dead/i.test(c)));
+    e.classList.toggle("now", e.dataset.name === now);
+  }
+  const cites = (rec.data && rec.data.cite) || [];
+  $("now").innerHTML = `<div class="kind">Entry ${rec.n}, round ${rec.round}${rec.actor ? ", " + esc(rec.actor) : ""}</div>`
+    + `<div>${esc(rec.text)}</div>`
+    + (cites.length ? `<div class="kind">Rules cited: ${cites.map(esc).join("; ")}</div>` : "");
+  $("who").innerHTML = "<tr><th>Who</th><th>Where</th><th>Hit points</th><th>Conditions</th></tr>"
+    + Object.entries(fr.tokens).map(([n, t]) => `<tr><td><span class="dot" style="background:${color(t.side)}"></span>${esc(t.mark)} ${esc(n)}</td>`
+      + `<td>${sq(t.pos)}</td><td>${t.hp}/${t.max_hp}${t.nonlethal ? ` (${t.nonlethal} nonlethal)` : ""}</td>`
+      + `<td>${t.conditions.map(esc).join(", ") || ""}</td></tr>`).join("");
+  $("step").value = at;
+  $("pos").textContent = `${at + 1} of ${data.record.length}`;
+  document.querySelectorAll("#log li").forEach((li, k) => { li.classList.toggle("seen", k <= at); li.classList.toggle("cur", k === at); });
+  const cur = document.querySelector("#log li.cur"), log = $("log");
+  if (cur) log.scrollTop = Math.max(0, cur.offsetTop - log.offsetTop - log.clientHeight + cur.offsetHeight + 8);
+}
+
+function stop() { clearInterval(timer); timer = null; $("play").textContent = "Play"; }
+$("first").onclick = () => { stop(); show(0); };
+$("prev").onclick = () => { stop(); show(at - 1); };
+$("next").onclick = () => { stop(); show(at + 1); };
+$("step").oninput = e => { stop(); show(+e.target.value); };
+$("log").onclick = e => { const li = e.target.closest("li"); if (li) { stop(); show(+li.dataset.i); } };
+$("play").onclick = () => {
+  if (timer) return stop();
+  $("play").textContent = "Pause";
+  timer = setInterval(() => { if (at >= data.record.length - 1) stop(); else show(at + 1); }, 1400);
+};
+$("file").onchange = e => {
+  const f = e.target.files[0]; if (!f) return;
+  f.text().then(t => load(JSON.parse(t), "scenes/" + (JSON.parse(t).board.folder || "drowned-bell") + "/"));
+};
+const want = new URLSearchParams(location.search).get("record") || "scenes/drowned-bell/demo-record.json";
+if (/^[\w\-\/]+\.json$/.test(want) && !want.includes("..")) {
+  fetch(want).then(r => r.json()).then(d => load(d, want.replace(/[^\/]*$/, "")))
+    .catch(() => { $("now").textContent = "Could not load " + want + ". Open a record file above."; });
+}
+</script>
+</body>
+</html>

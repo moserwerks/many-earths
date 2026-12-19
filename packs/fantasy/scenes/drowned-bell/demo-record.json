@@ -1,0 +1,5131 @@
+{
+ "board": {
+  "name": "the Drowned Bell",
+  "background": "drowned-bell.svg",
+  "scene": "A low dockside tavern on a wet night. The bar runs along the north wall with a gap to walk behind it; behind the bar sit the kitchen door and a locked strongbox. A cold hearth stands at the back. A stair climbs the east wall to the rooms. Tables and stools fill the floor, a split ale barrel has flooded two squares, and the rope that holds up the iron chandelier over the middle of the room is tied off at a cleat by the east wall. The street door is in the south wall.",
+  "rows": [
+   "################",
+   "#+..x......F...#",
+   "#BBBBBB.BBB....#",
+   "#..h.h.h....T.S#",
+   "#.............S#",
+   "#..T...T..~~...#",
+   "#.........O...r#",
+   "#..T...T.......#",
+   "#..............#",
+   "######++########"
+  ],
+  "legend": {
+   "#": {
+    "name": "wall",
+    "blocks": true
+   },
+   "+": {
+    "name": "door"
+   },
+   "B": {
+    "name": "bar counter",
+    "difficult": true,
+    "cover": true
+   },
+   "F": {
+    "name": "cold hearth",
+    "blocks": true
+   },
+   "T": {
+    "name": "table",
+    "difficult": true,
+    "cover": true
+   },
+   "h": {
+    "name": "stool",
+    "difficult": true
+   },
+   "~": {
+    "name": "spilled ale",
+    "difficult": true
+   },
+   "O": {
+    "name": "ale barrel",
+    "blocks": true,
+    "cover": true
+   },
+   "S": {
+    "name": "stair",
+    "difficult": true
+   },
+   "x": {
+    "name": "strongbox (locked)"
+   },
+   "r": {
+    "name": "chandelier rope cleat"
+   }
+  }
+ },
+ "record": [
+  {
+   "n": 1,
+   "round": 0,
+   "actor": null,
+   "kind": "setup",
+   "text": "The fight is set at the Drowned Bell. Tamsin (party) at C7; Oswin (party) at E7; Corvo (party) at C9; Rook (party) at E9; Dockhand Bolt (locals) at D5; Dockhand Mags (locals) at F5; Card cheat Pell (locals) at H7; Big Ottilie (locals) at H2; Bard Lisle (locals) at N4.",
+   "data": {
+    "tokens": [
+     "Bard Lisle",
+     "Big Ottilie",
+     "Card cheat Pell",
+     "Corvo",
+     "Dockhand Bolt",
+     "Dockhand Mags",
+     "Oswin",
+     "Rook",
+     "Tamsin"
+    ]
+   },
+   "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+   "hash": "d2606ce67cbe9f5eb7b92aa7b8d370cfc68da38a52896ffd5b314bcdfa6a752e"
+  },
+  {
+   "n": 2,
+   "round": 0,
+   "actor": null,
+   "kind": "initiative",
+   "text": "Initiative: Card cheat Pell 21 (rolled 19+2), Bard Lisle 17 (rolled 15+2), Rook 15 (rolled 12+3), Corvo 14 (rolled 12+2), Dockhand Mags 14 (rolled 14+0), Big Ottilie 14 (rolled 14+0), Tamsin 10 (rolled 6+4), Dockhand Bolt 6 (rolled 6+0), Oswin 2 (rolled 2+0). Ties go to the higher modifier, then a tie-break roll.",
+   "data": {
+    "order": [
+     "Card cheat Pell",
+     "Bard Lisle",
+     "Rook",
+     "Corvo",
+     "Dockhand Mags",
+     "Big Ottilie",
+     "Tamsin",
+     "Dockhand Bolt",
+     "Oswin"
+    ],
+    "cite": [
+     "text/initiativeAndAoO.txt: Initiative"
+    ],
+    "why": "Each fighter rolls d20 plus the Initiative modifier on the sheet (the Dexterity modifier; nobody here has Improved Initiative). Nobody has acted yet, so everyone is flat-footed until their first turn."
+   },
+   "prev": "d2606ce67cbe9f5eb7b92aa7b8d370cfc68da38a52896ffd5b314bcdfa6a752e",
+   "hash": "c9169dc30265fad86d0ae2e4c4a10fd6437fcbfa6c3a84d0fba0992d9896ad26"
+  },
+  {
+   "n": 3,
+   "round": 1,
+   "actor": "Card cheat Pell",
+   "kind": "turn",
+   "text": "Round 1, Card cheat Pell's turn. Card cheat Pell is at H7, 9 of 9 hit points.",
+   "data": {},
+   "prev": "c9169dc30265fad86d0ae2e4c4a10fd6437fcbfa6c3a84d0fba0992d9896ad26",
+   "hash": "4cf48aed81d640f1f796355e9c2e238ee921e11970e201e6c1585bf8e4b67a15"
+  },
+  {
+   "n": 4,
+   "round": 1,
+   "actor": "Card cheat Pell",
+   "kind": "ruling",
+   "text": "Pell's hand comes up from under the card table with a blade in it. Card cheat Pell moves from H7 to F7 (2 squares). Card cheat Pell rolls for hidden dagger against Oswin: 1d20+3 = 21 (natural 18) against 16, success. Oswin takes 2 damage (-1d4); now 20 of 22 hit points. Oswin takes 5 damage (-1d6); now 15 of 22 hit points.",
+   "data": {
+    "uses": [
+     "move",
+     "standard"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Draw or Sheathe a Weapon",
+     "text/actionsInCombat.txt: Move",
+     "text/actionsInCombat.txt: Attack",
+     "text/initiativeAndAoO.txt: Flat-Footed",
+     "text/rogue.txt: Sneak Attack"
+    ],
+    "why": "With a base attack bonus of +1 a drawn weapon comes out as part of a move. Oswin has not acted yet, so he is flat-footed (AC 16, no Dexterity bonus to lose) and cannot make attacks of opportunity; a flat-footed target is open to sneak attack (+1d6). Dagger +3.",
+    "rolls": [
+     {
+      "for": "hidden dagger against Oswin",
+      "dice": "1d20+3",
+      "total": 21,
+      "faces": [
+       18
+      ],
+      "natural": 18,
+      "vs": 16,
+      "result": "hit"
+     }
+    ],
+    "path": [
+     "G7",
+     "F7"
+    ],
+    "cost": 2
+   },
+   "prev": "4cf48aed81d640f1f796355e9c2e238ee921e11970e201e6c1585bf8e4b67a15",
+   "hash": "54d190d5113ad75a043971ae7eb5efb6ac43996677dd635bfca0f8344136a4cf"
+  },
+  {
+   "n": 5,
+   "round": 1,
+   "actor": "Card cheat Pell",
+   "kind": "end",
+   "text": "Card cheat Pell ends the turn.",
+   "data": {},
+   "prev": "54d190d5113ad75a043971ae7eb5efb6ac43996677dd635bfca0f8344136a4cf",
+   "hash": "4ad452d96cf51ae3ec34fafa3656ad48dedc05e27aa496143d0b77c6c1047fe9"
+  },
+  {
+   "n": 6,
+   "round": 1,
+   "actor": "Bard Lisle",
+   "kind": "turn",
+   "text": "Round 1, Bard Lisle's turn. Bard Lisle is at N4, 9 of 9 hit points.",
+   "data": {},
+   "prev": "4ad452d96cf51ae3ec34fafa3656ad48dedc05e27aa496143d0b77c6c1047fe9",
+   "hash": "e66eef34f321fd55411caf624fe64d32f8ce5a2f2e52b2f9463a1139fc120013"
+  },
+  {
+   "n": 7,
+   "round": 1,
+   "actor": "Bard Lisle",
+   "kind": "ruling",
+   "text": "Lisle kicks a stool aside and strikes up a fighting jig. Dockhand Bolt is now inspired (+1 attack and weapon damage). Dockhand Mags is now inspired (+1 attack and weapon damage). Card cheat Pell is now inspired (+1 attack and weapon damage). Big Ottilie is now inspired (+1 attack and weapon damage). Bard Lisle is now inspired (+1 attack and weapon damage).",
+   "data": {
+    "uses": [
+     "standard"
+    ],
+    "cite": [
+     "text/bard.txt: Inspire Courage",
+     "text/bard.txt: Bardic Music"
+    ],
+    "why": "Starting bardic music is a standard action. Inspire courage gives allies who hear it, the bard included, +1 morale on attack and weapon damage rolls while he plays and for 5 rounds after. He is on the side of the locals, so the locals get it. The referee removes it when he stops.",
+    "rolls": []
+   },
+   "prev": "e66eef34f321fd55411caf624fe64d32f8ce5a2f2e52b2f9463a1139fc120013",
+   "hash": "76ab102066c86a157dbc4fcf54baae23792e7402231a55ce9770044cc8075239"
+  },
+  {
+   "n": 8,
+   "round": 1,
+   "actor": "Bard Lisle",
+   "kind": "end",
+   "text": "Bard Lisle ends the turn.",
+   "data": {},
+   "prev": "76ab102066c86a157dbc4fcf54baae23792e7402231a55ce9770044cc8075239",
+   "hash": "e16824de5d3ea6ed2bf7c90c7be659cff5be27c406a3968846a74bf7dee9e426"
+  },
+  {
+   "n": 9,
+   "round": 1,
+   "actor": "Rook",
+   "kind": "turn",
+   "text": "Round 1, Rook's turn. Rook is at E9, 19 of 19 hit points.",
+   "data": {},
+   "prev": "e16824de5d3ea6ed2bf7c90c7be659cff5be27c406a3968846a74bf7dee9e426",
+   "hash": "a7020d4d80e282597454666626d1b07c6f5953a5b925765d5f27198d5f026d45"
+  },
+  {
+   "n": 10,
+   "round": 1,
+   "actor": "Rook",
+   "kind": "ruling",
+   "text": "Rook rolls for first arrow at Pell: 1d20+5 = 25 (natural 20) (a natural 20 always succeeds) against 12, success; a critical threat. Card cheat Pell takes 7 damage (-1d8-3); now 2 of 9 hit points, inspired (+1 attack and weapon damage). Confirming the critical: 1d20+5 = 11 (natural 6) against 12, not confirmed. Rook rolls for second arrow at Pell: 1d20+5 = 13 (natural 8) against 12, success. Card cheat Pell takes 11 damage (-1d8-3); now -9 of 9 hit points, inspired (+1 attack and weapon damage).",
+   "data": {
+    "uses": [
+     "full"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Full Attack",
+     "text/ranger.txt: Combat Style",
+     "text/featsAll.txt: RAPID SHOT",
+     "text/featsAll.txt: POINT BLANK SHOT",
+     "text/featsAll.txt: PRECISE SHOT",
+     "text/ranger.txt: Favored Enemy",
+     "text/actionsInCombat.txt: Shooting or Throwing into a Melee",
+     "text/actionsInCombat.txt: Critical Hits"
+    ],
+    "why": "No enemy threatens Rook at E9, so shooting provokes nothing. Rapid Shot gives two arrows at -2 each (+4/+4 on the sheet), Point Blank Shot adds +1 to hit and damage within 30 feet, and Precise Shot cancels the -4 for shooting at Pell, who is in melee with Oswin. Pell is human, Rook's favored enemy: +2 damage. Each arrow: +5 to hit, 1d8+3, against Pell's AC 12. A longbow threatens on a 20 and multiplies by 3: on a confirmed critical, roll the damage twice more (favored enemy damage multiplies too in 3.5, so 2d8+6 extra).",
+    "rolls": [
+     {
+      "for": "first arrow at Pell",
+      "dice": "1d20+5",
+      "total": 25,
+      "faces": [
+       20
+      ],
+      "natural": 20,
+      "vs": 12,
+      "result": "hit"
+     },
+     {
+      "for": "first arrow at Pell (confirm critical)",
+      "dice": "1d20+5",
+      "total": 11,
+      "faces": [
+       6
+      ],
+      "natural": 6,
+      "vs": 12,
+      "result": "miss"
+     },
+     {
+      "for": "second arrow at Pell",
+      "dice": "1d20+5",
+      "total": 13,
+      "faces": [
+       8
+      ],
+      "natural": 8,
+      "vs": 12,
+      "result": "hit"
+     }
+    ]
+   },
+   "prev": "a7020d4d80e282597454666626d1b07c6f5953a5b925765d5f27198d5f026d45",
+   "hash": "750898990b59a7af6ec38463e1d2a9510241449eb0c21747a546d819aa92e1cc"
+  },
+  {
+   "n": 11,
+   "round": 1,
+   "actor": "Card cheat Pell",
+   "kind": "ruling",
+   "text": "Card cheat Pell is now dying. Card cheat Pell is now unconscious. Card cheat Pell is now prone.",
+   "data": {
+    "uses": [
+     "none"
+    ],
+    "cite": [
+     "text/injuryAndDeath.txt: DYING (\u20131 TO \u20139 HIT POINTS)",
+     "text/abilitiesAndConditions.txt: Dying"
+    ],
+    "why": "Pell is at -9 hit points: dying, unconscious, and losing 1 hit point each round unless he becomes stable (10% each round). He drops where he stands.",
+    "rolls": []
+   },
+   "prev": "750898990b59a7af6ec38463e1d2a9510241449eb0c21747a546d819aa92e1cc",
+   "hash": "2df15059b4fe3a031c0b241fe10f73a3af8644fab4fec8bea02d82d743af9a38"
+  },
+  {
+   "n": 12,
+   "round": 1,
+   "actor": "Rook",
+   "kind": "end",
+   "text": "Rook ends the turn.",
+   "data": {},
+   "prev": "2df15059b4fe3a031c0b241fe10f73a3af8644fab4fec8bea02d82d743af9a38",
+   "hash": "58e7d924e24bf9125e1ccb368b072667f07e884b3b838e8dd09334feacc27347"
+  },
+  {
+   "n": 13,
+   "round": 1,
+   "actor": "Corvo",
+   "kind": "turn",
+   "text": "Round 1, Corvo's turn. Corvo is at C9, 11 of 11 hit points.",
+   "data": {},
+   "prev": "58e7d924e24bf9125e1ccb368b072667f07e884b3b838e8dd09334feacc27347",
+   "hash": "8f36edf6872fb3ea10e4608956eea1224c968d6995d248b7a981a9bc0cd32348"
+  },
+  {
+   "n": 14,
+   "round": 1,
+   "actor": "Corvo",
+   "kind": "ruling",
+   "text": "Corvo starts a low, droning chant and draws a pinch of sand from his sleeve. Corvo is now casting sleep for 1 round.",
+   "data": {
+    "uses": [
+     "full"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Cast a Spell",
+     "text/actionsInCombat.txt: Casting Time",
+     "text/spellsS.txt: Sleep"
+    ],
+    "why": "Sleep has a casting time of 1 round: a full-round action now, and the spell takes effect just before Corvo's next turn. Nobody threatens Corvo at C9, so casting provokes nothing. He will choose the burst point when it goes off (10-foot burst, 4 Hit Dice, fewest first, Will DC 15: 10 + spell level 1 + Int 3 + Spell Focus (enchantment) 1).",
+    "rolls": []
+   },
+   "prev": "8f36edf6872fb3ea10e4608956eea1224c968d6995d248b7a981a9bc0cd32348",
+   "hash": "bf6103a1815ff64b0f0af15555749d5c5f796d27c216e37a530cf8566fba6aa6"
+  },
+  {
+   "n": 15,
+   "round": 1,
+   "actor": "Corvo",
+   "kind": "end",
+   "text": "Corvo ends the turn.",
+   "data": {},
+   "prev": "bf6103a1815ff64b0f0af15555749d5c5f796d27c216e37a530cf8566fba6aa6",
+   "hash": "e001b433fd7163e416d3f398310ba2ec3460ce49d26a67f41c9c707ffa9b4dd8"
+  },
+  {
+   "n": 16,
+   "round": 1,
+   "actor": "Dockhand Mags",
+   "kind": "turn",
+   "text": "Round 1, Dockhand Mags's turn. Dockhand Mags is at F5, 13 of 13 hit points, inspired (+1 attack and weapon damage).",
+   "data": {},
+   "prev": "e001b433fd7163e416d3f398310ba2ec3460ce49d26a67f41c9c707ffa9b4dd8",
+   "hash": "2be5189d54c65acc3782e0f0e4012919eb35e094055321b3f0cb07b7f941cd5b"
+  },
+  {
+   "n": 17,
+   "round": 1,
+   "actor": "Dockhand Mags",
+   "kind": "ruling",
+   "text": "Mags shoulders between the tables and swings at the priest. Dockhand Mags moves from F5 to E6 (1 square). Dockhand Mags rolls for punch at Oswin: 1d20+5 = 6 (natural 1) (a natural 1 always fails) against 16, failure.",
+   "data": {
+    "uses": [
+     "move",
+     "standard"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Unarmed Attacks",
+     "text/actionsInCombat.txt: Unarmed Strike Damage",
+     "text/initiativeAndAoO.txt: Flat-Footed",
+     "text/bard.txt: Inspire Courage"
+    ],
+    "why": "An unarmed attack without Improved Unarmed Strike provokes an attack of opportunity from the target, but Oswin is still flat-footed and cannot make one. Unarmed +4, inspired +1 = +5 against Oswin's flat-footed AC 16. Damage 1d3+2 Str +1 inspired, nonlethal.",
+    "rolls": [
+     {
+      "for": "punch at Oswin",
+      "dice": "1d20+5",
+      "total": 6,
+      "faces": [
+       1
+      ],
+      "natural": 1,
+      "vs": 16,
+      "result": "miss"
+     }
+    ],
+    "path": [
+     "E6"
+    ],
+    "cost": 1
+   },
+   "prev": "2be5189d54c65acc3782e0f0e4012919eb35e094055321b3f0cb07b7f941cd5b",
+   "hash": "75d3315c930865abc8a29a5d5788064aa254fe15fb91e93af0e832da40136c5d"
+  },
+  {
+   "n": 18,
+   "round": 1,
+   "actor": "Dockhand Mags",
+   "kind": "end",
+   "text": "Dockhand Mags ends the turn.",
+   "data": {},
+   "prev": "75d3315c930865abc8a29a5d5788064aa254fe15fb91e93af0e832da40136c5d",
+   "hash": "58882946db7edb2aa9c81885749c0320966be83acb2d0f25e4a52d114be9f539"
+  },
+  {
+   "n": 19,
+   "round": 1,
+   "actor": "Big Ottilie",
+   "kind": "turn",
+   "text": "Round 1, Big Ottilie's turn. Big Ottilie is at H2, 24 of 24 hit points, inspired (+1 attack and weapon damage).",
+   "data": {},
+   "prev": "58882946db7edb2aa9c81885749c0320966be83acb2d0f25e4a52d114be9f539",
+   "hash": "9809e53abfdf9f66f424504c20264c636a88046323958dcd1c19b76f12d8e575"
+  },
+  {
+   "n": 20,
+   "round": 1,
+   "actor": "Big Ottilie",
+   "kind": "ruling",
+   "text": "\"NOT. IN. MY. TAVERN.\" Ottilie comes over the gap in the bar with a ladle still in one fist. Big Ottilie moves from H2 to F8 (7 squares).",
+   "data": {
+    "uses": [
+     "move",
+     "move"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Move",
+     "text/movement.txt: Measuring Distance"
+    ],
+    "why": "Two move actions: 12 squares. The gap in the bar is at H3. Diagonals cost 5, 10, 5: the path costs 7 squares. Nobody who threatens her is passed (Oswin is flat-footed; Rook holds a bow, which threatens nothing).",
+    "rolls": [],
+    "path": [
+     "H3",
+     "G4",
+     "G5",
+     "G6",
+     "G7",
+     "F8"
+    ],
+    "cost": 7
+   },
+   "prev": "9809e53abfdf9f66f424504c20264c636a88046323958dcd1c19b76f12d8e575",
+   "hash": "8867905192ec2f60e6ee5a8b6700562a98dfb2fe9afc7a279784b48ef075d466"
+  },
+  {
+   "n": 21,
+   "round": 1,
+   "actor": "Big Ottilie",
+   "kind": "end",
+   "text": "Big Ottilie ends the turn.",
+   "data": {},
+   "prev": "8867905192ec2f60e6ee5a8b6700562a98dfb2fe9afc7a279784b48ef075d466",
+   "hash": "2eddbc3083b9dec75c13c208091b09642bbcad70ca5df9f1c556129d6f5f4b97"
+  },
+  {
+   "n": 22,
+   "round": 1,
+   "actor": "Tamsin",
+   "kind": "turn",
+   "text": "Round 1, Tamsin's turn. Tamsin is at C7, 17 of 17 hit points.",
+   "data": {},
+   "prev": "2eddbc3083b9dec75c13c208091b09642bbcad70ca5df9f1c556129d6f5f4b97",
+   "hash": "100670e9d4878192216f94ab43723b949b8d72ca5d31788d6af79cebee9396e2"
+  },
+  {
+   "n": 23,
+   "round": 1,
+   "actor": "Tamsin",
+   "kind": "ruling",
+   "text": "Tamsin ducks under a table edge and drives a small fist into the back of Bolt's knee. Tamsin moves from C7 to C6 (1 square). Tamsin rolls for sucker punch at Bolt: 1d20+7 = 25 (natural 18) against 10, success. Dockhand Bolt takes 11 nonlethal damage (-1d2-2d6); now 13 of 13 hit points, 11 nonlethal, inspired (+1 attack and weapon damage).",
+   "data": {
+    "uses": [
+     "move",
+     "standard"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Unarmed Attacks",
+     "text/rogue.txt: Sneak Attack",
+     "text/initiativeAndAoO.txt: Flat-Footed",
+     "text/races.txt: HALFLINGS"
+    ],
+    "why": "Bolt has not acted, so he is flat-footed (AC 10) and open to sneak attack; he cannot make the attack of opportunity an unarmed attack would draw. A rogue may make a nonlethal sneak attack only unarmed or with a sap, not with a lethal weapon at -4. Unarmed +7 (Weapon Finesse, Dex 4, size 1, BAB 2). Small unarmed damage 1d2, sneak attack 2d6, all nonlethal.",
+    "rolls": [
+     {
+      "for": "sucker punch at Bolt",
+      "dice": "1d20+7",
+      "total": 25,
+      "faces": [
+       18
+      ],
+      "natural": 18,
+      "vs": 10,
+      "result": "hit"
+     }
+    ],
+    "path": [
+     "C6"
+    ],
+    "cost": 1
+   },
+   "prev": "100670e9d4878192216f94ab43723b949b8d72ca5d31788d6af79cebee9396e2",
+   "hash": "83bff74bca031a7a87ab0b9b3cf5c303d887deceaf1eb2003e6101073f00663e"
+  },
+  {
+   "n": 24,
+   "round": 1,
+   "actor": "Tamsin",
+   "kind": "end",
+   "text": "Tamsin ends the turn.",
+   "data": {},
+   "prev": "83bff74bca031a7a87ab0b9b3cf5c303d887deceaf1eb2003e6101073f00663e",
+   "hash": "6795d72440b8bba46537fd753b44451c5eae01447b1c99e5ea73167048545c8c"
+  },
+  {
+   "n": 25,
+   "round": 1,
+   "actor": "Dockhand Bolt",
+   "kind": "turn",
+   "text": "Round 1, Dockhand Bolt's turn. Dockhand Bolt is at D5, 13 of 13 hit points, 11 nonlethal, inspired (+1 attack and weapon damage).",
+   "data": {},
+   "prev": "6795d72440b8bba46537fd753b44451c5eae01447b1c99e5ea73167048545c8c",
+   "hash": "e2648bbbd895923dc9df1c0888f4ab5b4978dcbc46a796413237d0c46ed4d9a5"
+  },
+  {
+   "n": 26,
+   "round": 1,
+   "actor": "Dockhand Bolt",
+   "kind": "ruling",
+   "text": "Bolt, swaying, rips the stool off the floor and brings it round in a wide arc. Dockhand Bolt rolls for stool at Tamsin: 1d20+1 = 15 (natural 14) against 17, failure. Dockhand Bolt: holds the stool from D4 (the square is now clear floor)",
+   "data": {
+    "uses": [
+     "move",
+     "standard"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Manipulate an Item",
+     "text/actionsInCombat.txt: Attack",
+     "text/weapons.txt: Improvised Weapons",
+     "text/bard.txt: Inspire Courage"
+    ],
+    "why": "Picking up an item is a move action (the stool at D4 is next to him). A stool is an improvised weapon: -4 to hit, already in the sheet's +0. Inspired +1: +1 against Tamsin's AC 17 (she has acted, so her Dexterity counts). Damage 1d4+2 Str +1 inspired, lethal. The map does not change: the stool is in Bolt's hands now, which the referee notes in words.",
+    "rolls": [
+     {
+      "for": "stool at Tamsin",
+      "dice": "1d20+1",
+      "total": 15,
+      "faces": [
+       14
+      ],
+      "natural": 14,
+      "vs": 17,
+      "result": "miss"
+     }
+    ]
+   },
+   "prev": "e2648bbbd895923dc9df1c0888f4ab5b4978dcbc46a796413237d0c46ed4d9a5",
+   "hash": "841ea4d316204e42fadd2d926f78b3b238c64052041f060ab97a1d1e0a1ef7cd"
+  },
+  {
+   "n": 27,
+   "round": 1,
+   "actor": "Dockhand Bolt",
+   "kind": "end",
+   "text": "Dockhand Bolt ends the turn.",
+   "data": {},
+   "prev": "841ea4d316204e42fadd2d926f78b3b238c64052041f060ab97a1d1e0a1ef7cd",
+   "hash": "a93a692a4b0b2f74896151f691ce43b9265c9884b801e0ec0d58e8edae2a900e"
+  },
+  {
+   "n": 28,
+   "round": 1,
+   "actor": "Oswin",
+   "kind": "turn",
+   "text": "Round 1, Oswin's turn. Oswin is at E7, 15 of 22 hit points.",
+   "data": {},
+   "prev": "a93a692a4b0b2f74896151f691ce43b9265c9884b801e0ec0d58e8edae2a900e",
+   "hash": "510d00275c86d5e2bd8225f3583c0e6c0ed798bd6ceffa546b9cbbd81570d159"
+  },
+  {
+   "n": 29,
+   "round": 1,
+   "actor": "Oswin",
+   "kind": "ruling",
+   "text": "Oswin raises the holy symbol and keeps his shield between himself and the cook. Oswin rolls for Concentration to cast defensively: 1d20+12 = 19 (natural 7) against 16, success. Tamsin is now blessed (+1 attack, +1 saves against fear) for 30 rounds. Oswin is now blessed (+1 attack, +1 saves against fear) for 30 rounds. Corvo is now blessed (+1 attack, +1 saves against fear) for 30 rounds. Rook is now blessed (+1 attack, +1 saves against fear) for 30 rounds.",
+   "data": {
+    "uses": [
+     "standard"
+    ],
+    "cite": [
+     "text/actionsInCombat.txt: Cast a Spell",
+     "text/magicOverview.txt: Casting Defensively",
+     "text/featsAll.txt: COMBAT CASTING",
+     "text/spellsAtoB.txt: Bless",
+     "text/actionsInCombat.txt: Unarmed Attacks"
+    ],
+    "why": "Big Ottilie at F8 has Improved Unarmed Strike, so she threatens Oswin; Mags has no such feat and threatens nothing. Casting would provoke Ottilie, so Oswin casts defensively: Concentration DC 15 + spell level 1 = 16, Concentration +8 and Combat Casting +4 = +12. On a failure the spell is lost. Bless: allies in a 50-foot burst get +1 morale on attack rolls and on saves against fear for 3 minutes (30 rounds).",
+    "rolls": [
+     {
+      "for": "Concentration to cast defensively",
+      "dice": "1d20+12",
+      "total": 19,
+      "faces": [
+       7
+      ],
+      "natural": 7,
+      "vs": 16,
+      "result": "hit"
+     }
+    ]
+   },
+   "prev": "510d00275c86d5e2bd8225f3583c0e6c0ed798bd6ceffa546b9cbbd81570d159",
+   "hash": "9296aec98ef20d804a06760de96c95f510d4c673c3eb2648fc52684a845b1b56"
+  },
+  {
+   "n": 30,
+   "round": 1,
+   "actor": "Oswin",
+   "kind": "end",
+   "text": "Oswin ends the turn.",
+   "data": {},
+   "prev": "9296aec98ef20d804a06760de96c95f510d4c673c3eb2648fc52684a845b1b56",
+   "hash": "b3f98c36fbf165429ab6dc62bfd2405bfff8113df2c34b0bdb34816de4c9e3c1"
+  },
+  {
+   "n": 31,
+   "round": 2,
+   "actor": "Card cheat Pell",
+   "kind": "turn",
+   "text": "Round 2, Card cheat Pell's turn. Card cheat Pell is at F7, -9 of 9 hit points, inspired (+1 attack and weapon damage), dying, unconscious, prone.",
+   "data": {},
+   "prev": "b3f98c36fbf165429ab6dc62bfd2405bfff8113df2c34b0bdb34816de4c9e3c1",
+   "hash": "8fcf4673cfbd9e2dc27243722555ac22e4f69b0418800050a07ef0d16358ab9d"
+  },
+  {
+   "n": 32,
+   "round": 2,
+   "actor": "Card cheat Pell",
+   "kind": "ruling",
+   "text": "Card cheat Pell rolls for stabilise: 1d100 = 33 against 91, failure. Card cheat Pell takes 1 damage (-1); now -10 of 9 hit points, inspired (+1 attack and weapon damage), dying, unconscious, prone.",
+   "data": {
+    "uses": [
+     "none"
+    ],
+    "cite": [
+     "text/injuryAndDeath.txt: STABLE CHARACTERS AND RECOVERY"
+    ],
+    "why": "On each of his turns a dying character rolls d%: 10% to become stable (91-100 here), otherwise he loses 1 hit point. At -10 he is dead.",
+    "rolls": [
+     {
+      "for": "stabilise",
+      "dice": "1d100",
+      "total": 33,
+      "faces": [
+       33
+      ],
+      "natural": null,
+      "vs": 91,
+      "result": "miss"
+     }
+    ]
+   },
+   "prev": "8fcf4673cfbd9e2dc27243722555ac22e4f69b0418800050a07ef0d16358ab9d",
+   "hash": "932d3f7396b96d93ab23976989dc622c276ec59f53d84ad595dc788ed3779bc1"
+  },
+  {
+   "n": 33,
+   "round": 2,
+   "actor": "Card cheat Pell",
+   "kind": "ruling",
+   "text": "The card cheat stops breathing. Lisle's jig falters for half a bar, then picks up again. Card cheat Pell is no longer dying. Card cheat Pell is now dead.",
+   "data": {
+    "uses": [
+     "none"
+    ],
+    "cite": [
+     "text/injuryAndDeath.txt: DEAD (\u201310 HIT POINTS OR LOWER)"
+    ],
+    "why": "Pell is at -10 hit points, so he is dead. His body stays where it fell; he takes no more turns.",
+    "rolls": []
+   },
+   "prev": "932d3f7396b96d93ab23976989dc622c276ec59f53d84ad595dc788ed3779bc1",
+   "hash": "957da31a564bc81c24c877952b41698eb77747f58b7c930dcef652c2a5bd4ed7"
+  },
+  {
+   "n": 34,
+   "round": 2,
+   "actor": "Card cheat Pell",
+   "kind": "end",
+   "text": "Card cheat Pell ends the turn.",
+   "data": {},
+   "prev": "957da31a564bc81c24c877952b41698eb77747f58b7c930dcef652c2a5bd4ed7",
+   "hash": "a9cd4793c0deb6a600bb2a69823949caa8e2a1ebfa0e2c490c2d015e3c4aae41"
+  },
+  {
+   "n": 35,
+   "round": 2,
+   "actor": "Bard Lisle",
+   "kind": "turn",
+   "text": "Round 2, Bard Lisle's turn. Bard Lisle is at N4, 9 of 9 hit points, inspired (+1 attack and weapon damage).",
+   "data": {},
+   "prev": "a9cd4793c0deb6a600bb2a69823949caa8e2a1ebfa0e2c490c2d015e3c4aae41",
+   "hash": "ac3d45f7cf0683423806fe6ba55845ce4734ad8f4ad5a969a01b13d0768ae75f"
+  }
+ ],
+ "frames": [
+  {
+   "n": 1,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 22,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      7,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 2,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 22,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      7,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 3,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 22,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      7,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 4,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 5,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 6,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": []
+    }
+   }
+  },
+  {
+   "n": 7,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 8,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 9,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 10,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 11,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 12,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 13,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 14,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 15,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 16,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      5,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 17,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 18,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 19,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      7,
+      1
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 20,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 21,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 22,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      6
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 23,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 24,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 25,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 26,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 27,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 28,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": []
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 29,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 30,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 31,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 32,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -10,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "dying",
+      "unconscious",
+      "prone"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 33,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -10,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "unconscious",
+      "prone",
+      "dead"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 34,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -10,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "unconscious",
+      "prone",
+      "dead"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  },
+  {
+   "n": 35,
+   "tokens": {
+    "Tamsin": {
+     "mark": "t",
+     "side": "party",
+     "pos": [
+      2,
+      5
+     ],
+     "hp": 17,
+     "max_hp": 17,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Oswin": {
+     "mark": "o",
+     "side": "party",
+     "pos": [
+      4,
+      6
+     ],
+     "hp": 15,
+     "max_hp": 22,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Corvo": {
+     "mark": "c",
+     "side": "party",
+     "pos": [
+      2,
+      8
+     ],
+     "hp": 11,
+     "max_hp": 11,
+     "nonlethal": 0,
+     "conditions": [
+      "casting sleep",
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Rook": {
+     "mark": "k",
+     "side": "party",
+     "pos": [
+      4,
+      8
+     ],
+     "hp": 19,
+     "max_hp": 19,
+     "nonlethal": 0,
+     "conditions": [
+      "blessed (+1 attack, +1 saves against fear)"
+     ]
+    },
+    "Dockhand Bolt": {
+     "mark": "1",
+     "side": "locals",
+     "pos": [
+      3,
+      4
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 11,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Dockhand Mags": {
+     "mark": "2",
+     "side": "locals",
+     "pos": [
+      4,
+      5
+     ],
+     "hp": 13,
+     "max_hp": 13,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Card cheat Pell": {
+     "mark": "3",
+     "side": "locals",
+     "pos": [
+      5,
+      6
+     ],
+     "hp": -10,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)",
+      "unconscious",
+      "prone",
+      "dead"
+     ]
+    },
+    "Big Ottilie": {
+     "mark": "4",
+     "side": "locals",
+     "pos": [
+      5,
+      7
+     ],
+     "hp": 24,
+     "max_hp": 24,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    },
+    "Bard Lisle": {
+     "mark": "5",
+     "side": "locals",
+     "pos": [
+      13,
+      3
+     ],
+     "hp": 9,
+     "max_hp": 9,
+     "nonlethal": 0,
+     "conditions": [
+      "inspired (+1 attack and weapon damage)"
+     ]
+    }
+   }
+  }
+ ],
+ "head": "ac3d45f7cf0683423806fe6ba55845ce4734ad8f4ad5a969a01b13d0768ae75f"
+}
