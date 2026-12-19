@@ -91,6 +91,9 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
             if possible and not why:          # game 9: the map decides what a move can reach
                 from .mapping import unreachable
                 why = unreachable(a["action"], seat, a["target"], world)
+            if possible and not why:
+                from .regent import once_per_block_failed
+                why = once_per_block_failed(spec, turn, world)
             if possible and not why and a["action"] == "verify_letter" and a["occ"] > 0:
                 why = "one check per letter a turn"    # Dredd (2a8dcaf, 2): no buying fresh rolls on one letter
             if why:
@@ -124,12 +127,14 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
                 entries += extra_entries(a["action"], seat, a["target"], world)
             dice = spec.get("dice", "1d100")
             dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")
+            from .regent import lich_modifier
+            mod = 0 if spec["automatic"] else lich_modifier(a["action"], seat, a["target"], world)  # game 9
             r = {
                 "seat": seat, "turn": turn, "slot": a["slot"], "action": a["action"],
                 "target": a["target"], "occurrence": a["occ"], "desk": spec["desk"], "possible": possible,
                 "cost": spec_of(a, menu)["cost"], "automatic": spec["automatic"],
-                "dice": dice, "dc": dc, "modifier": 0, "advantage": "none",
-                "odds": odds_percent(dice, dc, 0, "none"),
+                "dice": dice, "dc": dc, "modifier": mod, "advantage": "none",
+                "odds": odds_percent(dice, dc, mod, "none"),
                 "reason": "rules table" if possible else (why or "target not in this world"),
                 "entries": entries if possible else [],
             }

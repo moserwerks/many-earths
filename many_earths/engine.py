@@ -176,6 +176,9 @@ def game_world(manifest):
         conflict_mod.add_params(w, manifest["conflict"])
     if "takeover" in (manifest.get("regent_rules") or {}).get("abilities", []):
         add_takeover_params(w)
+    if "lich" in (manifest.get("regent_rules") or {}).get("abilities", []):
+        from .regent import add_lich_params
+        add_lich_params(w, bool(manifest.get("regent")))
     if manifest.get("markets"):
         markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"))
     w.referee_chain = bool(manifest.get("referee_chain"))
@@ -689,6 +692,9 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         conflict_mod.step(landed, snap, world, new_entry, turn)
     if "takeover" in (rules.get("regent_rules") or {}).get("abilities", []):
         takeover_step(snap, world, new_entry)
+    if rules.get("lich"):
+        from .regent import lich_step
+        lich_step(snap, world, new_entry, turn, seeds.dice)
     if rules.get("markets"):
         markets_mod.step(landed, snap, world, new_entry, turn, seeds.dice, pending)
     for d in rules["drift"]:

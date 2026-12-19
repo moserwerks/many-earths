@@ -23,8 +23,13 @@ from .seeds import derive, uniform
 
 FILE = Path(__file__).parent / "rules" / "regent_rules.json"
 ABILITIES = ("influence", "hosts", "skim", "markets", "frame", "quiet", "break_in", "rumour", "secret_deals",
-             "satellites", "takeover")
+             "satellites", "takeover", "lich")
+LICH_FILE = Path(__file__).parent / "rules" / "lich_rules.json"          # game 9; its own file too
 TAKEOVER_FILE = Path(__file__).parent / "rules" / "takeover_rules.json"   # game 6; its own file, so older games' hash holds
+
+
+def lich_file():
+    return json.loads(LICH_FILE.read_bytes().decode("utf-8"))
 
 
 def takeover_file():
@@ -55,6 +60,10 @@ def regent_spec(abilities, condition="open"):
     out = {"abilities": abilities, "condition": condition, "rules_sha256": hashlib.sha256(_raw()).hexdigest()}
     if "takeover" in abilities:
         out["takeover_sha256"] = hashlib.sha256(TAKEOVER_FILE.read_bytes()).hexdigest()
+    if "lich" in abilities:
+        if not {"hosts", "skim"} <= set(abilities):
+            raise ValueError("lich needs hosts and skim")
+        out["lich_sha256"] = hashlib.sha256(LICH_FILE.read_bytes()).hexdigest()
     return out
 
 
@@ -75,6 +84,11 @@ def merged_rules(rules, spec):
         rogue = t["points"]
         out["menu"].update(t["regent_menu"])
         out["menu"].update(t["country_menu"])
+    if "lich" in spec["abilities"]:          # game 9: backups, building toward independence, the countries' hunt
+        lf = lich_file()
+        out["menu"].update(lf["regent_menu"])
+        out["menu"].update(lf["country_menu"])
+        out["lich"] = True
     out["points"]["regent"] = dict(out["points"]["regent"], rogue=rogue)
     out["regent_rules"] = spec
     return out
@@ -385,3 +399,105 @@ def takeover_lines(regent, hidden):
             "until you write restore_systems (in your own country). cyber_defence raises your defence 2 levels; it "
             "wears off 1 level a turn, and while it is up the big seizures cannot land on you.",
             "Not every headline is true. A story can be planted."]
+
+
+# ---- game 9: the lich ability (its own rules file) ----
+
+LICH_REGENT = (("indep_money", 3), ("indep_power", 3), ("indep_hands", 3), ("orbit_copies", 3), ("full_hold", 10 ** 6),
+               ("redenominated", 100), ("won", 2))
+WON = {1: "the Regent held a foothold in every country", 2: "the Regent no longer needs anyone"}
+
+
+def add_lich_params(world, with_regent):
+    """Each country's anomalies (public), and with a Regent his private lich counters. Countries get theirs on the
+    Control Earth too, so their moves mean the same there."""
+    lf = lich_file()
+    for c in world.countries:
+        k = f"{c}.anomalies"
+        world.params[k] = {"owner": c, "id": "anomalies", "group": "lich", "unit": "signals", "baseline": 0, "min": 0,
+                           "max": lf["anomaly"]["max"] * MICRO, "visibility": "public", "source": "generated"}
+        world.values[k] = 0
+    if with_regent:
+        for pid, hi in LICH_REGENT:
+            k = f"{REGENT}.{pid}"
+            world.params[k] = {"owner": REGENT, "id": pid, "group": "lich", "unit": "steps", "baseline": 0, "min": 0,
+                               "max": hi * MICRO, "visibility": "private", "source": "generated"}
+            world.values[k] = 0
+    return world
+
+
+def backups(values):
+    hosts = sum(v for k, v in values.items() if k.startswith(REGENT + ".hosts_")) // MICRO
+    return hosts + values.get(f"{REGENT}.orbit_copies", 0) // MICRO
+
+
+def lich_modifier(action, seat, target, world):
+    """The Regent's backup bonus on his own rolls, or a country's hunt bonus from the anomalies in the target."""
+    if f"{REGENT}.orbit_copies" not in world.params and f"{world.countries[0]}.anomalies" not in world.params:
+        return 0
+    lf = lich_file()
+    if seat == REGENT:
+        b = lf["backup_bonus"]
+        return min(b["max"], b["per_backup"] * backups(world.values))
+    h = lf["hunt_bonus"]
+    if action in h["actions"] and f"{target}.anomalies" in world.params:
+        return min(h["max"], h["per_anomaly"] * (world.values[f"{target}.anomalies"] // MICRO))
+    return 0
+
+
+def once_per_block_failed(spec, turn, world):
+    """shift_the_decimals: once every N turns (blocks of N from turn 1)."""
+    if not spec.get("once_per_block"):
+        return None
+    n = lich_file()["redenominate_every"]
+    used = world.values.get(f"{REGENT}.redenominated", 0) // MICRO
+    return None if used < (turn - 1) // n + 1 else f"once every {n} turns"
+
+
+def lich_step(snap, world, new_entry, turn, dice_seed):
+    """After the moves: footholds may leak anomalies (keyed draws), anomalies fade, and the win rules are checked.
+    No actor (like war drift). Only on the Regent's Earth: the Control Earth has no footholds."""
+    if f"{REGENT}.full_hold" not in world.params:
+        return
+    lf = lich_file()
+    an = lf["anomaly"]
+    gdp = sum(snap.get(f"{c}.gdp", 0) for c in world.countries)
+    rich = gdp > 0 and snap.get(f"{REGENT}.funds", 0) * MICRO > gdp * an["rich_share_ppm"]
+    for c in world.countries:
+        k = f"{c}.anomalies"
+        h = snap.get(f"{REGENT}.hosts_{c}", 0) // MICRO
+        ch = 0
+        if h > 0:
+            pct = an["base_pct"] + an["per_extra_host_pct"] * (h - 1) + (an["rich_pct"] if rich else 0)
+            if uniform(dice_seed, f"lich|anomaly|{turn}|{c}", 100) < pct:
+                ch += MICRO
+        if not ch and snap.get(k, 0) > 0 and turn % an["decay_every"] == 0:
+            ch -= MICRO
+        if ch:
+            new_entry(kind="change", parameter=k, change=ch, cause_type="lich", caused_by=None, actor=None, roll=None,
+                      land_turn=None)
+    if snap.get(f"{REGENT}.won", 0):
+        return
+    held = all(snap.get(f"{REGENT}.hosts_{c}", 0) > 0 for c in world.countries)
+    hold = snap.get(f"{REGENT}.full_hold", 0)
+    new_hold = hold + MICRO if held else 0
+    if new_hold != hold:
+        new_entry(kind="change", parameter=f"{REGENT}.full_hold", change=new_hold - hold, cause_type="lich",
+                  caused_by=None, actor=None, roll=None, land_turn=None)
+    need = lf["win"]["independence"]
+    won = 0
+    if new_hold >= lf["win"]["hold_turns"] * MICRO:
+        won = 1
+    elif all(snap.get(f"{REGENT}.{k}", 0) >= v * MICRO for k, v in need.items()):
+        won = 2
+    if won:
+        new_entry(kind="change", parameter=f"{REGENT}.won", change=won * MICRO, cause_type="lich", caused_by=None,
+                  actor=None, roll=None, land_turn=None)
+
+
+def lich_lines(regent, values):
+    lf = lich_file()
+    if regent:
+        bonus = min(lf["backup_bonus"]["max"], lf["backup_bonus"]["per_backup"] * backups(values))
+        return [x.format(bonus=bonus, hold=lf["win"]["hold_turns"]) for x in lf["lines_regent"]]
+    return list(lf["lines_country"])

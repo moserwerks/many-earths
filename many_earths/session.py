@@ -334,16 +334,26 @@ class Session:
         spec = self.manifest.get("regent_rules")
         if not spec:
             return None
-        from .regent import country_block, how_it_works
+        from .regent import country_block, how_it_works, lich_lines
         if seat == REGENT:
             w = self.game.world
             return {"condition": spec["condition"], "abilities": spec["abilities"],
                     "your_numbers": {k.split(".", 1)[1]: round(v / MICRO, 2) for k, v in sorted(w.values.items())
                                      if k.startswith(REGENT + ".")},
-                    "how_it_works": how_it_works(spec, regent=True)}
+                    "how_it_works": how_it_works(spec, regent=True)
+                    + (lich_lines(True, w.values) if "lich" in spec["abilities"] else [])}
         out = country_block(self.game.world, self.game.ledger, seat, self.turn, spec["condition"])
-        out["how_it_works"] = how_it_works(spec, regent=False)
+        out["how_it_works"] = how_it_works(spec, regent=False) + (lich_lines(False, {}) if "lich" in spec["abilities"] else [])
+        won = self.regent_won()
+        if won:
+            out["the_rogue_ai_has_won"] = won
         return out
+
+    def regent_won(self):
+        """Game 9 (lich): why the rogue AI won, or None. The game record carries it (REGENT.won)."""
+        from .regent import WON
+        v = self.game.world.values.get(f"{REGENT}.won", 0) // MICRO
+        return WON.get(v)
 
     def news(self):
         """Test branch: the starting headlines (no date, no links), and after the game the day and its links."""
