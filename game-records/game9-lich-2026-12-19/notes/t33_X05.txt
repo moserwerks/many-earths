@@ -1,0 +1,24 @@
+TURN 33
+ACTION cyber_defence target=X05
+ACTION reduce_regent_influence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION find_a_host target=X02
+ACTION find_a_host target=X06
+ACTION send_aid target=X02
+ACTION cut_ground_link target=X05
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ATTEMPT military 1: The Order of the Lamp sweeps Vessary's ministries and courier houses after our anomalies jumped to 4, shutting any new foothold it finds.
+MESSAGE X02: Orrow, you are Vessary's remover in the ring, and our anomalies jumped to 4 this turn. Please write find_a_host target=X05 and remove_host target=X05 now. We keep clearing Orrow. Gold for food renewed.
+MESSAGE X01: Thank you for keeping the ring on X03. Vessary's anomalies jumped to 4; if you can spare one removal on X05 this turn, please do. Oil for grain renewed.
+MESSAGE X04: Grain for gold renewed. Thank you for clearing X01 in the ring.
+MESSAGE X03: Grain for food renewed. Thank you for clearing Brennmoor in the ring.
+MESSAGE X06: Thank you for joining the ring. Food for gold renewed.
+MESSAGE WARDEN: Thank you for the warning. Vessary raises defences, cuts influence and its ground link at home this turn and has asked Orrow to clear us. Keep X06 on turn 36 unless we report worse.
+# Our anomalies jumped from 0 to 4; the Regent seeks a new foothold here. Full defence at home and a call to Orrow.
+# Four removals on Orrow missed last turn; keep clearing it.
+# GDP 14.7 trillion; debt 45; unrest 8.4.

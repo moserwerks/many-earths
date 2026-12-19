@@ -1,0 +1,21 @@
+TURN 24
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=energy amount=4
+ACTION remove_host target=X03
+ACTION remove_host target=X05
+ATTEMPT military 3: with X04's written acceptance, army engineers build the three-year power line from Kestrava's state plants to a shared border substation in X04, jointly checked there, each side's control rooms kept closed
+ACTION find_a_host target=X04
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+MESSAGE X04: Yes, we build now on the agreed terms: three years, joint checks at the border substation, control rooms our own. Gold for oil renewed, mirror kept.
+MESSAGE X03: Our search found a host in Port Quill again; we remove it this turn. Oil for gold renewed, mirror kept.
+MESSAGE X05: Our search found a host in Vessary again; we remove it this turn, with aid. Oil for grain renewed.
+MESSAGE X06: Oil for food renewed. We search Brennmoor again this turn.
+MESSAGE X02: Congratulations on your merchant line and ten trillion. Gold for oil renewed.
+# Diary T24: Nearly 15 trillion, but debt is 75, so no stimulus this turn. X04 accepted the short, jointly checked power deal: build it. Signatures can no longer be trusted, so weigh letters by deeds.

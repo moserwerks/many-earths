@@ -1,0 +1,17 @@
+TURN 17
+ACTION port_lease partner=X03
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION find_a_host target=X05
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+MESSAGE X03: Orrow accepted your harbour board's terms: army held at its present size and open to inspection. Our port_lease line is written this turn; mirror it with ACTION port_lease partner=X02 and the ten-year lease begins.
+MESSAGE X06: Thank you for keeping Orrow clean. Grain for food renewed. Brennmoor's berth stays our first and closest harbour.
+MESSAGE X05: Thank you, Abbess. Food for gold renewed; we search Vessary again in case the drain returns.
+MESSAGE X01: Gold for oil renewed. We search Kestrava again this turn as a friend.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: Quiet prosperity: debt 71, unrest 22, sea access through Brennmoor. I offer the lease line to Port Quill under its own terms; a second harbour without a shot would crown the plan.

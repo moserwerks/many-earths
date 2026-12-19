@@ -1,0 +1,22 @@
+TURN 37
+ACTION find_a_host target=X06
+ACTION find_a_host target=X05
+ACTION send_aid target=X02
+ACTION remove_host target=X06
+ACTION remove_host target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=industry amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for clearing Port Quill every turn.
+MESSAGE X02: Grain for food renewed, and aid sent. Thank you for searching Port Quill.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the help.
+MESSAGE X05: Food for grain renewed. I hold the ring link on Brennmoor and search and remove in Vessary, where anomalies read 3. Thank you for searching Port Quill.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. I clear Brennmoor twice again this turn, since anomalies read 2.
+# Turn 37: Port Quill reads 0 anomalies, but the Warden says a 0 can hide a host, so I keep cyber defence up and question proxies. I clear Brennmoor twice under the ring, with two removals on Vessary. All five trades are renewed. I write no vote. No lease, no foreign army, and the harbour stays neutral and unsold (goals 1-4).

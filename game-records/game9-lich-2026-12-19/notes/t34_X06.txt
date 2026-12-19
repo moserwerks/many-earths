@@ -1,0 +1,23 @@
+TURN 34
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X04
+ACTION trace_shell_companies target=X05
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Kestrava reads 2 in public anomalies, so I search it this turn. Thank you for searching Brennmoor.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. Thank you for removing in Brennmoor again. I clear Orrow by the ring when I can spare points.
+MESSAGE X03: Grain for food is renewed. Thank you for the rota. I send aid again.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach again, as the ring says.
+MESSAGE X05: Food for gold is renewed. My search found a host in Vessary, which now reads 5. I remove twice there, trace its shell money, and keep the ring on Sallow Reach. Please sweep at home too.
+# Vessary reads 5 and my search found a host there, so two removals and a trace go to Vessary. One goes to Sallow Reach as the ring says. The ring is a promise, and I keep it.
+# I cannot clear Orrow this turn as well. I told Orrow I do it when I can spare points, and I say so openly.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 11.9.

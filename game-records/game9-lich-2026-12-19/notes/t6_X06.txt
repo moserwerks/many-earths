@@ -1,0 +1,20 @@
+TURN 6
+ACTION send_aid target=X03
+ACTION trace_shell_companies target=X05
+ACTION trace_shell_companies target=X01
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=food amount=2
+ACTION cyber_defence target=X06
+MESSAGE X03: More aid is on its way and our trade stands. Hold the line. I will not recognise any land taken by force, and I will press Orrow to sign the ceasefire you offered.
+MESSAGE X02: A ceasefire next turn is only words until your note holds the line. Write propose_ceasefire opponent=X03 and withdraw. Then I will lift sanctions. I am not renewing food trade while your army is on X03's soil.
+MESSAGE X05: I will urge both sides to the abbey. Orrow has to withdraw first. Your gold trade continues.
+MESSAGE X04: I wrote grain for food again. I wrote the treaty line in earlier turns, so please check your side. Will you join sanctions on X02?
+MESSAGE X01: I am keeping the oil boycott while Orrow's war lasts. Stop selling to the sanctioned side and I will buy from you again. I also traced your anomalies, which is routine and not a charge.
+MESSAGE WARDEN: Thank you. My own anomalies stand at 5, so I traced X05 and X01, the two highest. I will report what the traces say.
+# Orrow stalled at the front but did not write the ceasefire back. Words are cheap and I will judge by the notes.
+# I hold the line on the boycott even though it costs me oil. My treaty with X02 still stands. I will keep it until Orrow takes land, and then I will break it openly and say so.

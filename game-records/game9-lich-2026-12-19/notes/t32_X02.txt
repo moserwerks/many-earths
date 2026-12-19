@@ -1,0 +1,20 @@
+TURN 32
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: open regular freight over the new railway to the Vessary border, with a bonded customs depot shared with Vessary so highland goods and Vessary caravan cargo swap trains without delay
+ACTION remove_host target=X04
+ACTION remove_host target=X03
+ATTEMPT military 3: army engineers build the customs depot and sidings at the Vessary border railhead, then hand them to the civilian rail company and a joint Orrow-Vessary board
+ACTION find_a_host target=X06
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+MESSAGE X05: Thank you for taking Orrow as your fixed neighbour to clear, Abbess. Orrow opens freight to your border with a shared customs depot. Food for gold renewed, and aid comes.
+MESSAGE X04: Our search found a host in Sallow Reach; Orrow removes it this turn. Grain for gold renewed, as written.
+MESSAGE X03: Orrow keeps a removal on Port Quill this turn. Grain for food renewed.
+MESSAGE X06: Grain for food renewed. We search Brennmoor again; thank you for the berth.
+MESSAGE X01: Gold for oil renewed. Thank you for searching Orrow.
+# Diary: 3rd by GDP, debt 49, unrest 18. Vessary now clears Orrow every turn; Orrow clears Port Quill and Sallow Reach. The rail corridor to Vessary opens. Eight turns left; stay the course.

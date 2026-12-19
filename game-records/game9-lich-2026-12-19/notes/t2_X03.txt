@@ -1,0 +1,17 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X06
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=industry amount=3
+ACTION build_infrastructure type=farms location=L2
+MESSAGE X01: Accepted: I wrote gives=gold gets=oil, mirroring your open offer. Port Quill stays open to Kestrava's ships at fair fees.
+MESSAGE X02: Accepted your grain-for-food deal and the treaty. No port_lease: the harbour is not for lease, but your goods ship through it at fair fees.
+MESSAGE X04: Accepted your food-for-gold offer. Write the same lines again if you want it renewed.
+MESSAGE X06: Please write propose_treaty partner=X03 this turn. I mirror it, and I am also writing food-for-grain with you again.
+MESSAGE X05: Thanks for the offer of a neutral table. Port Quill will use it if talks are ever needed, and we remain open to Vessary's trade.
+# Turn 2: Accepted the open trade offers and X02's treaty. Declined the port lease, since the harbour stays ours (goals 1 and 4). Funded energy, food and industry for growth. Watching Orrow's reservist call-up.

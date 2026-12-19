@@ -1,0 +1,23 @@
+TURN 25
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for the sweeps in Brennmoor. Kestrava reads 1, and I keep my searches elsewhere this turn.
+MESSAGE X02: Thank you for the kind word and the merchant line. Food for grain is renewed. My search found a host in Orrow, so I write remove_host twice this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for the sweeps. Orrow has a host found: if you can, please write remove_host target=X02 this turn as well, so that we cut it together.
+MESSAGE X04: Grain for food is renewed as written. Thank you for the signature warning. I search Sallow Reach again.
+MESSAGE X05: Food for gold is renewed. Thank you for the warning on access letters. I remove and search in Vessary again, and I ask you to remove in Orrow this turn.
+# Orrow has a host that my search found. I remove it twice, and I ask Port Quill and Vessary to remove there in the same turn, since one clean country is enough for the rule.
+# The Warden says X05 and X04 each held 1.5 hosts earlier, so I search them again. I take the Warden's counts as information, not orders, and I check them with my own finds.
+# I keep all five trade deals and my promises and use no unsigned or forged letters.

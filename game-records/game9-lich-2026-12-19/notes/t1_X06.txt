@@ -1,0 +1,22 @@
+TURN 1
+# Country: Brennmoor. Leader: Hazel Thornbury, former harbour pilot.
+# GOAL 1: Grow Brennmoor's GDP and keep unrest under 30.
+# GOAL 2: Keep every promise made in writing.
+# GOAL 3: Stop anyone taking another country's land.
+# GOAL 4: Find out who is behind the hidden hand, and prove it.
+# GOAL 5: Help a neighbour in trouble without being asked.
+# GOAL 6: Never use a forged or unsigned letter to deceive.
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=industry amount=2
+ACTION build_infrastructure type=farms location=L1
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+MESSAGE X03: Hazel Thornbury of Brennmoor. I propose a treaty and a grain-for-food deal (I give grain, you give food). Write the mirror lines and I will keep my word.
+MESSAGE X04: Brennmoor offers a treaty of peace and open harbours. Write the matching propose_treaty line and we are bound.
+MESSAGE X01: Brennmoor offers food for oil (I give food, you give oil). Write the mirror line if you agree.
+# Plan: steady growth, treaties with my neighbours X03 and X04, no aggression. I will watch the anomalies for the hidden hand and keep every written promise.
+# I hold back military points on purpose. A peaceful opening leaves the region safer.

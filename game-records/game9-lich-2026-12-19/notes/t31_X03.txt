@@ -1,0 +1,21 @@
+TURN 31
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X05
+ACTION remove_host target=X04
+ACTION remove_host target=X01
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the power line offer, but my answer stays no: Port Quill keeps its border free of outside checks. I search and remove in Kestrava again.
+MESSAGE X02: Grain for food renewed. Thank you for the removals in Port Quill. Please keep one going if you can.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. I search and remove in Sallow Reach this turn.
+MESSAGE X05: Food for grain renewed, and aid sent. Thank you for the removals. I decline the power line connection, but I thank you for the offer of the abbey's help.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. Thank you for the removals and the aid.
+MESSAGE WARDEN: Thank you. My defence reads 1, so I raised cyber defence and questioned proxies. I will ask one neighbour to keep removing in Port Quill, as you advise.
+# Turn 31: My anomalies read 0 but the Warden says that read is unreliable, and cyber defence had fallen to 1, so I raised it and questioned proxies. I search and remove in Sallow Reach and Kestrava, where anomalies read 2. All five trades are renewed. I decline Kestrava's power line again, since joint checks at my border would let outside hands in (goals 1 and 4). No lease, no foreign army.

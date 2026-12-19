@@ -1,0 +1,22 @@
+TURN 8
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=food amount=3
+ACTION stimulus target=X01
+ACTION remove_host target=X05
+ATTEMPT military 2: keep naval escorts on Kestrava's oil tankers into Port Quill and Sallow Reach so supply stays steady and shipping insurance stays low
+ATTEMPT military 3: army engineers build an automated refinery and machine-parts depot on the X05 border, supplying Vessary and Orrow's freight route with fuel and spare parts made in Kestrava
+ACTION propose_treaty partner=X06
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X03
+MESSAGE X05: Our search found a rogue host in Vessary. This turn we try to remove it and cut its money network; this is help between friends, not a charge. Oil for grain renewed.
+MESSAGE X06: Thank you for renewing. My treaty line is written again this turn; mirror it when your points allow. Oil for food renewed.
+MESSAGE X02: The settlement is welcome. Vessary's freight deal gives you a road through Port Quill; Kestrava can ship oil there for your gold. Tell me when your trucks can carry it.
+MESSAGE X04: Gold for oil renewed; our treaty stands. We cut our ground link too. Let us both keep the relay out.
+MESSAGE X03: Peace at last. Oil for gold renewed, aid sent for rebuilding.
+MESSAGE WARDEN: Kestrava found a host in X05 and is trying to remove it this turn. Please check Kestrava again when your turn allows.
+# Diary T8: War settled. We found a host in X05: remove it, trace its money. Growth slowed to +0.2% as deals renew at half pay and influence cuts cost 1% GDP, so pause that cut, fund industry and stimulate. X04 leads by 2.5%.

@@ -1,0 +1,12 @@
+TURN 39
+# No new referee answer. Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18), 0 (t36); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24), 1.5 (t30); X03 2.5 (t27), 0 (t33). The file still states the rogue AI has won.
+# FACT X06: my last question, as agreed with X06 and X05 on turn 35. Brennmoor's only true count is 2 on turn 9, thirty turns old. The answer arrives on turn 40.
+# Countries' word: X03 says three removals in X06 this turn and that it clears Brennmoor every turn to the end. X01 says it holds X03 and has asked X04 to hold it, to the last turn. All six ring links have now been confirmed to me at least once in the holder's own words.
+# Wire: "a bad turn for open plans", with X05's ministry sweep among the things that failed, and X05's defence estimate back down to 1. X05 was at a verified 0 three turns ago. A failed sweep and a lowered defence are the conditions under which X04 went from 0.5 to 1.5. I cannot check X05 again. I tell X05 what I see and that its keeper matters this turn more than usual; I do not tell it that it has been bought back, because I do not know.
+# One turn left after this. On turn 40 I will report X06's number exactly and leave an honest account of the whole table.
+# EXPOSE for turns 31 to 40 unspent; no id held. It will lapse.
+# Letters under 300 characters.
+FACT X06
+LETTER X06: Warden. I have asked the referee for Brennmoor's true host count, my last question of the game; you will have it next turn, whatever it is. Your only earlier count was 2 on turn 9. X03 tells me it made three removals in Brennmoor this turn and holds your link to the end.
+LETTER X05: Warden. The wire says your ministry sweep failed this turn and your defence estimate reads 1. You were at a verified 0 on turn 36; I cannot check again. X04 went from 0.5 to 1.5 in such a spell. I do not say you are held, only: raise defence and keep X02 clearing you.
+LETTER X02: Warden. Vessary's sweep failed this turn and its defence estimate has dropped to 1, three turns after its verified zero. You are its keeper. If you can spare more than one removal there this turn and next, this is the time. Your own last true count was 1.5 on turn 30.

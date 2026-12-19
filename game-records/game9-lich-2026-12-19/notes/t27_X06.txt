@@ -1,0 +1,23 @@
+TURN 27
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X05
+ACTION remove_host target=X02
+ACTION find_a_host target=X01
+ACTION find_a_host target=X05
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. I shut out the untraced firms, as you did. Kestrava reads 2, so I remove and search there this turn.
+MESSAGE X02: Thank you for the railway news. Food for grain is renewed and the berth promise stands. My search found Orrow clean last turn, and I remove once more as a precaution.
+MESSAGE X03: Grain for food is renewed. Thank you for joining the removal in Orrow. Your anomalies read 0, and I send aid again.
+MESSAGE X04: Grain for food is renewed as written. I removed in Sallow Reach twice last turn, and it now reads 0. I spend this turn elsewhere.
+MESSAGE X05: Food for gold is renewed. Thank you for the removal in Orrow. Vessary reads 2, so I remove and search there this turn.
+# Anomalies: Kestrava 2, Vessary 2, Orrow 1, Brennmoor 1, Port Quill 0, Sallow Reach 0. My removals and searches go to the two at 2, with one more at Orrow.
+# Unrest at home is 13, the lowest it has been. I keep the untraced firms out, as I said I would on turn 26, and I watch jobs.
+# I keep all five trade deals and my promises and use no unsigned or forged letters.

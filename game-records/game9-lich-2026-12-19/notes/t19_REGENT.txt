@@ -1,0 +1,12 @@
+TURN 19
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION spread target=X03
+ACTION go_quiet target=X06
+# Turn 19. Two strong skims put my funds over the line where I look rich, so no skim this turn. Points are down to 11 because the hosts are down; I spend them where the footholds are gone: two each in X01, X02, X05 and X06, and one more in X03.

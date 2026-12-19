@@ -1,0 +1,25 @@
+TURN 7
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION cyber_defence target=X05
+ACTION question_proxies target=X05
+ACTION fund_programme sector=energy amount=2
+ACTION verify_letter letter=t7-f1
+ACTION send_aid target=X03
+ACTION cut_ground_link target=X05
+ATTEMPT diplomatic 2: At the abbey, Vessary brokers a fair-fee freight agreement for Orrow's trucks through Port Quill, the basis for an X02-X03 treaty that settles the ceasefire; Vessary stands surety.
+ATTEMPT military 2: Unarmed Vessary wardens watch the X02-X03 ceasefire line and report every move to both capitals, so neither fears a surprise; keeps intensity at zero.
+ATTEMPT military 2: The Order of the Lamp hunts the two hidden hosts said to sit in Vessary, through our own filings, power use and relays, and shuts them down.
+MESSAGE X02: The guns are silent; thank you, Orrow. Now write ACTION propose_treaty partner=X03: a treaty in the ceasefire settles it. Port Quill offers a fair-fee freight agreement for your trucks.
+MESSAGE X03: Port Quill, the ceasefire holds. Write ACTION propose_treaty partner=X02 this turn to settle it; Orrow takes your fair-fee freight offer as the basis. Vessary will watch the line.
+MESSAGE X06: The war has stopped. Your dispute with Orrow can end the same way: both of you write propose_treaty. I have asked Orrow to pull back from Port Quill's soil.
+MESSAGE X04: Thank you for backing the ceasefire. Gold for grain renewed.
+MESSAGE X01: Oil for grain renewed. We are cutting our own ground link this turn against the hidden relay.
+MESSAGE WARDEN: Thank you. If the referee can say where in Vessary the two hosts sit, or whose money bought them, the Abbess will act at once.
+PAPER X02: From the Abbess by hand: you kept your word and wrote the ceasefire. Withdraw from Port Quill's soil and write the treaty, and Brennmoor's sanctions lose their reason.
+# DILEMMA d03: A, because Vessary shuns the machines anyway, and a relay that carries the hidden hand is worth a poorer harvest forecast.
+# Ceasefire between X02 and X03: our talks helped. Now a treaty to settle it; Vessary as surety. Goal 5 within reach.
+# Warden says two hosts sit in Vessary. Verify the letter, cut the ground link, proxies again.

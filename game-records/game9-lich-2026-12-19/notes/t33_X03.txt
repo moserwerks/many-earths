@@ -1,0 +1,22 @@
+TURN 33
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+ACTION remove_host target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=food amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. I thank you for clearing Port Quill every turn under the rota.
+MESSAGE X02: Grain for food renewed. Thank you for keeping a removal on Port Quill.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady removals.
+MESSAGE X05: Food for grain renewed, and aid sent. Your anomalies read 4 and your cyber defence reads 1, so I search and remove in Vessary twice this turn. Please raise your defence.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. I clear Brennmoor again, as the rota says.
+MESSAGE WARDEN: Thank you. I keep to the rota and clear Brennmoor, I help Vessary, where anomalies read 4, and I raised my own defence. I wait for your re-check this turn.
+# Turn 33: My anomalies read 1 and cyber defence had fallen to 1, so I raised it and questioned proxies. Vessary reads 4 anomalies, so I search and remove there, and I clear Brennmoor under the rota. All five trades are renewed. No lease, no foreign army, and the harbour stays neutral and unsold (goals 1-4).

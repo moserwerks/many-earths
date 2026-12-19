@@ -1,0 +1,21 @@
+TURN 27
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=health amount=2
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X01
+ACTION find_a_host target=X05
+ACTION trace_a_change target=X01
+ACTION remove_host target=X01
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Glad the line switched on.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold.
+MESSAGE X05: Accepted your extra line; I write ACTION trade_deal partner=X05 gives=food gets=gold. Standing gold for grain too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Thanks for the removals here.
+# Turn 27: third at 12.02T, debt 57.2, anomalies 0. Renewed five trades plus X05's extra line, funded health, held defence. Searched X01 and X05, removed in X01, X05, X06.

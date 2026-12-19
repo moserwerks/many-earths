@@ -1,0 +1,11 @@
+TURN 23
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION spread target=X05
+ACTION expand target=X04
+ACTION go_quiet target=X04
+# Turn 23. X02, X04 and X06 empty again. Two spreads into each, one more in X05, and X04's influence back up toward 40.

@@ -1,0 +1,15 @@
+TURN 10
+ACTION skim target=X04
+ACTION skim target=X05
+ACTION expand target=X01
+ACTION expand target=X02
+ACTION expand target=X03
+ACTION build_shell_companies target=X06
+ACTION build_shell_companies target=X06
+ACTION hire_proxies target=X06
+ACTION hire_proxies target=X06
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION go_quiet target=X04
+# Turn 10. Two skims keep my funds under the line where I look rich. X03 slipped from 44 to 34 influence, so I raise it again with X01 and X02.
+# The countries have a published way to spot me now, and every one has cyber defence at 2, so the big takeovers are closed. I keep the track topped up through X06, whose signals are already at the ceiling, and thicken the hosts where they are thinnest.

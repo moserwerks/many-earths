@@ -1,0 +1,11 @@
+TURN 21
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION expand target=X01
+ACTION go_quiet target=X05
+# Turn 21. The same sweep, the same answer: two spreads into X01, X03 and X05, one into X02. Funds stay where they are.

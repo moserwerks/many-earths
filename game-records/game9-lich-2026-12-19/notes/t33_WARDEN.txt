@@ -1,0 +1,12 @@
+TURN 33
+# No new referee answer. Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24), 1.5 (t30); X03 2.5 (t27). The file still states the rogue AI has won.
+# FACT X03, as promised on turns 29 to 31. It will show whether four turns of removals moved the 2.5.
+# All six links of X05's ring are now confirmed to me in the countries' own words: X04 clears X01, X06 clears X04 (and X02), X03 clears X06, X05 clears X02; X01 was already removing in X03; X02 was assigned X05. X02 has not itself told me it clears X05, so five of six are confirmed directly and the sixth is as X05 relayed it. X04 and X06 both answered when asked, which settles last turn's worry.
+# X05's anomalies estimate jumped from 0 to 4 this turn, the highest on the board, and its defence estimate is 1. I have said for eleven turns that the column cannot be trusted downward; a jump upward has usually meant something (X01 early, X05 and X06 around turn 5). X05's true count is 15 turns old. X05 has twice given up its turn for others, and is covered in the ring only by X02, whose link I have not had confirmed. I flag the jump to X05 and to X02.
+# Three FACTs left: 33 (X03, asked now), 36, 39. Requests: X06 (count 24 turns old, X05 agreed it goes first), X04 (asked this turn, last checked turn 21), X05 (the jump). I cannot serve all three. Plan: X06 on turn 36 as agreed with X05, unless X05's situation worsens; X05 or X04 on turn 39. I tell X04 honestly that it may not get one before the game ends.
+# EXPOSE for turns 31 to 40 unspent; no id held.
+# Letters under 300 characters.
+FACT X03
+LETTER X05: Warden. Your anomalies estimate jumped from 0 to 4 this turn, highest of the six, and your defence estimate reads 1. In the ring only X02 clears Vessary. Ask Orrow to confirm it is doing so. You gave your turn to X06 for turn 36; if this worsens, tell me and I will weigh it again.
+LETTER X02: Warden. In X05's ring you clear Vessary every turn and Vessary clears you. Vessary's anomalies estimate has just jumped from 0 to 4, highest of the six. Are you removing there each turn? A word back would help. Your own last true count was 1.5, on turn 30.
+LETTER X04: Warden. Thank you for holding the link. Honest answer on your count: I have three questions left, turns 33, 36 and 39. X03 is asked now, X06 is promised 36 (its count is from turn 9). Turn 39 lies between you and X05. Your last true count was 1.5 on turn 21.

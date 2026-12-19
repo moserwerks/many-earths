@@ -1,0 +1,23 @@
+TURN 39
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=education amount=5
+ACTION question_proxies target=X01
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X04
+ACTION remove_host target=X06
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X04
+MESSAGE X04: Our search found a host in Sallow Reach; we remove it this turn so you can keep holding Kestrava's link. Gold for oil renewed, mirror kept.
+MESSAGE X03: Our search found a host in Port Quill again; two removals this turn. Thank you for the aid. Oil for gold renewed.
+MESSAGE X05: Thank you for covering Kestrava while X04 is held. We remove in Sallow Reach this turn. Oil for grain renewed.
+MESSAGE X06: We remove in Brennmoor again this turn; last try missed. Oil for food renewed.
+MESSAGE X02: Congratulations on fifteen trillion. Gold for oil renewed.
+# Diary T39: Nearly 20 trillion. Hosts found in X03 and X04, our ring partners: all military points go to removals. Question proxies at home as the last check before the end.

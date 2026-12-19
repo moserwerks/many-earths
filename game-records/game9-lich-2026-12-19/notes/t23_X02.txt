@@ -1,0 +1,19 @@
+TURN 23
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: relaunch Orrow's flagged merchant line on the new freight railway, with fixed sailing dates from the Brennmoor berth and bonded highland goods sold forward to Kestrava and Sallow Reach buyers
+ACTION remove_host target=X03
+ATTEMPT military 3: army engineers dam a highland river and string a power line to the factories and the new railway, lifting Orrow's weak energy sector, then hand it to a civilian utility
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+MESSAGE WARDEN: Understood: Orrow refuses any contractor that wants to stay out of audits. Systems stay shut and defended. A true host count for Orrow would be welcome.
+MESSAGE X03: Our search found a host in Port Quill; Orrow removes it this turn. Grain for food renewed, and aid comes.
+MESSAGE X06: Thank you for tracing shell money in Orrow. Grain for food renewed; our new railway sends more freight to your port.
+MESSAGE X05: Good advice, Abbess; any such contractor will be refused. Food for gold renewed.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: The army's railway landed and GDP jumped to 9.8 trillion; debt 60. The army builds, is paid, and stays loyal: a better use than war. Try the merchant line again and give Orrow power of its own.

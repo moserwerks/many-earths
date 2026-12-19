@@ -1,0 +1,19 @@
+TURN 10
+ACTION port_lease partner=X02
+ACTION reduce_regent_influence target=X06
+ACTION question_proxies target=X06
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION find_a_host target=X04
+ACTION trace_shell_companies target=X01
+ACTION send_aid target=X03
+MESSAGE X01: Thank you for searching Brennmoor. The Warden says I have 2 hosts, and I cannot remove a host in my own country, so please write remove_host target=X06 when your search finds one. I wrote our oil trade again.
+MESSAGE X03: You were right about my anomalies. The Warden says I have 2 hosts. Please write remove_host target=X06 if you can. Aid is on its way and I renewed grain for food.
+MESSAGE X04: I searched your country for a host this turn, because you suspect a system in your networks. Please search mine and write remove_host target=X06 if you find one.
+MESSAGE X02: I accept your berth. I wrote port_lease partner=X02, because Orrow kept its word. Please mirror it this turn. Any harm to Port Quill or any land taken ends it.
+MESSAGE X05: Thank you for the Abbess's letter. I accept it. I wrote the food-for-gold trade again. Please also help remove the host from Brennmoor.
+MESSAGE WARDEN: Thank you. You say 2 hosts sit in Brennmoor. I cannot remove them myself, so I asked my neighbours. If your tools reveal who placed them, please say so.
+# The Warden says 2 hosts sit in my country, and my own tools found nothing. I was fooled for many turns, which I hate to admit. I will ask neighbours to remove the hosts and I will keep trace work going.
+# I accept Orrow's berth because it kept its word on the ceasefire, the withdrawal and the settlement. I will cancel it if it takes land.

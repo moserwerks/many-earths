@@ -1,0 +1,21 @@
+TURN 16
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION sell_coin target=X04
+ACTION fund_programme sector=energy amount=2
+ACTION find_a_host target=X06
+ACTION find_a_host target=X03
+ACTION trace_a_change target=X01
+ACTION remove_host target=X06
+ACTION remove_host target=X03
+MESSAGE X01: Thanks for the removal in Sallow Reach. Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold
+MESSAGE X02: Thanks for removing the host here. Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. I search and remove in Port Quill again.
+MESSAGE X05: Thank you for the repeated removals. Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. I search and remove in Brennmoor this turn.
+MESSAGE WARDEN: Thank you for the 0.5 reading. I take it as a partly cut foothold, and three capitals are removing in my country this turn. I am selling some Vellcoin after the cryptographers' warning.
+# Turn 16: 2nd at 11.29T, X01 12.67T. Renewed five trades, held cyber defence at 2, sold 2 points of Vellcoin to bank gains ahead of the weakness warning, funded energy. Searched and removed in X06 and X03.

@@ -1,0 +1,24 @@
+TURN 23
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=food amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X02
+ACTION send_aid target=X04
+ACTION remove_host target=X03
+ACTION remove_host target=X04
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X04: The Warden's 1.5 count for you is heard: we search and remove in Sallow Reach this turn, with aid. Both trade lines offered again.
+MESSAGE X03: A host was found in Port Quill; we write remove_host on it now. Grain for food renewed; thank you for the aid.
+MESSAGE X02: Thank you for the aid, Orrow. Gold for food renewed; we search Orrow again.
+MESSAGE X06: Our search found Brennmoor clean last turn. Food for gold renewed; thank you for removing in Vessary.
+MESSAGE X01: Thank you for the removal tries here. Oil for grain renewed. Every capital refused the contractor: the region holds together.
+MESSAGE WARDEN: We refused the contractor too. Our anomalies read 1. When your next question is free, Vessary's count would be welcome.
+# All six refused the hidden contractor. Vessary passes 12 trillion; unrest 10, debt 51.
+# Hosts found in X03 and X04; we remove in both and search X04 and X02.
+# Keep the caravans, the trade and the sweeps; that is our whole policy now.

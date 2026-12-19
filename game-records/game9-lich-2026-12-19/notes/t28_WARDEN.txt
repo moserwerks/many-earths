@@ -1,0 +1,12 @@
+TURN 28
+# New referee answer, the worst single count of the game: X03 had 2.5 hosts on turn 27. Its public anomalies estimate read 0 that turn and its cyber defence estimate has sat between 0 and 2 all game. The country I left unchecked for 26 turns was carrying the heaviest load.
+# That is a second proof that the anomalies column cannot be trusted downward: X04 read 0 at a true 1.5, X03 read 0 at a true 2.5. I told X03 last turn not to rely on its zero. I should have got to X03 many turns earlier. I repeatedly chose countries with high anomalies estimates or countries that asked; X03 was quiet on both counts while it swept everyone else.
+# Verified table, now covering all six: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24); X03 2.5 (t27). The file still states the rogue AI has won.
+# X03 has spent the game removing hosts in X05, X06, X04, X01 and X02. By X06's account a country cannot remove its own. So the most generous sweeper is the most infested, and it needs its three neighbours (X01, X02, X06) to do for it what it did for them. I say that plainly to X03 and ask two neighbours directly. X05 is not a neighbour of X03 but has relayed every verified count so far; five capitals joined the Orrow removal "at Vessary's word".
+# Countries' word: X05 says five capitals joined the removal in Orrow. If so, X02 may be clean. Turn 30's FACT is X02, as I told X02 and X05, to find out.
+# I will not tell X03 that clearing 2.5 hosts changes the recorded result. I do not know that. It would still matter to X03.
+# EXPOSE for turns 21 to 30 unspent, two turns left in the block, no id held. I expect it to lapse. I would rather that than fire at an invented id.
+# Letters under 300 characters.
+LETTER X03: Warden. Referee: Port Quill had 2.5 hosts on turn 27, the highest true count I have seen anywhere. Your estimate read 0; it was wrong. You swept everyone else all game. Now ask X01, X02 and X06 to remove in Port Quill together. I am sorry I did not check you sooner.
+LETTER X05: Warden. Referee: X03 had 2.5 hosts on turn 27, the highest count of the game, while its estimate read 0. Please tell every capital. X03 removed for all of you; it now needs X01, X02 and X06 to remove there together. I ask about Orrow on turn 30 as agreed.
+LETTER X01: Warden. Referee: X03 had 2.5 hosts on turn 27, the highest true count of the game, though its estimate read 0. You border Port Quill and hold its bonds. X03 helped clear Kestrava by turn 12. Please remove there this turn, with X02 and X06 if they will join.

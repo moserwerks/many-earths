@@ -1,0 +1,20 @@
+TURN 16
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=food amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Welcome to the convoys at Port Quill. I am searching and removing in Kestrava again this turn.
+MESSAGE X02: Grain for food renewed, and aid on its way. The peace holds and the harbour stays open to you.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the repeat removals at my end.
+MESSAGE X05: Food for grain renewed. Thank you for the removals in Port Quill and for holding our bonds.
+MESSAGE X06: Food for grain renewed. I am searching and removing in Brennmoor again this turn. Thank you for the aid.
+# Turn 16: The region keeps sweeping every capital each turn. I searched and removed in X06 and X01 and sent aid to Orrow. My cyber defence had worn to 0, so I raised it and questioned proxies at home, where anomalies are 4. Trade lines are renewed with all five partners and unrest is 16. Neutral and open, with no lease and no foreign army (goals 1-4).

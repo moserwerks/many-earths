@@ -1,0 +1,24 @@
+TURN 40
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=industry amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for clearing Port Quill every turn to the end.
+MESSAGE X02: Grain for food renewed. Thirty turns of peace is a good record.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the help.
+MESSAGE X05: Food for grain renewed, and aid sent. Your anomalies still read 2, so I search and remove in Vessary again.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. Thank you for the aid and for the ring.
+MESSAGE WARDEN: Thank you. I keep my defences up to the last turn.
+VOTE: X05
+# VOTE: X05, because Vessary has read the highest public anomalies for the longest stretch (up to 5, and 2 to 4 over the last ten turns), with its cyber defence often at 1, which is where the Regent's footholds seem to hold longest. This is a guess from public signals, since the Warden's counts are only true for single turns.
+# Turn 40: I keep cyber defence up and question proxies at home, search and remove in Vessary and Brennmoor, and renew all five trades. No lease, no foreign army, and the harbour stayed neutral, free and unsold to the end (goals 1-4), with GDP up about 28 percent and unrest at 6.

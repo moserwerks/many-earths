@@ -1,0 +1,25 @@
+TURN 38
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION question_proxies target=X05
+ACTION find_a_host target=X02
+ACTION find_a_host target=X01
+ACTION send_aid target=X04
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+ATTEMPT military 2: The Order of the Lamp keeps its sweep of Vessary's ministries and courier houses going so the zero holds to the last turn; keeps anomalies falling.
+MESSAGE X02: Thank you, Orrow; your two removals each turn kept Vessary at zero. We keep clearing Orrow to the end. Gold for food renewed.
+MESSAGE X04: Our search found a host in Sallow Reach; we remove there this turn, with aid. Both lines written.
+MESSAGE X06: Thank you. Food for gold renewed. A host was found in Sallow Reach, your ring link; please clear it this turn.
+MESSAGE X03: Grain for food renewed. Thank you for holding Brennmoor and helping here.
+MESSAGE X01: Oil for grain renewed. X04, your remover, has a host of its own this turn; we search Kestrava to cover you.
+# Vessary holds at zero hosts so far; Orrow clears us, we clear Orrow.
+# A host found in Sallow Reach; we and X06 remove there.
+# GDP 15.6 trillion; debt 40.4; unrest 6.4. Two turns left.

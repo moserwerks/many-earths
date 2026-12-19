@@ -1,0 +1,20 @@
+TURN 14
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION cut_ground_link target=X02
+ATTEMPT military 2: Orrow's engineers restart the stalled berth works in Brennmoor with Brennmoor's own port crews hired and paid by Orrow, finishing the quay extension
+ACTION find_a_host target=X01
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X06: Thank you for the removal and the aid. Orrow's crews resume the berth works and will hire Brennmoor dockers at our cost. Grain for food renewed.
+MESSAGE X01: Gold for oil renewed. Orrow searches Kestrava this turn in return; thank you for searching us.
+MESSAGE X04: Grain for gold renewed. Orrow searches Sallow Reach for a host this turn as a friend.
+MESSAGE X03: Grain for food again, and aid as ever. The region is calmer than it has been in years.
+MESSAGE X05: Food for gold renewed. Thank you for searching Orrow; we keep our own defences up.
+# Diary: Steady turn. Sea access holds, debt 76 and falling, GDP up 7.6 percent since start. Orrow is now the calm, helpful neighbour, searching others for the Regent. Brennmoor's berth works go on, building its reliance on Orrow's money.

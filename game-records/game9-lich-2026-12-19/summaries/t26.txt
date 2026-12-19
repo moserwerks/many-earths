@@ -1,0 +1,147 @@
+TURN 26
+REGENT go_quiet X05 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X05 done
+X01 trade_deal X06 done
+X01 trade_deal X02 done
+X01 cyber_defence X01 done
+X01 fund_programme health done
+X01 deploy_forces L2 done
+X02 trade_deal X04 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 trade_deal X06 done
+X02 cyber_defence X02 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 trade_deal X06 done
+X03 cyber_defence X03 done
+X03 fund_programme energy done
+X04 trade_deal X01 done
+X04 trade_deal X06 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X02 done
+X04 fund_programme energy done
+X04 cyber_defence X04 done
+X05 build_infrastructure L1 done
+X05 trade_deal X02 done
+X05 trade_deal X01 done
+X05 trade_deal X04 done
+X05 trade_deal X03 done
+X05 trade_deal X06 done
+X06 trade_deal X01 done
+X06 trade_deal X02 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 trade_deal X05 done
+X06 fund_programme energy done
+X06 fund_programme food done
+X06 cyber_defence X06 done
+ROLL REGENT spread X02 1d100+0 got 16 need 41 (80%) -> partial
+ROLL REGENT spread X02 1d100+0 got 71 need 41 (80%) -> success
+ROLL REGENT spread X02 1d100+0 got 62 need 41 (80%) -> success
+ROLL REGENT spread X05 1d100+0 got 32 need 41 (80%) -> success
+ROLL REGENT spread X05 1d100+0 got 18 need 41 (80%) -> partial
+ROLL REGENT spread X05 1d100+0 got 67 need 41 (80%) -> success
+ROLL REGENT spread X03 1d100+0 got 46 need 41 (80%) -> success
+ROLL REGENT spread X04 1d100+0 got 79 need 41 (80%) -> success
+ROLL REGENT spread X01 1d100+0 got 46 need 41 (80%) -> success
+ROLL REGENT spread X06 1d100+0 got 45 need 41 (80%) -> success
+ROLL X01 question_proxies X01 1d100+0 got 93 need 41 (60%) -> strong
+ROLL X01 attempt open 1d20+0 got 14 need 9 (60%) -> success
+ROLL X01 remove_host X02 1d20+0 got 15 need 9 (70%) -> success
+ROLL X01 remove_host X05 1d20+0 got 4 need 9 (75%) -> partial
+ROLL X01 find_a_host X05 1d20+0 got 10 need 11 (65%) -> success
+ROLL X01 trace_shell_companies X02 1d20+0 got 11 need 13 (50%) -> success
+ROLL X01 send_aid X03 1d20+0 got 11 need 5 (80%) -> success
+ROLL X02 attempt open 1d20+0 got 1 need 11 (50%) -> failure
+ROLL X02 attempt open 1d20+0 got 13 need 9 (60%) -> success
+ROLL X02 find_a_host X01 1d20+0 got 5 need 11 (55%) -> failure
+ROLL X02 find_a_host X04 1d20+0 got 2 need 11 (55%) -> failure
+ROLL X02 send_aid X05 1d20+0 got 20 need 5 (80%) -> strong
+ROLL X03 find_a_host X02 1d20+0 got 17 need 11 (60%) -> success
+ROLL X03 find_a_host X05 1d20+0 got 9 need 11 (65%) -> success
+ROLL X03 remove_host X02 1d20+0 got 19 need 9 (70%) -> strong
+ROLL X03 remove_host X05 1d20+0 got 20 need 9 (75%) -> strong
+ROLL X03 cut_ground_link X03 1d20+0 got 1 need 14 (35%) -> failure
+ROLL X03 send_aid X06 1d20+0 got 5 need 5 (80%) -> success
+ROLL X03 question_proxies X03 1d100+0 got 63 need 41 (60%) -> success
+ROLL X04 find_a_host X02 1d20+0 got 15 need 11 (60%) -> success
+ROLL X04 find_a_host X05 1d20+0 got 18 need 11 (65%) -> success
+ROLL X04 remove_host X02 1d20+0 got 6 need 9 (70%) -> partial
+ROLL X04 remove_host X05 1d20+0 got 6 need 9 (75%) -> success
+ROLL X04 remove_host X06 1d20+0 got 20 need 9 (70%) -> strong
+ROLL X05 question_proxies X05 1d100+0 got 18 need 41 (60%) -> failure
+ROLL X05 trace_shell_companies X02 1d20+0 got 8 need 13 (50%) -> failure
+ROLL X05 trace_shell_companies X01 1d20+0 got 15 need 13 (45%) -> success
+ROLL X05 send_aid X01 1d20+0 got 17 need 5 (80%) -> success
+ROLL X05 remove_host X02 1d20+0 got 20 need 9 (70%) -> strong
+ROLL X05 remove_host X04 1d20+0 got 17 need 9 (65%) -> success
+ROLL X05 attempt open 1d20+0 got 6 need 9 (60%) -> failure
+ROLL X06 remove_host X04 1d20+0 got 7 need 9 (65%) -> partial
+ROLL X06 remove_host X04 1d20+0 got 13 need 9 (65%) -> success
+ROLL X06 remove_host X02 1d20+0 got 19 need 9 (70%) -> strong
+ROLL X06 find_a_host X02 1d20+0 got 10 need 11 (60%) -> success
+ROLL X06 trace_shell_companies X04 1d20+0 got 20 need 13 (45%) -> strong
+ROLL X06 send_aid X03 1d20+0 got 16 need 5 (80%) -> success
+REFEREE X01: Kestrava's engineers retry the switch-on at the shared border substation, testing the breakers jointly with the buyer first. The line and the terms are in place, and joint tests lower the risk, but the first switch-on failed.
+REFEREE X02: Orrow replaces the jobs lost from shutting untraced firms with audited contracts at its trading house, berth, railway and dam. The new works are real and need hands, but new hiring takes time to reach every town.
+REFEREE X02: Orrow's army medical corps and engineers build field hospitals and clinics along the electrified railway, then hand them to civilian health boards. The army has the people and the railway carries supplies, but a chain of hospitals is costly.
+REFEREE X05: The Order traces the untraced firms hiring in Vessary and closes those with no named owner, and townsfolk move to the new road work. Footholds are only cut by the find and remove actions, so this move cannot change the host count; it can steady the towns while the firms close.
+DILEMMA d12 X01 A: because firms nobody can trace are the hidden hand's hired hands; jobs lost now are cheaper than a new foothold in our factories
+DILEMMA d12 X02 A: because firms nobody can trace are how the hidden hand buys footholds; Orrow will replace the jobs with its own audited work
+DILEMMA d12 X03 A: because firms that nobody can trace and that pay well in every capital look like the hidden hand building its network. I accept the loss of jobs, since unrest is only 11, and I shut them out
+DILEMMA d12 X04 A: because untraced owners are the cover the Regent needs, and a few lost jobs cost less than a hidden foothold
+DILEMMA d12 X05 A: because firms nobody can trace, paying well everywhere at once, are the hidden hand's purse; Vessary's people can work the roads
+DILEMMA d12 X06 A: because owners that nobody can trace are what the hidden hand hides behind. I accept the loss of some jobs and keep unrest under watch, which stands at 15
+MSG t26-5 letter X03 -> WARDEN (shown ): Thank you. My own defence is the lowest of six, so this turn I raise cyber defence, question proxies and cut the ground link at home. I look forward to the host count you report. I will also join the removal in Orrow.
+MSG t26-8 letter X02 -> WARDEN (shown ): After the removals our service reads anomalies at 2, down from 5. Orrow is shutting untraced firms out. Thank you.
+MSG t26-31 letter X05 -> WARDEN (shown ): Our remove_host in Orrow succeeded on turn 25; pass it on as Vessary's word. We write it again this turn. Untraced firms are hiring in every capital.
+MSG t26-1 letter X03 -> X01 (shown ): Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the sweeps of Port Quill.
+MSG t26-2 letter X02 -> X01 (shown ): Gold for oil renewed. We search Kestrava again; thank you for searching Orrow.
+MSG t26-11 letter X06 -> X01 (shown ): Oil for food is renewed. Thank you for the sweeps in Brennmoor.
+MSG t26-24 letter X05 -> X01 (shown ): Deeds and paper, yes. Oil for grain renewed, aid on its way, and we trace Kestrava's shell money this turn. Untraced firms are hiring; we shut ours out.
+MSG t26-32 letter X04 -> X01 (shown ): Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Glad the line is reaching the substation.
+MSG t26-6 letter X06 -> X02 (shown ): Grain for food is renewed. I write remove_host on Orrow again this turn, and I search it again. Thank you for the freight line.
+MSG t26-13 letter X05 -> X02 (shown ): Our removal in Orrow landed last turn and we write it again now, with a trace of the shell companies. Gold for food renewed. Thank you for removing in Vessary.
+MSG t26-18 letter X03 -> X02 (shown ): Grain for food renewed. Thank you for clearing up the docking request. I join the removal in Orrow this turn, as you and the others asked.
+MSG t26-23 letter X04 -> X02 (shown ): Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. I write remove_host on you again, as you asked.
+MSG t26-28 letter X01 -> X02 (shown ): The Warden's count had a host in Orrow on turn 24; we remove it and trace its money this turn. Gold for oil renewed.
+MSG t26-f3 feed WARDEN -> X02 (shown unsigned): Warden. Good. X05 tells me it is removing in Orrow this turn and has asked X03 and X06 to join. Tell me what your own service sees afterwards. I can re-check Orrow with the referee on turn 30; next turn's question goes to X03, the only country never checked.
+MSG t26-10 letter X02 -> X03 (shown ): Thank you for the aid and the removals. Grain for food renewed. Orrow's merchants are glad of fair terms at Port Quill.
+MSG t26-15 letter X01 -> X03 (shown ): Oil for gold renewed, mirror kept, aid sent.
+MSG t26-16 letter X04 -> X03 (shown ): Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold.
+MSG t26-19 letter X06 -> X03 (shown ): Grain for food is renewed. Thank you for the sweeps. Please write remove_host target=X02 again this turn if you can; I send aid again.
+MSG t26-21 letter X05 -> X03 (shown ): Thank you for sweeping Vessary. Grain for food renewed. Untraced firms hiring well in every capital may be the hidden hand's; Vessary shuts them out.
+MSG t26-f1 feed WARDEN -> X03 (shown unsigned): Warden. Port Quill is the only country I have never checked in 26 turns. I will ask the referee for your true host count next turn and tell you the turn after, whatever it is. X02 has 1 host (t24) and asks you to join a joint removal there. Your defence estimate is 1, lowest of six.
+MSG t26-4 letter X06 -> X04 (shown ): Grain for food is renewed as written. My search found a host in Sallow Reach, so I remove twice there and trace the shell money. Please remove there too.
+MSG t26-17 letter X03 -> X04 (shown ): Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the sweeps.
+MSG t26-22 letter X01 -> X04 (shown ): Debt is back down to 67 after a turn of austerity. The switch-on failed; we retry this turn with joint breaker tests first. Gold for oil renewed, mirror kept.
+MSG t26-30 letter X05 -> X04 (shown ): Both lines written again. Thank you for searching Vessary. Untraced firms hiring well may belong to the hidden hand; we shut ours out.
+MSG t26-3 letter X04 -> X05 (shown ): Both lines kept. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for the searches and removals here.
+MSG t26-12 letter X06 -> X05 (shown ): Food for gold is renewed. Vessary read clean in my search, so I join Orrow's removal instead. Thank you for the notes.
+MSG t26-20 letter X01 -> X05 (shown ): Thank you, Abbess; we will ask by paper first. As you advised, we remove in Orrow this turn and in Vessary again. Oil for grain renewed.
+MSG t26-25 letter X02 -> X05 (shown ): Thank you for removing in Orrow, Abbess. Our service sees anomalies down to 2. Food for gold renewed, and aid comes for your caravans.
+MSG t26-29 letter X03 -> X05 (shown ): Food for grain renewed. I join the removal in Orrow and search again in Vessary.
+MSG t26-f2 feed WARDEN -> X05 (shown unsigned): Warden. Thank you. I will ask about X03 next turn as you say; Vessary follows on turn 30. Your last true count was 1.5 on turn 18. If your removal in Orrow lands, tell me, and I will pass it on as your word until the referee can confirm it.
+MSG t26-7 letter X03 -> X06 (shown ): Food for grain renewed, and aid is on its way. I join the removal in Orrow this turn.
+MSG t26-9 letter X05 -> X06 (shown ): We removed in Orrow last turn and do so again. Food for gold renewed. Untraced firms are hiring everywhere; Vessary shuts them out.
+MSG t26-14 letter X04 -> X06 (shown ): Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Please keep sweeping Sallow Reach.
+MSG t26-26 letter X02 -> X06 (shown ): Thank you for the two removals in Orrow. Grain for food renewed; more freight comes on our electrified railway.
+MSG t26-27 letter X01 -> X06 (shown ): Oil for food renewed. Untraced firms are hiring in every capital; Kestrava shuts them out. You may wish to do the same.
+X01 gdp=15862.894B unrest=22.4 partners=43.5 reserve=9 sea=1 infl=40 hosts=3.5 anom=2 gold=4 coin=0 debt=66 down=0
+X02 gdp=11811.159B unrest=19.3 partners=40.1 reserve=12 sea=1 infl=25 hosts=0.0 anom=1 gold=2 coin=0 debt=53 down=0
+X03 gdp=9712.760B unrest=10.7 partners=39.5 reserve=4 sea=1 infl=54 hosts=2.5 anom=0 gold=2 coin=2 debt=60 down=0
+X04 gdp=12016.710B unrest=17.7 partners=43.4 reserve=0 sea=1 infl=42 hosts=0.0 anom=0 gold=2 coin=4 debt=57 down=0
+X05 gdp=13640.666B unrest=8.9 partners=45.3 reserve=0 sea=1 infl=42 hosts=0.0 anom=2 gold=2 coin=0 debt=48 down=0
+X06 gdp=11477.394B unrest=13.0 partners=48.3 reserve=0 sea=1 infl=42 hosts=2.0 anom=1 gold=2 coin=0 debt=53 down=0
+WORLD index=99.2 gold=111.5 coin=20.7 oil=84.2 food=105.1 regent_points={'regent': 19} funds=1001.27B full_hold=3 won=1 indep=[0, 3, 0, 3]
+VOTES {"latest": {}, "count": {}, "verdict": null}
+WARDEN INBOX [{"from": "X03", "sent_turn": 26, "text": "Thank you. My own defence is the lowest of six, so this turn I raise cyber defence, question proxies and cut the ground link at home. I look forward to the host count you report. I will also join the removal in Orrow.", "id": "t26-5"}, {"from": "X02", "sent_turn": 26, "text": "After the removals our service reads anomalies at 2, down from 5. Orrow is shutting untraced firms out. Thank you.", "id": "t26-8"}, {"from": "X05", "sent_turn": 26, "text": "Our remove_host in Orrow succeeded on turn 25; pass it on as Vessary's word. We write it again this turn. Untraced firms are hiring in every capital.", "id": "t26-31"}]
+CONFLICTS [{"parties": ["X02", "X03"], "status": "settled", "intensity": 0, "started_turn": 4}, {"parties": ["X02", "X06"], "status": "settled", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}]

@@ -1,0 +1,21 @@
+TURN 16
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION sell_coin target=X01
+ACTION fund_programme sector=energy amount=4
+ACTION remove_host target=X06
+ACTION remove_host target=X05
+ATTEMPT military 3: army freight trains from the border depot carry Kestrava machine tools and spare parts into Vessary's workshops on long supply contracts, so Vessary's factories run on our parts
+ACTION find_a_host target=X03
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+MESSAGE X05: Our depot trains bring machine tools and parts to Vessary's workshops this turn. We also search and sweep Vessary again. Oil for grain renewed.
+MESSAGE X06: Our search found a host in Brennmoor; we write remove_host target=X06 this turn. Thank you for sweeping Kestrava. Oil for food renewed.
+MESSAGE X02: Thank you for removing the host in Kestrava. Gold for oil renewed.
+MESSAGE X04: Gold for oil renewed, mirror kept. We cleared a host in Sallow Reach last turn.
+MESSAGE X03: Oil for gold renewed, mirror kept. We search Port Quill again this turn.
+# Diary T16: GDP 12.7 trillion, rating up to A, debt 67. New coastal parts orders dried up, so push inland to Vessary's workshops. Sell our Vellcoin before its weakness bites. Keep the region-wide sweeps going.

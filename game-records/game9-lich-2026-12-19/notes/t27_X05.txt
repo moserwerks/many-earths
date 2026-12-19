@@ -1,0 +1,24 @@
+TURN 27
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+ACTION remove_host target=X01
+ACTION remove_host target=X03
+ATTEMPT military 3: Wardens run the tithe and trade caravans over the new roads at L1, with escorts, through our X04 berth to X01 and X02; the better road lifts GDP and partners and keeps unrest low.
+MESSAGE X02: Thank you for the aid, Orrow; your anomalies falling is good news. Gold for food renewed.
+MESSAGE X06: Thank you for joining the removal in Orrow, and for the clean reading on Vessary. Food for gold renewed.
+MESSAGE X01: Thank you for removing in Orrow and here. Oil for grain renewed; we remove in Kestrava again this turn as a friend.
+MESSAGE X03: Thank you for joining the removal in Orrow. Grain for food renewed, aid on its way; we remove in Port Quill again.
+MESSAGE X04: Both lines written again. We search Sallow Reach this turn.
+MESSAGE WARDEN: Five capitals joined the removal in Orrow at Vessary's word. Vessary's anomalies read 2. Your turn-30 count will tell us where we stand.
+# Every capital now acts on the abbey's word: the removal in Orrow was five strong. Goal 1 is as near as it gets.
+# All six shut out the untraced firms. Industry rose to 71; GDP 13.6 trillion; debt 48; unrest 9.
+# The new road should help the caravans.

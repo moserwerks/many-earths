@@ -1,0 +1,21 @@
+TURN 38
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=industry amount=3
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ATTEMPT military 3: army medical corps finish the valley farm clinics, staffing them with nurses trained in the new teaching hospitals, then hand them to the cooperatives
+ACTION find_a_host target=X05
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+MESSAGE X05: Abbess, Orrow keeps two removals and a search on Vessary again, to the end. Thank you for clearing Orrow. Food for gold renewed.
+MESSAGE X03: Thank you for the aid. Grain for food renewed, and aid comes back to Port Quill.
+MESSAGE X06: Thank you for clearing Orrow and keeping the berth promise. Grain for food renewed.
+MESSAGE X01: Congratulations on nineteen trillion. Gold for oil renewed.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: 14.86 trillion, debt 43, unrest 15. The forward contracts found no takers; I fund health and industry directly. Two turns left after this one.

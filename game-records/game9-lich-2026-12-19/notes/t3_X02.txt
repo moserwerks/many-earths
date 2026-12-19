@@ -1,0 +1,22 @@
+TURN 3
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION port_lease partner=X06
+ACTION port_lease partner=X04
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT military 2: Orrow's border police publicise evidence that X03 customs officers are gouging and stalling Orrow trucks at the frontier, building a public grievance case that X03 strangles our trade (no one harmed)
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X05
+MESSAGE X06: The drills are routine readiness, nothing more; Orrow seeks calm. Write ACTION port_lease partner=X02 and ACTION propose_treaty partner=X02 this turn and Orrow's army becomes your guarantee, not your worry. Fair fees, paid on time.
+MESSAGE X04: Vessary leases a berth from you; Orrow will pay better. Write ACTION port_lease partner=X02 this turn. Our goods, your fees, every turn.
+MESSAGE X03: Orrow notes your answer. We had hoped a treaty partner would treat our trade as more than a toll. We will remember who stood with us.
+MESSAGE X05: Accepted your food-for-gold line and aid goes to you again. Congratulations on your berth. The drills are routine; your abbey's offer is kind.
+# Diary: X03 refused the lease outright after taking our treaty. An insult. X06 stalls. X05 got a berth from X04 first.
+# One more round of fair offers to X06 and X04. Reserve to 13. If X03 still chokes our road, I build the grievance case, then strike X03 for coastal land.

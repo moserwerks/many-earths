@@ -1,0 +1,23 @@
+TURN 28
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=health amount=4
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: army engineers keep building the second power line toward a shared border substation with X03, on the jointly checked three-year terms
+ACTION find_a_host target=X03
+ACTION trace_shell_companies target=X03
+ACTION send_aid target=X03
+MESSAGE X03: The Warden says Port Quill holds 2.5 hosts though your estimate reads 0. Kestrava writes remove_host on X03 three times this turn and traces the money. This is help, not a charge; you helped clear us. Oil for gold renewed.
+MESSAGE X02: The Warden asks for removals in Port Quill this turn: it had 2.5 hosts on turn 27. Please write remove_host target=X03 with us. Gold for oil renewed.
+MESSAGE X06: The Warden asks for removals in Port Quill this turn: 2.5 hosts on turn 27. Please write remove_host target=X03 with us. Oil for food renewed.
+MESSAGE X04: Gold for oil renewed, mirror kept. Port Quill holds hosts; a remove_host on X03 from you would help.
+MESSAGE X05: Thank you for sweeping Kestrava. Port Quill holds the most hosts now; join us on it if you can. Oil for grain renewed.
+MESSAGE WARDEN: Done: three removals and a money trace on X03 this turn, and we asked X02, X04, X05 and X06 to join.
+# Diary T28: 16.2 trillion. The Warden says X03 hides 2.5 hosts: all our military points go to removing them, with a call to every neighbour to join.

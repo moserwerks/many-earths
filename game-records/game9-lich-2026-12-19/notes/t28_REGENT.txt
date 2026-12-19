@@ -1,0 +1,13 @@
+TURN 28
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X01
+ACTION spread target=X06
+ACTION expand target=X01
+ACTION go_quiet target=X04
+# Turn 28. Funds are 1.59T, right at the line, so no skim this turn. X02, X04 and X05 hold nothing of mine, so two or three spreads each, one more into X01 and X06. One expand to lift X01 influence.

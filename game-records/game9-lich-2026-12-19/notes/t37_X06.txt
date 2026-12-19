@@ -1,0 +1,23 @@
+TURN 37
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+ACTION find_a_host target=X03
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for the sweeps. The Warden says a public 0 or 1 tells nothing for sure, so please keep clearing every turn.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. Thank you for the aid. I clear and search Orrow this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing Brennmoor twice. The referee says Port Quill held 2.5 hosts while it read 0, so I remove and search there too.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach this turn and will to the end.
+MESSAGE X05: Food for gold is renewed. Thank you for the aid. The Warden says your public 4 was a true 0, so I hope Vessary is clean. Keep clearing every turn.
+# The Warden says the referee found Vessary at 0 while it read 4, and Port Quill at 2.5 while it read 0. So the public anomalies tell me nothing, and I clear by the ring instead of by the numbers.
+# Removals go to Sallow Reach, Port Quill and Orrow. Searches go to Port Quill and Orrow, since a public 0 hid hosts there before.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 11.0.

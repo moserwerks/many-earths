@@ -1,0 +1,18 @@
+TURN 6
+ACTION propose_ceasefire opponent=X02
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=energy amount=4
+ACTION mobilise target=X03
+MESSAGE X02: Your army has stalled and the war is costing us both about four points of yield. I wrote propose_ceasefire opponent=X02. Mirror it and withdraw to the border, and Orrow's trade moves at normal fees with a Vessary observer present. I still will not lease the harbour, but I will sit down at the abbey for a fair-fee freight agreement.
+MESSAGE X05: Thank you, Abbess. I wrote the ceasefire line again. A lease is not possible, but I welcome the abbey talks and the observer, and a fair-fee freight agreement is open to discussion. Please carry that to Orrow.
+MESSAGE X06: Mirrored your treaty line. Thank you for the aid. We hold the line, and we want peace without ceding any land.
+MESSAGE X01: Thank you for the aid and the oil. I wrote the gold-for-oil line again.
+MESSAGE X04: Thank you for the support. I renewed food for gold.
+MESSAGE WARDEN: Thank you for the analysis. The three outside the fight are each up 11 to 13 percent while Orrow and I pay about 8 percent on our debt. Please watch who profits and tell me what you find.
+# Turn 6: Our lines held. Orrow did not mirror the ceasefire, so I proposed it again and added a freight-agreement offer, but still no lease (goals 1 and 4). I added another reserve point so we can counter-strike if Orrow keeps pushing. Yield is 7.6 and unrest is 28, so I am avoiding austerity and keeping cyber defence up because anomalies are now 2. Allies have sent aid.

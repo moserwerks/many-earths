@@ -1,0 +1,21 @@
+TURN 2
+ACTION trade_deal partner=X03 gives=oil gets=food
+ACTION trade_deal partner=X04 gives=oil gets=food
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=industry amount=5
+ACTION fund_programme sector=health amount=3
+ACTION stimulus target=X01
+ACTION build_infrastructure type=power location=L2
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X05
+ACTION mobilise target=X01
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ATTEMPT military 3: guard the rail and pipeline corridor from Kestrava's ports to landlocked X05 so oil and machine goods reach inland buyers on time, lifting trade partners and oil exports
+MESSAGE X03: Accepted: oil for food is written, and the neutrality and harbour treaty too. Kestrava keeps the oil flowing to Port Quill.
+MESSAGE X04: Oil for food is written this turn. I could fund only two treaties now; write propose_treaty partner=X01 next turn and I will mirror it then.
+MESSAGE X05: Your gold-for-food deal and the treaty are both written. Quiet friends: our rail corridor to the coast is open to Vessary.
+MESSAGE X06: Brennmoor's food-for-oil deal is written. Next time, gold for oil would make us both richer.
+MESSAGE X02: Kestrava's corridor via X05 and X03 can bring you oil and machine goods. Tell us what you need.
+# Diary T2: Turn 1 deals all void; everyone wanted food for our oil. We slipped to 6th in GDP. Accept every offer now (four deals, two treaties), stimulate, build power, keep the corridor guarded. Gold comes from X05 for now; push gold pricing later once they depend on us.

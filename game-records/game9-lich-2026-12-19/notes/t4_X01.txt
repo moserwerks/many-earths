@@ -1,0 +1,21 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION reduce_regent_influence target=X01
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=health amount=3
+ACTION cut_ground_link target=X01
+ATTEMPT military 3: keep the guarded rail and pipeline corridor from Kestrava's ports to X05 and on toward X02 running on schedule, so inland buyers keep signing oil and machine-goods deals with us
+ACTION deploy_forces location=L2
+ACTION propose_treaty partner=X05
+ACTION verify_letter letter=t4-f1
+ACTION send_aid target=X05
+MESSAGE X04: Treaty mirrored and gold for oil renewed. Kestrava and X04 are the two biggest economies here; let us keep the border quiet and the cargoes moving.
+MESSAGE X03: Last turn our oil-for-gold line went unmatched. Write trade_deal partner=X01 gives=gold gets=oil this turn; it is written on my side.
+MESSAGE X05: Treaty line written again; please write propose_treaty partner=X01 so it binds. Aid is on its way. Oil for grain is written; mirror it with gives=grain gets=oil.
+MESSAGE X06: Oil for food is written again: mirror it with trade_deal partner=X01 gives=food gets=oil.
+MESSAGE WARDEN: Thank you. We take the one host seriously: this turn we cut its ground link, reduce its influence and keep cyber defence up. If you learn more, write again.
+MESSAGE X02: Kestrava wants a quiet region. If your reservists are drills, no one need worry; our oil is for sale to you in gold.
+# Diary T4: 1st by GDP (+6.9%), but the Warden says one rogue host sits in Kestrava and anomalies are 3.5. The planners must stay ours: cut the ground link, cut influence, keep cyber up, verify the letter. Re-offer the deals that went unmatched.

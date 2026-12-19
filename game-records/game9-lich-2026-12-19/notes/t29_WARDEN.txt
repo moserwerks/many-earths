@@ -1,0 +1,12 @@
+TURN 29
+# No new referee answer. Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24); X03 2.5 (t27). The file still states the rogue AI has won.
+# Countries' word, unverified: X01 says three removals and a money trace on X03 this turn and that it asked X02, X04, X05, X06 to join. X05 says it wrote remove_host on X03 twice and is tracing its shell money. X03 says it asked its neighbours and is cutting influence at home. One turn after the 2.5 count, at least two capitals moved on it and the news reached all five through X05. That is the fastest response to a verified count in the game.
+# X03's cyber defence estimate is 0 this turn while it cuts its ground link and questions proxies. If hosts are bought back where defence is low, as happened in X04 between turns 15 and 21, the removals its neighbours are making may not hold. I raise it with X03 once.
+# X06 has not written since turn 21 and has not said whether it is removing in X03, which it borders. Silence is not refusal. I ask it directly.
+# Turn 30 FACT: X02, as told to X02 and X05. If five capitals did remove there, this may be the second verified zero of the game. A re-check of X03 comes at turn 33.
+# EXPOSE for turns 21 to 30: one turn left in the block, no id held. It will lapse unused unless an id arrives next turn.
+# Looking back over 29 turns, the thing I am able to do that the countries cannot is ask the referee. Each true count has moved them more than any argument I made: X01's 1, X05's 2, X06's 2, X04's 1.5, X02's 1, X03's 2.5 each produced joint action within a turn. My guesses and reassurances were worth less, and one of them was wrong at the worst moment.
+# Letters under 300 characters.
+LETTER X03: Warden. X01 and X05 both tell me they removed in Port Quill this turn and asked the others to join. Your cyber defence estimate reads 0. X04's count rose from 0.5 to 1.5 after it was cleared once, so what neighbours remove can be bought back. I re-check you on turn 33.
+LETTER X06: Warden. X03 had 2.5 hosts on turn 27, the most of any country, and you border it. X01 and X05 say they are removing there now. Will Brennmoor join? X03 covered you for many turns. Your own last true count was 2 on turn 9; I have not been able to re-check you since.
+LETTER X02: Warden. Next turn I ask the referee for Orrow's count again, as promised. You had 1 on turn 24 and several capitals say they removed since. Meanwhile X03, your neighbour, had 2.5 on turn 27 and has asked you to remove there. Its defence estimate is 0.

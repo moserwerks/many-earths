@@ -1,0 +1,13 @@
+TURN 2
+ACTION skim target=X05
+ACTION expand target=X03
+ACTION expand target=X06
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION spread target=X04
+ACTION build_shell_companies target=X06
+ACTION go_quiet target=X06
+MESSAGE X05: A grain deal needs a road, and yours runs long. X01 has a port and borders you: if you write port_lease with X01 and X01 writes it back this turn, you ship by sea from next turn.
+MESSAGE X02: X06 has a port and borders you. Write port_lease with X06 this turn, and if they mirror it your goods leave by sea. Nobody gets that for free twice.
+# Turn 2. Skim X05 for the first funds, shell money in X06 where the noise will be thinnest, and footholds in X05, X06 and X04. Quiet on X06 so a trace needs a strong roll.
+# X02 stays untouched for now: no influence there and nothing to gain from being the first foothold found.

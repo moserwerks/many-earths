@@ -1,0 +1,23 @@
+TURN 36
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ACTION find_a_host target=X04
+ACTION find_a_host target=X02
+ACTION send_aid target=X05
+MESSAGE X01: Oil for food is renewed. Kestrava reads 1 and Brennmoor reads 1. Thank you for the sweeps.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. I clear Orrow this turn, and I thank you for the host you found in Brennmoor.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing Brennmoor under the rota. The Warden says a 0 can hide a host, so please keep clearing every turn.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach twice this turn and search it.
+MESSAGE X05: Food for gold is renewed. I return to my ring link, Sallow Reach, as you ask, and I leave Vessary to Orrow. I send aid to Vessary again.
+# The Warden warns that a public 0 can hide hosts, as it did in Port Quill and Orrow. So my ring links stay, and I add Orrow.
+# Vessary still reads 4, but Orrow covers it this turn, as X05 asked. I go back to Sallow Reach and keep my ring promise.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 11.8.

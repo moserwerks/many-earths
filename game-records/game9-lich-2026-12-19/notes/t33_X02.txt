@@ -1,0 +1,21 @@
+TURN 33
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: finish opening the Vessary border freight link: the shared customs depot runs on Orrow's trading-house contracts, so mountain caravans and highland trains swap cargo in one day
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X05
+MESSAGE WARDEN: Yes. Orrow removes in Vessary twice this turn, searches there and traces its shell money, and removes in Brennmoor where we found a host. Thank you for the warning.
+MESSAGE X05: Abbess, your anomalies jumped to 4. Orrow removes twice in Vessary this turn, searches and traces the shell money, with aid. Thank you for clearing Orrow three times.
+MESSAGE X06: Our search found a host in Brennmoor again; Orrow removes it this turn. Thank you for clearing Orrow each turn. Grain for food renewed.
+MESSAGE X03: Thank you for the removal in Orrow and the aid. Grain for food renewed.
+MESSAGE X01: Thank you for the removal and aid. Gold for oil renewed.
+MESSAGE X04: Grain for gold renewed, as written. Thank you for clearing Orrow.
+# Diary: 12.87 trillion, debt 47, anomalies 0 at home. Vessary flares to 4, so Orrow turns its strength to clearing Vessary. The army that once crossed into Port Quill now hunts the hidden hand for every neighbour.

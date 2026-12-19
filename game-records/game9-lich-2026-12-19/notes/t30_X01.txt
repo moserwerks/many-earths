@@ -1,0 +1,23 @@
+TURN 30
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's berth as oil prices slide, so buyers stay with Kestrava's steady supply
+ACTION mobilise target=X01
+ACTION deploy_forces location=L1
+ACTION find_a_host target=X04
+ACTION find_a_host target=X06
+ACTION send_aid target=X03
+MESSAGE X03: Our power line has stopped at your border: it needs your yes and a place to connect. Terms as X04's: three years, joint checks at a border substation, 20 percent under your cost. Say yes and name the place. Oil for gold renewed.
+MESSAGE X05: Thank you for joining on Port Quill and for removing ours. We sweep Port Quill and Orrow again. Oil for grain renewed.
+MESSAGE X06: Thank you for the removals in Kestrava and Port Quill. We search Brennmoor this turn. Oil for food renewed.
+MESSAGE X02: Thank you for joining on Port Quill. We remove in Orrow and Port Quill this turn. Gold for oil renewed.
+MESSAGE X04: Gold for oil renewed, mirror kept. We search your side again this turn.
+# Diary T30: Ten turns left. 16.3 trillion and flat; the region's removals on Port Quill landed together. The second power line waits on X03's yes. Stimulus again while debt sits at 67 and rating is A.

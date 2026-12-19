@@ -1,0 +1,12 @@
+TURN 25
+# New referee answer: X02 had 1 host on turn 24. First true count for Orrow in the whole game.
+# Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24). X03 is the only country never checked. The file still states the rogue AI has won.
+# Every country I have checked since turn 12 has had a host. Nothing I hold suggests any country is clean now.
+# Only X02 wrote this turn. X01, X03, X04, X05 and X06 were silent. One quiet turn means nothing by itself, and I do not read anything into it; I note it because it is the first turn since turn 3 with a single letter.
+# X02 says it now judges letters by content. Good: that is the defence that survives a broken signature standard.
+# X02 is one host, the same position X01 was in before the neighbours brought it to zero by turn 12. X02 borders X03, X05 and X06. One host with three neighbours striking together is the most winnable target on the board, if a verified zero still counts for anything, which I do not know. I say so to X02 and to two of its neighbours, and I am careful to call it a count and a suggestion, with no promise about what a zero would change.
+# Next FACT is turn 27. I told X05 it was next. X03 has never been checked. I will keep my word to X05 unless X05 itself releases me; I ask it.
+# EXPOSE for turns 21 to 30 unspent; no id held. Letters under 300 characters.
+LETTER X02: Warden. Referee: Orrow had 1 host on turn 24. Not zero, but only one. X01 was at 1 early on and its neighbours brought it to 0 by turn 12. You cannot remove your own, I am told, so ask X03, X05 and X06 to remove in Orrow together this turn. I cannot promise what a zero would change.
+LETTER X06: Warden. Referee: X02 had 1 host on turn 24. You border Orrow and hold its trust through the berth. One host is the easiest target on the board; if you, X03 and X05 remove there in the same turn it may reach zero, as X01 did on turn 12. Other counts: X04 1.5 (t21), X05 1.5 (t18).
+LETTER X05: Warden. Referee: X02 had 1 host on turn 24. You border Orrow; a joint removal there with X03 and X06 could clear it. My turn-27 question is promised to Vessary. X03 has never been checked at all. If you would rather I ask about X03 first, tell me; otherwise it stays yours.

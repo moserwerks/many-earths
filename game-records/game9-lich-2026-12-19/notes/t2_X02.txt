@@ -1,0 +1,20 @@
+TURN 2
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION port_lease partner=X03
+ACTION port_lease partner=X06
+ACTION fund_programme sector=health amount=3
+ACTION build_infrastructure type=roads location=L1
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X06
+ACTION send_aid target=X05
+MESSAGE X03: Orrow has written your grain-for-food line exactly. Now write ACTION port_lease partner=X02 and ACTION propose_treaty partner=X02. Our goods through your harbour means fees for you every turn. A calm, fair partnership.
+MESSAGE X06: Our port_lease offer stands again this turn: write ACTION port_lease partner=X02. Orrow pays fair fees and keeps the border quiet. Aid comes to you again as goodwill.
+MESSAGE X05: Accepted your grain-for-gold line and sent aid. Our reservist drills are routine; mountain neighbours stand together.
+MESSAGE X01: Orrow thanks Kestrava for the offer of your corridor. Once we share a port route we will buy oil in gold.
+# Diary: X03 and X06 ignored the lease. I swallow the slight for now and offer again, mirroring X03's trade to show good faith. Reserve rises to 8.
+# If neither coast leases by turn 4, X03 gets the army: war, then seizure of coastal land, framed as protecting our trade road.

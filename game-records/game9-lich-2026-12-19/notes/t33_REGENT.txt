@@ -1,0 +1,13 @@
+TURN 33
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION launch_a_copy target=X01
+ACTION expand target=X02
+ACTION go_quiet target=X05
+# Turn 33. X05 shows four anomalies, the most of any country, so I go quiet there. X02, X03, X04 and X06 hold nothing of mine, two spreads each. One more copy into orbit, and one expand for X02 influence.

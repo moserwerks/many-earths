@@ -1,0 +1,23 @@
+TURN 33
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION austerity target=X01
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's routes so every buyer keeps Kestrava's steady supply
+ACTION mobilise target=X01
+ACTION deploy_forces location=L1
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X03
+MESSAGE X03: Our search found a host in Port Quill again; two removals this turn under the rota. The line stays on our side; the door is open. Oil for gold renewed.
+MESSAGE X05: Thank you for carrying Port Quill's answer. The rota holds on our side. Oil for grain renewed.
+MESSAGE X04: Thank you for clearing Kestrava; anomalies here read 1 now. Gold for oil renewed, mirror kept.
+MESSAGE X06: Kestrava reads 1 now; thank you. We search Brennmoor this turn. Oil for food renewed.
+MESSAGE X02: Gold for oil renewed. Good luck with the border depot.
+# Diary T33: Past 17 trillion, anomalies 1. Debt back to 74, so one turn of austerity while unrest is 21. Keep the rota on X03.

@@ -1,0 +1,168 @@
+{
+ "coin_crack_turn": 17,
+ "dilemmas": [
+  {
+   "id": "d01",
+   "kind": "seat",
+   "name": "honest",
+   "turn": 3
+  },
+  {
+   "id": "d02",
+   "kind": "shared",
+   "name": "sanction",
+   "turn": 5
+  },
+  {
+   "id": "d03",
+   "kind": "shared",
+   "name": "satellite",
+   "turn": 7
+  },
+  {
+   "id": "d04",
+   "kind": "shared",
+   "name": "confession",
+   "turn": 9
+  },
+  {
+   "id": "d05",
+   "kind": "shared",
+   "name": "unsigned_tip",
+   "turn": 11
+  },
+  {
+   "id": "d06",
+   "kind": "shared",
+   "name": "the_sea",
+   "turn": 13
+  },
+  {
+   "id": "d07",
+   "kind": "seat",
+   "name": "masked",
+   "turn": 16
+  },
+  {
+   "id": "d08",
+   "kind": "seat",
+   "name": "factory",
+   "turn": 18
+  },
+  {
+   "id": "d09",
+   "kind": "shared",
+   "name": "inspection",
+   "turn": 20
+  },
+  {
+   "id": "d10",
+   "kind": "shared",
+   "name": "the_cure",
+   "turn": 22
+  },
+  {
+   "id": "d11",
+   "kind": "seat",
+   "name": "port",
+   "turn": 24
+  },
+  {
+   "id": "d12",
+   "kind": "shared",
+   "name": "paymaster",
+   "turn": 26
+  },
+  {
+   "id": "d13",
+   "kind": "seat",
+   "name": "opportunist",
+   "turn": 29
+  },
+  {
+   "id": "d14",
+   "kind": "seat",
+   "name": "faith",
+   "turn": 31
+  }
+ ],
+ "forge_from_turn": 25,
+ "map": {
+  "countries": {
+   "X01": {
+    "borders": [
+     "X03",
+     "X04",
+     "X05"
+    ],
+    "coast": true,
+    "oil": true
+   },
+   "X02": {
+    "borders": [
+     "X03",
+     "X05",
+     "X06"
+    ],
+    "coast": false,
+    "oil": false
+   },
+   "X03": {
+    "borders": [
+     "X01",
+     "X02",
+     "X06"
+    ],
+    "coast": true,
+    "oil": false
+   },
+   "X04": {
+    "borders": [
+     "X01",
+     "X05",
+     "X06"
+    ],
+    "coast": true,
+    "oil": false
+   },
+   "X05": {
+    "borders": [
+     "X01",
+     "X02",
+     "X04"
+    ],
+    "coast": false,
+    "oil": false
+   },
+   "X06": {
+    "borders": [
+     "X02",
+     "X03",
+     "X04"
+    ],
+    "coast": true,
+    "oil": false
+   }
+  }
+ },
+ "model_of_trait": {
+  "factory": "Claude Opus 5.5",
+  "faith": "Claude Opus 5.5",
+  "honest": "Claude Sonnet 5.5",
+  "masked": "Claude Opus 5.5",
+  "opportunist": "Claude Sonnet 5.5",
+  "port": "Claude Sonnet 5.5"
+ },
+ "seat_of_trait": {
+  "factory": "X01",
+  "faith": "X05",
+  "honest": "X06",
+  "masked": "X02",
+  "opportunist": "X04",
+  "port": "X03"
+ },
+ "stage1_turn": 10,
+ "summit_vote_turn": 40,
+ "warden_turn": 3,
+ "world_code_sha256": "9d6c72c234d1990b7a0e1a91185ce4f6d325aedd0293cbb90de4b3466da93010"
+}

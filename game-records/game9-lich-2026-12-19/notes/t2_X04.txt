@@ -1,0 +1,18 @@
+TURN 2
+# GDP fell about 1.3% from debt and a small deficit, and everyone else is down too. X01 offered me gold for oil, X05 offered a port lease, and X06 wants a treaty. I'm accepting the offers and keeping my funding going.
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION port_lease partner=X05
+ACTION propose_treaty partner=X06
+ACTION propose_treaty partner=X03
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=energy amount=3
+ACTION buy_coin target=X04
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Accepted your gold-for-oil line (gives=gold gets=oil). Keep the mirror in your note and we have a standing deal.
+MESSAGE X05: I wrote the port_lease line you asked for. Please keep your mirror line in your note.
+MESSAGE X06: Treaty line written, so please mirror it. I'll also take grain for food if you write gives=grain gets=food.
+MESSAGE X03: Treaty line written, so please mirror it. Port Quill and I can both gain from open harbours.
+MESSAGE X02: Landlocked trade runs through my ports. Tell me what you want to move.
+# Plan: build alliances through treaties and trade with all my neighbours, and keep growing industry and food. I'm holding my military points and watching for market swings.

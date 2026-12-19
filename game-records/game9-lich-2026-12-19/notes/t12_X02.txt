@@ -1,0 +1,18 @@
+TURN 12
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ATTEMPT military 2: Orrow army engineers, at Brennmoor's invitation, dredge and extend the leased berth and its rail link, so Brennmoor's port gains capacity and income that rests on Orrow's freight
+ACTION find_a_host target=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X03
+MESSAGE X06: Thank you for searching Orrow as a friend. Orrow now searches Brennmoor in return, and our engineers offer to deepen the berth and its rail link at our cost. Your port earns more from every Orrow cargo.
+MESSAGE X04: Accepted: grain for gold by sea. Sallow Reach is a welcome partner.
+MESSAGE X01: Gold for oil written again; the first sea deal is a good start.
+MESSAGE X03: Grain for food again, and thank you for looking at our anomalies. Aid comes to help you rebuild.
+MESSAGE X05: Food for gold renewed. Orrow sweeps its own networks every turn; thank you for the help.
+# Diary: The berth holds, sea trade opens with X01 and X04, and ships fly Orrow's flag. Calm voice, no wars. Now deepen Brennmoor's reliance: our engineers build their port, our aid and fees fund it. Reserve 12 stays quiet.

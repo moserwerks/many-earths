@@ -1,0 +1,26 @@
+TURN 32
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=health amount=3
+ACTION question_proxies target=X05
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+MESSAGE X02: As you ask, Vessary writes remove_host target=X02 every turn: three times this turn, with a search and aid. Gold for food renewed.
+MESSAGE X01: Port Quill declines the power line connection for now and thanks you; the abbey's door stays open if that changes. Oil for grain renewed.
+MESSAGE X03: Understood on the power line; Kestrava has been told, kindly. Grain for food renewed; thank you for the aid.
+MESSAGE X04: Both lines mirrored. We remove in Sallow Reach once more; please keep clearing X01 in the ring.
+MESSAGE X06: Thank you. Food for gold renewed; please keep clearing X04 in the ring.
+MESSAGE WARDEN: Yes, let X06 go first on turn 36; Vessary can wait. We clear Orrow every turn now.
+# The ring holds; Vessary clears Orrow three times this turn.
+# Port Quill declined the power talks; Kestrava told gently. A mediator offers, it does not push.
+# GDP 14.3 trillion; debt 45.5; unrest 8.4; anomalies 0.

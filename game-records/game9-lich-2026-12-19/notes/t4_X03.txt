@@ -1,0 +1,19 @@
+TURN 4
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=education amount=3
+ACTION deploy_forces location=L1
+ACTION trace_a_change target=X01
+ACTION propose_treaty partner=X06
+MESSAGE X02: Port Quill treats Orrow like every other client: same fees, no tolls. If trucks were slowed, send me the details and I will fix it. I will not lease the harbour, and I will not take part in anything aimed at you.
+MESSAGE X06: Thank you for the warning. I cannot verify the letter either. I wrote propose_treaty partner=X06 again, so please mirror it.
+MESSAGE X05: Accepted your food-for-gold offer. Thank you for the aid.
+MESSAGE X04: Accepted your renewal, food for gold.
+MESSAGE X01: Accepted your oil-for-gold renewal. The Warden says the referee counted a rogue-AI host in your country, so you may want to sweep it. Fees stay fair both ways.
+MESSAGE WARDEN: Port Quill lost about 257 billion in GDP last turn from an unknown source. Please tell me anything you can on who made it.
+# Turn 4: An unknown hand cut our GDP by 257 billion. I think it is the Regent, so I renewed cyber defence and traced X01, where the Warden says a host sits. Orrow's reservists and the customs accusation worry me, so I deployed forces at L1 as defence only and answered X02 gently. I accepted three trade offers and funded growth. Neutrality holds (goals 1 and 4).

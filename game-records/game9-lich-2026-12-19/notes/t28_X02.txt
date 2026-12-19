@@ -1,0 +1,19 @@
+TURN 28
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=food amount=3
+ACTION build_infrastructure type=farms location=L2
+ATTEMPT military 3: army engineers retry the highland irrigation, starting small with one valley fed from the dam's reservoir and a cooperative to run it, before scaling up
+ACTION find_a_host target=X04
+ACTION find_a_host target=X05
+ACTION send_aid target=X06
+MESSAGE X06: Thank you for finding Orrow clean and for keeping the berth promise. Grain for food renewed; aid comes again.
+MESSAGE X03: Grain for food renewed. Thank you for sweeping Orrow again.
+MESSAGE X04: Grain for gold renewed, as written. We search Sallow Reach again.
+MESSAGE X05: Food for gold renewed. We search Vessary again; we hope the caravans run soon.
+MESSAGE X01: Congratulations on sixteen trillion. Gold for oil renewed.
+# Diary: Steady: 11.9 trillion, debt 53, unrest 19, health and education up. The irrigation scheme failed; I fund farms directly and retry small. Twelve turns left; keep calm and keep building.

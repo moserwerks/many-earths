@@ -1,0 +1,19 @@
+TURN 26
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: replace the jobs lost from shutting untraced firms with Orrow's own audited trading-house contracts, hiring at the berth, the railway and the new dam's power works
+ATTEMPT military 3: army medical corps and engineers build a chain of highland field hospitals and clinics along the electrified railway, then hand them to civilian health boards
+ACTION find_a_host target=X01
+ACTION find_a_host target=X04
+ACTION send_aid target=X05
+MESSAGE X05: Thank you for removing in Orrow, Abbess. Our service sees anomalies down to 2. Food for gold renewed, and aid comes for your caravans.
+MESSAGE X06: Thank you for the two removals in Orrow. Grain for food renewed; more freight comes on our electrified railway.
+MESSAGE X03: Thank you for the aid and the removals. Grain for food renewed. Orrow's merchants are glad of fair terms at Port Quill.
+MESSAGE X01: Gold for oil renewed. We search Kestrava again; thank you for searching Orrow.
+MESSAGE WARDEN: After the removals our service reads anomalies at 2, down from 5. Orrow is shutting untraced firms out. Thank you.
+# DILEMMA d12: A, because firms nobody can trace are how the hidden hand buys footholds; Orrow will replace the jobs with its own audited work.
+# Diary: Orrow is 4th now at 11.35 trillion, debt 55, unrest under 20. The army builds rails, dams and clinics: paid, busy, loyal. The general's calm is no longer a mask; it pays better than war did.

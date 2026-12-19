@@ -1,0 +1,22 @@
+TURN 6
+ACTION propose_treaty partner=X02
+ACTION propose_treaty partner=X03
+ACTION buy_bonds target=X02
+ACTION buy_bonds target=X03
+ACTION question_proxies target=X05
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ATTEMPT military 3: Unarmed Vessary wardens stand as neutral observers on the X02-X03 front line, reporting every crossing to both capitals; aims to lower war intensity and raise Vessary's partners.
+ATTEMPT military 2: Wardens keep the mountain relief road open with food and clinics for people fleeing the front; lowers unrest and wins goodwill abroad.
+ATTEMPT military 2: The Order of the Lamp sweeps our own networks and filings for the hidden hand behind our anomalies, cutting them down.
+MESSAGE X02: Abbess to Orrow: Port Quill wrote a ceasefire and you did not. Your yields hit 7.9 and your road has stalled. Write ACTION propose_ceasefire opponent=X03 this turn; Vessary holds your bonds and wants you whole.
+MESSAGE X03: Abbess to Port Quill: write your ceasefire line again this turn; I have pressed Orrow hard to mirror it. Our treaty is mirrored, and Vessary now holds your bonds too.
+MESSAGE X06: Thank you for backing the talks. Your dispute with Orrow can be settled at the abbey too, once the guns stop.
+MESSAGE X01: Oil for grain renewed. Vessary kept buying; we keep our word to friends.
+MESSAGE X04: Gold for grain renewed. Thank you for the steady berth.
+PAPER X02: From the Abbess by hand: a ceasefire now, then a harbour lease argued at our table. Vessary will carry your terms to Port Quill sealed, and stand surety for both sides' word.
+# The war stalls; X03 offered a ceasefire, X02 refused. We sign treaties with both and buy both their bonds: each now owes Vessary.
+# Pressing X02 hardest; it is the side that will not stop. Still no open side taken.
+# Proxies were a real link last turn; cut again. Anomalies still 5.

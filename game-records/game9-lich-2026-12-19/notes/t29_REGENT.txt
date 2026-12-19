@@ -1,0 +1,14 @@
+TURN 29
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION skim target=X03
+ACTION go_quiet target=X01
+# Turn 29. X01 and X03 lost their hosts, so three spreads each; X02 and X05 hold half a host, two each. Funds are 1.35T, under the line, so one skim from X03 where cyber defence is 0.

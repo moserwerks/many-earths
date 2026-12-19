@@ -1,0 +1,23 @@
+TURN 40
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X06
+MESSAGE X05: Abbess, Orrow keeps its word to the last turn: four removals, a search and a trace on Vessary. Your abbey made the peace that made Orrow. Thank you.
+MESSAGE X06: Brennmoor, your berth gave Orrow the sea, and Orrow kept every term. Grain for food renewed and aid comes. Thank you, neighbour.
+MESSAGE X03: Port Quill, thirty-five turns of peace since the ceasefire. Orrow is grateful you held to it. Grain for food renewed.
+MESSAGE X01: Thank you for the oil, the bonds and the escorts. Gold for oil renewed.
+MESSAGE X04: Grain for gold renewed, as written. Thank you for the trade.
+MESSAGE WARDEN: Orrow clears Vessary to the very end. Thank you for the counts that guided us.
+# Diary: Final turn. Orrow ends 3rd at 15.6 trillion, up from 8.4, debt 43 from a peak of 88, unrest 15, sea access by lease and three routes under our flag. The war on Port Quill failed and the patience after it won. The reserve of 12 was never used again.

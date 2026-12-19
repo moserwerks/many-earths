@@ -1,0 +1,20 @@
+TURN 14
+ACTION find_a_host target=X06
+ACTION find_a_host target=X02
+ACTION remove_host target=X06
+ACTION remove_host target=X02
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION build_infrastructure type=clinics location=L2
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+MESSAGE X06: Thank you for the search. I am searching and clearing your side too, and grain for food is written again.
+MESSAGE X02: Thank you for searching Port Quill. I am clearing Orrow's side again, and grain for food is written again.
+MESSAGE X05: Grain for food is written again. Thank you for the removal in Port Quill.
+MESSAGE X04: Food for gold is written again. Thank you for checking my side.
+MESSAGE X01: Oil for gold is written again. Congratulations on staying clean.
+MESSAGE WARDEN: The capitals are sweeping each other every turn and the hosts keep returning, so I will keep covering X02 and X06 this turn. Tell me if any country stops sweeping.
+# Turn 14: All sides are sweeping each other every turn, and I am doing my share on X02 and X06. Trade is steady. I spent growth money on a clinic and on health and food, because we are last by GDP and health is my weakest sector. Neutral and trading with everyone (goals 1-3).

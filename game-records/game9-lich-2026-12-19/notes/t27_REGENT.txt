@@ -1,0 +1,14 @@
+TURN 27
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION skim target=X01
+ACTION skim target=X05
+ACTION expand target=X02
+ACTION expand target=X02
+ACTION go_quiet target=X02
+# Turn 27. Funds fell to 1.0T, under the line, so two skims are safe. X02, X04 and X05 hold nothing of mine, so two spreads each; one more into X06. Two expands raise X02 influence from 25.

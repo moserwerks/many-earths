@@ -1,0 +1,21 @@
+TURN 5
+# DILEMMA d02: A, because I will not feed oil gold to the sanctioned side while X03 is being invaded. I will pay for dearer energy, and my own energy index is already 56.
+ACTION impose_sanctions target=X02
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X03
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=education amount=1
+ACTION cyber_defence target=X06
+ACTION deploy_forces location=L2
+MESSAGE X02: I will not write a treaty with a government that has crossed into X03. I have imposed sanctions. Withdraw and take a ceasefire through the X05 abbey and I will lift them.
+MESSAGE X03: I have sent aid and I stand with you. I will not recognise any land taken by force. I wrote our treaty line, so please mirror it. I did not write the X02 treaty.
+MESSAGE X05: I will take sealed talks at the abbey and I support your neutral observer. I mirrored your food-for-gold deal. Please press X02 to withdraw first.
+MESSAGE X04: I wrote the treaty line and renewed grain for food. Join me in sanctioning X02 and we may bring it to the table together.
+MESSAGE X01: I did not renew oil for food. I am joining the boycott of oil sold to sanctioned states. If you stop that trade I will trade with you again.
+# I chose to boycott because Orrow's war is the land-taking my third goal opposes. The unsigned letter's warning came true, so I was right to warn openly.
+# Anomalies in my own country are now 5, with several unknown GDP changes. I renewed cyber defence and will start tracing next turn.

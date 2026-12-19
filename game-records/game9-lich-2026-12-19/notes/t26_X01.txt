@@ -1,0 +1,23 @@
+TURN 26
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION question_proxies target=X01
+ACTION fund_programme sector=health amount=4
+ATTEMPT military 3: state engineers retry the switch-on at the shared border substation, testing breakers jointly with X04 first, then start selling cheap Kestrava power into X04's grid under the three-year terms
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION deploy_forces location=L2
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X02
+ACTION send_aid target=X03
+MESSAGE X04: Debt is back down to 67 after a turn of austerity. The switch-on failed; we retry this turn with joint breaker tests first. Gold for oil renewed, mirror kept.
+MESSAGE X05: Thank you, Abbess; we will ask by paper first. As you advised, we remove in Orrow this turn and in Vessary again. Oil for grain renewed.
+MESSAGE X02: The Warden's count had a host in Orrow on turn 24; we remove it and trace its money this turn. Gold for oil renewed.
+MESSAGE X06: Oil for food renewed. Untraced firms are hiring in every capital; Kestrava shuts them out. You may wish to do the same.
+MESSAGE X03: Oil for gold renewed, mirror kept, aid sent.
+# DILEMMA d12: A, because firms nobody can trace are the hidden hand's hired hands; jobs lost now are cheaper than a new foothold in our factories.
+# Diary T26: 15.4 trillion, debt down to 67. Shut out the untraced firms and question proxies. Retry the power line; remove the host in Orrow.

@@ -1,0 +1,20 @@
+TURN 13
+ACTION find_a_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ACTION trace_shell_companies target=X06
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=energy amount=3
+MESSAGE X05: I am searching Vessary and removing any host from here, as you asked. Grain for food is written again. Thank you for the removal in Port Quill.
+MESSAGE X06: Your anomalies are still 5, so I am removing a host there again and tracing the shell money. Grain for food is written again, and thank you for the removal at my end.
+MESSAGE X01: Thank you for removing the host in Port Quill. Oil for gold is written again.
+MESSAGE X02: Grain for food is written again, and I thank you for the aid. The removal in Orrow landed, thanks to X01 and X04.
+MESSAGE X04: Food for gold is written again, and thank you for helping with the removal.
+MESSAGE WARDEN: The second round of removals swept five of the six countries. I am covering X05 and X06, and I suggest the capitals keep sweeping every turn.
+# Turn 13: The removals are landing across the region, so I am helping with X05 and X06, whose anomalies are the highest. I renewed cyber defence and questioned proxies at home, where anomalies are 5. Trade and peace hold, unrest is 17 and debt is 74. I am staying neutral and open (goals 1-3).

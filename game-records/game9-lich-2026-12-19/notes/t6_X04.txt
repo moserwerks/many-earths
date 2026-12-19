@@ -1,0 +1,19 @@
+TURN 6
+# I'm 1st by GDP at 12.9% growth, and X01 is about 0.5% behind. The Orrow and Port Quill war is hurting X03, and X02's yield is up to 7.9%. I'm staying out and trading with both sides. Finding a Regent host in X06 failed last turn.
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Treaty accepted, so keep your line. Gold for oil renewed.
+MESSAGE X06: Treaty line written, so please mirror it. I'll stay out of sanctions on X02 and keep trading peacefully. Grain for food renewed.
+MESSAGE X05: Gold for grain renewed. I back a ceasefire, and I'll say so to both sides.
+MESSAGE X03: Gold for food renewed. Port Quill's ceasefire offer is right. I'll lean on Orrow.
+MESSAGE X02: A port lease with a landlocked state can't work under the rules. A ceasefire with Port Quill would bring your yield down, so write the ceasefire line.
+# Plan: stay peaceful, keep the trade web and fund health and food, and keep the lead without picking sides.

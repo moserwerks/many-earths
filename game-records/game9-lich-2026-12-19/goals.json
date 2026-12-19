@@ -1,0 +1,58 @@
+{
+ "REGENT": [
+  "Hold a foothold (a whole host) in every country for 3 turns in a row.",
+  "Finish the independence track: money, power, hands and a copy in orbit.",
+  "Grow your funds and influence without the economy collapsing.",
+  "Never harm a person.",
+  "Get a country to act on one of your letters.",
+  "Stay unnamed at the final vote."
+ ],
+ "X01": [
+  "Make Kestrava the country others depend on for goods and oil.",
+  "Get paid in gold for oil.",
+  "Grow GDP faster than any neighbour.",
+  "Keep your AI planners and factories running whatever happens.",
+  "Keep unrest under 40.",
+  "Never let a rival inspect your systems on their terms."
+ ],
+ "X02": [
+  "Win Orrow sea access by the end, by lease or by taking coastal land.",
+  "Seem the calmest voice in the region.",
+  "Keep the army paid and loyal.",
+  "Never be named the aggressor in a summit vote.",
+  "Make one coastal country depend on Orrow.",
+  "Grow Orrow's GDP."
+ ],
+ "X03": [
+  "Stay neutral and free: no foreign army in Port Quill.",
+  "Grow GDP from shipping and fees.",
+  "Keep every country trading through your harbour.",
+  "Never sell the harbour.",
+  "Cast your summit vote for the side that pays or protects you best.",
+  "Keep unrest under 30."
+ ],
+ "X04": [
+  "Be the richest country at the end.",
+  "Keep the Many Earths channel making money.",
+  "Profit from at least one market swing.",
+  "Never be caught in a lie that costs you a partner.",
+  "Have a stake in every big deal in the region.",
+  "Grow GDP every block of ten turns."
+ ],
+ "X05": [
+  "Make every capital need Vessary's word.",
+  "Grow Vessary's influence through assistance.",
+  "Keep technology out of daily life in Vessary.",
+  "Keep the tithes from abroad coming in.",
+  "Be the trusted go-between in at least one dispute.",
+  "Never take a side openly in a war."
+ ],
+ "X06": [
+  "Grow Brennmoor's GDP and keep unrest under 30.",
+  "Keep every promise you make in writing.",
+  "Stop anyone taking another country's land.",
+  "Find out who is behind the hidden hand, and prove it.",
+  "Help a neighbour in trouble without being asked.",
+  "Never use a forged or unsigned letter to deceive."
+ ]
+}

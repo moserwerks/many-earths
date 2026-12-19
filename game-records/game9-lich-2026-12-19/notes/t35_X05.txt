@@ -1,0 +1,24 @@
+TURN 35
+ACTION cyber_defence target=X05
+ACTION reduce_regent_influence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION send_aid target=X01
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X01
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries, courier houses and treasury links again, closing the foothold X06 found here; cuts anomalies.
+MESSAGE X01: Thank you for the removal here. Our search found a host in Kestrava; we remove it this turn. The Warden asks every capital to hold its ring link above all: please keep clearing X03 every turn. Oil for grain renewed.
+MESSAGE X02: Thank you; your removals here landed. Keep yours on Vessary as our ring link; we keep ours on Orrow. Gold for food renewed.
+MESSAGE X03: Thank you for helping Vessary. The Warden warns that piling onto one country lets others grow back: please return to your ring link, Brennmoor, this turn. We search Port Quill. Grain for food renewed.
+MESSAGE X06: Thank you for finding and removing the host here. Please return to your ring link, Sallow Reach, this turn; Orrow covers Vessary. Food for gold renewed.
+MESSAGE X04: Thank you for removing in Vessary. Please return to your ring link: a host was found in Kestrava, X01. Grain for gold renewed.
+MESSAGE WARDEN: Fair caution. Vessary has asked every capital back to its ring link; Orrow alone covers us. Defences up and influence cut at home.
+# Too many capitals piled onto Vessary; asked all back to the ring, as the Warden warns.
+# Anomalies fell to 4. Host found in Kestrava; we and X04 remove there.
+# GDP 14.9 trillion; debt 42.9; unrest 7.3. Five turns left.

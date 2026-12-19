@@ -1,0 +1,18 @@
+TURN 18
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=food amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X06
+ACTION send_aid target=X04
+MESSAGE X03: Understood. It seems someone put a false lease offer before us in your board's name. No matter: Orrow has its berth, and trade, aid and peace with Port Quill stand.
+MESSAGE X04: Sorry to see the coin crash hit Sallow Reach hardest. Aid comes to you this turn. Grain for gold renewed, as written.
+MESSAGE X06: Brennmoor's berth is Orrow's harbour and we are grateful. Grain for food renewed; we search Brennmoor again.
+MESSAGE X01: Gold for oil renewed. Thank you for keeping Orrow clean.
+MESSAGE X05: Food for gold renewed. We hope your caravans run again soon.
+# Diary: The Vellcoin crash spared Orrow: we sold in time. Port Quill says the lease offer was never real, a planted story or a test. I take the slight quietly; Brennmoor's berth is enough. Debt 69, falling.

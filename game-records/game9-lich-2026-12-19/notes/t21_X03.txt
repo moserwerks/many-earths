@@ -1,0 +1,21 @@
+TURN 21
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=health amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the bonds.
+MESSAGE X02: Grain for food renewed. Thank you for the removal in Port Quill. I search and remove in Orrow again this turn, where anomalies are 4.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady sweeps.
+MESSAGE X05: Food for grain renewed. Thank you for the removal in Port Quill. I search and remove in Vessary again.
+MESSAGE X06: Food for grain renewed, and aid is on its way. Thank you for the sweeps.
+# Turn 21: Anomalies at home are down to 1 and unrest is 13, so I skip home defence this turn and put points into growth: energy, food, industry and health. I search and remove in X02, where anomalies are 4, and again in X05. All five trades are renewed. The harbour stays unleased and neutral (goals 1 and 4).

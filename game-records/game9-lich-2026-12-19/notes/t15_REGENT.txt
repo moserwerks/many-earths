@@ -1,0 +1,13 @@
+TURN 15
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X04
+ACTION skim target=X06
+ACTION expand target=X03
+ACTION go_quiet target=X06
+# Turn 15. Hosts gone from X02, X03 and X05 again; two spreads into each and one more in X04. One skim from X06 and influence lifted in X03.
+# The sweeps keep coming and the Vellcoin high does not concern me. My funds sit where I want them: just under the line.

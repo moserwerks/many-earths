@@ -1,0 +1,25 @@
+TURN 14
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=food amount=2
+ACTION question_proxies target=X05
+ACTION find_a_host target=X06
+ACTION find_a_host target=X03
+ACTION send_aid target=X02
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ATTEMPT military 3: The Order of the Lamp audits Vessary's treasury ledgers, payment links and relays for the unexplained drain, and closes any channel a hidden host uses; recovers GDP and cuts anomalies.
+MESSAGE X04: Here is the extra line: I write trade_deal partner=X04 gives=gold gets=food. Mirror it with gives=food gets=gold. We found a host in Sallow Reach and write remove_host again.
+MESSAGE X01: Thank you for the search, removal and aid. Kestrava clean is good news for all. Oil for grain renewed.
+MESSAGE X02: Thank you for the aid, Orrow. Food for gold renewed; aid goes back to you, and we write remove_host on Orrow to keep it clean.
+MESSAGE X03: Thank you for sweeping Vessary. Grain for food renewed; we search Port Quill again this turn.
+MESSAGE X06: Thank you for removing the host here. Food for gold renewed; we search Brennmoor this turn. The treasury is being audited.
+MESSAGE WARDEN: The Order audits our treasury for the drain this turn. Neighbours removed hosts in Vessary on turns 12 and 13; if the referee can say how many remain, we would be grateful.
+# Capitals now sweep each other every turn: the Abbess's call became the region's habit.
+# Debt 59, unrest 17, GDP 9.6 trillion and rising. Add a second line of trade with X04.
+# Audit the treasury drain; keep removing hosts where found.

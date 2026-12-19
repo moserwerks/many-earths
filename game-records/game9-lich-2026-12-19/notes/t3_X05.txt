@@ -1,0 +1,21 @@
+TURN 3
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X06 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION cyber_defence target=X05
+ACTION fund_programme sector=food amount=2
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X06
+ACTION deploy_forces location=L1
+ATTEMPT military 2: The Order of the Lamp audits our own ledgers and networks to find who drained our output last turn (a large loss by an unknown hand), and shuts that leak.
+ATTEMPT military 3: Wardens escort pilgrim and tithe caravans from our new sea berth in X04 to the mountain, so devotees abroad can send tithes and trade safely; lifts GDP and partners, calms unrest.
+MESSAGE X04: The berth is open; thank you. Write ACTION propose_treaty partner=X05 this turn and our friendship becomes a treaty. Vessary keeps its word.
+MESSAGE X03: We can now ship by sea. Write ACTION trade_deal partner=X05 gives=food gets=gold. Aid comes to you this turn as a sign of goodwill.
+MESSAGE X06: We now reach the sea. Write ACTION trade_deal partner=X05 gives=grain gets=gold. Aid comes to you this turn; our abbey stays open to you.
+MESSAGE X02: Thank you, neighbour. Write ACTION trade_deal partner=X05 gives=food gets=gold. If your drills ever worry anyone, Vessary will carry words between you.
+MESSAGE X01: Our treaty stands and Vessary is grateful. If any neighbour quarrels with you, let our abbey be the table.
+MESSAGE WARDEN: Vessary also has no side. If you have word of who moves money unseen against capitals, the Abbess will hear it.
+# Trade and the port came through, yet GDP fell: a large loss by an unknown hand. Spend less on debt, more on trade.
+# New sea access lets us trade with X03 and X06. Cyber defence renewed; the Order hunts the leak.
+# Every capital now has a reason to thank Vessary. Keep giving and side with no one.

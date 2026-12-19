@@ -1,0 +1,25 @@
+TURN 38
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X06
+ATTEMPT military 2: keep the navy escorting oil cargoes from Kestrava's port to Port Quill, Sallow Reach and Orrow's three routes
+ACTION mobilise target=X01
+ACTION deploy_forces location=L3
+ACTION find_a_host target=X03
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X06: Our search found a host in Brennmoor; we write remove_host target=X06 this turn. Oil for food renewed.
+MESSAGE X03: Removal and search on Port Quill again, as every turn to the end. Oil for gold renewed.
+MESSAGE X04: Thank you for holding Kestrava's link. We search your side once this turn. Gold for oil renewed, mirror kept.
+MESSAGE X05: Congratulations on a verified zero. Oil for grain renewed.
+MESSAGE X02: Gold for oil renewed. Our escorts stay on your routes.
+MESSAGE WARDEN: Understood. We hold X03 and ask X04 to hold us, to the last turn.
+# Diary T38: Past 19 trillion, debt 65, so stimulus plus energy and health. Host found in Brennmoor: remove it while holding X03.

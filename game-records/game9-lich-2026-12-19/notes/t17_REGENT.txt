@@ -1,0 +1,12 @@
+TURN 17
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION skim target=X05
+ACTION skim target=X06
+ACTION go_quiet target=X05
+# Turn 17. X03, X04 and X05 are empty of me again; two spreads into each. Two skims this time, since the last three have mostly failed and funds have not moved.
+# The sweeps clear everything I plant, and I replace it for a point apiece. They are paying more for their sweeps than I am for my hosts.

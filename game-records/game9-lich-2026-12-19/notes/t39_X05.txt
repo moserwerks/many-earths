@@ -1,0 +1,25 @@
+TURN 39
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION question_proxies target=X05
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+ATTEMPT military 2: The Order of the Lamp repeats the failed ministry sweep with more hands and paper ledgers, so no foothold settles in Vessary before the last turn; cuts anomalies.
+MESSAGE X02: Thank you, Orrow, for clearing Vessary to the end. Our sweep failed this turn, so your removals matter more. We keep clearing Orrow. Gold for food renewed.
+MESSAGE X04: Both lines mirrored. We remove in Sallow Reach again and search it.
+MESSAGE X06: Thank you for removing here once more. Food for gold renewed; please keep Sallow Reach in the ring to the end.
+MESSAGE X03: Grain for food renewed. Thank you for your light hand on Vessary and for holding Brennmoor.
+MESSAGE X01: Thank you, friend. Oil for grain renewed.
+MESSAGE WARDEN: Defence raised to 2 this turn; Orrow keeps clearing us; the Order tries the sweep again. Thank you for watching over us all game.
+# The sweep failed; defence back up and Orrow keeps clearing us.
+# GDP 15.8 trillion, 2nd of 6; debt 40.5; unrest 6.3; trade with all five every turn.
+# One turn left: hold everything steady.

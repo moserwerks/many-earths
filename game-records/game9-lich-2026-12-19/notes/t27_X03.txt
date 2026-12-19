@@ -1,0 +1,21 @@
+TURN 27
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION question_proxies target=X03
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the aid. Port Quill stays open to all.
+MESSAGE X02: Grain for food renewed. I am searching and removing in Orrow again this turn.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady sweeps.
+MESSAGE X05: Grain for food renewed, and I am searching and removing in Vessary again. Your cyber defence reads low, so please raise it.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. I am removing in Orrow again this turn, as you asked, and I sent aid.
+MESSAGE WARDEN: Thank you. I will wait for my true host count next turn and keep my own defences up, since my zero estimate is unreliable.
+# Turn 27: Sweeps continue on X02 and X05. I kept all five trade lines and asked every partner to renew. I ran question_proxies at home because the Warden says my zero-anomaly read is unreliable. Growth money went to energy and food. No lease, no foreign army, and the harbour stays neutral and unsold (goals 1-4).

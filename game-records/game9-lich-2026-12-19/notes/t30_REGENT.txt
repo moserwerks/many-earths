@@ -1,0 +1,14 @@
+TURN 30
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X06
+ACTION expand target=X03
+ACTION expand target=X03
+ACTION go_quiet target=X03
+# Turn 30. X03 lost its host and fell to 34 influence, so three spreads and two expands there. X05, X01, X02 and X06 hold one or two halves, so topped up. Funds are 1.31T, no skim needed.

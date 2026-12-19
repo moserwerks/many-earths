@@ -1,0 +1,21 @@
+TURN 35
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X05
+MESSAGE X05: Abbess, Orrow keeps three removals and a search on Vessary this turn, and traces the shell money again. Thank you for clearing Orrow. Food for gold renewed.
+MESSAGE X06: Thank you for the berth promise and for clearing Orrow when you can. Grain for food renewed.
+MESSAGE X03: Thank you for the aid. Grain for food renewed.
+MESSAGE X01: Gold for oil renewed. Congratulations on nearly eighteen trillion.
+MESSAGE X04: Grain for gold renewed, as written. Thank you for clearing Orrow.
+# Diary: 13.4 trillion, debt 45, unrest 17, anomalies 0. The third sea route failed; I put money into energy and food directly. Five turns left. Vessary's flare is now Orrow's main task.

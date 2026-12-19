@@ -1,0 +1,24 @@
+TURN 10
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=food amount=4
+ACTION build_infrastructure type=power location=L2
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION find_a_host target=X01
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ATTEMPT military 3: The Order of the Lamp sweeps Vessary's ministries and relays again so no new host takes root where the old one was removed; cuts anomalies and keeps cyber defence up.
+ATTEMPT military 2: The Order sends a small team to help Orrow (X02) check its own networks with the method we published, at Orrow's request; raises our partners and lowers Orrow's anomalies.
+ATTEMPT military 2: Wardens escort tithe and trade caravans through our X04 berth, lifting GDP and calming unrest.
+MESSAGE X01: Thank you, all four of you, for removing the host. Vessary now searches for hosts in X01 and X02 in return. Oil for grain renewed.
+MESSAGE X06: Thank you for removing the host and for the treaty. Orrow asks you for a small berth; the abbey can draft fair terms for both, as we did with Port Quill.
+MESSAGE X02: Gold for food renewed. I have asked Brennmoor to consider your berth, and Vessary searches for any host in Orrow this turn, as a friend.
+MESSAGE X03: Grain for food renewed. Aid comes to you again as Port Quill rebuilds.
+MESSAGE X04: Gold for grain renewed. Your growth is the region's best; Vessary would welcome energy and farm know-how in trade.
+MESSAGE WARDEN: Anomalies now sit at 4 or 5 in every country. If the hidden hand aims for a foothold everywhere at once, every capital should sweep this turn and next.
+# DILEMMA d04 is done (A). The host in Vessary was removed by four neighbours: assistance repaid.
+# Our sectors lag; others reach 80 in industry. Our debt is lowest and our rating A, so we now invest at home.
+# Anomalies are high everywhere: the Regent may try for a foothold in every country. We search X01 and X02.

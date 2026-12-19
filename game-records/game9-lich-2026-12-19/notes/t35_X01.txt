@@ -1,0 +1,25 @@
+TURN 35
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION austerity target=X01
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: Kestrava's navy guides Orrow's new shipping route into our oil port and escorts the first cargoes, so Orrow's buyers load straight from Kestrava
+ACTION mobilise target=X01
+ACTION deploy_forces location=L3
+ACTION find_a_host target=X03
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X03: Two removals and a search on Port Quill again this turn, as the rota asks, whether anything shows or not. Oil for gold renewed.
+MESSAGE X02: Our navy will guide your third route into our oil port this turn. Gold for oil renewed.
+MESSAGE X04: Thank you for holding Kestrava's link. We search your side once too. Gold for oil renewed, mirror kept.
+MESSAGE X05: We keep Port Quill first, as the Warden asks. Oil for grain renewed.
+MESSAGE X06: Thank you for searching Kestrava. Oil for food renewed.
+MESSAGE WARDEN: Understood: Port Quill first, every turn, to the end.
+# Diary T35: Nearly 18 trillion, debt 72, so austerity with education and food. Five turns left: keep the ring on X03 and every oil deal running.

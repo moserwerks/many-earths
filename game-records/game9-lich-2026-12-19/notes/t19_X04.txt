@@ -1,0 +1,21 @@
+TURN 19
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION trace_a_change target=X06
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+ATTEMPT Sign more regional broadcasters and advertisers to the Many Earths channel and push subscriptions; spend 1 economic point.
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Thanks for the watch.
+MESSAGE X02: Thank you for the aid. Grain for gold renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold
+MESSAGE X05: Thank you for the bonds and aid. I accept your open line: ACTION trade_deal partner=X05 gives=food gets=gold. Gold for grain renewed too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. A trace of a GDP hit on me last turn pointed at Brennmoor. Please check on your side; I take it as a possible Regent route, not as blame.
+MESSAGE WARDEN: Thank you. Please do ask the referee again on turn 21 about Sallow Reach. I am holding the remaining Vellcoin at 4 percent rather than sell at the bottom.
+# Turn 19: now 3rd at 10.75T, X05 11.10T, X01 13.43T. Held Vellcoin at 4 percent, no sale at the bottom. Six trades renewed, cyber defence kept, Many Earths licensing push. A strong trace named X06 as the start of the GDP hit, so I swept X06 and X01 again.

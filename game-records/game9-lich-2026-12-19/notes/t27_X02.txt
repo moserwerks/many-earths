@@ -1,0 +1,19 @@
+TURN 27
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=2
+ATTEMPT military 3: army engineers terrace highland valleys and run irrigation channels from the new dam, with cold-store depots on the railway, lifting Orrow's weak agriculture, then hand the farms to local cooperatives
+ACTION find_a_host target=X06
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+MESSAGE X03: Thank you for joining the removal in Orrow. Grain for food renewed, and aid comes as ever.
+MESSAGE X05: Thank you for the repeated removal and the trace, Abbess. Our anomalies now read 1. Food for gold renewed.
+MESSAGE X06: Thank you for removing again. Grain for food renewed. Our new farms will add to the freight through your port.
+MESSAGE X04: Grain for gold renewed, as written. Thank you for removing in Orrow.
+MESSAGE X01: Gold for oil renewed. Thank you for removing and tracing in Orrow.
+# Diary: Anomalies down to 1 with five neighbours sweeping Orrow. GDP 11.8 trillion, per person 3rd, debt 53. The army now farms, builds and heals. Every goal holds; the reserve of 12 sits untouched.

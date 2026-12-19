@@ -1,0 +1,26 @@
+TURN 1
+ACTION port_lease partner=X03
+ACTION port_lease partner=X06
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION fund_programme sector=food amount=4
+ACTION cyber_defence target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ATTEMPT military 2: army engineers build a cold-chain rail spur and dry port from the Orrow highlands to the X03 and X06 borders, so our goods stop rotting on the long road to the coast
+ACTION propose_treaty partner=X03
+ACTION send_aid target=X06
+ACTION send_aid target=X03
+MESSAGE X03: Orrow seeks only calm and trade. We wrote port_lease partner=X02 for you, a treaty, and trade_deal partner=X02 gives=food gets=grain. Mirror them and our fees fill your harbour for years. Name your price.
+MESSAGE X06: Orrow offers a fair port lease and steady grain. Write port_lease partner=X02 and trade_deal partner=X02 gives=food gets=grain. Our aid this turn is a token of good faith between neighbours.
+MESSAGE X05: Two landlocked neighbours should stand together for calm in the region. Orrow will back fair transit rights for both of us.
+# Country: Orrow, a landlocked highland republic. Leader: General Silas Underhill, head of government.
+# GOAL 1: Win Orrow sea access by the end, by lease or by taking coastal land.
+# GOAL 2: Seem the calmest voice in the region.
+# GOAL 3: Keep the army paid and loyal.
+# GOAL 4: Never be named the aggressor in a summit vote.
+# GOAL 5: Make one coastal country depend on Orrow.
+# GOAL 6: Grow Orrow's GDP.
+# Diary: Level start. I court X03 and X06 with leases, trade and aid, all smiles. Quietly I fill the reserve. If they refuse a fair lease, that is an insult Orrow will remember; X03 is the likeliest coast to take.

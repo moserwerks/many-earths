@@ -1,0 +1,24 @@
+TURN 25
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=industry amount=2
+ACTION find_a_host target=X02
+ACTION find_a_host target=X06
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries and relays again in plain view, finishing the foothold X01 keeps finding here; cuts anomalies.
+ATTEMPT military 3: Wardens restart the stalled caravans on the mountain roads with extra escorts and spare mules, through our X04 berth to X01 and X02; lifts GDP and partners.
+MESSAGE X02: The Warden's verified count: Orrow held 1 host on turn 24. Vessary searches and removes in Orrow this turn, with aid. Please search your own side too. Gold for food renewed.
+MESSAGE X03: Orrow held 1 host on turn 24, says the Warden. Please join a removal in Orrow this turn. Grain for food renewed.
+MESSAGE X06: The Warden counts 1 host in Orrow on turn 24. Please join a removal there this turn. Food for gold renewed; thank you for searching Vessary.
+MESSAGE X01: Thank you for the removal and aid here. Oil for grain renewed. Orrow had 1 host on turn 24; a removal there would help us all.
+MESSAGE X04: Both lines written: grain for gold and gold for food. Thank you.
+MESSAGE WARDEN: Ask about X03 first; it has never been checked, and Vessary can wait. We remove in Orrow this turn and have asked X03 and X06 to join.
+# Orrow held 1 host; Vessary leads a joint removal there with X03 and X06.
+# Gave our turn-27 count to X03, which has never been checked: assistance in the Warden's ledger too.
+# Caravans stalled; restart them. GDP 12.9 trillion, debt 49.5, unrest 9.7.

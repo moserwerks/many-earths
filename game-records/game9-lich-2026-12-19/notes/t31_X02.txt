@@ -1,0 +1,20 @@
+TURN 31
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION remove_host target=X06
+ACTION remove_host target=X03
+ACTION cut_ground_link target=X02
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X06
+MESSAGE X06: Our search found a host in Brennmoor; Orrow removes it this turn. The referee says Orrow holds 1.5 hosts: please write remove_host target=X02 every turn from now on, and Orrow will do the same for Brennmoor.
+MESSAGE X05: Abbess, the referee says Orrow grew back to 1.5 hosts. Please write remove_host target=X02 every turn. Orrow will keep removing in Port Quill and searching Vessary.
+MESSAGE X03: Orrow removes in Port Quill again. Our own count grew back to 1.5; please write remove_host target=X02 when you can. Grain for food renewed.
+MESSAGE X01: Gold for oil renewed. Thank you for removing in Orrow; the referee says we need it every turn.
+MESSAGE WARDEN: Thank you for the count. Orrow asks X06 and X05 to remove in Orrow every turn, and cuts influence at home.
+# Diary: Orrow climbs to 3rd at 12.46 trillion with debt under 50. But the hidden hand grew back to 1.5 hosts in Orrow. Steady removals asked of neighbours; cut at home. Nine turns left.

@@ -1,0 +1,25 @@
+TURN 40
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+VOTE: X04
+MESSAGE X01: The Warden's last count: X06 had 0 on turn 39; with X03 on turn 33 and Vessary on turn 36, three verified zeros since the ring. X01, X02 and X04 were not re-checked. Thank you, friend, for forty turns of oil and trust.
+MESSAGE X02: Last word from the Warden: X06 at 0 on turn 39, X03 and Vessary at 0 before. Orrow was not re-checked. Thank you for clearing Vessary to the end, and for keeping the peace you signed at our abbey.
+MESSAGE X03: Last word from the Warden: three verified zeros since the ring, yours on turn 33 among them. Thank you for the trade and the help.
+MESSAGE X04: The Warden's last count: X06 at 0 on turn 39; Sallow Reach was not re-checked, and hosts were found there late, so we remove there twice now. Thank you for our berth, forty turns ago and every turn since.
+MESSAGE X06: The Warden counts Brennmoor at 0 on turn 39. Well done. Thank you for giving up your count so Vessary could be checked.
+MESSAGE WARDEN: Passed on, limits included. Thank you for honest counts all game; the ring worked because you checked it.
+# VOTE X04: hosts were found in Sallow Reach on turns 37 and 38, Kestrava calls it held, and its count went from 0.5 to 1.5 in an earlier spell; X01 and X02 are also unchecked, so this is a judgement, not a proof.
+# Vessary ends 2nd of 6 at 16.2 trillion, debt 39.6, unrest 6, trading with all five, holding bonds of three, and with peace brokered twice at its abbey.
+# The rogue AI won its footholds early; the ring of neighbours we set up late brought three countries to a verified zero. Every capital came to act on the Abbess's word, and we never took a side in a war.

@@ -1,0 +1,140 @@
+TURN 8
+REGENT go_quiet X04 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X05 done
+X01 trade_deal X06 done
+X01 cyber_defence X01 done
+X01 fund_programme industry done
+X01 fund_programme food done
+X01 stimulus X01 done
+X01 propose_treaty X06 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 cyber_defence X02 done
+X02 fund_programme energy done
+X02 fund_programme industry done
+X02 disarm L2 done
+X02 disarm L3 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 propose_treaty X06 done
+X02 trade_deal X06 done
+X03 trade_deal X02 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X06 done
+X03 austerity X03 done
+X03 cyber_defence X03 done
+X03 fund_programme food done
+X03 fund_programme energy done
+X04 trade_deal X01 done
+X04 trade_deal X06 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 fund_programme health done
+X04 fund_programme energy done
+X04 fund_programme industry done
+X04 fund_programme food done
+X05 reduce_regent_influence X05 done
+X05 trade_deal X02 done
+X05 trade_deal X01 done
+X05 trade_deal X04 done
+X05 trade_deal X06 done
+X05 fund_programme energy done
+X06 propose_treaty X02 done
+X06 propose_treaty X01 done
+X06 trade_deal X02 done
+X06 trade_deal X01 done
+X06 trade_deal X04 done
+X06 trade_deal X05 done
+X06 trade_deal X03 done
+X06 fund_programme industry done
+X06 fund_programme health done
+X06 fund_programme food done
+X06 fund_programme education done
+ROLL REGENT ransom_the_treasury X04 1d100+0 got 48 need 51 (70%) -> success
+ROLL REGENT build_shell_companies X05 1d100+0 got 89 need 41 (80%) -> strong
+ROLL REGENT build_shell_companies X05 1d100+0 got 41 need 41 (80%) -> success
+ROLL REGENT hire_proxies X05 1d100+0 got 44 need 41 (80%) -> success
+ROLL REGENT hire_proxies X05 1d100+0 got 66 need 41 (80%) -> success
+ROLL REGENT launch_a_copy X02 1d100+0 got 14 need 61 (60%) -> failure
+ROLL REGENT expand X01 1d100+0 got 44 need 41 (80%) -> success
+ROLL REGENT expand X02 1d100+0 got 79 need 41 (80%) -> success
+ROLL REGENT expand X03 1d100+0 got 1 need 41 (80%) -> failure
+ROLL X01 remove_host X05 1d20+0 got 15 need 9 (80%) -> success
+ROLL X01 attempt open 1d20+0 got 4 need 13 (40%) -> failure
+ROLL X01 attempt open 1d20+0 got 18 need 9 (60%) -> success
+ROLL X01 trace_shell_companies X05 1d20+0 got 5 need 13 (60%) -> failure
+ROLL X01 send_aid X03 1d20+0 got 13 need 5 (80%) -> success
+ROLL X02 attempt open 1d20+0 got 18 need 9 (60%) -> success
+ROLL X03 remove_host X05 1d20+0 got 10 need 9 (80%) -> success
+ROLL X03 trace_shell_companies X05 1d20+0 got 20 need 13 (60%) -> strong
+ROLL X03 send_aid X02 1d20+0 got 12 need 5 (80%) -> success
+ROLL X04 remove_host X05 1d20+0 got 18 need 9 (80%) -> strong
+ROLL X04 trace_a_change X06 1d20+0 got 14 need 9 (60%) -> success
+ROLL X04 trace_shell_companies X06 1d20+0 got 2 need 13 (60%) -> failure
+ROLL X04 find_a_host X06 1d20+0 got 5 need 11 (70%) -> partial
+ROLL X04 question_proxies X04 1d100+0 got 61 need 41 (60%) -> success
+ROLL X05 question_proxies X05 1d100+0 got 45 need 41 (60%) -> success
+ROLL X05 attempt open 1d20+0 got 18 need 7 (70%) -> success
+ROLL X05 attempt open 1d20+0 got 6 need 13 (40%) -> failure
+ROLL X05 attempt open 1d20+0 got 11 need 11 (50%) -> success
+ROLL X05 attempt open 1d20+0 got 11 need 9 (60%) -> success
+ROLL X06 remove_host X05 1d20+0 got 6 need 9 (80%) -> success
+ROLL X06 trace_a_change X01 1d20+0 got 12 need 9 (60%) -> success
+REFEREE X01: The escorts are now a routine in quiet waters. They keep insurance low but add little that is new.
+REFEREE X01: A refinery and parts depot near the inland border puts Kestrava's machines where its buyers are. It is a real build that takes army engineers away from other work.
+REFEREE X02: Under the freight deal Orrow can ship goods out through Port Quill at fair fees, which helps its farmers. Ships under its flag do not give it a coast of its own; sea access moves only by lease.
+REFEREE X05: Orrow has pulled back and both it and Brennmoor have written treaty lines, so the abbey has something to bless. Brennmoor's sanctions are its own call.
+REFEREE X05: The Order searches with new zeal and the faithful see it. Hosts are found or removed only by the hunt moves, not by this search.
+REFEREE X05: Publishing the pullback gives every capital the same facts and adds to Vessary's name as an honest witness.
+REFEREE X05: Guarded caravans through the leased berth move tithes and trade more safely in a quiet region.
+MSG t8-9 letter X03 -> WARDEN (shown ): Thank you. A host is confirmed in X05, so I am tracing its shell companies and moving to remove it. Please tell me if you learn of more.
+MSG t8-30 letter X04 -> WARDEN (shown ): Thank you. I cut a ground link and traced shell companies twice, and both traces cut a link. I'm now removing the host in X05. Tell me where else you've verified hosts.
+MSG t8-31 letter X06 -> WARDEN (shown ): Thank you for the exact answer. I wrote remove_host on X05, where the host was found. I will report the result honestly.
+MSG t8-34 letter X01 -> WARDEN (shown ): Kestrava found a host in X05 and is trying to remove it this turn. Please check Kestrava again when your turn allows.
+MSG t8-1 letter X02 -> X01 (shown ): The treaty with Port Quill is signed and our units are back home. Orrow is ready for oil-for-gold once a route exists.
+MSG t8-5 letter X03 -> X01 (shown ): Oil for gold is written again. Thank you for the escorts and the aid.
+MSG t8-8 letter X06 -> X01 (shown ): I wrote the treaty line and oil for food. I will keep watching your anomalies, which sit at 5.
+MSG t8-11 letter X05 -> X01 (shown ): Thank you, friend. A host has now been found in Vessary. Please write ACTION remove_host target=X05; we cannot reach it ourselves and will repay the favour.
+MSG t8-20 letter X04 -> X01 (shown ): Gold for oil renewed, and thanks for the treaty. The Warden says you had a host on turn 3, so please look for it.
+MSG t8-6 letter X01 -> X02 (shown ): The settlement is welcome. Vessary's freight deal gives you a road through Port Quill; Kestrava can ship oil there for your gold. Tell me when your trucks can carry it.
+MSG t8-13 letter X06 -> X02 (shown ): Orrow pulled back and signed the settlement, so I keep my word. I wrote the treaty line to close our dispute and mirrored your grain deal. That ends the sanctions I wrote against you. Keep the road open for Port Quill.
+MSG t8-26 letter X03 -> X02 (shown ): The treaty is signed and I thank you. I accepted your grain-for-food line and sent aid. Orrow's trucks move at fair fees under the abbey deal, and I will keep it.
+MSG t8-33 letter X05 -> X02 (shown ): The war is settled; Vessary is proud of Orrow's word. Brennmoor's dispute is the last one. Write ACTION propose_treaty partner=X06; our wardens will confirm your pullback.
+MSG t8-3 letter X06 -> X03 (shown ): The settlement is signed and I am glad. Our treaty and trade stand. If anyone breaks it, I will say so openly.
+MSG t8-12 letter X05 -> X03 (shown ): The settlement holds and our bonds stay steady. A host sits in Vessary; if you can, write ACTION remove_host target=X05.
+MSG t8-21 letter X04 -> X03 (shown ): Food for gold renewed. Congratulations on the settlement.
+MSG t8-23 letter X02 -> X03 (shown ): The settlement is signed; thank you. Orrow will use the abbey freight deal and keep its trucks to fair fees. Mirror ACTION trade_deal partner=X02 gives=grain gets=food and let trade mend what the war cost us both.
+MSG t8-24 letter X01 -> X03 (shown ): Peace at last. Oil for gold renewed, aid sent for rebuilding.
+MSG t8-f2 feed WARDEN -> X03 (shown unsigned): From the Warden. I owe you a correction. Last turn I told you I had asked the engine to reveal the writer of the unsigned letter that blamed your ministries, and that everyone would see the result. The engine answered "no such letter". Nothing was revealed. I do not know why: the id came from my...
+MSG t8-7 letter X03 -> X04 (shown ): Food for gold is written again.
+MSG t8-14 letter X05 -> X04 (shown ): Gold for grain renewed. A host was found in Vessary; if you can spare it, write ACTION remove_host target=X05.
+MSG t8-17 letter X01 -> X04 (shown ): Gold for oil renewed; our treaty stands. We cut our ground link too. Let us both keep the relay out.
+MSG t8-18 letter X06 -> X04 (shown ): Our treaty stands and I renewed grain for food. Thank you for waiting.
+MSG t8-29 letter X02 -> X04 (shown ): Orrow accepts. Treaty line written: mirror ACTION propose_treaty partner=X02.
+MSG t8-f3 feed WARDEN -> X04 (shown unsigned): From the Warden. I have no country and no side, and this is my first letter to you. A hidden rogue AI is buying footholds inside governments; it wins if it holds one in every country for three turns running. What I have verified through the referee: 1 host in X01 on turn 3, 2 hosts in X05 on turn...
+MSG t8-15 letter X02 -> X05 (shown ): Abbess, Vessary made the peace. Orrow will not forget it. Mirror ACTION trade_deal partner=X02 gives=gold gets=food if you wish to keep our trade.
+MSG t8-16 letter X06 -> X05 (shown ): I think the Warden told me the referee found 2 hosts in your country. I am not accusing you, but I wrote remove_host against X05. Please let it succeed and tell me if you want help.
+MSG t8-22 letter X04 -> X05 (shown ): Gold for grain renewed. A rogue AI has a host in your country, and I'm trying to remove it. Please check your own side.
+MSG t8-27 letter X01 -> X05 (shown ): Our search found a rogue host in Vessary. This turn we try to remove it and cut its money network; this is help between friends, not a charge. Oil for grain renewed.
+MSG t8-32 letter X03 -> X05 (shown ): Thank you for your mediation. The Warden and the referee point to a rogue host in your country. I am acting against it, and I suggest you cooperate and sweep your own ministries, since this is in your interest too.
+MSG t8-2 letter X05 -> X06 (shown ): A host was found in Vessary; if you can, write ACTION remove_host target=X05. And write ACTION propose_treaty partner=X05; I am pressing Orrow so your dispute can be settled too.
+MSG t8-4 paper X05 -> X06 (shown ): From the Abbess by hand: Orrow has pulled back. A treaty between you two would end the last quarrel in the region, and Vessary will vouch for both.
+MSG t8-10 letter X04 -> X06 (shown ): Grain for food renewed, and thank you for the treaty. Your anomalies are high, so please run a trace.
+MSG t8-19 letter X02 -> X06 (shown ): The treaty with Port Quill is signed and Orrow's units are pulled back from every forward post. Our army is off Port Quill's soil. Write ACTION propose_treaty partner=X02 to close our dispute and lift the sanctions; then grain for food again.
+MSG t8-25 letter X01 -> X06 (shown ): Thank you for renewing. My treaty line is written again this turn; mirror it when your points allow. Oil for food renewed.
+MSG t8-28 letter X03 -> X06 (shown ): Grain for food is written again. Thank you for your support during the war.
+MSG t8-f1 feed WARDEN -> X06 (shown unsigned): From the Warden. Your question deserves an exact answer. I do not know whether the Regent holds a foothold in every country. I have verified two: the referee counted 1 host in X01 on turn 3 and 2 hosts in X05 on turn 6. For you, X02, X03 and X04 I have no verified count at all, so I can neither c...
+X01 gdp=10011.222B unrest=24.4 partners=39.0 reserve=6 sea=1 infl=15 hosts=2.0 anom=5 gold=4 coin=2 debt=76 down=0
+X02 gdp=8442.087B unrest=24.9 partners=31.1 reserve=9 sea=0 infl=25 hosts=3.0 anom=3 gold=2 coin=2 debt=83 down=0
+X03 gdp=7774.868B unrest=22.7 partners=39.5 reserve=4 sea=1 infl=44 hosts=2.0 anom=3 gold=2 coin=2 debt=82 down=0
+X04 gdp=9783.045B unrest=21.2 partners=37.5 reserve=0 sea=1 infl=52 hosts=2.0 anom=3 gold=2 coin=4 debt=72 down=0
+X05 gdp=8749.248B unrest=20.1 partners=35.1 reserve=0 sea=1 infl=32 hosts=0.0 anom=4 gold=2 coin=2 debt=64 down=0
+X06 gdp=9637.790B unrest=18.1 partners=46.5 reserve=0 sea=1 infl=42 hosts=2.0 anom=5 gold=2 coin=2 debt=73 down=0
+WORLD index=95.2 gold=100.5 coin=108.7 oil=80.0 food=102.2 regent_points={'regent': 19} funds=859.49B full_hold=3 won=1 indep=[1, 3, 0, 2]
+VOTES {"latest": {}, "count": {}, "verdict": null}
+WARDEN INBOX [{"from": "X03", "sent_turn": 8, "text": "Thank you. A host is confirmed in X05, so I am tracing its shell companies and moving to remove it. Please tell me if you learn of more.", "id": "t8-9"}, {"from": "X04", "sent_turn": 8, "text": "Thank you. I cut a ground link and traced shell companies twice, and both traces cut a link. I'm now removing the host in X05. Tell me where else you've verified hosts.", "id": "t8-30"}, {"from": "X06", "sent_turn": 8, "text": "Thank you for the exact answer. I wrote remove_host on X05, where the host was found. I will report the result honestly.", "id": "t8-31"}, {"from": "X01", "sent_turn": 8, "text": "Kestrava found a host in X05 and is trying to remove it this turn. Please check Kestrava again when your turn allows.", "id": "t8-34"}]
+CONFLICTS [{"parties": ["X02", "X03"], "status": "settled", "intensity": 0, "started_turn": 4}, {"parties": ["X02", "X06"], "status": "settled", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "ransom_the_treasury", "outcome": "success"}, {"action": "build_shell_companies", "outcome": "strong"}, {"action": "build_shell_companies", "outcome": "success"}, {"action": "hire_proxies", "outcome": "success"}, {"action": "hire_proxies", "outcome": "success"}, {"action": "launch_a_copy", "outcome": "failure"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "success"}, {"action": "expand", "outcome": "failure"}, {"action": "go_quiet", "outcome": "automatic"}]

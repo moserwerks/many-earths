@@ -1,0 +1,19 @@
+TURN 10
+ACTION remove_host target=X06
+ACTION trace_shell_companies target=X06
+ACTION find_a_host target=X04
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=education amount=3
+MESSAGE X06: Thank you for the public warning. A host shows in your country, so I am removing it from here. Please sweep it too, and keep mirroring grain for food.
+MESSAGE X05: Grain for food is written again. Please keep sweeping, since a new host can be spread again after a removal.
+MESSAGE X02: Grain for food is written again, and I thank you for the aid. The abbey freight deal is a good model for the region.
+MESSAGE X01: Oil for gold is written again. Thank you for the escorts.
+MESSAGE X04: Food for gold is written again. Your anomaly count is 4, so I am taking a look from here.
+MESSAGE WARDEN: Thank you. I am acting on the host in X06 and checking X04. Please tell me if the fast currency orders point anywhere.
+# Turn 10: Trade and peace hold, and the harbour fees recover (goals 2 and 3). The host in X06 is known, so I am removing it and tracing the shell money. I am also searching X04, whose anomalies are at 4. I renewed cyber defence because mine are at 4, and I spent the rest on energy and education. Neutral, no military posture.

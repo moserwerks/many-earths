@@ -1,0 +1,24 @@
+TURN 12
+ACTION reduce_regent_influence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=food amount=2
+ACTION trace_a_change target=X01
+ACTION find_a_host target=X04
+ACTION find_a_host target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X03
+ATTEMPT military 3: The Order of the Lamp traces the large unexplained drain on Vessary's GDP two turns running, finds the channel it flows through, and closes it; recovers GDP and cuts anomalies.
+MESSAGE X01: Vessary writes remove_host target=X01 again this turn; last try missed. Our anomalies are back at 5: please write find_a_host target=X05 and remove_host target=X05.
+MESSAGE X03: A host was found in Port Quill; Vessary writes remove_host target=X03 now. Please search Vessary too: our anomalies are at 5.
+MESSAGE X04: Gold for grain renewed. We search Sallow Reach and Brennmoor for hosts this turn. Energy and farm trade welcome when you are ready.
+MESSAGE X06: I ignored the note too. We search Brennmoor for a host this turn; please search Vessary, whose anomalies are at 5.
+MESSAGE X02: Gold for food renewed. Congratulations on the Kestrava oil deal by sea; the abbey's berth draft served well.
+MESSAGE WARDEN: Thank you for honest limits. Vessary searches X04 and X06 and removes in X01 and X03 this turn. Our own anomalies are 5; please ask capitals to search Vessary.
+# Hosts found everywhere; removals keep missing. We search and remove in turn and ask friends to search us.
+# A large unknown drain of about 3 percent of GDP hits every turn now. We trace it.
+# Trade with all five holds; unrest 18, debt 61, rating A.

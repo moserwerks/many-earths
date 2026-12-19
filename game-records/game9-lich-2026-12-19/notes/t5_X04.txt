@@ -1,0 +1,20 @@
+TURN 5
+# DILEMMA d02: B, because I'm a trader first. Gold-for-oil with X01 keeps my energy cheap, and X01 is my biggest partner and closest rival. I'd rather not lose it for a boycott I can't enforce.
+# I'm now 1st by GDP. Orrow's war on Port Quill is a risk to the region, so I'm staying out and watching. Anomalies are 5 in X05 and X06, so I'm probing X06 for a Regent host.
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION propose_treaty partner=X06
+ACTION find_a_host target=X06
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Thanks for the treaty. Gold for oil renewed, so keep the mirror. I agree the border stays quiet.
+MESSAGE X06: Treaty line written, so please mirror it this time. Food for grain renewed.
+MESSAGE X05: Gold for grain renewed. Our treaty is already in place. Thank you.
+MESSAGE X03: Gold for food renewed. I'm sorry about the war and I'd back a ceasefire.
+MESSAGE X02: Orrow's port lease cannot work, because the rules say leases are only for neighbours. I'd welcome a ceasefire with Port Quill.
+# Plan: stay first by trading with all sides, stay out of the war, and watch the Regent signals.

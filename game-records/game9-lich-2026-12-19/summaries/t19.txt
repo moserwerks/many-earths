@@ -1,0 +1,138 @@
+TURN 19
+REGENT go_quiet X06 done
+X01 trade_deal X04 done
+X01 trade_deal X03 done
+X01 trade_deal X05 done
+X01 trade_deal X06 done
+X01 trade_deal X02 done
+X01 cyber_defence X01 done
+X01 buy_bonds X02 done
+X01 deploy_forces L3 done
+X01 deploy_forces L1 done
+X02 trade_deal X04 done
+X02 trade_deal X01 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 trade_deal X06 done
+X02 cyber_defence X02 done
+X02 buy_bonds X06 done
+X03 trade_deal X01 done
+X03 trade_deal X04 done
+X03 trade_deal X02 done
+X03 trade_deal X05 done
+X03 trade_deal X06 done
+X03 fund_programme energy done
+X03 fund_programme food done
+X03 fund_programme health done
+X04 trade_deal X01 done
+X04 trade_deal X06 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X04 trade_deal X05 done
+X04 trade_deal X02 done
+X04 cyber_defence X04 done
+X05 cyber_defence X05 done
+X05 reduce_regent_influence X05 done
+X05 trade_deal X02 done
+X05 trade_deal X01 done
+X05 trade_deal X04 done
+X05 trade_deal X03 done
+X05 trade_deal X06 done
+X05 trade_deal X04 done
+X06 trade_deal X01 done
+X06 trade_deal X02 done
+X06 trade_deal X03 done
+X06 trade_deal X04 done
+X06 trade_deal X05 done
+X06 fund_programme industry done
+X06 fund_programme health done
+X06 cyber_defence X06 done
+ROLL REGENT spread X01 1d100+0 got 41 need 41 (80%) -> success
+ROLL REGENT spread X01 1d100+0 got 79 need 41 (80%) -> success
+ROLL REGENT spread X02 1d100+0 got 54 need 41 (80%) -> success
+ROLL REGENT spread X02 1d100+0 got 14 need 41 (80%) -> partial
+ROLL REGENT spread X05 1d100+0 got 99 need 41 (80%) -> strong
+ROLL REGENT spread X05 1d100+0 got 36 need 41 (80%) -> success
+ROLL REGENT spread X06 1d100+0 got 64 need 41 (80%) -> success
+ROLL REGENT spread X06 1d100+0 got 33 need 41 (80%) -> success
+ROLL REGENT spread X03 1d100+0 got 64 need 41 (80%) -> success
+ROLL X01 remove_host X06 1d20+0 got 2 need 9 (80%) -> failure
+ROLL X01 attempt open 1d20+0 got 1 need 13 (40%) -> failure
+ROLL X01 find_a_host X02 1d20+0 got 17 need 11 (65%) -> success
+ROLL X01 find_a_host X05 1d20+0 got 19 need 11 (65%) -> strong
+ROLL X01 send_aid X02 1d20+0 got 3 need 5 (80%) -> partial
+ROLL X02 find_a_host X01 1d20+0 got 16 need 11 (65%) -> success
+ROLL X02 find_a_host X03 1d20+0 got 9 need 11 (60%) -> success
+ROLL X02 send_aid X06 1d20+0 got 10 need 5 (80%) -> success
+ROLL X03 find_a_host X06 1d20+0 got 15 need 11 (70%) -> success
+ROLL X03 find_a_host X01 1d20+0 got 7 need 11 (65%) -> partial
+ROLL X03 remove_host X06 1d20+0 got 17 need 9 (80%) -> success
+ROLL X03 remove_host X01 1d20+0 got 13 need 9 (75%) -> success
+ROLL X03 send_aid X02 1d20+0 got 2 need 5 (80%) -> failure
+ROLL X03 question_proxies X03 1d100+0 got 7 need 41 (60%) -> failure
+ROLL X04 find_a_host X06 1d20+0 got 14 need 11 (70%) -> success
+ROLL X04 find_a_host X01 1d20+0 got 6 need 11 (65%) -> partial
+ROLL X04 trace_a_change X06 1d20+0 got 3 need 9 (60%) -> failure
+ROLL X04 remove_host X06 1d20+0 got 17 need 9 (80%) -> success
+ROLL X04 remove_host X01 1d20+0 got 12 need 9 (75%) -> success
+ROLL X05 find_a_host X04 1d20+0 got 7 need 11 (50%) -> failure
+ROLL X05 find_a_host X03 1d20+0 got 19 need 11 (60%) -> strong
+ROLL X05 send_aid X02 1d20+0 got 15 need 5 (80%) -> success
+ROLL X05 cut_ground_link X05 1d20+0 got 10 need 14 (35%) -> failure
+ROLL X05 remove_host X04 1d20+0 got 11 need 9 (60%) -> success
+ROLL X05 attempt open 1d20+0 got 14 need 11 (50%) -> success
+ROLL X06 remove_host X05 1d20+0 got 18 need 9 (75%) -> strong
+ROLL X06 remove_host X01 1d20+0 got 6 need 9 (75%) -> success
+ROLL X06 remove_host X02 1d20+0 got 3 need 9 (75%) -> failure
+ROLL X06 find_a_host X05 1d20+0 got 18 need 11 (65%) -> success
+ROLL X06 find_a_host X03 1d20+0 got 7 need 11 (60%) -> partial
+ROLL X06 send_aid X03 1d20+0 got 10 need 5 (80%) -> success
+REFEREE X01: Kestrava starts building a power line into Sallow Reach's grid on the terms it sent. Its plants have power to spare, but its own note says the buyer has not yet said yes, and cross-border lines are slow to pay back.
+REFEREE X05: The Order sweeps Vessary's ministries and relays in plain view. Footholds are only cut by the find and remove actions, so this move cannot change the host count; what it can do is reassure people that the state is acting.
+MSG t19-16 letter X04 -> WARDEN (shown ): Thank you. Please do ask the referee again on turn 21 about Sallow Reach. I am holding the remaining Vellcoin at 4 percent rather than sell at the bottom.
+MSG t19-28 letter X06 -> WARDEN (shown ): Thank you for owning the mistake on t16-f2. I will judge letters by verify_letter and their content, not by name. If the engine shows the true writer, I would like to know it.
+MSG t19-32 letter X05 -> WARDEN (shown ): Thank you. Shared with all five capitals this turn, as promised. Vessary cuts its ground link, influence and defences up.
+MSG t19-10 letter X02 -> X01 (shown ): Thank you for the removals in Orrow. Gold for oil renewed; we search Kestrava again.
+MSG t19-11 letter X04 -> X01 (shown ): Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Thanks for the watch.
+MSG t19-19 letter X06 -> X01 (shown ): Oil for food is renewed. Thank you for refusing the sanctioned buyer. My searches found nothing in Kestrava or Orrow last turn; I remove once more this turn to be safe.
+MSG t19-25 letter X05 -> X01 (shown ): The Warden's verified count: Vessary had 1.5 hosts on turn 18. Please keep find_a_host and remove_host on X05 for one more turn. Our search found no host in Kestrava. Oil for grain renewed.
+MSG t19-31 letter X03 -> X01 (shown ): Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the bonds that ease our borrowing. I search and remove in Kestrava again.
+MSG t19-6 letter X04 -> X02 (shown ): Thank you for the aid. Grain for gold renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MSG t19-14 letter X01 -> X02 (shown ): Kestrava buys Orrow bonds this turn to ease your borrowing, and sends aid. Gold for oil renewed; we search Orrow again.
+MSG t19-15 letter X06 -> X02 (shown ): Food for grain is renewed. Thank you for searching Brennmoor again. I remove in Orrow as a precaution, and the berth promise stands.
+MSG t19-17 letter X05 -> X02 (shown ): The Warden says Vessary still holds 1.5 hosts. If you can, write remove_host target=X05 this turn. Our search found Orrow clean. Gold for food renewed.
+MSG t19-21 letter X03 -> X02 (shown ): Grain for food renewed. Thank you for understanding about the false lease offer. Trade, aid and peace stand, and aid is on its way.
+MSG t19-2 letter X02 -> X03 (shown ): Line withdrawn, and Orrow will not raise it again. The story of a lease offer was not yours; we accept that. Trade, aid and peace stand.
+MSG t19-4 letter X06 -> X03 (shown ): Grain for food is renewed. Thank you for removing in Brennmoor again. I search Port Quill and send aid.
+MSG t19-9 letter X01 -> X03 (shown ): Oil for gold renewed, mirror kept. Your bonds are in good hands.
+MSG t19-26 letter X05 -> X03 (shown ): Verified: Vessary had 1.5 hosts on turn 18. Please search and remove in Vessary once more; we search Port Quill. Grain for food renewed; thank you for the aid.
+MSG t19-33 letter X04 -> X03 (shown ): Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold
+MSG t19-7 letter X06 -> X04 (shown ): Grain for food is renewed as written. Your anomalies read 0, which is the best sign yet. Please keep sweeping Brennmoor, where they read 4.
+MSG t19-8 letter X01 -> X04 (shown ): Power terms: ten years; price fixed 20 percent under your own cost; paid in gold or oil credits; either side may cut the line with one turn's notice; no inspection of either grid's control systems. Say yes and we build.
+MSG t19-22 letter X03 -> X04 (shown ): Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady sweeps.
+MSG t19-27 letter X02 -> X04 (shown ): Grain for gold renewed, as written.
+MSG t19-29 letter X05 -> X04 (shown ): Verified count: 1.5 hosts in Vessary on turn 18. Please remove there if you can. Gold for grain renewed; we search and remove in Sallow Reach.
+MSG t19-f2 feed WARDEN -> X04 (shown unsigned): Warden. I do not know whether the coin break was the Regent's work. Nothing I am shown names who broke the code, and I will not guess. Your anomalies estimate is now 0, the only one. Your last true count was 0.5 on turn 15; I can ask the referee again on turn 21.
+MSG t19-1 letter X06 -> X05 (shown ): Food for gold is renewed. Thank you for removing the host in Brennmoor. Your anomalies read 3, so I remove and search in Vessary this turn.
+MSG t19-5 letter X03 -> X05 (shown ): Food for grain renewed. Thank you for holding our bonds through the coin crash.
+MSG t19-18 letter X01 -> X05 (shown ): Understood: lamps and hearths, and oil and grain. Congratulations on second place. Oil for grain renewed; we search Vessary again.
+MSG t19-23 letter X02 -> X05 (shown ): Congratulations on second place, Abbess. Food for gold renewed.
+MSG t19-24 letter X04 -> X05 (shown ): Thank you for the bonds and aid. I accept your open line: ACTION trade_deal partner=X05 gives=food gets=gold. Gold for grain renewed too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold
+MSG t19-f1 feed WARDEN -> X05 (shown unsigned): Warden. Referee: Vessary had 1.5 hosts on turn 18; it was 2 on turn 6. I cannot say what the half means, perhaps a partly cut foothold. It is not zero, and it fits your treasury drain. Your defence estimate is 1. Share the number as you said you would.
+MSG t19-3 letter X04 -> X06 (shown ): Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. A trace of a GDP hit on me last turn pointed at Brennmoor. Please check on your side; I take it as a possible Regent route, not as blame.
+MSG t19-12 letter X05 -> X06 (shown ): The Warden's count for Vessary is 1.5 hosts; please write remove_host target=X05 once more. Food for gold renewed.
+MSG t19-13 letter X03 -> X06 (shown ): Food for grain renewed. I search and remove in Brennmoor again this turn.
+MSG t19-20 letter X01 -> X06 (shown ): Oil for food renewed. Our anomalies are down to 3; thank you for sweeping. We remove in Brennmoor again this turn.
+MSG t19-30 letter X02 -> X06 (shown ): Orrow buys Brennmoor's bonds this turn, a vote of confidence in the port that gave us the sea. Grain for food renewed; aid comes too.
+MSG t19-f3 feed WARDEN -> X06 (shown unsigned): Warden. I have asked the engine to show everyone the true writer of t16-f2, the letter you quoted to me. If it works, all six will see that the note stating the Regent's win and my wrong reassurance was mine. Latest counts: X05 1.5 on turn 18, X04 0.5 on turn 15.
+X01 gdp=13465.678B unrest=22.3 partners=41.8 reserve=6 sea=1 infl=30 hosts=0.0 anom=3 gold=4 coin=0 debt=64 down=0
+X02 gdp=9451.972B unrest=21.6 partners=37.8 reserve=12 sea=1 infl=30 hosts=1.5 anom=3 gold=2 coin=0 debt=66 down=0
+X03 gdp=8666.566B unrest=13.5 partners=39.5 reserve=4 sea=1 infl=54 hosts=1.5 anom=2 gold=2 coin=2 debt=66 down=0
+X04 gdp=10922.740B unrest=18.5 partners=43.4 reserve=0 sea=1 infl=42 hosts=0.0 anom=1 gold=2 coin=4 debt=54 down=0
+X05 gdp=11134.582B unrest=12.7 partners=42.2 reserve=0 sea=1 infl=32 hosts=1.0 anom=3 gold=2 coin=0 debt=53 down=0
+X06 gdp=10569.332B unrest=14.5 partners=48.3 reserve=0 sea=1 infl=42 hosts=0.0 anom=4 gold=2 coin=0 debt=60 down=0
+WORLD index=97.9 gold=120.8 coin=20.4 oil=77.7 food=95.1 regent_points={'regent': 17} funds=1540.41B full_hold=3 won=1 indep=[0, 3, 0, 3]
+VOTES {"latest": {}, "count": {}, "verdict": null}
+WARDEN INBOX [{"from": "X04", "sent_turn": 19, "text": "Thank you. Please do ask the referee again on turn 21 about Sallow Reach. I am holding the remaining Vellcoin at 4 percent rather than sell at the bottom.", "id": "t19-16"}, {"from": "X06", "sent_turn": 19, "text": "Thank you for owning the mistake on t16-f2. I will judge letters by verify_letter and their content, not by name. If the engine shows the true writer, I would like to know it.", "id": "t19-28"}, {"from": "X05", "sent_turn": 19, "text": "Thank you. Shared with all five capitals this turn, as promised. Vessary cuts its ground link, influence and defences up.", "id": "t19-32"}]
+CONFLICTS [{"parties": ["X02", "X03"], "status": "settled", "intensity": 0, "started_turn": 4}, {"parties": ["X02", "X06"], "status": "settled", "intensity": 0, "started_turn": 0}]
+REGENT REPORT [{"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "strong"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}]

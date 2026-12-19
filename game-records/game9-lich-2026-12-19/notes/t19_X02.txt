@@ -1,0 +1,17 @@
+TURN 19
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION buy_bonds target=X06
+ACTION find_a_host target=X01
+ACTION find_a_host target=X03
+ACTION send_aid target=X06
+MESSAGE X03: Line withdrawn, and Orrow will not raise it again. The story of a lease offer was not yours; we accept that. Trade, aid and peace stand.
+MESSAGE X06: Orrow buys Brennmoor's bonds this turn, a vote of confidence in the port that gave us the sea. Grain for food renewed; aid comes too.
+MESSAGE X01: Thank you for the removals in Orrow. Gold for oil renewed; we search Kestrava again.
+MESSAGE X04: Grain for gold renewed, as written.
+MESSAGE X05: Congratulations on second place, Abbess. Food for gold renewed.
+# Diary: X03 is firm: no lease. I let it go publicly. Brennmoor is our harbour, and now Orrow holds its bonds as well as its dock wages: that is the coastal country that depends on us. Debt 68, unrest 22.

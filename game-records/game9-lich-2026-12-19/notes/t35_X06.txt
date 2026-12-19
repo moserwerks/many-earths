@@ -1,0 +1,24 @@
+TURN 35
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X04
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X05
+MESSAGE WARDEN: Yes, let Vessary go first. Brennmoor reads 0 and its neighbours clear it every turn, while Vessary has read 4 or 5 for several turns. Ask me about Brennmoor on turn 39 if you wish.
+MESSAGE X01: Oil for food is renewed. Thank you for holding the rota. Kestrava reads 1.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. Thank you for clearing Brennmoor.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing Brennmoor under the rota.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach again, as the ring says.
+MESSAGE X05: Food for gold is renewed. I told the Warden to ask about Vessary first. I remove twice, search, trace shell money, and send you aid this turn.
+# Vessary has read 4 or 5 for several turns while Brennmoor reads 0. So I gave my turn with the Warden to Vessary, and I send aid to Vessary as well.
+# Two removals, a search and a trace go to Vessary, and one removal goes to Sallow Reach, as the ring says.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 11.8.

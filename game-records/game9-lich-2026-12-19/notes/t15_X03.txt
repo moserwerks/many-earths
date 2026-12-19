@@ -1,0 +1,22 @@
+TURN 15
+ACTION find_a_host target=X05
+ACTION find_a_host target=X02
+ACTION remove_host target=X05
+ACTION remove_host target=X02
+ACTION send_aid target=X05
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION question_proxies target=X03
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=energy amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Port Quill stays open to all and sweeps with you.
+MESSAGE X02: Grain for food renewed, and I am searching and removing in Orrow again this turn. The peace is good for both harbours.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady sweeps.
+MESSAGE X05: Food for grain renewed, and I am searching and removing in Vessary again with aid. Thank you for holding our bonds.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. I search and remove in Brennmoor's neighbourhood again this turn.
+MESSAGE WARDEN: Thank you. I will keep sweeping and trading with everyone, and I will tell you if any capital goes quiet.
+# Turn 15: The sweeps continue on every side and my anomalies are down to 4. I searched and removed in X05 and X02 and sent aid to Vessary. I kept all five trade lines and spent growth money on health, food and energy, because I am last by GDP. Neutral and open, with no lease and no foreign army (goals 1-4).

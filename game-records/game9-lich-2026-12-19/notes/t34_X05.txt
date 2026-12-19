@@ -1,0 +1,25 @@
+TURN 34
+ACTION reduce_regent_influence target=X05
+ACTION question_proxies target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION find_a_host target=X02
+ACTION find_a_host target=X01
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries, courier houses and treasury links again, closing the new foothold behind our anomalies of 5.
+MESSAGE X02: Thank you for removing twice in Vessary. Our anomalies now read 5; please keep find_a_host and remove_host on X05 this turn. We clear Orrow three times again. Gold for food renewed; your freight link is welcome.
+MESSAGE X03: The Warden's count: Port Quill had 0 hosts on turn 33, down from 2.5. Well done to all; keep the ring, since zero did not last for Kestrava. Thank you for removing in Vessary. Grain for food renewed.
+MESSAGE X06: Thank you for removing twice in Vessary. Our anomalies read 5; one more turn of help would be welcome. Food for gold renewed.
+MESSAGE X04: Both lines mirrored. Thank you for removing in Vessary; please keep clearing X01 in the ring too.
+MESSAGE X01: Port Quill counted 0 on turn 33: your ring work on X03 paid. Keep it, as zero did not last for you on turn 12. Oil for grain renewed.
+MESSAGE WARDEN: Passed on with your caution. Our estimate reads 5 despite five capitals removing here. If X06 can wait, Vessary's count on turn 36 would now help most; your choice.
+# Port Quill counts 0: the ring works. But Vessary's anomalies rose to 5; the Regent shifts to us.
+# Defences up, influence and proxies cut, neighbours removing here.
+# GDP 14.7 trillion; debt 44; unrest 7.8.

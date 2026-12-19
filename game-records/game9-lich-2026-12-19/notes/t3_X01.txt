@@ -1,0 +1,22 @@
+TURN 3
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=food amount=4
+ACTION question_proxies target=X01
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X05
+ACTION mobilise target=X01
+ACTION deploy_forces location=L1
+ATTEMPT military 3: keep guarding the rail and pipeline corridor from Kestrava's ports to X05 and on toward X02, so oil and machine goods arrive on schedule and inland buyers keep signing with us
+ATTEMPT military 2: state engineers sweep Kestrava's planner data centres and power grid for unexplained load and foreign intrusions, on our own terms, to cut the odd signals and keep the factories running
+MESSAGE X03: Standing deal renewed: oil for gold, as you wrote last turn. Port Quill and Kestrava are the two harbours of this region; let us keep fees fair both ways.
+MESSAGE X04: As promised, my treaty line is written this turn: write propose_treaty partner=X01. Oil for gold renewed as well.
+MESSAGE X05: Treaty line written again this turn, and oil for grain renewed. Thank you for the aid; the corridor stays open.
+MESSAGE X06: Oil for food renewed. If Brennmoor can pay part in gold next turn, I will add a second cargo.
+MESSAGE X02: Our corridor runs through X05. Write trade_deal partner=X01 gives=gold gets=oil when you can reach us; we will mirror it.
+MESSAGE WARDEN: Kestrava's anomalies are power load from automated factories that run all night. We are sweeping our own systems and questioning proxies this turn. Share what the referee tells you and we will act on it.
+# Diary T3: Back to 1st in GDP (+3.6%) on four oil deals; X03 and X04 now pay gold. Debt climbing to 78, so no stimulus. Anomalies 2 is the highest; raise cyber defence and question proxies. Treaties with X04 and X05 to lock the neighbourhood around our oil.

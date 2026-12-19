@@ -1,0 +1,21 @@
+TURN 14
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=health amount=1
+ACTION fund_programme sector=energy amount=1
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION trace_a_change target=X04
+ACTION remove_host target=X03
+ACTION remove_host target=X06
+MESSAGE X01: Thanks for the Warden confirmation. Renewing gold for oil. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold
+MESSAGE X02: Your mirror matched. Renewing gold for grain. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X03: Renewing gold for food. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. I am searching your country again this turn.
+MESSAGE X05: Thank you for the aid and the searches here. Renewing gold for grain. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X06: Renewing food for grain. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food
+MESSAGE WARDEN: Understood on my cyber defence at 0 and coin share at 8. I am restoring cyber defence this turn and will not add to coin holdings.
+# Turn 14: renewed five trades, restored cyber defence, funded health and energy, searched X03 and X06 for hosts and removed where found. Coin share paused at 8 percent after the Warden's warning. Standing 2nd behind X01.

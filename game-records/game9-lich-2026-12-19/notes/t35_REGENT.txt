@@ -1,0 +1,12 @@
+TURN 35
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X05
+# Turn 35. I have 11 points and a single host left, in X06. Last turn's go_quiet was dropped for lack of points, so this turn it is all spreads: two each into X01 to X04, one into X06 and one into X05.

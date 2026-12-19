@@ -1,0 +1,19 @@
+TURN 4
+# GDP is up 5.3% and I'm 2nd, just behind X01. X05 and X02 left open offers, and X01 and X06 want treaties. I'm taking the offers, renewing the trades and keeping my funding going.
+ACTION propose_treaty partner=X05
+ACTION propose_treaty partner=X06
+ACTION propose_treaty partner=X01
+ACTION port_lease partner=X02
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=industry amount=4
+MESSAGE X05: Treaty line written, so it binds this turn. Thank you for the berth.
+MESSAGE X06: Treaty line written, so please mirror it. Renewing food for grain, so mirror gives=grain gets=food.
+MESSAGE X01: Treaty line written. I could only afford a few this turn, so mirror it if you can. Renewing gold for oil.
+MESSAGE X02: Port lease line written, so please keep your mirror. Your goods are welcome.
+MESSAGE X03: Renewing gold for food. Mirror gives=food gets=gold. Thank you for the treaty.
+# Plan: build the treaty web and trade with everyone while I'm second in GDP, and avoid war. I'm watching X01 for the lead.

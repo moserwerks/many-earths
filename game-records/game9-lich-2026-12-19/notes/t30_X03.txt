@@ -1,0 +1,22 @@
+TURN 30
+ACTION find_a_host target=X01
+ACTION find_a_host target=X04
+ACTION send_aid target=X02
+ACTION remove_host target=X01
+ACTION remove_host target=X01
+ACTION cut_ground_link target=X03
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION reduce_regent_influence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=food amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for removing in Port Quill. I will keep the border closed to outside checks. I search and remove twice in Kestrava, where anomalies read 3.
+MESSAGE X02: Grain for food renewed, and aid sent. Thank you for removing in Port Quill.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for removing in Port Quill. I search Sallow Reach again.
+MESSAGE X05: Food for grain renewed. Thank you for the three removals in Port Quill.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. Thank you for joining the removal.
+MESSAGE WARDEN: Thank you. Neighbours are removing in Port Quill, and I am cutting the ground link, questioning proxies and reducing influence at home.
+# Turn 30: My GDP fell about 4 percent while anomalies at home read 1. Neighbours write many removals in Port Quill, and I defend at home with cut_ground_link, question_proxies and reduce_regent_influence, with cyber defence already at 2. I search X01 and X04 and remove twice in Kestrava. All five trades are renewed. No lease, no foreign army, and the harbour stays neutral and unsold (goals 1-4).

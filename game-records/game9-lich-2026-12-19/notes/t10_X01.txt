@@ -1,0 +1,22 @@
+TURN 10
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=5
+ACTION question_proxies target=X01
+ACTION remove_host target=X06
+ATTEMPT military 3: using Vessary's published guide to spotting the foreign system, Kestrava's security service hunts it down in the planner networks, isolates it and rebuilds clean servers so the factories keep running
+ATTEMPT military 2: keep naval escorts on oil tankers into Port Quill and Sallow Reach so deliveries to all buyers stay on schedule
+ACTION propose_treaty partner=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X02: The trade line is possible: I wrote oil for gold again. Write exactly ACTION trade_deal partner=X01 gives=gold gets=oil, and ACTION propose_treaty partner=X01.
+MESSAGE X06: A host was found in Brennmoor; Kestrava writes remove_host on it this turn to help. Our engineers also follow Vessary's guide at home. Oil for food renewed.
+MESSAGE X04: Thank you for the quiet note. We see the same probing. We search your side for a host this turn to help; please search ours. Gold for oil renewed.
+MESSAGE X05: Thank you for tracing the money in Kestrava, and for the guide. Oil for grain renewed.
+MESSAGE X03: Oil for gold renewed and aid sent.
+MESSAGE WARDEN: Hosts were found in X05 and X06; we helped remove X05's and try X06's now. We still look forward to your check of Kestrava on turn 12.
+# Diary T10: 1st by GDP (+26.7%), 570 billion ahead of X04. The refinery depot is done. The foreign system in our networks is not yet cleaned; use Vessary's guide. Remove the host in X06 and keep X02 knocking on the gold door.

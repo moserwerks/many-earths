@@ -1,0 +1,11 @@
+TURN 18
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION skim target=X03
+ACTION skim target=X04
+ACTION go_quiet target=X03
+# Turn 18. The coin broke and gold jumped; I held neither, and my funds are untouched by it. X01, X02 and X06 are empty, so two spreads each, and two skims from the countries where my influence is highest.

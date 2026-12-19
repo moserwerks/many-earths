@@ -1,0 +1,24 @@
+TURN 40
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X04
+ACTION stimulus target=X04
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION trace_a_change target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X02
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Thanks for the removal here.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. Thanks for the help all game.
+MESSAGE X05: Accepted your extra line; I write ACTION trade_deal partner=X05 gives=food gets=gold. Gold for grain too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Thanks for clearing Sallow Reach.
+VOTE: X05
+# VOTE: X05, because its public anomalies stayed highest of all (3 to 5 for many turns, still 2 now) and my traces and finds kept pointing there, so it looks the most firmly held. This is my reading of public signals, not proof.
+# Turn 40: final turn. Debt 62 no longer matters, so one stimulus. Renewed five trades plus X05's extra line, held defence, searched X05 and X06, removed in X05, X06, X01, X02.

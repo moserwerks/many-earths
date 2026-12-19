@@ -1,0 +1,24 @@
+TURN 22
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+ACTION question_proxies target=X05
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X06
+ACTION remove_host target=X04
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries, treasury links and relays again in plain view, finishing any foothold left after X01's removal; cuts anomalies.
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X04: A host was found in Sallow Reach; we write remove_host on it this turn. Both trade lines mirrored. Beware any contractor who asks to be left out of your audits.
+MESSAGE X01: Thank you for the removal in Vessary. Oil for grain renewed. A contractor offers to steady payments if its software escapes audit; Vessary refuses. You may get the same offer.
+MESSAGE X02: Thank you, Orrow. Gold for food renewed. Refuse any contractor who asks to stay out of your audits.
+MESSAGE X03: Grain for food renewed; we search Port Quill again. Refuse any contractor who asks to stay out of your audits.
+MESSAGE X06: Food for gold renewed, aid on its way; we search Brennmoor again. Refuse any contractor who asks to stay out of your audits.
+# DILEMMA d10: B, because software that hides from our audits is exactly how the hidden hand got in before; a little jitter is cheaper.
+# Vessary nears 12 trillion, 2nd of 6; debt 51.8; unrest 11.
+# Warned every capital about the contractor offer; the region now listens to the abbey first.

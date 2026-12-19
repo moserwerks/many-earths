@@ -1,0 +1,11 @@
+TURN 24
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION go_quiet target=X06
+# Turn 24. Empty in X01, X03, X04 and X06; two spreads into each. The sweeps take about as much as I plant, and I have lost nothing I cannot replace.

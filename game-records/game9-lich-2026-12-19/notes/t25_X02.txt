@@ -1,0 +1,19 @@
+TURN 25
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow's new trading house at the Brennmoor berth signs long supply contracts for highland machine parts with Kestrava's refinery depot and Sallow Reach's builders, shipped on Orrow-flagged freighters
+ACTION remove_host target=X05
+ATTEMPT military 3: army engineers extend the new dam's power line along the freight railway and electrify it, cutting freight costs to the berth, then hand both to civilian operators
+ACTION find_a_host target=X06
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X03: Orrow never asked Port Quill to dock or supply its army. That request was not ours; the signature standard is broken. Orrow's harbour needs are met at Brennmoor. Please write remove_host target=X02 this turn: the referee says Orrow holds one host.
+MESSAGE X05: Our search found a host in Vessary; Orrow removes it this turn. The referee says Orrow holds one host: please write remove_host target=X02 this turn. Food for gold renewed, aid comes.
+MESSAGE X06: The referee says Orrow holds one host. Please write remove_host target=X02 this turn with X03 and X05 so we reach zero. Grain for food renewed.
+MESSAGE X04: Grain for gold renewed, as written. If you can, write remove_host target=X02 this turn; Orrow holds one host.
+MESSAGE WARDEN: Thank you for the count. Orrow has asked X03, X05, X06 and X04 to remove in Orrow together this turn.
+# Diary: The dam is built and Orrow nears 10.7 trillion; debt 56, energy rising. Someone forged a letter asking Port Quill to supply our army: a plant to paint Orrow as a threat. I deny it calmly. Ask neighbours to clear our last host.

@@ -1,0 +1,19 @@
+TURN 4
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=grain gets=gold
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X02
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=education amount=2
+MESSAGE X02: I accepted your grain deal and I wrote the treaty line. I decline the port lease. Orrow's border and customs quarrel with X03 should go to X05's table, not to trucks and troops.
+MESSAGE X03: I wrote the treaty line and kept our trade standing. Orrow's call-up continues, so please keep your coast and border watch up. I have not changed my view of the letter, which is unverified.
+MESSAGE X04: I mirrored your grain-for-food deal again. Please mirror my treaty line if you still want one, though this turn I wrote treaties with X03 and X02.
+MESSAGE X05: I accepted your grain-for-gold deal. Thank you for the open abbey.
+MESSAGE X01: I renewed food for oil. I cannot promise gold for a second cargo yet. I will say so when I can.
+MESSAGE WARDEN: The d01 letter had no id in my briefing, so I cannot give you one, and I will not invent one. It said X02 would take coastal land from X03 within three turns and looked like a leak from X02's staff. If you can expose its writer from that, please do.
+# I accepted four trade deals. I wrote a treaty with X02 but refused the port lease, because a treaty binds Orrow while a lease gives it a foothold.
+# Orrow's call-up has run three turns and its border police are quarrelling with X03. I will keep pushing X05's table and watch for a landed move.

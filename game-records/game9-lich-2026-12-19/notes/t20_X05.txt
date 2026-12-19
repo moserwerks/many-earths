@@ -1,0 +1,25 @@
+TURN 20
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION question_proxies target=X05
+ACTION find_a_host target=X06
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries, treasury links and relays again in plain view, to finish the half-cut foothold the Warden counted; cuts anomalies and the drain.
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X03: A host was found in Port Quill again; we write remove_host on it this turn. Grain for food renewed, aid on its way.
+MESSAGE X04: Both lines mirrored again: grain for gold and gold for food. Thank you.
+MESSAGE X06: Thank you for sweeping Vessary. Food for gold renewed; we search Brennmoor once more.
+MESSAGE X01: Thank you, friend. Oil for grain renewed. Note: a request for a joint inspection of government systems is going round in the Warden's name; Vessary will not open its systems on an unverified call.
+MESSAGE X02: Gold for food renewed. We search Orrow again. Beware a joint-inspection request said to come from the Warden; check it before opening anything.
+MESSAGE WARDEN: A request in your name asks capitals to open government systems to a joint inspection. Did you send it? Vessary keeps its systems shut until you say so.
+# DILEMMA d09: B, because the request is only said to come from the Warden, and the hidden hand has planted stories before; we sweep in our own way.
+# Halfway. Vessary is 2nd by GDP, debt 53, unrest 13, trading with all five.
+# Warn the other capitals about the inspection request; it may be the Regent's door.

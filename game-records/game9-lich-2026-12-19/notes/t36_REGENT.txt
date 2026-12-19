@@ -1,0 +1,11 @@
+TURN 36
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION expand target=X05
+ACTION expand target=X05
+ACTION go_quiet target=X06
+# Turn 36. My hosts are swept as fast as I plant them, so the rest of the game is about staying unnamed. X05 influence is down to 12, so two expands there. One spread each into X01 to X04 and two into X06, then quiet.

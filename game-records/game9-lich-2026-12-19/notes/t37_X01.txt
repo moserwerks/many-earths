@@ -1,0 +1,24 @@
+TURN 37
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION austerity target=X01
+ACTION fund_programme sector=education amount=5
+ACTION fund_programme sector=food amount=4
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: keep the navy escorting oil cargoes from Kestrava's port to Port Quill, Sallow Reach and all three of Orrow's routes
+ACTION mobilise target=X01
+ACTION deploy_forces location=L2
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X03
+MESSAGE X03: Two removals and a search on Port Quill again this turn. Oil for gold renewed.
+MESSAGE X02: Your third route reached our oil port in good shape; welcome. Congratulations on fourteen trillion. Gold for oil renewed.
+MESSAGE X04: Thank you for coming back to the ring on Kestrava; our anomalies read 0 now. Gold for oil renewed, mirror kept.
+MESSAGE X05: Thank you for the removals here. Oil for grain renewed.
+MESSAGE X06: Kestrava reads 0 now. We search Brennmoor once this turn. Oil for food renewed.
+# Diary T37: 18.7 trillion, anomalies 0. Debt 71, so austerity with education and food. Three turns left: keep the ring and every buyer on Kestrava oil.

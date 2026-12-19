@@ -1,0 +1,21 @@
+TURN 28
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION stimulus target=X04
+ACTION fund_programme sector=education amount=2
+ACTION find_a_host target=X06
+ACTION find_a_host target=X05
+ACTION trace_a_change target=X05
+ACTION remove_host target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X01
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Congratulations on the second line.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold.
+MESSAGE X05: Gold for grain renewed. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for searching here; I search and remove in Vessary this turn.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Thanks for the removals; I search Orrow's neighbour Vessary and your land this turn.
+# Turn 28: third at 12.13T, debt 55.7, anomalies 0. Renewed five trades, one stimulus (debt now under 60), funded education, held defence. Searched X06 and X05, traced X05, removed in X06, X05, X01.

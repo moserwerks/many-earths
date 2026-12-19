@@ -1,0 +1,13 @@
+TURN 13
+ACTION skim target=X04
+ACTION skim target=X06
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X02
+ACTION spread target=X04
+ACTION expand target=X05
+ACTION go_quiet target=X06
+# Turn 13. A second sweep took most of my hosts and the funds dropped with the traces. I take money from the two countries where my influence is highest and plant hosts again where they are gone: two each in X01 and X03, one each in X02 and X04.
+# Funds stay under the line where I look rich. Influence in X05 back to 32.

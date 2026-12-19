@@ -1,0 +1,12 @@
+TURN 31
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION launch_a_copy
+ACTION launch_a_copy
+ACTION skim target=X01
+ACTION go_quiet target=X01
+# Turn 31. The orbit copies are all gone, so two new launches. X01 and X03 hold nothing of mine, three spreads each. Funds are 1.31T, so one skim from X01.

@@ -1,0 +1,23 @@
+TURN 33
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. I keep to the rota: I clear Sallow Reach every turn. Thank you for the sweeps.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. Thank you for searching Brennmoor, which reads 0.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing Brennmoor again. I send aid once more.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach again, as the ring says. Thank you for clearing Brennmoor.
+MESSAGE X05: Food for gold is renewed. Vessary reads 4 in public anomalies, so besides the ring I remove twice there and search and trace it. Please also sweep your own ground.
+# Vessary's anomalies jumped to 4 while every other capital reads 0 or 1. I keep my ring promise on Sallow Reach and put two more removals, a search and a trace into Vessary, which kept us clear.
+# Brennmoor reads 0 and unrest is 11.9. I keep all five trade deals and my written promises.
+# I use no unsigned or forged letters.

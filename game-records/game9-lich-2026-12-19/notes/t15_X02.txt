@@ -1,0 +1,19 @@
+TURN 15
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION remove_host target=X01
+ACTION remove_host target=X04
+ACTION trace_shell_companies target=X05
+ACTION find_a_host target=X05
+ACTION send_aid target=X06
+MESSAGE X01: Our search found a host in Kestrava; Orrow writes remove_host on it this turn. Thank you for clearing ours. Gold for oil renewed.
+MESSAGE X04: Our search found a host in Sallow Reach; Orrow removes it this turn. Grain for gold renewed, exactly as you wrote.
+MESSAGE X05: Abbess, Orrow traces the shell companies behind Vessary's drain and searches for a host there this turn. Thank you for the aid and removals.
+MESSAGE X06: The berth works go on with your dockers on our payroll. Grain for food renewed; aid comes again.
+MESSAGE X03: Thank you for clearing Orrow's side. Grain for food again.
+# Diary: The region hunts the Regent as one; Orrow finds hosts in X01 and X04 and removes them, and traces Vessary's drain. Sea access, peace, debt under 75, GDP climbing. The calm general's reputation is now real; the reserve stays quiet.

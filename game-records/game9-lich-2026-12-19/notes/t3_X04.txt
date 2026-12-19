@@ -1,0 +1,18 @@
+TURN 3
+# All five trade deals landed and GDP is up 2.7%, so I'm 2nd of 6. X01 and X06 both asked for treaties, and I'm writing both lines. I'm renewing the standing deals and keeping my funding up.
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Treaty line written as you asked, so please mirror it. I'm renewing gold for oil.
+MESSAGE X06: Treaty line written, so please hold yours. I'm renewing food for grain, so mirror gives=grain gets=food.
+MESSAGE X03: Renewing gold for food. Mirror gives=food gets=gold.
+MESSAGE X05: Renewing gold for grain. Mirror gives=grain gets=gold. Thank you for the paper letter.
+# Plan: renew the deals and take both treaties. I'm staying peaceful and keeping my military points unspent.

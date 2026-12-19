@@ -1,0 +1,23 @@
+TURN 19
+ACTION cyber_defence target=X05
+ACTION reduce_regent_influence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION find_a_host target=X04
+ACTION find_a_host target=X03
+ACTION send_aid target=X02
+ACTION cut_ground_link target=X05
+ACTION remove_host target=X04
+ATTEMPT military 2: The Order of the Lamp, told by the Warden that 1.5 hosts remain in Vessary, sweeps ministries, treasury links and relays to finish the half-cut foothold; cuts anomalies and the drain.
+MESSAGE X01: The Warden's verified count: Vessary had 1.5 hosts on turn 18. Please keep find_a_host and remove_host on X05 for one more turn. Our search found no host in Kestrava. Oil for grain renewed.
+MESSAGE X02: The Warden says Vessary still holds 1.5 hosts. If you can, write remove_host target=X05 this turn. Our search found Orrow clean. Gold for food renewed.
+MESSAGE X03: Verified: Vessary had 1.5 hosts on turn 18. Please search and remove in Vessary once more; we search Port Quill. Grain for food renewed; thank you for the aid.
+MESSAGE X04: Verified count: 1.5 hosts in Vessary on turn 18. Please remove there if you can. Gold for grain renewed; we search and remove in Sallow Reach.
+MESSAGE X06: The Warden's count for Vessary is 1.5 hosts; please write remove_host target=X05 once more. Food for gold renewed.
+MESSAGE WARDEN: Thank you. Shared with all five capitals this turn, as promised. Vessary cuts its ground link, influence and defences up.
+# The Warden's count: 1.5 hosts in Vessary. We shared it with every capital and asked for one more round of removals here.
+# Vessary is now 2nd by GDP at 11.1 trillion; debt 55, unrest 13.
+# Searches found X01 and X02 clean last turn.

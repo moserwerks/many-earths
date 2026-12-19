@@ -1,0 +1,25 @@
+TURN 11
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=4
+ACTION fund_programme sector=health amount=3
+ACTION remove_host target=X04
+ACTION remove_host target=X06
+ATTEMPT military 2: keep naval escorts on oil tankers into Port Quill, Sallow Reach and Orrow's new berth so deliveries to all buyers stay on schedule
+ATTEMPT military 1: security service follows Vessary's guide to isolate the foreign system inside the planner networks and rebuild clean servers
+ACTION find_a_host target=X03
+ACTION trace_a_change target=X04
+ACTION send_aid target=X03
+ACTION send_aid target=X05
+MESSAGE X04: We found a host in your country and write remove_host target=X04 this turn. A host was also found in Kestrava; please write remove_host target=X01, which we cannot do ourselves. Gold for oil renewed.
+MESSAGE X05: Thank you for searching us: a host was found in Kestrava. Please write remove_host target=X01; we cannot reach it ourselves. Oil for grain renewed, aid sent.
+MESSAGE X06: Kestrava writes remove_host target=X06 again this turn for your second host. A host sits in Kestrava too: please write remove_host target=X01. Oil for food renewed.
+MESSAGE X02: You have a berth now, so the sea route runs both ways. I wrote oil for gold again: write ACTION trade_deal partner=X01 gives=gold gets=oil.
+MESSAGE X03: We search your side for a host this turn, as a friend. A host was found in Kestrava; if you can, write remove_host target=X01. Oil for gold renewed.
+MESSAGE WARDEN: A host was found in Kestrava; we asked neighbours to remove it, as we removed theirs. Your turn 12 check will tell us if it worked.
+# DILEMMA d05: B, because the same unsigned note went to every capital: a planted scare, and arming would only feed it.
+# Diary T11: Still 1st, industry 85. Hosts found in X01, X04, X05, X06: we remove X04's and X06's, ask neighbours to remove ours. Orrow now has a berth, so oil for gold with X02 can finally land.

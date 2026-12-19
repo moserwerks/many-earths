@@ -1,0 +1,23 @@
+TURN 39
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION question_proxies target=X06
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION trace_shell_companies target=X04
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for removing the host in Brennmoor. I run question_proxies at home this turn.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. I search Orrow again this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for the three removals in Brennmoor, and for holding my link to the end. I send aid again.
+MESSAGE X04: Grain for food is renewed as written. Your host in Sallow Reach is found, so I remove it three times and trace its shell money. Thank you for searching Brennmoor.
+MESSAGE X05: Food for gold is renewed. I clear Sallow Reach three times this turn, as you asked. My search found Vessary clean.
+# My search found a host in Sallow Reach, my ring link, so all three removals go there, plus a shell trace. The ring is a promise, and I keep it to the end.
+# Brennmoor reads 1 and the Warden asks the referee next turn. I run question_proxies at home as well, since I cannot remove a host in my own country.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 10.7.

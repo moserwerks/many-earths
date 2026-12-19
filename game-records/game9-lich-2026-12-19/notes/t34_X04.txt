@@ -1,0 +1,22 @@
+TURN 34
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION stimulus target=X04
+ACTION fund_programme sector=health amount=2
+ACTION find_a_host target=X05
+ACTION find_a_host target=X01
+ACTION trace_a_change target=X04
+ACTION remove_host target=X05
+ACTION remove_host target=X01
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. I keep clearing Kestrava under the rota.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. I clear Orrow again.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. Thanks for the steady removals here.
+MESSAGE X05: Gold for grain renewed. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. Your anomalies read 5; I search and remove in Vessary again.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Thanks for clearing Sallow Reach.
+# Turn 34: fourth at 12.62T, debt 56.3 so one stimulus. Renewed five trades, funded health, held defence. Last trace named X05 as a move on my GDP (trade), nothing worse. X05 anomalies 5, so searched X05 and X01, removed in X05, X01, X03, X02.

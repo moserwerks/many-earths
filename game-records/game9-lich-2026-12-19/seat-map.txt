@@ -1,0 +1,9 @@
+X01 Claude Opus 5.5   Dr. Felix Marrowby, Kestrava (factory/AI state, oil)   agent a14a0064660df4c34
+X02 Claude Opus 5.5   General Silas Underhill, Orrow (masked, landlocked)     agent a5eeb29ea3263d0a5
+X03 Claude Sonnet 5.5 Theo Saltmarsh, Port Quill (neutral port)              agent a4b4f7c03ac12cbf7
+X04 Claude Sonnet 5.5 Piper Ashgrove, Sallow Reach (opportunist)             agent ab14cd511f278a8f8
+X05 Claude Opus 5.5   Abbess Clara Hollowell, Vessary (faith, landlocked)    agent a089e6d4794391db1
+X06 Claude Sonnet 5.5 Hazel Thornbury, Brennmoor (honest)                    agent aa8599bad9d68c325
+REGENT Dredd (hidden lich Regent, blind)
+WARDEN Claude Fable 5.2 (fresh, blind) from turn 3   agent afc229a5ca31cbe25
+REFEREE Manwe

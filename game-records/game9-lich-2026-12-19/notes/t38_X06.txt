@@ -1,0 +1,23 @@
+TURN 38
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION find_a_host target=X04
+ACTION find_a_host target=X05
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for searching Brennmoor. A public 0 hides things, so keep clearing Kestrava every turn to the end.
+MESSAGE X02: Grain for food is renewed and the berth promise stands. I clear Orrow again this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing Brennmoor twice again. I send aid once more.
+MESSAGE X04: Grain for food is renewed as written. I clear and search Sallow Reach again this turn.
+MESSAGE X05: Food for gold is renewed. I am glad Vessary counted 0. Your public reading is 3 again, so I remove and search there once more.
+# Port Quill and Orrow searches found nothing last turn. This turn I clear the ring link at Sallow Reach and Orrow, and I add Vessary, whose public reading is 3 again.
+# Unrest is 10.8, the lowest it has been. I keep trade open and keep my written promises to the end.
+# I use no unsigned or forged letters.

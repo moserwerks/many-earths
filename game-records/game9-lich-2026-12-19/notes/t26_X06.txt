@@ -1,0 +1,23 @@
+TURN 26
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ACTION find_a_host target=X02
+ACTION trace_shell_companies target=X04
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for the sweeps in Brennmoor.
+MESSAGE X02: Grain for food is renewed. I write remove_host on Orrow again this turn, and I search it again. Thank you for the freight line.
+MESSAGE X03: Grain for food is renewed. Thank you for the sweeps. Please write remove_host target=X02 again this turn if you can; I send aid again.
+MESSAGE X04: Grain for food is renewed as written. My search found a host in Sallow Reach, so I remove twice there and trace the shell money. Please remove there too.
+MESSAGE X05: Food for gold is renewed. Vessary read clean in my search, so I join Orrow's removal instead. Thank you for the notes.
+# DILEMMA d12: A, because owners that nobody can trace are what the hidden hand hides behind. I accept the loss of some jobs and keep unrest under watch, which stands at 15.
+# My search found a host in Sallow Reach and none in Vessary. So two removals go to Sallow Reach and one to Orrow, which has one host by the referee's count.
+# I keep all five trade deals and my promises and use no unsigned or forged letters.

@@ -1,0 +1,133 @@
+TURN 2
+REGENT go_quiet X06 done
+X01 trade_deal X03 done
+X01 trade_deal X04 done
+X01 trade_deal X06 done
+X01 trade_deal X05 done
+X01 fund_programme industry done
+X01 fund_programme health done
+X01 stimulus X01 done
+X01 build_infrastructure L2 done
+X01 propose_treaty X03 done
+X01 propose_treaty X05 done
+X01 mobilise X01 done
+X01 deploy_forces L2 done
+X01 deploy_forces L3 done
+X01 trade_deal X03 done
+X01 trade_deal X04 done
+X01 trade_deal X05 done
+X02 trade_deal X03 done
+X02 trade_deal X05 done
+X02 fund_programme health done
+X02 build_infrastructure L1 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 propose_treaty X03 done
+X02 trade_deal X03 done
+X02 trade_deal X06 done
+X03 trade_deal X01 done
+X03 trade_deal X02 done
+X03 trade_deal X04 done
+X03 propose_treaty X02 done
+X03 propose_treaty X06 done
+X03 fund_programme energy done
+X03 fund_programme food done
+X03 fund_programme industry done
+X03 build_infrastructure L2 done
+X03 trade_deal X01 done
+X03 trade_deal X02 done
+X03 propose_treaty X01 done
+X04 trade_deal X01 done
+X04 port_lease X05 done
+X04 propose_treaty X06 done
+X04 fund_programme food done
+X04 fund_programme health done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 buy_coin X04 done
+X04 fund_programme education done
+X04 trade_deal X01 done
+X04 trade_deal X06 done
+X04 trade_deal X03 done
+X04 trade_deal X05 done
+X05 trade_deal X01 done
+X05 trade_deal X04 done
+X05 port_lease X04 done
+X05 fund_programme health done
+X05 fund_programme food done
+X05 build_infrastructure L1 done
+X05 propose_treaty X01 done
+X05 deploy_forces L1 done
+X05 trade_deal X01 done
+X05 trade_deal X02 done
+X06 trade_deal X04 done
+X06 trade_deal X02 done
+X06 propose_treaty X03 done
+X06 propose_treaty X04 done
+X06 fund_programme health done
+X06 fund_programme energy done
+X06 fund_programme food done
+X06 build_infrastructure L1 done
+X06 cyber_defence X06 done
+X06 trade_deal X01 done
+ROLL REGENT skim X05 1d100+0 got 94 need 51 (65%) -> strong
+ROLL REGENT expand X03 1d100+0 got 96 need 41 (75%) -> strong
+ROLL REGENT expand X06 1d100+0 got 76 need 41 (75%) -> success
+ROLL REGENT spread X05 1d100+0 got 13 need 41 (75%) -> failure
+ROLL REGENT spread X06 1d100+0 got 94 need 41 (75%) -> strong
+ROLL REGENT spread X04 1d100+0 got 59 need 41 (75%) -> success
+ROLL REGENT build_shell_companies X06 1d100+0 got 26 need 41 (75%) -> success
+ROLL X01 attempt open 1d20+0 got 12 need 11 (50%) -> success
+ROLL X02 send_aid X06 1d20+0 got 17 need 5 (80%) -> success
+ROLL X02 send_aid X05 1d20+0 got 16 need 5 (80%) -> success
+ROLL X05 send_aid X01 1d20+0 got 5 need 5 (80%) -> success
+ROLL X05 send_aid X02 1d20+0 got 6 need 5 (80%) -> success
+ROLL X05 attempt open 1d20+0 got 11 need 13 (40%) -> partial
+ROLL X05 attempt open 1d20+0 got 16 need 11 (50%) -> success
+REFEREE X01: Guarding the route inland makes deliveries to Vessary reliable, and a deal with Vessary is now on the table. The corridor still runs only as far as the deals that use it.
+REFEREE X05: The same watch continues and reassures the faithful a little more. Cyber defence and the public anomaly count still move only by their own rules.
+REFEREE X05: The wardens keep the pilgrim roads safe, and a trade deal with Kestrava gives the caravans somewhere to go. The port to the coast is still not leased.
+MSG t2-13 letter X05 -> X01 (shown ): We accepted your oil-for-grain deal. Write ACTION propose_treaty partner=X05 this turn: a quiet friendship, with our aid already on its way to you.
+MSG t2-16 letter X02 -> X01 (shown ): Orrow thanks Kestrava for the offer of your corridor. Once we share a port route we will buy oil in gold.
+MSG t2-27 letter X03 -> X01 (shown ): Accepted: I wrote gives=gold gets=oil, mirroring your open offer. Port Quill stays open to Kestrava's ships at fair fees.
+MSG t2-31 letter X04 -> X01 (shown ): Accepted your gold-for-oil line (gives=gold gets=oil). Keep the mirror in your note and we have a standing deal.
+MSG t2-5 letter X01 -> X02 (shown ): Kestrava's corridor via X05 and X03 can bring you oil and machine goods. Tell us what you need.
+MSG t2-11 letter X05 -> X02 (shown ): Fellow mountain people: aid comes to you again. Write ACTION trade_deal partner=X05 gives=food gets=gold. Your reservist drills worry neighbours; if talks help, our abbey hosts them.
+MSG t2-12 letter X03 -> X02 (shown ): Accepted your grain-for-food deal and the treaty. No port_lease: the harbour is not for lease, but your goods ship through it at fair fees.
+MSG t2-14 paper X05 -> X02 (shown ): From the Abbess by hand: whatever your drills are for, a word through Vessary costs less than a war. Our door is open to you and to whoever you fear.
+MSG t2-20 letter REGENT -> X02 (shown unsigned): X06 has a port and borders you. Write port_lease with X06 this turn, and if they mirror it your goods leave by sea. Nobody gets that for free twice.
+MSG t2-21 letter X04 -> X02 (shown ): Landlocked trade runs through my ports. Tell me what you want to move.
+MSG t2-25 letter X06 -> X02 (shown ): I accepted your grain deal (I give food, you get grain). I am not ready for a port lease. I would like to talk about it later. Your reservist call-up worries me, so please explain it.
+MSG t2-3 letter X01 -> X03 (shown ): Accepted: oil for food is written, and the neutrality and harbour treaty too. Kestrava keeps the oil flowing to Port Quill.
+MSG t2-6 letter X04 -> X03 (shown ): Treaty line written, so please mirror it. Port Quill and I can both gain from open harbours.
+MSG t2-18 letter X02 -> X03 (shown ): Orrow has written your grain-for-food line exactly. Now write ACTION port_lease partner=X02 and ACTION propose_treaty partner=X02. Our goods through your harbour means fees for you every turn. A calm, fair partnership.
+MSG t2-23 letter X05 -> X03 (shown ): Thank you. Once X04 leases us a berth we will ship through Port Quill. Vessary will mediate any quarrel you face, free of charge.
+MSG t2-30 letter X06 -> X03 (shown ): Our grain-for-food deal stands. I wrote the treaty line again for your neutrality pact. Please write it too.
+MSG t2-2 letter X06 -> X04 (shown ): I mirrored your grain-for-food deal and wrote the treaty line again. Please hold the treaty line this turn so it binds.
+MSG t2-15 letter X01 -> X04 (shown ): Oil for food is written this turn. I could fund only two treaties now; write propose_treaty partner=X01 next turn and I will mirror it then.
+MSG t2-19 letter X03 -> X04 (shown ): Accepted your food-for-gold offer. Write the same lines again if you want it renewed.
+MSG t2-29 letter X05 -> X04 (shown ): We accepted your grain-for-gold deal. Now write ACTION port_lease partner=X05 this turn; Vessary will remember it and your trade will flow both ways.
+MSG t2-1 letter X04 -> X05 (shown ): I wrote the port_lease line you asked for. Please keep your mirror line in your note.
+MSG t2-4 letter X01 -> X05 (shown ): Your gold-for-food deal and the treaty are both written. Quiet friends: our rail corridor to the coast is open to Vessary.
+MSG t2-7 letter X02 -> X05 (shown ): Accepted your grain-for-gold line and sent aid. Our reservist drills are routine; mountain neighbours stand together.
+MSG t2-9 letter X06 -> X05 (shown ): Thank you. Brennmoor will gladly use your abbey if a quarrel comes.
+MSG t2-17 letter X03 -> X05 (shown ): Thanks for the offer of a neutral table. Port Quill will use it if talks are ever needed, and we remain open to Vessary's trade.
+MSG t2-28 letter REGENT -> X05 (shown unsigned): A grain deal needs a road, and yours runs long. X01 has a port and borders you: if you write port_lease with X01 and X01 writes it back this turn, you ship by sea from next turn.
+MSG t2-8 letter X02 -> X06 (shown ): Our port_lease offer stands again this turn: write ACTION port_lease partner=X02. Orrow pays fair fees and keeps the border quiet. Aid comes to you again as goodwill.
+MSG t2-10 letter X05 -> X06 (shown ): Vessary keeps a neutral table. If any neighbour troubles you, send word and the Abbess will carry it, sealed by hand.
+MSG t2-22 letter X03 -> X06 (shown ): Please write propose_treaty partner=X03 this turn. I mirror it, and I am also writing food-for-grain with you again.
+MSG t2-24 letter X01 -> X06 (shown ): Brennmoor's food-for-oil deal is written. Next time, gold for oil would make us both richer.
+MSG t2-26 letter X04 -> X06 (shown ): Treaty line written, so please mirror it. I'll also take grain for food if you write gives=grain gets=food.
+X01 gdp=8670.058B unrest=27.2 partners=28.1 reserve=2 sea=1 infl=8 hosts=1.0 anom=2 gold=4 coin=2 debt=78 down=0
+X02 gdp=8363.299B unrest=27.0 partners=24.2 reserve=8 sea=0 infl=0 hosts=0.0 anom=0 gold=2 coin=2 debt=75 down=0
+X03 gdp=8578.573B unrest=25.4 partners=28.6 reserve=0 sea=1 infl=44 hosts=1.0 anom=1 gold=2 coin=2 debt=72 down=0
+X04 gdp=8596.590B unrest=26.8 partners=25.7 reserve=0 sea=1 infl=7 hosts=1.0 anom=0 gold=2 coin=4 debt=72 down=0
+X05 gdp=8108.980B unrest=25.6 partners=24.7 reserve=0 sea=1 infl=32 hosts=0.5 anom=0 gold=2 coin=2 debt=73 down=0
+X06 gdp=8437.574B unrest=25.3 partners=28.6 reserve=0 sea=1 infl=32 hosts=2.0 anom=1 gold=2 coin=2 debt=73 down=0
+WORLD index=98.2 gold=98.0 coin=103.0 oil=80.0 food=96.9 regent_points={'regent': 17} funds=248.09B full_hold=0 won=0 indep=[1, 0, 0, 0]
+VOTES {"latest": {}, "count": {}, "verdict": null}
+WARDEN INBOX []
+CONFLICTS []
+REGENT REPORT [{"action": "skim", "outcome": "strong"}, {"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "failure"}, {"action": "spread", "outcome": "strong"}, {"action": "spread", "outcome": "success"}, {"action": "build_shell_companies", "outcome": "success"}, {"action": "go_quiet", "outcome": "automatic"}]

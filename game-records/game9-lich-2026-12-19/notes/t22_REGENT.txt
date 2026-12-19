@@ -1,0 +1,11 @@
+TURN 22
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION spread target=X05
+ACTION expand target=X02
+ACTION go_quiet target=X06
+# Turn 22. X01, X02 and X06 are empty of me again. Two spreads into each, one more in X05, and influence in X02 lifted back up.

@@ -1,0 +1,28 @@
+TURN 1
+ACTION fund_programme sector=industry amount=6
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X01
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION buy_gold target=X01
+ACTION deploy_forces location=L1
+ACTION mobilise target=X01
+ATTEMPT military 2: station naval escorts and grid guards at Kestrava's oil terminals and automated factory power lines to deter sabotage and keep exports flowing
+ATTEMPT military 2: run coastal tanker convoys so oil cargoes for neighbours arrive on schedule, lifting oil export reliability and volume
+ACTION send_aid target=X05
+ATTEMPT diplomatic 3: launch the Kestrava Workshop Corridor, offering landlocked X02 and X05 transit to our coast and cheap power and machine goods, to raise our trade partners and make our factories the region's supplier
+MESSAGE X03: Kestrava sells oil at a fair price, paid in gold. Write this line this turn and it is done: ACTION trade_deal partner=X01 gives=gold gets=oil
+MESSAGE X04: Neighbour, our oil for your gold, steady supply every turn. Write: ACTION trade_deal partner=X01 gives=gold gets=oil
+MESSAGE X05: You have no coast; we do. Oil for your grain now, and transit to our ports. Write: ACTION trade_deal partner=X01 gives=grain gets=oil
+MESSAGE X02: Kestrava's ports and factories are open to you through our corridor. Tell us what goods you need; we prefer gold.
+MESSAGE X06: Kestrava will supply oil and machine goods to anyone by sea. Name your price in gold and we will talk.
+# Country: Kestrava. Leader: Dr. Felix Marrowby, chairman of the State Planning Council.
+# GOAL 1: Make Kestrava the country others depend on for goods and oil.
+# GOAL 2: Get paid in gold for oil.
+# GOAL 3: Grow GDP faster than any neighbour.
+# GOAL 4: Keep our AI planners and factories running whatever happens.
+# GOAL 5: Keep unrest under 40.
+# GOAL 6: Never let a rival inspect our systems on their terms.
+# Diary: All six start level; only we have oil and a coast plus three borders. The numbers say: sell oil for gold to X03, X04, X05, harden the grid, push industry, patch farms and clinics to cap rising unrest. No wars; dependence is the weapon.

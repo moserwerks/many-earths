@@ -1,0 +1,21 @@
+TURN 18
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION sell_coin target=X04
+ACTION fund_programme sector=industry amount=2
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION trace_a_change target=X06
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Thanks for the power offer. I want to see the terms in writing before I sign any long contract; send them.
+MESSAGE X02: Grain for gold renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold
+MESSAGE X05: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for the sweeps here. I search and remove in Brennmoor and Kestrava.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Sweeping Brennmoor again this turn.
+MESSAGE WARDEN: The Vellcoin break hit me hardest, as the Markets Desk said. I am selling more of the coin and keeping defence at 2. Anything you can say on whether the break was connected to the Regent is welcome.
+# Turn 18: Vellcoin broke from 130 to 20 and cost me GDP, now 10.82T, level with X05, X01 13.06T. Lesson: the 8 percent concentration was too big, and I only trimmed 2 points before the break. Selling one more step, funding industry, sweeping X06 and X01. Rebuild through trade and gold-neutral growth.

@@ -1,0 +1,21 @@
+TURN 13
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=industry amount=2
+ACTION remove_host target=X06
+ATTEMPT military 2: Orrow's army engineers press on with the berth and rail-link works in Brennmoor, adding a second crew and a bonded cold-store so cargoes clear faster
+ACTION find_a_host target=X03
+ACTION send_aid target=X06
+ACTION send_aid target=X05
+MESSAGE X06: Our search found a host in Brennmoor; Orrow is removing it this turn, as you did for us. My promise on Port Quill's soil stands, now and always. Grain for food renewed.
+MESSAGE X03: Thank you for removing the host from Orrow. We search Port Quill this turn to return the favour. Grain for food again.
+MESSAGE X01: Thank you for the removal. Gold for oil renewed; cyber defence stays up.
+MESSAGE X04: Written exactly: ACTION trade_deal partner=X04 gives=grain gets=gold. Thank you for the removal.
+MESSAGE X05: Abbess, we hear of a drain on Vessary's treasury. Aid comes to you this turn. Food for gold renewed.
+# DILEMMA d06: B, because Orrow already holds a fair berth from Brennmoor; a crushing price is an insult and we will not pay tribute for the sea.
+# Diary: All six now hunt the Regent together; Orrow finds and removes a host in Brennmoor, earning trust. Sea access holds, trade grows, debt falling to 77. Keep the berth works going so Brennmoor's port depends on Orrow.

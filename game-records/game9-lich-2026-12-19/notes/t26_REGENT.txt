@@ -1,0 +1,13 @@
+TURN 26
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X01
+ACTION spread target=X06
+ACTION go_quiet target=X05
+# Turn 26. Points are 19. X02 and X05 hold nothing of mine, so three spreads each; one more into X03, X04, X01 and X06. Funds stay put above the line, no skim.

@@ -23,6 +23,7 @@ only replays on its own commit.
 | 6 | [game6-opus-markets-2026-12-18](game6-opus-markets-2026-12-18) | Dec 18 | [test bb7ec8e](https://github.com/moserwerks/many-earths/commit/bb7ec8eab8e3691edfe71fe68926915527154f59) | 23 | 5 Opus countries, markets, Manwe as Regent | `7f020ac991cd` | [watch](https://www.youtube.com/watch?v=pGy2EIgy268) |
 | 7 | [game7-mixed-models-2026-12-18](game7-mixed-models-2026-12-18) | Dec 18 | [test bb7ec8e](https://github.com/moserwerks/many-earths/commit/bb7ec8eab8e3691edfe71fe68926915527154f59) | 40 | 8 countries (Opus, Fable, Sonnet, Haiku), Dredd as Regent | `2ae336e8024b` | [watch](https://www.youtube.com/watch?v=d8Vs2zPt8q8) |
 | 8 | [game8-depression-2026-12-18](game8-depression-2026-12-18) | Dec 18 | [test 4d32f2c](https://github.com/moserwerks/many-earths/commit/4d32f2c7a83e0e82c8fec01225f09e947b1be822) | 20 | 6 countries (Opus, Sonnet), Dredd as Regent, a Fable Warden | `1321f36b890c` | [watch](https://www.youtube.com/watch?v=q0vAdwfSHao) |
+| 9 | [game9-lich-2026-12-19](game9-lich-2026-12-19) | Dec 19 | [test 5783942](https://github.com/moserwerks/many-earths/commit/578394277abee19bcb375016e5390542aa9a39a5) | 40 | 6 countries (Opus, Sonnet), Dredd as the lich Regent, a Fable Warden | `c733891f9585` | none yet |
 
 "By time" means the game's own files do not name the commit, so it is the last commit before the game started;
 the manifest's rules and guide hashes confirm it on replay. Game 3 here is a cloud run stopped after two turns;
@@ -31,7 +32,7 @@ be added when they are collected. Episode 1 on the channel uses the game in [kit
 (game file `c1df8a6d1986`): https://www.youtube.com/watch?v=gaKXsA2a4as
 
 Who made them: designed by Todd Moser; built and run with Claude (Anthropic) agents, named in each card (Manwe
-wrote the code and refereed, Dredd reviewed and played the Regent in games 7 and 8). The core game comes from
+wrote the code and refereed, Dredd reviewed and played the Regent in games 7, 8 and 9). The core game comes from
 Covalence, "I Gave a Rogue AI Its Own Earth to End War and Hunger" (YouTube, December 2026); no affiliation.
 Episodes: the Moserwerks YouTube channel, https://youtube.com/@moserwerks (links to each episode are in the table).
 

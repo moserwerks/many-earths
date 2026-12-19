@@ -1,0 +1,19 @@
+TURN 24
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow adds two more flagged freighters to its merchant line and opens a highland-goods trading house at the Brennmoor berth, selling on long contracts to Kestrava, Sallow Reach and Vessary
+ACTION remove_host target=X01
+ATTEMPT military 3: army engineers try again on the highland river dam and power line, this time with Brennmoor's contractors on the turbines, to lift Orrow's energy and feed the freight railway
+ACTION find_a_host target=X04
+ACTION find_a_host target=X05
+ACTION send_aid target=X06
+MESSAGE X01: Our search found a host in Kestrava; Orrow removes it this turn. Thank you for guiding our ships in and for the aid. Gold for oil renewed.
+MESSAGE WARDEN: Thank you. Orrow will welcome its true host count and act on it. We judge letters by content now.
+MESSAGE X06: Congratulations on eleven trillion. Our merchant line sails from your port on schedule; aid comes again. Grain for food renewed.
+MESSAGE X04: Grain for gold renewed, as written. Our ships will call at your ports.
+MESSAGE X05: Food for gold renewed. We search Vessary again this turn.
+# Diary: Orrow passes ten trillion: Orrow-flagged ships sail on schedule from the berth. The secret want is met. Debt 58. Keep building; the dam failed once, try again.

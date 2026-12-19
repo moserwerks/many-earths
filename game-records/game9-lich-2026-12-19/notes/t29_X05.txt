@@ -1,0 +1,24 @@
+TURN 29
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=energy amount=2
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION send_aid target=X02
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+MESSAGE X03: One of our two removals in Port Quill landed last turn. We write remove_host on X03 three times this turn and search again. Grain for food renewed; thank you for the aid.
+MESSAGE X01: Yes, we join you on Port Quill: three removals there this turn. Our removal in Kestrava landed too. Oil for grain renewed.
+MESSAGE X02: Our search found Orrow clean last turn. Gold for food renewed, with aid. Please write remove_host target=X03 if you can.
+MESSAGE X06: Good to read Vessary at 0. We search Brennmoor this turn and remove three times in Port Quill. Food for gold renewed.
+MESSAGE X04: Both lines written again. Thank you for sweeping Vessary. Port Quill still needs removals.
+MESSAGE WARDEN: One removal in Port Quill landed on turn 28 and one in Kestrava. Vessary writes three on Port Quill this turn. Our anomalies read 1.
+# Port Quill is the last big nest; three removals there this turn, others joining.
+# Vessary reads 0 to 1 in anomalies: the sweeps worked at home.
+# GDP 13.9 trillion, 2nd; debt 47; unrest 8.5.

@@ -1,0 +1,15 @@
+TURN 16
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION skim target=X04
+ACTION expand target=X02
+ACTION expand target=X05
+ACTION go_quiet target=X04
+# Turn 16. Hosts gone from X01 to X04 in the last sweep; two spreads into each. X03 has dropped its cyber defence to zero and holds my highest influence, so I want a host there before anything else.
+# One skim from X04, and influence lifted in X02 and X05. The weakness in Vellcoin's code is the one headline I do not touch.

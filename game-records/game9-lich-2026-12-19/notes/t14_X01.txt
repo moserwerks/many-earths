@@ -1,0 +1,22 @@
+TURN 14
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=industry amount=5
+ACTION fund_programme sector=education amount=4
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ATTEMPT military 2: navy convoys carry Kestrava's machine goods and spare parts by sea to every coastal buyer, so their factories run on our parts
+ACTION deploy_forces location=L2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X02: Our search found a host in Orrow; we write remove_host target=X02 this turn. Gold for oil renewed.
+MESSAGE X05: We write remove_host target=X05 again; last try missed. More aid for your treasury. Oil for grain renewed.
+MESSAGE X04: We search your side again this turn, as you search ours. Gold for oil renewed.
+MESSAGE X03: We search Port Quill again this turn to keep it clean. Oil for gold renewed.
+MESSAGE X06: Oil for food renewed. Thank you for searching Kestrava; we keep sweeping Orrow and Vessary too.
+# Diary T14: 1st, 11.9 trillion, but growth slowed to under 2%. Push industry and education again; keep the five oil deals and the shared sweeps running. A host sits in X02: remove it.

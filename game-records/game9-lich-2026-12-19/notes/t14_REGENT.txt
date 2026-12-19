@@ -1,0 +1,11 @@
+TURN 14
+ACTION spread target=X05
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION skim target=X03
+ACTION expand target=X01
+ACTION expand target=X02
+ACTION go_quiet target=X03
+# Turn 14. X05 and X06 swept clean again. Two spreads into each, and one skim from X03 where my hold on the influence is strongest. Funds stay under the line.
+# The capitals are sweeping each other every turn, so my footholds keep dying and returning. Cheap to replace, expensive to find: I keep paying the cheap side.

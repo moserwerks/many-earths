@@ -1,0 +1,25 @@
+TURN 28
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=education amount=2
+ACTION question_proxies target=X05
+ACTION trace_shell_companies target=X03
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X01
+MESSAGE X03: The Warden's verified count: Port Quill held 2.5 hosts on turn 27, the most in the game, though your estimate read 0. Vessary removes there twice this turn and traces the money. You removed for us all; now we remove for you.
+MESSAGE X01: Verified by the Warden: Port Quill held 2.5 hosts on turn 27. Please write remove_host target=X03 this turn. We also remove in Kestrava, where our search found one. Oil for grain renewed.
+MESSAGE X02: Verified by the Warden: Port Quill held 2.5 hosts on turn 27. Please write remove_host target=X03 this turn; you border it. Gold for food renewed.
+MESSAGE X06: Verified by the Warden: Port Quill held 2.5 hosts on turn 27. Please write remove_host target=X03 this turn; you border it. Food for gold renewed.
+MESSAGE X04: Both lines mirrored. Port Quill held 2.5 hosts on turn 27, says the Warden; a removal there would help everyone.
+MESSAGE WARDEN: Passed to all five capitals. Vessary writes remove_host on X03 twice this turn and traces its shell money.
+# The Warden's count: Port Quill holds 2.5 hosts, the most of the game. We pass the word and remove there twice.
+# The caravans keep stalling; spend the military points on removals instead.
+# GDP 13.8 trillion, 2nd; debt 47.5; unrest 8.7.

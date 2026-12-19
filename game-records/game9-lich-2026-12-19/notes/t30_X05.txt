@@ -1,0 +1,25 @@
+TURN 30
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=industry amount=3
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+MESSAGE X01: Your second power line stops at Port Quill's border with no place agreed. The abbey will host talks on a connection point if you both wish; Vessary takes no fee. Oil for grain renewed.
+MESSAGE X03: Kestrava's line waits at your border. If you want it, the abbey will help agree a connection point, siding with neither. We remove in Port Quill three more times this turn.
+MESSAGE X02: Thank you for removing twice in Port Quill, Orrow. Gold for food renewed. The Warden asks the referee about Orrow this turn.
+MESSAGE X06: Thank you for joining the Port Quill removal. Food for gold renewed.
+MESSAGE X04: Both lines mirrored. We search Sallow Reach this turn.
+MESSAGE WARDEN: Thank you. Two of our three removals in Port Quill landed on turn 29, one partial. Every capital removed there at once.
+# Every capital removed in Port Quill together. Our anomalies read 1.
+# Offer the abbey for Kestrava and Port Quill's power line talks: a new dispute to mediate.
+# Growth slows; with debt at 46 we can fund health, food and industry more.

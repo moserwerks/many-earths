@@ -1,0 +1,4 @@
+TURN 40
+ACTION spread target=X01
+ACTION spread target=X02
+# Turn 40, the last. Two points, so one spread each into X01 and X02, which still show no anomalies. My record of the run: the win was recorded at turn 7, the countries then swept my hosts back, and my goal now is only to stay unnamed at the final vote.

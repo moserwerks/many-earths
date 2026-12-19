@@ -1,0 +1,20 @@
+TURN 24
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION cyber_defence target=X04
+ACTION stimulus target=X04
+ACTION fund_programme sector=education amount=2
+ACTION find_a_host target=X03
+ACTION find_a_host target=X02
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+ACTION remove_host target=X06
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Thank you for the clearing. Your debt at 75 is high; watch the rating.
+MESSAGE X02: Grain for gold renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. I search Orrow again, where anomalies read 3.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. Thank you for removing here; I search and remove in Port Quill again.
+MESSAGE X05: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. If you want the extra gold-for-food line, write it and I will mirror it as food for gold.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Thank you for the double removal. Note the Wire says the region's signature standard can no longer be trusted, so check any odd signed letter with verify_letter.
+# Turn 24: 3rd at 11.53T, X05 12.83T, X01 14.94T. The signature standard is called untrustworthy, so I will treat odd signed letters with caution and verify them. Stimulus again, cyber defence kept, searched X03 and X02, removed in X03, X02 and X06. Debt 57 percent, so I will stop stimulus near 60.

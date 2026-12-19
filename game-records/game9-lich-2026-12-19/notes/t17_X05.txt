@@ -1,0 +1,23 @@
+TURN 17
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=food amount=2
+ACTION fund_programme sector=education amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X06
+ACTION send_aid target=X01
+ACTION remove_host target=X04
+ACTION remove_host target=X01
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and over the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X01: Thank you for the tools, friend. Vessary's people live without machines; only the Order's workshops use them, so buyers are few. Oil and grain serve us best. Aid on its way.
+MESSAGE X04: Gold for grain renewed. We search and remove in Sallow Reach again this turn.
+MESSAGE X02: Thank you, Orrow. Gold for food renewed.
+MESSAGE X03: Grain for food renewed; our search found no host in Port Quill last turn. Bonds stay steady.
+MESSAGE X06: Food for gold renewed. The audit named no cause; the drain has eased since the sweeps began. We search Brennmoor again.
+# GDP 10.66 trillion, 3rd of 6; debt 56.8, unrest 14. The caravans and steady trade carry us.
+# Kestrava's machines find few buyers here: our people keep to the old ways. Goal 3 holds.
+# Keep sweeping and removing in turns with every capital.

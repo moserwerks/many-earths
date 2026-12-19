@@ -1,0 +1,21 @@
+TURN 10
+# GDP is up 19.9%, but X01 is pulling ahead at 26.7%. Last turn's trace says my 3% GDP hit was started by X01. That could be a move, or a puppet host, so I'll probe X01 for a host. The Warden says the referee counted 2 hosts in X06 on turn 9, and my own find_a_host there succeeded, so I'm removing the host now. I'm still working on keeping my own networks clean.
+ACTION remove_host target=X06
+ACTION find_a_host target=X01
+ACTION propose_treaty partner=X02
+ACTION trace_a_change target=X01
+ACTION cyber_defence target=X04
+ACTION question_proxies target=X04
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=energy amount=5
+MESSAGE X06: Grain for food renewed. My find_a_host confirmed a host in your country, and I'm removing it this turn. Please keep your cleanup going.
+MESSAGE X01: Gold for oil renewed. Last turn's trace shows a GDP hit on me that started with you. I'd like to know what happened, so please check for a host.
+MESSAGE X05: Gold for grain renewed.
+MESSAGE X03: Food for gold renewed.
+MESSAGE X02: Treaty line written again, so please mirror it.
+MESSAGE WARDEN: Thanks. Please use your turn-12 question on X04 and X01. X01 traces as the start of a big GDP hit on me.
+# Plan: remove hosts, check X01, keep trading and catch up.

@@ -1,0 +1,20 @@
+TURN 26
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION fund_programme sector=energy amount=2
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. Glad the line is reaching the substation.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. I write remove_host on you again, as you asked.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold.
+MESSAGE X05: Both lines kept. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for the searches and removals here.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Please keep sweeping Sallow Reach.
+# DILEMMA d12: A, because untraced owners are the cover the Regent needs, and a few lost jobs cost less than a hidden foothold.
+# Turn 26: third at 11.78T, debt 58.7 so no stimulus. Renewed five trades, funded energy, held defence, searched X02 and X05, removed in X02, X05, X06.

@@ -1,0 +1,23 @@
+TURN 39
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X05
+MESSAGE WARDEN: Orrow puts four removals, a search and a shell-money trace on Vessary this turn, and will do the same next turn.
+MESSAGE X05: Abbess, your sweep failed, so Orrow writes four removals on Vessary this turn, with a search, a trace and aid. Raise your cyber defence too. Food for gold renewed.
+MESSAGE X06: Thank you for clearing Orrow and for the berth that changed Orrow's story. Grain for food renewed.
+MESSAGE X01: Thank you for the escorts. Gold for oil renewed.
+MESSAGE X03: Grain for food renewed. The peace between us has lasted thirty turns; may it last.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: 15.16 trillion, debt 43, unrest 15. Every military point goes to clearing Vessary, the neighbour we keep. One turn left.

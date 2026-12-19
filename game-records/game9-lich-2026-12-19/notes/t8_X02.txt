@@ -1,0 +1,20 @@
+TURN 8
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=energy amount=2
+ACTION fund_programme sector=industry amount=2
+ATTEMPT economic 3: under the abbey's fair-fee freight deal, Orrow charters and registers its own merchant ships out of Port Quill, flying Orrow's flag, with bonded warehouses at the quay so our highland goods stop rotting on the road
+ACTION disarm location=L2
+ACTION disarm location=L3
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+ACTION propose_treaty partner=X06
+ACTION propose_treaty partner=X04
+MESSAGE X06: The treaty with Port Quill is signed and Orrow's units are pulled back from every forward post. Our army is off Port Quill's soil. Write ACTION propose_treaty partner=X02 to close our dispute and lift the sanctions; then grain for food again.
+MESSAGE X03: The settlement is signed; thank you. Orrow will use the abbey freight deal and keep its trucks to fair fees. Mirror ACTION trade_deal partner=X02 gives=grain gets=food and let trade mend what the war cost us both.
+MESSAGE X04: Orrow accepts. Treaty line written: mirror ACTION propose_treaty partner=X02.
+MESSAGE X05: Abbess, Vessary made the peace. Orrow will not forget it. Mirror ACTION trade_deal partner=X02 gives=gold gets=food if you wish to keep our trade.
+MESSAGE X01: The treaty with Port Quill is signed and our units are back home. Orrow is ready for oil-for-gold once a route exists.
+# Diary: Settled with X03 and the region thanks us; yields back to 4.7. I play the reformed, calm general. Withdraw fully to lift X06's sanctions.
+# The sea by other means now: Orrow-flagged ships through the Port Quill freight deal, and patience. Reserve quietly back to 9.

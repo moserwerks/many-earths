@@ -1,0 +1,21 @@
+TURN 15
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION fund_programme sector=health amount=2
+ACTION cyber_defence target=X04
+ACTION find_a_host target=X01
+ACTION find_a_host target=X02
+ACTION trace_a_change target=X01
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. I search Kestrava again this turn.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for searching here.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. My last find showed a host in Port Quill and I write remove_host again.
+MESSAGE X05: Accepted your extra line. I write ACTION trade_deal partner=X05 gives=food gets=gold. Standing gold for grain too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. Thanks for the removals.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. I will keep sweeping.
+MESSAGE WARDEN: Thank you. I will take the true host count for Sallow Reach next turn and act on it. Defence is held at 2 and coin share stays at 8.
+# Turn 15: second place at 11.24T, X01 12.42T. Renewed five trades and took X05's extra food-for-gold line. Held cyber defence, funded health, searched X01 and X02, removed in X03 and X02. No more coin buying.

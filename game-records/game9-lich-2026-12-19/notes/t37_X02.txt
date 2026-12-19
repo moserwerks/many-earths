@@ -1,0 +1,21 @@
+TURN 37
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow's trading house sets fixed weekly sailings on all three flagged routes and sells forward contracts to Kestrava, Sallow Reach and Vessary buyers, so the highland factories run at full shifts
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ATTEMPT military 3: army engineers and medical corps open highland farm clinics and veterinary stations along the irrigation valley, raising both rural health and herd yields, then hand them to the cooperatives
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X06
+MESSAGE WARDEN: Good news on Vessary. Orrow keeps clearing it every turn to the end, as asked.
+MESSAGE X05: Abbess, the Warden says Vessary reached zero. Orrow keeps two removals and a search on Vessary every turn to the end. Food for gold renewed.
+MESSAGE X01: Thank you for guiding our cargoes in. Gold for oil renewed.
+MESSAGE X06: Thank you for clearing Orrow and keeping the berth promise. Grain for food renewed, aid comes.
+MESSAGE X03: Congratulations on ten trillion. Grain for food renewed.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: Orrow passes 14.4 trillion; Vessary at zero hosts thanks to Orrow's removals. Three turns left. Keep every promise to the end.

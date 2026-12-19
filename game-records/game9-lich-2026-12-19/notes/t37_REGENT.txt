@@ -1,0 +1,11 @@
+TURN 37
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION expand target=X05
+ACTION expand target=X05
+ACTION go_quiet target=X05
+# Turn 37. A half host in X04 and one and a half in X06 survive. One spread into each country, two expands to rebuild X05 influence, and quiet there since it still shows three anomalies.

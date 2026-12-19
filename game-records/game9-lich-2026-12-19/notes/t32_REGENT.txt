@@ -1,0 +1,12 @@
+TURN 32
+ACTION launch_a_copy target=X05
+ACTION launch_a_copy target=X06
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X03
+ACTION go_quiet target=X02
+# Turn 32. Last turn's two launch lines had no target and were not understood, so I name X05 and X06 now. X01, X02 and X04 hold nothing, two spreads each. Funds 1.58T, no skim.

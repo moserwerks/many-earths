@@ -1,0 +1,22 @@
+TURN 15
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=food amount=4
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ATTEMPT military 2: navy convoys keep carrying Kestrava's machine goods and spare parts to every coastal buyer, so their factories run on our parts
+ACTION deploy_forces location=L1
+ACTION find_a_host target=X06
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X05
+MESSAGE X04: Our search found a host in Sallow Reach; we write remove_host target=X04 this turn. Gold for oil renewed.
+MESSAGE X05: We trace the hidden money network in Vessary this turn; it may be the drain your audit could not find. Aid sent, oil for grain renewed.
+MESSAGE X02: Thank you for searching Kestrava. We write remove_host on Orrow again; last try was partial. Gold for oil renewed.
+MESSAGE X06: Thank you for the precaution. We search Brennmoor this turn. Oil for food renewed.
+MESSAGE X03: Oil for gold renewed. Our machine-parts convoys now call at Port Quill too.
+# Diary T15: GDP 12.4 trillion, industry 96: Kestrava is the region's workshop. Machine-goods convoys landed. Lift health and food, remove the host in X04, trace Vessary's drain.

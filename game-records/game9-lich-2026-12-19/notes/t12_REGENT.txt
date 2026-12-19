@@ -1,0 +1,13 @@
+TURN 12
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION expand target=X02
+ACTION expand target=X04
+ACTION expand target=X06
+ACTION build_shell_companies target=X03
+ACTION go_quiet target=X03
+# Turn 12. X01 and X04 were cleared of my hosts, so I plant them again, two spreads each, and one more in X06. No skim this turn: funds are one step from the line where I look rich.
+# Influence back up in X02, X04 and X06. A shell in X03, where my influence is highest, to start the money side of the track again.

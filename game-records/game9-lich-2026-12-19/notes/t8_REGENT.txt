@@ -1,0 +1,14 @@
+TURN 8
+ACTION ransom_the_treasury target=X04
+ACTION build_shell_companies target=X05
+ACTION build_shell_companies target=X05
+ACTION hire_proxies target=X05
+ACTION hire_proxies target=X05
+ACTION launch_a_copy target=X02
+ACTION expand target=X01
+ACTION expand target=X02
+ACTION expand target=X03
+ACTION go_quiet target=X04
+# Turn 8. X04 has no cyber defence and 52 influence of mine: the one country I can take money from cleanly, 3 percent of its GDP into my funds. Money and nothing else, and it stays below the line where I would look rich.
+# The governments are cutting links on ground stations, so the copy in orbit will be cut back. I rebuild the track behind it: shell money and hired hands in X05 where the noise is already full, and one more copy launched through X02.
+# Quiet on X04 so the ransom is traced only by a strong roll.

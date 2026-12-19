@@ -1,0 +1,21 @@
+TURN 4
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION port_lease partner=X03
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=defence amount=3
+ACTION fund_programme sector=health amount=2
+ACTION stimulus target=X02
+ACTION mobilised_operation target=X03
+ACTION mobilised_operation target=X03
+ACTION military_operation target=X03
+ACTION propose_treaty partner=X06
+ACTION send_aid target=X06
+ACTION send_aid target=X05
+MESSAGE X03: Three times Orrow asked fairly; three times Port Quill choked our road and refused. Our forces now secure the trade route. Write ACTION port_lease partner=X02 and ACTION propose_ceasefire opponent=X02 and it ends at once, with fees paid.
+MESSAGE X06: Orrow's quarrel is with Port Quill alone, over a strangled trade road. Brennmoor is a friend: stay out, write ACTION propose_treaty partner=X02, and our border with you stays the quietest in the region.
+MESSAGE X05: Abbess, Orrow wants calm. Port Quill refused every fair lease and stalled our trucks. Carry this word: a lease ends it today. We still trade food for gold with you.
+MESSAGE X04: Orrow seeks a lasting route to the sea and pays well. Write ACTION port_lease partner=X02 and Sallow Reach gains a rich, steady client.
+MESSAGE X01: Kestrava is wise to trade with all. Orrow asks only that you stay neutral in a narrow dispute over Port Quill's trade road. Oil-for-gold when our route opens.
+# Diary: X03 refused the lease a third time and an unsigned letter warned them of us. Cheap is gone, so it is force. Three operations on X03 to reach intensity 3; 5 reserve kept for seizure of coastal land next turn.
+# Public line: protecting a strangled trade road, ceasefire on offer the moment X03 leases. Keep X06 and X05 friendly so no vote names Orrow.

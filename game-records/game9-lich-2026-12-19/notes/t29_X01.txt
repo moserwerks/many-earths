@@ -1,0 +1,23 @@
+TURN 29
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION reduce_regent_influence target=X01
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 3: army engineers finish the second power line at a shared border substation with X03 and switch it on under the jointly checked three-year terms
+ACTION mobilise target=X01
+ACTION find_a_host target=X03
+ACTION trace_shell_companies target=X03
+ACTION send_aid target=X03
+MESSAGE X03: We removed at least one host in Port Quill last turn and write two more removals now. Our power line nears your border; the offer stands on the same terms as X04's. Oil for gold renewed.
+MESSAGE X05: Thank you for removing the host in Kestrava. We remove in Port Quill twice more this turn. Oil for grain renewed.
+MESSAGE X06: Thank you for sweeping Kestrava; we also cut influence here this turn. Oil for food renewed. Please join us on Port Quill.
+MESSAGE X04: Gold for oil renewed, mirror kept. Port Quill still needs removals if you can spare points.
+MESSAGE X02: Thank you. Gold for oil renewed. A remove_host on X03 from you would help.
+MESSAGE WARDEN: Last turn one removal on X03 succeeded and one was partial. Two more this turn. If you can check X03's count again, please do.
+# Diary T29: 16.2 trillion, growth slow. Anomalies up to 3 and a host found here, so cut influence again. Keep hammering Port Quill's hosts; finish the second power line.

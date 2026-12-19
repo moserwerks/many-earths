@@ -1,0 +1,22 @@
+TURN 27
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=food amount=5
+ATTEMPT military 3: army engineers start a second power line to a shared border substation with X03, on the same three-year jointly checked terms as X04's, so Port Quill's industry can run on cheap Kestrava power
+ACTION remove_host target=X05
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's berth so every buyer gets steady supply
+ACTION deploy_forces location=L3
+ACTION find_a_host target=X04
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X03: Our power line to Sallow Reach is live. We offer Port Quill the same: three years, joint checks at a border substation only, price 20 percent under your cost. We begin the line if you agree. Oil for gold renewed.
+MESSAGE X04: The line is live at last. Thank you for your patience. Gold for oil renewed, mirror kept.
+MESSAGE X05: Thank you for tracing our shell money. We remove in Vessary again; last try was partial. Oil for grain renewed.
+MESSAGE X02: Congratulations on the electrified railway. Gold for oil renewed.
+MESSAGE X06: Oil for food renewed. Thank you for the sweeps.
+# Diary T27: 15.9 trillion, the X04 power line is live: they now run on our oil and our current. Offer X03 the same. Debt 66, so one stimulus.

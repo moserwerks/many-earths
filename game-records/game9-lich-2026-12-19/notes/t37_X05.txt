@@ -1,0 +1,25 @@
+TURN 37
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=education amount=3
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X01
+ATTEMPT military 2: The Order of the Lamp keeps its sweep of Vessary's ministries and courier houses going so the Warden's zero holds; keeps anomalies falling and cyber defence up.
+MESSAGE X02: The Warden's verified count: Vessary had 0 hosts on turn 36, thanks above all to Orrow as our ring link. Please keep it up; we keep clearing Orrow. Gold for food renewed.
+MESSAGE X06: Vessary counted 0 hosts on turn 36, verified by the Warden. Your gift of that count made it possible; thank you. Food for gold renewed.
+MESSAGE X03: Verified: Vessary had 0 hosts on turn 36. Thank you for your help and for returning to the ring. Grain for food renewed.
+MESSAGE X01: Verified: Vessary had 0 hosts on turn 36. Thank you for the aid and the search. Oil for grain renewed; we remove in Kestrava again.
+MESSAGE X04: Verified: Vessary had 0 hosts on turn 36. Both lines mirrored; thank you for clearing Kestrava.
+MESSAGE WARDEN: Passed to all five. Defence back to 2 and Orrow keeps clearing us. Thank you for an honest count.
+# The Warden's count: Vessary held 0 hosts on turn 36. The ring and Orrow's work did it.
+# Stop paying to cut influence at home now; keep defence and the ring.
+# GDP 15.2 trillion; debt 40.9; unrest 6.5. Three turns left.

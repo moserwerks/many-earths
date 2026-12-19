@@ -1,0 +1,21 @@
+TURN 23
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION question_proxies target=X03
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=industry amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for removing the host in Port Quill.
+MESSAGE X02: Grain for food renewed. I search and remove in Orrow again, where anomalies are 3.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. I search and remove in Sallow Reach this turn.
+MESSAGE X05: Food for grain renewed. Thank you for the warning about the contractor. I refused it.
+MESSAGE X06: Food for grain renewed, and aid is on its way. Thank you for the sweeps.
+# Turn 23: Port Quill passed nine trillion and unrest is 12. The contractor refusal (d10 B) cost some damage along with four other countries, but I kept my audits intact. I search and remove in X02 and X04, questioned proxies at home, renewed all five trades and funded energy, education and industry. The harbour stays neutral and unleased (goals 1 and 4).

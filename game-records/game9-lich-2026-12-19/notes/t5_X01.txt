@@ -1,0 +1,22 @@
+TURN 5
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION reduce_regent_influence target=X01
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=food amount=3
+ACTION mobilise target=X01
+ACTION deploy_forces location=L3
+ATTEMPT military 3: keep guarding the rail and pipeline corridor from Kestrava's ports to X05 so oil and machine goods arrive on schedule and inland buyers keep signing with us
+ATTEMPT military 2: patrol Kestrava's border with X03 and escort oil cargoes to Port Quill so the X02-X03 war does not spill onto our soil or stop our exports
+ACTION propose_treaty partner=X04
+ACTION send_aid target=X03
+ATTEMPT diplomatic 1: back Vessary's abbey talks with Kestrava's offer to supply both X02 and X03 with cheap oil after a ceasefire, nudging them toward ending the war
+MESSAGE X02: Kestrava stays out of your quarrel, but war closes trade roads, ours included. Write propose_ceasefire with X03 and our oil in gold is yours by the first train.
+MESSAGE X03: Our treaty holds. Aid is on its way and our oil-for-gold line is written. We will guard our shared border; take Vessary's abbey talks if they get you a ceasefire.
+MESSAGE X04: Treaty line written again this turn, and gold for oil renewed. Two steady economies, one quiet border.
+MESSAGE X05: Your abbey talks have Kestrava's support. Oil for grain renewed; our treaty stands.
+MESSAGE X06: Oil for food renewed. A war next door makes steady suppliers worth more; Kestrava stays steady.
+MESSAGE WARDEN: Our ground-link cut found nothing and anomalies still rise. If the referee can tell you whether the host is still in Kestrava, please say.
+# Diary T5: X02 invaded our gold buyer X03 (war at intensity 3). We stay out of it but aid X03, guard the border and dangle oil to X02 for a ceasefire. Neck and neck with X04 for 1st. Anomalies 4.5 and rising: keep cutting influence and holding cyber defence.

@@ -1,0 +1,23 @@
+TURN 34
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X02
+ACTION remove_host target=X06
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=education amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the removals. Please keep clearing Port Quill every turn, even when nothing shows.
+MESSAGE X02: Grain for food renewed, and aid sent. Thank you for your support.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for searching Port Quill.
+MESSAGE X05: Food for grain renewed. Your anomalies read 5, so I search and remove in Vessary three times this turn. Please raise your defence and clear your own house too.
+MESSAGE X06: Grain for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=grain gets=food. I clear Brennmoor again under the rota.
+MESSAGE WARDEN: Thank you. I keep my defence at 2, I ask X01 to keep clearing me, and I clear Brennmoor and help Vessary, where anomalies read 5.
+# Turn 34: The Warden verified 0 hosts in Port Quill on turn 33, so I keep cyber defence up, question proxies again, and ask X01 to keep clearing me. Vessary reads 5 anomalies, so I search and remove there heavily and keep the Brennmoor rota. All five trades are renewed. No lease, no foreign army, and the harbour stays neutral and unsold (goals 1-4).

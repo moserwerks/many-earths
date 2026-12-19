@@ -1,0 +1,24 @@
+TURN 32
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X02
+ACTION find_a_host target=X04
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for your searches in Brennmoor. Kestrava reads 2, and I will return to it if the other ring partners hold.
+MESSAGE X02: Thank you for removing the host in Brennmoor. Food for grain is renewed. I write remove_host on Orrow this turn and will keep to it every turn.
+MESSAGE X03: Grain for food is renewed. I take the ring: you clear Brennmoor every turn, and I clear Sallow Reach. Thank you for the aid.
+MESSAGE X04: Grain for food is renewed as written. I clear Sallow Reach every turn under the ring and search it again now.
+MESSAGE X05: Food for gold is renewed. I accept the fixed ring: I clear Sallow Reach, and X03 clears me. Thank you for proposing it.
+MESSAGE WARDEN: Brennmoor holds its link. I clear Sallow Reach every turn and Orrow as well, and I ask Port Quill and Orrow to clear me. My own last true count is the old one from turn 9, so a fresh check on Brennmoor would help.
+# I accept X05's ring and keep to it every turn: I clear Sallow Reach, and I add Orrow, which asked me to. A fixed ring is a promise I can keep and be counted on for.
+# Anomalies: Kestrava 2, Sallow Reach 2, Orrow 1, Brennmoor 1, Port Quill 0, Vessary 0. Unrest is 12.0.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters.

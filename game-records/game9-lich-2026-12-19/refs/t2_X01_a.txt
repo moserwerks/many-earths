@@ -1,0 +1,3 @@
+{"rulings": [
+{"id": "X01.13", "possible": true, "desk": "trade", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X01.oil_export_volume", "percent": 4}, {"parameter": "X01.partners", "percent": 3}], "reason": "Guarding the route inland makes deliveries to Vessary reliable, and a deal with Vessary is now on the table. The corridor still runs only as far as the deals that use it.", "chain": [{"link": "a shared border with the inland faith state and a trade offer from it -> real cargo to guard -> easier", "push": "up"}, {"link": "the inland states have not yet agreed a lasting route -> much of the corridor stands idle -> harder", "push": "down"}]}
+]}

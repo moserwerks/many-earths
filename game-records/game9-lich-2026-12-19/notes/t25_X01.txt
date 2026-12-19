@@ -1,0 +1,22 @@
+TURN 25
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION austerity target=X01
+ACTION fund_programme sector=education amount=4
+ATTEMPT military 3: switch on the finished power line at the shared border substation and start selling cheap Kestrava electricity into X04's grid under the agreed three-year terms
+ACTION remove_host target=X05
+ACTION deploy_forces location=L1
+ACTION mobilise target=X01
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X04: The line has reached the shared substation; we switch it on this turn under our terms. Thank you for the warning on debt; we trim spending now. Gold for oil renewed, mirror kept.
+MESSAGE X02: Thank you for removing the host in Kestrava. Congratulations on the dam and trading house. Gold for oil renewed; we search Orrow again.
+MESSAGE X03: Thank you for the aid. Oil for gold renewed, mirror kept. We search Port Quill again.
+MESSAGE X05: Noted on paper letters; we will trust deeds and paper. We remove in Vessary again, with aid. Oil for grain renewed.
+MESSAGE X06: Oil for food renewed. Thank you for sweeping Kestrava.
+# Diary T25: Past 15 trillion, power line at the border; rating slipped to BBB with debt 74, so a turn of austerity while unrest sits at 21. Switch on the line, keep the sweeps.

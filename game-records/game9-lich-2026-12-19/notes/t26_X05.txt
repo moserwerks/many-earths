@@ -1,0 +1,24 @@
+TURN 26
+ACTION build_infrastructure type=roads location=L1
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION question_proxies target=X05
+ACTION trace_shell_companies target=X02
+ACTION trace_shell_companies target=X01
+ACTION send_aid target=X01
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+ATTEMPT military 3: The Order of the Lamp traces the untraced firms hiring in Vessary, closes those it cannot name an owner for, and finds the townsfolk work on the new roads instead; cuts anomalies, keeps unrest low.
+MESSAGE X02: Our removal in Orrow landed last turn and we write it again now, with a trace of the shell companies. Gold for food renewed. Thank you for removing in Vessary.
+MESSAGE X06: We removed in Orrow last turn and do so again. Food for gold renewed. Untraced firms are hiring everywhere; Vessary shuts them out.
+MESSAGE X03: Thank you for sweeping Vessary. Grain for food renewed. Untraced firms hiring well in every capital may be the hidden hand's; Vessary shuts them out.
+MESSAGE X01: Deeds and paper, yes. Oil for grain renewed, aid on its way, and we trace Kestrava's shell money this turn. Untraced firms are hiring; we shut ours out.
+MESSAGE X04: Both lines written again. Thank you for searching Vessary. Untraced firms hiring well may belong to the hidden hand; we shut ours out.
+MESSAGE WARDEN: Our remove_host in Orrow succeeded on turn 25; pass it on as Vessary's word. We write it again this turn. Untraced firms are hiring in every capital.
+# DILEMMA d12: A, because firms nobody can trace, paying well everywhere at once, are the hidden hand's purse; Vessary's people can work the roads.
+# Caravans stalled twice; we build roads instead of trusting luck.
+# Our removal in Orrow landed. GDP 13.2 trillion; debt 48.6; unrest 9.

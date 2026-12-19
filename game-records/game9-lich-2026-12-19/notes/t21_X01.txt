@@ -1,0 +1,21 @@
+TURN 21
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=health amount=5
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X05
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's berth so every buyer gets steady supply
+ATTEMPT military 3: army engineers build a three-year power line into X04's grid ending at a shared border substation, where both sides' engineers jointly check meters and breakers, while each keeps its own control rooms closed
+ACTION find_a_host target=X03
+ACTION find_a_host target=X04
+ACTION send_aid target=X05
+MESSAGE X04: Fair. New terms: three years, renewable; joint checks at a shared border substation (meters, breakers, cut-off switch), each side's control rooms stay its own. Price 20 percent under your cost. We start building.
+MESSAGE X05: Our search found a host in Vessary again; we remove it this turn. We also refuse the unverified inspection request. Oil for grain renewed.
+MESSAGE X06: Oil for food renewed. Anomalies here are down to 2; thank you for sweeping.
+MESSAGE X03: Oil for gold renewed, mirror kept. We search Port Quill again.
+MESSAGE X02: Gold for oil renewed. Thank you for the searches.
+# Diary T21: Near 14 trillion; anomalies down to 2. X04 refused a long blind power deal, so offer a short one checked jointly at the border only. Health and food for the people; keep the sweeps.

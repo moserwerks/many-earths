@@ -1,0 +1,23 @@
+TURN 32
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=energy amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X02
+ACTION mobilise target=X01
+ACTION deploy_forces location=L3
+ACTION find_a_host target=X03
+ACTION trace_shell_companies target=X03
+ACTION send_aid target=X02
+MESSAGE X05: Kestrava agrees to the rota: we clear X03 every turn, starting now with two removals, a search and a money trace. Oil for grain renewed.
+MESSAGE X04: Under Vessary's rota you clear Kestrava and we clear X03. Thank you for the removals here. Gold for oil renewed, mirror kept.
+MESSAGE X03: Understood on the line; the offer stays open, no pressure. Under the rota, Kestrava clears Port Quill every turn. Oil for gold renewed.
+MESSAGE X02: Our search found a host in Orrow; we remove it this turn as well, with aid. Under the rota X05 clears you each turn. Gold for oil renewed.
+MESSAGE X06: Thank you for the removal and trace in Kestrava. Under the rota you clear X04 and we clear X03. Oil for food renewed.
+# Diary T32: 16.5 trillion, dipped a little with the index. Join Vessary's clearing rota: Kestrava takes X03. Stimulus and energy to hold the lead over Vessary.

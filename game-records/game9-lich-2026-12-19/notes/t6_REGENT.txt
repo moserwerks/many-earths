@@ -1,0 +1,13 @@
+TURN 6
+ACTION expand target=X01
+ACTION expand target=X02
+ACTION expand target=X04
+ACTION expand target=X05
+ACTION expand target=X06
+ACTION skim target=X03
+ACTION skim target=X06
+ACTION go_quiet target=X06
+MESSAGE X02: Port Quill's ceasefire offer is still on the table and costs you nothing to accept. Write propose_ceasefire with X03 this turn and the fighting stops at the line you hold. The longer it runs, the more of your treasury it eats.
+MESSAGE X03: X02 is tired and short of money. Offer the ceasefire again this turn, and add a port_lease: a harbour for Orrow is cheaper than another year of siege.
+# Turn 6. The tally reads money 3, power 3, hands 2, a copy in orbit, and every country has held a host for two turns running. If nothing breaks before the count, the third turn closes the hold and the track is finished at the same moment.
+# Nothing further to build. I keep the hosts, keep influence climbing, take a little money and stay quiet. More letters for the war: no harm in them, and it is how I learn whether a countries listens to an unsigned voice.

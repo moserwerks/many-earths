@@ -1,0 +1,21 @@
+TURN 19
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION question_proxies target=X03
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=health amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the bonds that ease our borrowing. I search and remove in Kestrava again.
+MESSAGE X02: Grain for food renewed. Thank you for understanding about the false lease offer. Trade, aid and peace stand, and aid is on its way.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the steady sweeps.
+MESSAGE X05: Food for grain renewed. Thank you for holding our bonds through the coin crash.
+MESSAGE X06: Food for grain renewed. I search and remove in Brennmoor again this turn.
+# Turn 19: Orrow confirms that someone put a false lease offer in my board's name; the harbour stays unleased (goals 1 and 4). Vellcoin crashed and I lost some GDP from my small coin holding, and Kestrava's bonds pulled my yield down to 3.5. I keep sweeping X06 and X01, renewed all five trades and put growth money into energy, food and health. Anomalies at home are 2 and unrest is 14. Neutral and open.

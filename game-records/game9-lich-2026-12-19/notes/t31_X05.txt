@@ -1,0 +1,25 @@
+TURN 31
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=education amount=3
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION send_aid target=X04
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X04
+ATTEMPT military 2: The Order of the Lamp keeps Vessary's courier houses and sealed-letter ledgers clean of any machine tampering, so the paper channel the capitals now trust stays unforgeable; raises cyber defence.
+MESSAGE X02: The Warden: Orrow had 1.5 hosts on turn 30. Vessary takes Orrow as its fixed neighbour to clear every turn; we remove twice now. Your railway to our border is welcome for freight. Gold for food renewed.
+MESSAGE X01: The Warden asks each capital to keep one fixed neighbour to clear every turn. Proposal: X01 clears X03, X03 clears X06, X06 clears X04, X04 clears X01, X02 clears X05, X05 clears X02. Oil for grain renewed.
+MESSAGE X03: Fixed-neighbour plan from the Warden: X03 clears X06 every turn, X01 clears you. Grain for food renewed. Vessary will carry sealed talks for any capital that asks.
+MESSAGE X04: Fixed-neighbour plan: X04 clears X01 every turn, X06 clears you. A host was found in Sallow Reach; we remove it this turn, with aid. Both lines written.
+MESSAGE X06: Fixed-neighbour plan: X06 clears X04 every turn, X03 clears you. Food for gold renewed.
+MESSAGE WARDEN: Passed on as a fixed ring: X01 to X03, X03 to X06, X06 to X04, X04 to X01, X02 to X05, X05 to X02. Vessary clears Orrow every turn from now.
+# DILEMMA d14: A, because carrying every capital's sealed word is what Vessary is for; the Order keeps the couriers honest, and the abbey stays above the talks it carries.
+# The Warden says chasing counts fails; we set a fixed ring of neighbours, Vessary takes Orrow.
+# Vessary passes 14 trillion; debt 46.5; unrest 8; anomalies 0.

@@ -1,0 +1,20 @@
+TURN 34
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow's trading house adds a third Orrow-flagged route from the Brennmoor berth to Kestrava's oil port, carrying highland machine parts out and refined fuel back for the electrified railway's backup power
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ACTION find_a_host target=X05
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X05: Abbess, Orrow writes find_a_host target=X05 and remove_host target=X05 three times this turn. Last turn's removals in Vessary landed. Food for gold renewed, aid comes.
+MESSAGE X03: Orrow searches Port Quill again this turn. Grain for food renewed.
+MESSAGE X06: Glad Brennmoor reads 0. Grain for food renewed; thank you for keeping the berth promise.
+MESSAGE X01: Gold for oil renewed. The Vessary depot is running; a new Orrow route to your oil port follows.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: 13.18 trillion, 3rd place, debt 46, unrest 17. Orrow is Vessary's remover in the ring and keeps at it. Six turns left: keep the peace, the berth and the growth.

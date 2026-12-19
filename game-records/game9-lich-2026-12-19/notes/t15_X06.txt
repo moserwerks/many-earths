@@ -1,0 +1,23 @@
+TURN 15
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X02
+ACTION remove_host target=X03
+ACTION find_a_host target=X01
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Your anomalies read 5, so I am removing and searching in Kestrava again this turn. Thank you for sweeping Orrow and Vessary.
+MESSAGE X02: Thank you for hiring Brennmoor dockers. Food for grain is renewed. Your anomalies read 5, so I am removing and searching in Orrow this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for clearing my side. I am removing in Port Quill again and sending aid.
+MESSAGE X04: Grain for food is renewed as written. Your anomalies are low at 2. Please keep sweeping Brennmoor, which still reads 4.
+MESSAGE X05: Food for gold is renewed. Thank you for searching Brennmoor. I hope the treasury audit finds the cause of the drain, and I will help if I can.
+# Anomalies: Kestrava 5, Orrow 5, Port Quill 4, Vessary 3, Sallow Reach 2. I put my removals and searches where the signals are highest.
+# Brennmoor's own anomalies fell from 5 to 4. I cannot remove a host here myself, so I rely on my neighbours' sweeps and thank them.
+# I keep all five trade deals, keep my written promises, and use no unsigned or forged letters.

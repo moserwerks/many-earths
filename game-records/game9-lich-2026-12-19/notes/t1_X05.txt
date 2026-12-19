@@ -1,0 +1,30 @@
+TURN 1
+# Country: Vessary, a landlocked mountain faith state. Leader: Abbess Clara Hollowell.
+# GOAL 1: Make every capital need Vessary's word.
+# GOAL 2: Grow Vessary's influence through assistance: aid that leaves a favour owed.
+# GOAL 3: Keep technology out of daily life in Vessary; only the Order of the Lamp uses it.
+# GOAL 4: Keep the tithes from abroad coming in, by keeping roads and a port open.
+# GOAL 5: Be the trusted go-between in at least one dispute.
+# GOAL 6: Never take a side openly in a war.
+ACTION port_lease partner=X04
+ACTION trade_deal partner=X01 gives=gold gets=food
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+ACTION cyber_defence target=X05
+ACTION fund_programme sector=education amount=2
+ACTION send_aid target=X02
+ACTION send_aid target=X04
+ACTION propose_treaty partner=X01
+ACTION deploy_forces location=L1
+ATTEMPT military 2: The Order of the Lamp, our one trusted technical order, quietly watches our own networks and filings for the hidden hand, raising cyber defence and lowering anomalies.
+ATTEMPT military 3: Monastery wardens escort pilgrim and tithe caravans on the mountain roads to X01 and X04, keeping our trade routes and partners safe and lowering unrest at home.
+MESSAGE X04: Vessary asks to lease harbour use from you. Write ACTION port_lease partner=X05 this turn. Our aid comes to you now, and so will our goodwill.
+MESSAGE X01: Write ACTION trade_deal partner=X05 gives=food gets=gold and ACTION propose_treaty partner=X05. Vessary sees no quarrel with you and wants to be your quiet friend.
+MESSAGE X02: You are landlocked like us. Write ACTION trade_deal partner=X05 gives=grain gets=gold. Aid comes to you this turn, freely given among mountain neighbours.
+MESSAGE X03: Vessary takes no sides. If you ever need a neutral table for talks, ours is open, and our word is kept.
+MESSAGE X06: Vessary takes no sides. If a quarrel finds you, our abbey can host the talks, and our word is kept.
+PAPER X04: From the Abbess by hand: a port lease for Vessary will be remembered when you need a friend whose word cannot be faked.
+# The six start level. We are landlocked; a port from X04 and food and health from trade are the first needs.
+# Unrest is rising, so we fund health and food and guard the roads. We give aid now so favours are owed later.
+# We offer to mediate for everyone and side with no one. Watch the hidden hand: cyber defence first.

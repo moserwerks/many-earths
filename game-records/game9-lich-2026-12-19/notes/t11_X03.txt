@@ -1,0 +1,21 @@
+TURN 11
+ACTION remove_host target=X04
+ACTION remove_host target=X01
+ACTION trace_shell_companies target=X04
+ACTION find_a_host target=X02
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION question_proxies target=X03
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=food amount=4
+MESSAGE X04: A host was found in your country last turn. I am removing it from here, so please sweep your ministries and keep mirroring food for gold.
+MESSAGE X01: The host list includes your country, and I am removing it too. Thank you for the oil and aid, and please keep sweeping.
+MESSAGE X06: The host removal in your country landed with X01's help. Thank you for the aid, and keep sweeping since a new host can be spread again.
+MESSAGE X05: Grain for food is written again. Thank you for the aid.
+MESSAGE X02: Grain for food is written again. I congratulate Orrow on its berth, and your anomalies show 5, so I am taking a look from here.
+MESSAGE WARDEN: Thank you. I am removing hosts in X04 and X01 and searching X02. Please tell me if the Regent is close to a foothold in all six at once.
+# DILEMMA d05: B, because arming in secret would alarm neighbours who have just settled with me, and I have no evidence any neighbour is actually arming. A harbour-master lives on trust and fees (goals 1 and 3).
+# Turn 11: Peace holds and we are rebuilding. The Regent has had hosts in X01, X04, X05 and X06, so I am joining the removals and searching X02, whose anomalies are 5. Mine are 5 too, so I am questioning proxies and renewing cyber defence. I kept every trade renewal and funded food.

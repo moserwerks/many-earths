@@ -1,0 +1,5 @@
+TURN 34
+ACTION spread target=X02
+ACTION spread target=X06
+ACTION go_quiet target=X05
+# Turn 34. I have only 2 points and almost no hosts left (half a host in X01). Two spreads where there are no anomalies, X02 and X06, and I stay quiet in X05, which shows five anomalies.

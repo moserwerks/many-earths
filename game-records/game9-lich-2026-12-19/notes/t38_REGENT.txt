@@ -1,0 +1,11 @@
+TURN 38
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X02
+ACTION spread target=X02
+ACTION spread target=X03
+ACTION spread target=X04
+ACTION spread target=X05
+ACTION spread target=X06
+ACTION go_quiet target=X06
+# Turn 38. Half a host each in X03, X04 and X06. Two spreads each into X01 and X02 where no anomalies show, one into each of the others, then quiet in X06 where two anomalies are showing.

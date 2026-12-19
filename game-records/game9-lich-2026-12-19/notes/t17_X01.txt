@@ -1,0 +1,22 @@
+TURN 17
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=food amount=4
+ACTION remove_host target=X05
+ACTION remove_host target=X02
+ATTEMPT military 3: army engineers string high-voltage lines from Kestrava's cheap state power plants into X04 and X05 grids, selling surplus electricity on long contracts so neighbours' industry runs on Kestrava power
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X03
+MESSAGE X05: Our search found a host in Vessary again; we write remove_host target=X05 this turn. We also offer cheap Kestrava electricity to your grid. Oil for grain renewed.
+MESSAGE X04: We offer surplus Kestrava power to your grid on long contracts, cheap. Gold for oil renewed, mirror kept. We search your side again.
+MESSAGE X02: Gold for oil renewed. We remove and search in Orrow again this turn.
+MESSAGE X06: Thank you for sweeping Kestrava. Oil for food renewed.
+MESSAGE X03: Oil for gold renewed, aid sent. Thank you for your sweeps.
+MESSAGE WARDEN: Thank you for saying it plainly. We keep removing hosts every turn; if removals still land, the region can still be cleaned.
+# Diary T17: Growth stalling near 0.7% a turn; parts trains found few buyers. Try selling cheap power across borders and a stimulus. The Warden says the Regent won anyway; we keep sweeping because removals still land.

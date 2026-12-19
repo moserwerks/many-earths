@@ -1,0 +1,25 @@
+TURN 20
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=education amount=6
+ACTION remove_host target=X05
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's berth so every buyer gets steady supply
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION mobilise target=X01
+ACTION find_a_host target=X05
+ACTION find_a_host target=X06
+ACTION send_aid target=X05
+MESSAGE X05: As asked: find_a_host and remove_host on X05 are both written this turn, with aid. Oil for grain renewed.
+MESSAGE X04: Gold for oil renewed, mirror kept. The power line stalled; the terms stand if you want it.
+MESSAGE X06: Oil for food renewed. We search Brennmoor once more this turn.
+MESSAGE X02: Gold for oil renewed. Your bonds are in good hands.
+MESSAGE X03: Oil for gold renewed, mirror kept.
+MESSAGE WARDEN: A request said to be from you asks every capital to open its government systems to a joint inspection. Kestrava keeps its systems shut. If it was yours, say so; if not, someone is using your name.
+# DILEMMA d09: B, because an unverified request to open our systems is exactly how a hidden hand gets in; we sweep our own and help neighbours from outside.
+# Diary T20: Halfway. 13.5 trillion and 1st, but growth is flat. Stimulus and education to restart it; keep the sweeps and the five deals.

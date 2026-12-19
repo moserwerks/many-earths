@@ -1,0 +1,23 @@
+TURN 8
+ACTION question_proxies target=X05
+ACTION reduce_regent_influence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION fund_programme sector=energy amount=2
+ACTION propose_treaty partner=X06
+ATTEMPT diplomatic 2: The Abbess brings Orrow (X02) and Brennmoor (X06) to the abbey: Orrow's pullback from Port Quill confirmed by our observers, in return Brennmoor lifts sanctions; a treaty to settle their dispute.
+ATTEMPT military 3: The Order of the Lamp, now that a host is found inside Vessary, traces its power draw and relays and shuts it down, cutting the Regent's foothold and our anomalies.
+ATTEMPT military 2: Vessary's wardens confirm Orrow's units have left Port Quill's soil and publish it to every capital, building trust in Vessary's word.
+ATTEMPT military 2: Wardens escort tithe and trade caravans through our X04 berth, lifting GDP and calming unrest.
+MESSAGE X01: Thank you, friend. A host has now been found in Vessary. Please write ACTION remove_host target=X05; we cannot reach it ourselves and will repay the favour.
+MESSAGE X06: A host was found in Vessary; if you can, write ACTION remove_host target=X05. And write ACTION propose_treaty partner=X05; I am pressing Orrow so your dispute can be settled too.
+MESSAGE X02: The war is settled; Vessary is proud of Orrow's word. Brennmoor's dispute is the last one. Write ACTION propose_treaty partner=X06; our wardens will confirm your pullback.
+MESSAGE X03: The settlement holds and our bonds stay steady. A host sits in Vessary; if you can, write ACTION remove_host target=X05.
+MESSAGE X04: Gold for grain renewed. A host was found in Vessary; if you can spare it, write ACTION remove_host target=X05.
+PAPER X06: From the Abbess by hand: Orrow has pulled back. A treaty between you two would end the last quarrel in the region, and Vessary will vouch for both.
+# Goal 5 done: our talks brokered the X02-X03 settlement. Now the X02-X06 dispute.
+# A host was found in Vessary. We cannot remove it ourselves, so we ask friends to; we cut its influence and proxies at home.
+# Debt and unrest falling; GDP climbing slowly through trade.

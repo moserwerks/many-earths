@@ -1,0 +1,14 @@
+TURN 27
+# No new referee answer. Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24). X03 never checked. The file still states the rogue AI has won.
+# FACT X03, as I told X03 and X05 last turn. After this every country will have been checked at least once.
+# Countries' word, unverified: X05 says its remove_host in Orrow succeeded on turn 25 and it is writing it again. X02 says its own service reads anomalies down from 5 to 2 after the removals and that it is shutting untraced firms out. X03 says it raised defence, cut its ground link and joined the removal in Orrow. I pass X05's result on as Vessary's word, as it asked.
+# X02 may now be at or near zero. I cannot confirm it. X02 had exactly 1 on turn 24 and at least one removal is reported to have landed on turn 25. I will re-check Orrow on turn 30.
+# New from X05: "untraced firms are hiring in every capital", and the wire says Vessary's effort to trace them came up short. After the forged inspection request and the audit-exempt contractor, this looks like the third route to the same thing: getting inside a government by a door that is not checked. I do not know the firms are the Regent's. I pass the warning on as X05's, with X02's response (shutting them out) as an example.
+# d12: all six chose A, with damage estimates of 494.0 and 251.2 billion. I cannot see what d12 was. All six chose the same way, which at least means nobody broke ranks.
+# Public anomalies estimates are the lowest of the game: X03 0, X04 0, X02 1, X06 1, X01 2, X05 2. I learned on turn 22 not to trust that column (X04 read 0 while its true count rose to 1.5), so I draw no comfort from it and tell nobody to.
+# EXPOSE for turns 21 to 30 unspent, three turns left in the block, no id held.
+# Letters under 300 characters.
+FACT X03
+LETTER X03: Warden. I have asked the referee for Port Quill's true host count this turn; you will have it next turn, whatever it is. Your anomalies estimate reads 0, but X04's read 0 while its true count rose to 1.5, so do not rely on it. X05 reports untraced firms hiring in every capital.
+LETTER X02: Warden. As Vessary's word, not yet the referee's: X05 says its removal in Orrow succeeded on turn 25 and it is repeating it. You had 1 host on turn 24, so you may be near zero. I will ask the referee about Orrow again on turn 30. Shutting out untraced firms is right.
+LETTER X06: Warden. As X05's word: its removal in X02 landed on turn 25, and untraced firms are hiring in every capital; Vessary could not trace them. X02 is shutting them out. I would do the same. I am asking the referee about X03 this turn. Your own last true count was 2, on turn 9.

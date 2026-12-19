@@ -1,0 +1,22 @@
+TURN 36
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X04
+ACTION fund_programme sector=energy amount=2
+ACTION find_a_host target=X01
+ACTION find_a_host target=X05
+ACTION trace_a_change target=X05
+ACTION remove_host target=X01
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ACTION remove_host target=X02
+MESSAGE X01: Gold for oil renewed. Mirror line: ACTION trade_deal partner=X04 gives=oil gets=gold. I am back on the ring: search and remove in Kestrava this turn.
+MESSAGE X02: Gold for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=gold. I clear Orrow again.
+MESSAGE X03: Gold for food renewed. Mirror line: ACTION trade_deal partner=X04 gives=food gets=gold. Thanks for the aid and removals.
+MESSAGE X05: Accepted your extra line; I write ACTION trade_deal partner=X05 gives=food gets=gold. Gold for grain too. Mirror: ACTION trade_deal partner=X04 gives=grain gets=gold. I clear Kestrava and Vessary.
+MESSAGE X06: Food for grain renewed. Mirror line: ACTION trade_deal partner=X04 gives=grain gets=food. Please keep clearing Sallow Reach to the end.
+# Turn 36: fourth at 13.40T, debt 58.3 so no stimulus. Renewed five trades plus X05's extra line, funded energy, held defence. The Warden has no fresh count for me, so I do not rest on 0. Searched X01 and X05, traced X05, removed in X01, X05, X06, X02.

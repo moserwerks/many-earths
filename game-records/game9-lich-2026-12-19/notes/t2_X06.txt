@@ -1,0 +1,16 @@
+TURN 2
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION propose_treaty partner=X03
+ACTION propose_treaty partner=X04
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=2
+ACTION build_infrastructure type=clinics location=L1
+ACTION cyber_defence target=X06
+MESSAGE X04: I mirrored your grain-for-food deal and wrote the treaty line again. Please hold the treaty line this turn so it binds.
+MESSAGE X03: Our grain-for-food deal stands. I wrote the treaty line again for your neutrality pact. Please write it too.
+MESSAGE X02: I accepted your grain deal (I give food, you get grain). I am not ready for a port lease. I would like to talk about it later. Your reservist call-up worries me, so please explain it.
+MESSAGE X05: Thank you. Brennmoor will gladly use your abbey if a quarrel comes.
+# Trade is open with X03, X04 and X02. I left the X02 port lease alone because a landlocked neighbour with reservists is a risk.
+# I will keep an eye on Orrow's drills and on X01's single anomaly. No hidden-hand evidence yet, so I spend no diplomatic points tracing.

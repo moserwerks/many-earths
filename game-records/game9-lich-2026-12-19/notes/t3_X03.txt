@@ -1,0 +1,15 @@
+TURN 3
+ACTION propose_treaty partner=X04
+ACTION propose_treaty partner=X06
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=industry amount=3
+ACTION build_infrastructure type=clinics location=L1
+ACTION cyber_defence target=X03
+MESSAGE X04: Mirrored your treaty line. Open harbours for both of us.
+MESSAGE X06: I wrote propose_treaty partner=X06 again. Please write propose_treaty partner=X03 this turn so it counts.
+MESSAGE X05: Welcome to the sea. I wrote trade_deal gives=food gets=grain. Please write gives=grain gets=food to mirror it. Your berths here are open at fair fees.
+MESSAGE X02: Thanks for the offer, but the harbour is not for lease. Orrow's goods ship through Port Quill at fair fees without a lease, and we keep our grain-for-food trade.
+MESSAGE X01: Thank you for the oil and the treaty. Port Quill stays neutral and open to Kestrava's ships.
+# Turn 3: Kept to neutrality and declined the port lease again (goals 1 and 4). Accepted X04's treaty and offered X05 a trade now that it has sea access. Funded health, education and industry and built a clinic. Cyber defence is up again against the Regent. The anomaly count in X01 is rising, so I am watching it.

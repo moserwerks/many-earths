@@ -1,0 +1,11 @@
+TURN 20
+ACTION spread target=X01
+ACTION spread target=X01
+ACTION spread target=X04
+ACTION spread target=X04
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION spread target=X05
+ACTION expand target=X05
+ACTION go_quiet target=X06
+# Turn 20. Half the game. Hosts are gone from X01, X04 and X06, so two spreads into each and one more in X05. No skim: funds are above the line where I look rich, and nothing I own is for sale.

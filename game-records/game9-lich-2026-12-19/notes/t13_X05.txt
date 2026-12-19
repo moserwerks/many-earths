@@ -1,0 +1,24 @@
+TURN 13
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=food amount=2
+ACTION find_a_host target=X02
+ACTION find_a_host target=X04
+ACTION send_aid target=X04
+ACTION remove_host target=X06
+ACTION remove_host target=X04
+ATTEMPT military 3: The Order of the Lamp sweeps Vessary's ministries and relays for any host spread back in, and shuts it; cuts anomalies and keeps our cyber defence up.
+MESSAGE X01: The Warden says X01 had no host on turn 12, so the Regent's run of six was broken. Shared sweeping works; let us keep it every turn. Oil for grain renewed.
+MESSAGE X06: Thank you for sweeping Vessary. We write remove_host on Brennmoor and Sallow Reach this turn. Food for gold renewed.
+MESSAGE X04: Gold for grain renewed and aid on its way. We search and remove in Sallow Reach this turn as you did for us.
+MESSAGE X03: Grain for food renewed. Our removal in Port Quill landed with X01's; keep sweeping.
+MESSAGE X02: Gold for food renewed. We search Orrow this turn; good luck with the berth works.
+MESSAGE WARDEN: Thank you; the abbey will pass on the verified news to every capital. Vessary keeps sweeping X02, X04, X06 this turn.
+# DILEMMA d06: B, because Vessary already holds a fair berth from X04 and will not sell years of its trade for a second one.
+# Shared sweeping broke the Regent's run. Keep removing in turns with friends.
+# GDP is climbing: 9.4 trillion, debt 60, unrest 18.

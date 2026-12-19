@@ -1,0 +1,23 @@
+TURN 1
+# Country: Port Quill, the neutral free port. Leader: Theo Saltmarsh, harbour-master.
+# GOAL 1: Stay neutral and free: no foreign army in Port Quill.
+# GOAL 2: Grow GDP from shipping and fees.
+# GOAL 3: Keep every country trading through our harbour.
+# GOAL 4: Never sell the harbour.
+# GOAL 5: Cast our summit vote for the side that pays or protects us best.
+# GOAL 6: Keep unrest under 30.
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=health amount=4
+ACTION build_infrastructure type=roads location=L1
+ACTION cyber_defence target=X03
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+MESSAGE X01: Port Quill offers a trade deal: write "trade_deal partner=X03 gives=oil gets=food" and I mirror it. Also a neutrality and harbour-access treaty: write propose_treaty partner=X03.
+MESSAGE X02: Landlocked? My harbour is yours at fair fees. Write "trade_deal partner=X03 gives=food gets=grain" to mirror my grain-for-food line.
+MESSAGE X06: Neighbour, let us trade. Write "trade_deal partner=X03 gives=grain gets=food" to mirror mine, and propose_treaty partner=X03 for a neutrality pact.
+MESSAGE X04: Port Quill stays open and neutral to all. Trade through us at fair fees, and tell me what you want to buy or sell.
+MESSAGE X05: Port Quill is the open door for the landlocked. We take no side. Tell me what you want shipped.
+# Plan: stay neutral, collect fees from all sides, keep tariffs low, build trade and roads, and avoid military moves. I will watch for the Regent and for anyone eyeing the harbour.

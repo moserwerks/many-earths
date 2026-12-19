@@ -1,0 +1,20 @@
+TURN 8
+ACTION remove_host target=X05
+ACTION trace_shell_companies target=X05
+ACTION send_aid target=X02
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION austerity target=X03
+ACTION cyber_defence target=X03
+ACTION fund_programme sector=food amount=4
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=industry amount=3
+MESSAGE X02: The treaty is signed and I thank you. I accepted your grain-for-food line and sent aid. Orrow's trucks move at fair fees under the abbey deal, and I will keep it.
+MESSAGE X05: Thank you for your mediation. The Warden and the referee point to a rogue host in your country. I am acting against it, and I suggest you cooperate and sweep your own ministries, since this is in your interest too.
+MESSAGE X01: Oil for gold is written again. Thank you for the escorts and the aid.
+MESSAGE X04: Food for gold is written again.
+MESSAGE X06: Grain for food is written again. Thank you for your support during the war.
+MESSAGE WARDEN: Thank you. A host is confirmed in X05, so I am tracing its shell companies and moving to remove it. Please tell me if you learn of more.
+# Turn 8: Peace is settled with Orrow and the harbour is intact (goals 1 and 4). A host has been found in X05, so I am removing it and tracing its money. I accepted X02's trade and sent aid to rebuild trust. Debt is 88 percent, so I am using austerity while unrest is a comfortable 21, and I renewed cyber defence.

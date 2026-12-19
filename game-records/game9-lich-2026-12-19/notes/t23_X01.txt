@@ -1,0 +1,23 @@
+TURN 23
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=food amount=5
+ACTION remove_host target=X05
+ATTEMPT military 2: Kestrava's navy guides Orrow's new merchant line into our ports and escorts it with our tankers, so Orrow's highland goods and our oil move on one schedule
+ACTION deploy_forces location=L2
+ACTION deploy_forces location=L3
+ACTION mobilise target=X01
+ACTION find_a_host target=X03
+ACTION find_a_host target=X05
+ACTION send_aid target=X02
+MESSAGE X02: Orrow's merchant line is welcome in our ports; our navy will guide it in. Gold for oil renewed, aid sent.
+MESSAGE X05: We refused the contractor too. We remove and search in Vessary again this turn. Oil for grain renewed.
+MESSAGE X04: Gold for oil renewed, mirror kept. We cleared a host in Sallow Reach last turn.
+MESSAGE X03: Oil for gold renewed, mirror kept. We search Port Quill again this turn.
+MESSAGE X06: Oil for food renewed. Anomalies here are down to 1; thank you.
+# Diary T23: Stimulus lifted us to 14.5 trillion; anomalies down to 1. Debt 71, so alternate stimulus with sector funding. Welcome Orrow's ships, keep sweeping X05 and X03.

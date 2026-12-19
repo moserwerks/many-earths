@@ -1,0 +1,18 @@
+TURN 22
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow's flagged merchant ships run a regular highland-goods line from the Brennmoor berth to Kestrava and Sallow Reach ports, selling machine parts, wool and cheese under an Orrow export label
+ATTEMPT military 3: army engineer battalions build a fast freight railway from the highland factories to the Brennmoor berth, cutting road time and spoilage, then hand it to a civilian rail company
+ACTION find_a_host target=X04
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X06: Thank you for the removals in Orrow. Grain for food renewed. Our new freight rail will bring more cargo through Brennmoor's port.
+MESSAGE X05: Thank you for the removal and the aid, Abbess. Systems stay shut. Food for gold renewed; aid comes back to you.
+MESSAGE X04: Grain for gold renewed, as written. Orrow's ships will soon call at Sallow Reach with highland goods.
+MESSAGE X01: Gold for oil renewed. Orrow's merchant line will call at Kestrava's ports.
+MESSAGE X03: Grain for food renewed, and thank you for sweeping Orrow.
+# Diary: Growth has stalled near 9.4 trillion while others push ahead with their own ventures. Time to use the berth: a merchant line under our flag and a freight railway built by the army, keeping soldiers busy and paid. Debt 62.

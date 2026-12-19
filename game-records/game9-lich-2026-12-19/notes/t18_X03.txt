@@ -1,0 +1,20 @@
+TURN 18
+ACTION find_a_host target=X06
+ACTION find_a_host target=X01
+ACTION remove_host target=X06
+ACTION remove_host target=X01
+ACTION send_aid target=X05
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=education amount=3
+MESSAGE X02: Grain for food renewed. I will not write port_lease. I have not offered a lease and have agreed no terms, and Port Quill's harbour is not leased to any country, army or inspected or not. Please withdraw the line. Trade, aid and the peace stand.
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. I search and remove in Kestrava again.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the sweeps.
+MESSAGE X05: Food for grain renewed, and aid is on its way. Thank you for the steady bonds.
+MESSAGE X06: Food for grain renewed. I search and remove in Brennmoor again this turn.
+# Turn 18: Orrow wrote a port_lease line and says my harbour board agreed terms. The earlier letter checked as genuinely from Orrow, but I made no such offer, so I leave the open offer unanswered and refuse in writing (goals 1 and 4). I keep sweeping X06 and X01, renewed all five trades, and raised cyber defence and questioned proxies at home. Vellcoin has collapsed and gold is up; I hold only 2 percent in coin, so I make no panic trade. Unrest is 14.

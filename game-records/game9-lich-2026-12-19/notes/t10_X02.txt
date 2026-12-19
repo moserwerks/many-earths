@@ -1,0 +1,20 @@
+TURN 10
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION reduce_regent_influence target=X02
+ACTION cyber_defence target=X02
+ACTION question_proxies target=X02
+ACTION cut_ground_link target=X02
+ACTION mobilise target=X02
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X06
+ACTION send_aid target=X03
+MESSAGE X01: Accepted: gold for oil, and the treaty line. Kestrava and Orrow, good business through Port Quill.
+MESSAGE X06: Thank you for the warning; Orrow is cleaning its networks too. Our berth request stands whenever Brennmoor is ready: ACTION port_lease partner=X02. Aid comes again as a neighbour's thanks.
+MESSAGE X03: Grain for food again, and aid to help rebuild. The freight deal works; Orrow wants it to last.
+MESSAGE X05: Abbess, thank you for the aid and the guide to the foreign system. Food for gold renewed.
+MESSAGE X04: Treaty mirrored, thank you. Orrow will buy Sallow Reach's goods as our sea freight grows.
+# Diary: Treaties with X03, X06, X04, now X01. Calm voice achieved. X06 ignores the berth request again; I note the slight and say nothing.
+# The Regent's anomalies climb in Orrow (4); I cut links at home. Reserve 12 waits.

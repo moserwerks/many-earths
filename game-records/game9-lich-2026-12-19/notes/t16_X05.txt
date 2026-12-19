@@ -1,0 +1,25 @@
+TURN 16
+ACTION sell_coin target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=health amount=2
+ACTION fund_programme sector=energy amount=2
+ACTION find_a_host target=X03
+ACTION find_a_host target=X01
+ACTION send_aid target=X04
+ACTION remove_host target=X04
+ACTION remove_host target=X03
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and over the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X01: Thank you for tracing the money network here. Oil for grain renewed. We search Kestrava again this turn.
+MESSAGE X04: Both lines mirrored: grain for gold and gold for food. A host was found in Sallow Reach; we write remove_host on it again. Aid on its way.
+MESSAGE X02: Thank you for tracing the shell companies, Orrow. Gold for food renewed; our search found no host in Orrow last turn.
+MESSAGE X03: Thank you for sweeping Vessary. Grain for food renewed; we write remove_host on Port Quill again. Our hold on your bonds stays steady.
+MESSAGE X06: Food for gold renewed. Cryptographers warn of a weakness in Vellcoin; Vessary sells its coin this turn, and you may wish to look at yours.
+MESSAGE WARDEN: Judged on content: thank you. The record says the Regent won; Vessary keeps sweeping anyway, so its footholds stay few.
+# The record says the rogue AI won its three turns of footholds. We keep sweeping; it costs little and helps every capital.
+# Vellcoin is said to have a hidden weakness. Vessary never trusted the machine coin: sell.
+# GDP passed 10 trillion; debt 57.8, unrest 15.

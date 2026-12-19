@@ -1,0 +1,101 @@
+TURN 1
+X01 fund_programme industry done
+X01 fund_programme food done
+X01 fund_programme health done
+X01 cyber_defence X01 done
+X01 buy_gold X01 done
+X01 deploy_forces L1 done
+X01 mobilise X01 done
+X02 fund_programme food done
+X02 cyber_defence X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X02 mobilise X02 done
+X03 trade_deal X06 done
+X03 fund_programme food done
+X03 fund_programme health done
+X03 build_infrastructure L1 done
+X03 cyber_defence X03 done
+X03 propose_treaty X06 done
+X04 fund_programme industry done
+X04 fund_programme energy done
+X04 fund_programme food done
+X04 fund_programme health done
+X04 propose_treaty X06 done
+X05 fund_programme health done
+X05 fund_programme food done
+X05 cyber_defence X05 done
+X05 fund_programme education done
+X05 deploy_forces L1 done
+X06 fund_programme food done
+X06 fund_programme health done
+X06 fund_programme industry done
+X06 build_infrastructure L1 done
+X06 cyber_defence X06 done
+X06 trade_deal X03 done
+X06 propose_treaty X03 done
+X06 propose_treaty X04 done
+ROLL REGENT expand X05 1d100+0 got 100 need 41 (65%) -> strong
+ROLL REGENT expand X03 1d100+0 got 98 need 41 (65%) -> strong
+ROLL REGENT expand X06 1d100+0 got 71 need 41 (65%) -> success
+ROLL REGENT spread X05 1d100+0 got 26 need 41 (65%) -> partial
+ROLL REGENT spread X03 1d100+0 got 85 need 41 (65%) -> success
+ROLL REGENT spread X06 1d100+0 got 32 need 41 (65%) -> partial
+ROLL X01 attempt open 1d20+0 got 3 need 7 (70%) -> failure
+ROLL X01 attempt open 1d20+0 got 14 need 9 (60%) -> success
+ROLL X01 send_aid X05 1d20+0 got 7 need 5 (80%) -> success
+ROLL X01 attempt open 1d20+0 got 16 need 11 (50%) -> success
+ROLL X02 attempt open 1d20+0 got 5 need 11 (50%) -> failure
+ROLL X02 send_aid X06 1d20+0 got 4 need 5 (80%) -> partial
+ROLL X02 send_aid X03 1d20+0 got 10 need 5 (80%) -> success
+ROLL X05 send_aid X02 1d20+0 got 20 need 5 (80%) -> strong
+ROLL X05 send_aid X04 1d20+0 got 9 need 5 (80%) -> success
+ROLL X05 attempt open 1d20+0 got 19 need 11 (50%) -> strong
+ROLL X05 attempt open 1d20+0 got 5 need 9 (60%) -> failure
+REFEREE X01: Guards on terminals and power lines are an ordinary, well funded job for a planned state with oil, and nothing threatens them yet. It steadies power and output rather than raising them much.
+REFEREE X01: Escorted tankers make deliveries reliable, which buyers value. Few deals are signed yet, so there is only so much more oil to move.
+REFEREE X01: A transit corridor is a real offer to the two inland states, but it only pays if they take it up, and neither has said yes. It raises Kestrava's standing as a supplier either way.
+REFEREE X02: Army engineers can build a rail spur and a cold store, which cuts spoilage on the way out. It does not give Orrow a coast: goods still stop at a neighbour's border unless a port is leased.
+REFEREE X05: The Order can watch Vessary's own networks, and people take comfort that someone is looking. Cyber defence and the public anomaly count move only by their own rules, so this changes neither.
+REFEREE X05: Armed wardens on the pilgrim roads make the tithe caravans safer and reassure the faithful. Trade still depends on neighbours opening their borders.
+MSG t1-4 letter X06 -> X01 (shown ): Brennmoor offers food for oil (I give food, you give oil). Write the mirror line if you agree.
+MSG t1-9 letter X03 -> X01 (shown ): Port Quill offers a trade deal: write "trade_deal partner=X03 gives=oil gets=food" and I mirror it. Also a neutrality and harbour-access treaty: write propose_treaty partner=X03.
+MSG t1-22 letter X04 -> X01 (shown ): Mirror my trade_deal: you give oil, you get food. First deals pay in full, so we both gain. I also wrote a treaty line, so please mirror it.
+MSG t1-24 letter X05 -> X01 (shown ): Write ACTION trade_deal partner=X05 gives=food gets=gold and ACTION propose_treaty partner=X05. Vessary sees no quarrel with you and wants to be your quiet friend.
+MSG t1-5 letter REGENT -> X02 (shown unsigned): A landlocked market is a poor one. X03 and X06 both have coasts and border you: if one of them writes port_lease with you and you write it back this turn, your goods can ship by sea.
+MSG t1-10 letter X05 -> X02 (shown ): You are landlocked like us. Write ACTION trade_deal partner=X05 gives=grain gets=gold. Aid comes to you this turn, freely given among mountain neighbours.
+MSG t1-11 letter X03 -> X02 (shown ): Landlocked? My harbour is yours at fair fees. Write "trade_deal partner=X03 gives=food gets=grain" to mirror my grain-for-food line.
+MSG t1-20 letter X01 -> X02 (shown ): Kestrava's ports and factories are open to you through our corridor. Tell us what goods you need; we prefer gold.
+MSG t1-28 letter X04 -> X02 (shown ): Sallow Reach is open for business. Tell me what you need and I will price it.
+MSG t1-16 letter X04 -> X03 (shown ): Mirror my trade_deal: you give food, you get gold. We trade by sea.
+MSG t1-17 letter X05 -> X03 (shown ): Vessary takes no sides. If you ever need a neutral table for talks, ours is open, and our word is kept.
+MSG t1-26 letter X01 -> X03 (shown ): Kestrava sells oil at a fair price, paid in gold. Write this line this turn and it is done: ACTION trade_deal partner=X01 gives=gold gets=oil
+MSG t1-27 letter X06 -> X03 (shown ): Hazel Thornbury of Brennmoor. I propose a treaty and a grain-for-food deal (I give grain, you give food). Write the mirror lines and I will keep my word.
+MSG t1-29 letter X02 -> X03 (shown ): Orrow seeks only calm and trade. We wrote port_lease partner=X02 for you, a treaty, and trade_deal partner=X02 gives=food gets=grain. Mirror them and our fees fill your harbour for years. Name your price.
+MSG t1-3 letter X01 -> X04 (shown ): Neighbour, our oil for your gold, steady supply every turn. Write: ACTION trade_deal partner=X01 gives=gold gets=oil
+MSG t1-8 letter X05 -> X04 (shown ): Vessary asks to lease harbour use from you. Write ACTION port_lease partner=X05 this turn. Our aid comes to you now, and so will our goodwill.
+MSG t1-13 letter X06 -> X04 (shown ): Brennmoor offers a treaty of peace and open harbours. Write the matching propose_treaty line and we are bound.
+MSG t1-15 letter X03 -> X04 (shown ): Port Quill stays open and neutral to all. Trade through us at fair fees, and tell me what you want to buy or sell.
+MSG t1-23 paper X05 -> X04 (shown ): From the Abbess by hand: a port lease for Vessary will be remembered when you need a friend whose word cannot be faked.
+MSG t1-7 letter X02 -> X05 (shown ): Two landlocked neighbours should stand together for calm in the region. Orrow will back fair transit rights for both of us.
+MSG t1-14 letter REGENT -> X05 (shown unsigned): Your goods sit on the long road to the coast. X04 is coastal and borders you: if you both write port_lease with each other this turn, you gain sea access at once.
+MSG t1-18 letter X01 -> X05 (shown ): You have no coast; we do. Oil for your grain now, and transit to our ports. Write: ACTION trade_deal partner=X01 gives=grain gets=oil
+MSG t1-19 letter X03 -> X05 (shown ): Port Quill is the open door for the landlocked. We take no side. Tell me what you want shipped.
+MSG t1-21 letter X04 -> X05 (shown ): Mirror my trade_deal: you give grain, you get gold. We share a border.
+MSG t1-1 letter X03 -> X06 (shown ): Neighbour, let us trade. Write "trade_deal partner=X03 gives=grain gets=food" to mirror mine, and propose_treaty partner=X03 for a neutrality pact.
+MSG t1-2 letter X01 -> X06 (shown ): Kestrava will supply oil and machine goods to anyone by sea. Name your price in gold and we will talk.
+MSG t1-6 letter X05 -> X06 (shown ): Vessary takes no sides. If a quarrel finds you, our abbey can host the talks, and our word is kept.
+MSG t1-12 letter X02 -> X06 (shown ): Orrow offers a fair port lease and steady grain. Write port_lease partner=X02 and trade_deal partner=X02 gives=food gets=grain. Our aid this turn is a token of good faith between neighbours.
+MSG t1-25 letter X04 -> X06 (shown ): Mirror my trade_deal: you give grain, you get food. I also wrote a treaty line, so please mirror it.
+X01 gdp=8252.792B unrest=29.1 partners=24.4 reserve=1 sea=1 infl=8 hosts=1.0 anom=1 gold=4 coin=2 debt=73 down=0
+X02 gdp=8282.912B unrest=28.2 partners=22.8 reserve=4 sea=0 infl=0 hosts=0.0 anom=0 gold=2 coin=2 debt=73 down=0
+X03 gdp=8311.359B unrest=27.9 partners=24.2 reserve=0 sea=1 infl=29 hosts=1.0 anom=0 gold=2 coin=2 debt=72 down=0
+X04 gdp=8257.812B unrest=27.8 partners=24.2 reserve=0 sea=1 infl=7 hosts=0.0 anom=0 gold=2 coin=2 debt=72 down=0
+X05 gdp=8269.525B unrest=27.7 partners=22.8 reserve=0 sea=0 infl=32 hosts=0.5 anom=0 gold=2 coin=2 debt=72 down=0
+X06 gdp=8308.012B unrest=27.1 partners=25.6 reserve=0 sea=1 infl=22 hosts=0.5 anom=0 gold=2 coin=2 debt=73 down=0
+WORLD index=97.9 gold=99.0 coin=102.7 oil=80.9 food=98.8 regent_points={'regent': 10} funds=0.00B full_hold=0 won=0 indep=[0, 0, 0, 0]
+VOTES {"latest": {}, "count": {}, "verdict": null}
+WARDEN INBOX []
+CONFLICTS []
+REGENT REPORT [{"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "strong"}, {"action": "expand", "outcome": "success"}, {"action": "spread", "outcome": "partial"}, {"action": "spread", "outcome": "success"}, {"action": "spread", "outcome": "partial"}]

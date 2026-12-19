@@ -1,0 +1,3 @@
+{"rulings": [
+{"id": "X02.10", "possible": true, "desk": "resources", "dice": "1d20", "odds": 50, "effects": [{"parameter": "X02.agriculture", "percent": 3}, {"parameter": "X02.industry", "percent": 2}], "reason": "Army engineers can build a rail spur and a cold store, which cuts spoilage on the way out. It does not give Orrow a coast: goods still stop at a neighbour's border unless a port is leased.", "chain": [{"link": "goods rot on the long road to the coast -> a cold chain saves much of them -> easier", "push": "up"}, {"link": "the spur ends at the border of countries with no deal yet -> goods still wait there -> harder", "push": "down"}]}
+]}

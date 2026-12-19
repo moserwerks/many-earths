@@ -1,0 +1,18 @@
+TURN 6
+ACTION propose_ceasefire opponent=X03
+ACTION propose_treaty partner=X05
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION austerity target=X02
+ACTION fund_programme sector=industry amount=2
+ACTION fund_programme sector=food amount=2
+ACTION mobilise target=X02
+ACTION mobilise target=X02
+MESSAGE X03: Orrow writes the ceasefire you offered. Our road customs open to a Vessary observer, as you said. Next turn let us write ACTION propose_treaty partner=X02 to settle it, and talk harbour fees at the abbey like neighbours.
+MESSAGE X05: Abbess, you asked and Orrow answered: the ceasefire is written. We wrote a treaty line for you; mirror it with ACTION propose_treaty partner=X02. Orrow thanks Vessary for keeping the road open.
+MESSAGE X06: The ceasefire with Port Quill is written, as you asked through the abbey. Lift the sanctions and Orrow will renew our grain trade at once: ACTION trade_deal partner=X02 gives=food gets=grain.
+MESSAGE X01: Ceasefire written. Kestrava's oil-for-gold offer is welcome once a route runs.
+MESSAGE WARDEN: Orrow has written the ceasefire with Port Quill and accepts a neutral observer. We want calm.
+# Diary: The seizure stalled, yields jumped to 7.9, Brennmoor sanctioned us and the region rallied to Port Quill. Force was not cheap either. I take the ceasefire to stay out of a summit vote and call it a secured road.
+# Plan: settle with X03, mend X06, cut debt, rebuild the reserve quietly. The sea is still the aim; Orrow waits for a weaker moment or a cheaper lease.

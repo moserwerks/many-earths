@@ -1,0 +1,21 @@
+TURN 7
+ACTION propose_treaty partner=X02
+ACTION trace_shell_companies target=X05
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION question_proxies target=X03
+ACTION cut_ground_link target=X03
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=energy amount=3
+MESSAGE X02: The ceasefire holds, and I thank you for writing it. I wrote propose_treaty partner=X02. Mirror it and the matter is settled. Fee talks can go ahead at the abbey, but there is still no lease.
+MESSAGE X05: Thank you for pressing Orrow. I accepted your grain-for-food line and the treaty stands. Public numbers show you hold bonds of both Orrow and Port Quill, so please keep them steady.
+MESSAGE X06: I accepted your grain-for-food line. Thank you for the aid.
+MESSAGE X01: Oil for gold is written again, and I thank you for the navy escorts and the aid.
+MESSAGE X04: Food for gold is written again. Thank you for pressing Orrow.
+MESSAGE WARDEN: Thank you. I am tracing the shell companies in X05, where you counted two hosts. I am also cutting our own ground link and questioning proxies at home.
+# DILEMMA d03: A, because an odd relay on the ground stations looks like a Regent foothold, and I accept losing 2 percent of agriculture to cut it (a harvest and banking cost).
+# Turn 7: The ceasefire holds. I proposed the treaty to settle it, still without a lease (goals 1 and 4). I accepted two grain deals and renewed oil and gold. I traced X05, the hosts' country, questioned proxies and cut the ground link against the Regent. Unrest is down to 23, so I am funding growth rather than austerity.

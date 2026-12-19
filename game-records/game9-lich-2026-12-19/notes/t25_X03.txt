@@ -1,0 +1,21 @@
+TURN 25
+ACTION find_a_host target=X05
+ACTION find_a_host target=X02
+ACTION remove_host target=X05
+ACTION remove_host target=X02
+ACTION send_aid target=X02
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION question_proxies target=X03
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=education amount=3
+ACTION fund_programme sector=industry amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the sweeps and the bonds.
+MESSAGE X02: Grain for food renewed, and I send aid again. Port Quill stays open to Orrow's merchants on the same terms as everyone else. I search and remove in Orrow again.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the sweeps.
+MESSAGE X05: Food for grain renewed. Thank you for the warning. I search and remove in Vessary, where anomalies are 3.
+MESSAGE X06: Food for grain renewed. Thank you for the sweeps and the aid.
+# Turn 25: Orrow did not write this turn, perhaps displeased by my refusal of its docking offer, so I send it aid and keep our trade line open. I search and remove in X05 (anomalies 3) and X02. All five trades are renewed. Growth money goes to health, education and industry, and I questioned proxies at home. Anomalies are 1 and unrest is 12. Neutral and open (goals 1 to 4).

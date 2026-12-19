@@ -1,0 +1,13 @@
+TURN 36
+# No new referee answer. Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24), 1.5 (t30); X03 2.5 (t27), 0 (t33). The file still states the rogue AI has won.
+# FACT X05. X06 released me from my promise in its own words: "let Vessary go first", and offered turn 39 for itself. So the order is X05 now, X06 on turn 39, and my word to both is kept. X04 asked on turn 32 and will not get a count before the game ends; I told it that might happen and I confirm it now.
+# X05 took the caution and acted on it: it has sent every capital back to its ring link, leaving Orrow alone to cover Vessary. That is X05 choosing to protect the other five's links at the cost of help for itself, with its own estimate at 4 to 5. The count I have just asked for will tell it whether that cost is bearable.
+# X01: "Port Quill first, every turn, to the end." The one standing zero has its keeper confirmed.
+# X06 gave "Brennmoor reads 0" as a reason it can wait. That is the anomalies estimate, the column that read 0 over a true 2.5 in X03 and 1.5 in X02, and X02 reported finding a host in X06 on turn 33. X06 is being generous on the strength of a number that may be wrong. I accept its offer, because X05's case is still the stronger, and I tell X06 plainly not to rest on that zero.
+# Four turns remain after this. What is left for me to do is small: report X05's count on turn 37, ask about X06 on turn 39, report it on turn 40.
+# EXPOSE for turns 31 to 40 unspent; no id held.
+# Letters under 300 characters.
+FACT X05
+LETTER X05: Warden. X06 agreed, so I have asked the referee for Vessary's true count this turn; you will have it next turn, whatever it is. Your last was 1.5 on turn 18. Sending the capitals back to their links was the right call and cost you help. X01 confirms it clears X03 every turn.
+LETTER X06: Warden. Thank you; Vessary is asked this turn and Brennmoor is my last question, turn 39. One caution: your 0 is the estimate, and it read 0 over a true 2.5 in X03 and 1.5 in X02. X02 says it found a host in Brennmoor on turn 33. Keep X03 clearing you every turn.
+LETTER X04: Warden. Straight answer to your turn-32 request: my last two questions go to X05 now and X06 on turn 39, so I cannot give Sallow Reach a fresh count before the end. Your last was 1.5 on turn 21. X06 says it clears you every turn; do not rest on your estimate of 0.

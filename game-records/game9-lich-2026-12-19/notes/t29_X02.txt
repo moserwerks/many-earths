@@ -1,0 +1,21 @@
+TURN 29
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION fund_programme sector=food amount=3
+ACTION fund_programme sector=health amount=3
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 3: army engineers widen the working irrigation trial to the rest of the valley and the next one, run by the same farm cooperative
+ACTION find_a_host target=X03
+ACTION find_a_host target=X01
+ACTION send_aid target=X03
+MESSAGE X03: Orrow writes remove_host target=X03 twice this turn, and searches Port Quill, as you asked. Grain for food renewed and aid comes. Raise your cyber defence too.
+MESSAGE X05: Done: Orrow removes in Port Quill twice this turn. Food for gold renewed.
+MESSAGE X01: Orrow joins you: two removals in Port Quill this turn. Gold for oil renewed.
+MESSAGE X06: Thank you for sweeping Orrow again. Grain for food renewed; we remove in Port Quill this turn.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: Orrow reads zero anomalies now. The old enemy Port Quill asks Orrow for help against the hidden hand, and gets it twice over. Eleven turns left: a calm, trusted Orrow with its own sea route.

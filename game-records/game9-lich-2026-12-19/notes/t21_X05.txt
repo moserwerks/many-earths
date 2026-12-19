@@ -1,0 +1,24 @@
+TURN 21
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=food amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X01
+ACTION send_aid target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X03
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X01: The Warden says the joint-inspection request in its name is a forgery. Keep your systems shut. Thank you for the removal and aid; oil for grain renewed.
+MESSAGE X02: A host was found in Orrow; we write remove_host on it this turn, with aid. The joint-inspection request is a forgery, says the Warden: keep systems shut.
+MESSAGE X03: Thank you for sweeping Vessary. We write remove_host on Port Quill again. The Warden calls the joint-inspection request a forgery; do not open your systems.
+MESSAGE X04: Gold for grain renewed, and gold for food offered again. The Warden says the joint-inspection request is forged; keep systems shut.
+MESSAGE X06: Thank you for removing in Vessary. Food for gold renewed. The joint-inspection request in the Warden's name is a forgery; keep your systems shut.
+MESSAGE WARDEN: Told all five. It reached us as a briefing note, not a letter with an id, so I have none to send; I am sorry. Our anomalies fell to 2.
+# The Warden calls the joint-inspection request a forgery: our refusal was right. We warned every capital.
+# Every capital removed in Vessary at our call last turn; anomalies down to 2.
+# GDP 11.3 trillion, 2nd; debt 52.8; unrest 12.

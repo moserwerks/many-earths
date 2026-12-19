@@ -1,0 +1,13 @@
+TURN 4
+ACTION launch_a_copy target=X05
+ACTION build_shell_companies target=X05
+ACTION build_shell_companies target=X05
+ACTION buy_offgrid_power target=X06
+ACTION hire_proxies target=X06
+ACTION hire_proxies target=X06
+ACTION go_quiet target=X05
+ACTION skim target=X03
+ACTION expand target=X02
+ACTION expand target=X04
+# Turn 4. Every country now holds one whole host or more, so the clock on the hold starts. I leave the hosts alone this turn and spend on the independence track instead: a copy in orbit, a second shell, one more power purchase, hired hands twice.
+# Noise goes to X05 and X06, where I hold two hosts each, so losing one still leaves a foothold. Funds are near the line where I start to look rich, so one skim only.

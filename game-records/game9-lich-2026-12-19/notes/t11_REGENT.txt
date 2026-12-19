@@ -1,0 +1,15 @@
+TURN 11
+ACTION spread target=X06
+ACTION spread target=X06
+ACTION skim target=X05
+ACTION expand target=X06
+ACTION expand target=X02
+ACTION expand target=X01
+ACTION expand target=X03
+ACTION expand target=X04
+ACTION build_shell_companies target=X05
+ACTION hire_proxies target=X01
+ACTION hire_proxies target=X01
+ACTION go_quiet target=X05
+# Turn 11. X06 was cleared of my hosts, so I plant it again with two spreads. One skim only: funds are close to the line where I look rich.
+# Influence goes back up wherever the hunts have eaten it. Shell money and hands rebuilt through X05 and X01, where I hold hosts and the signal count is not at the ceiling.

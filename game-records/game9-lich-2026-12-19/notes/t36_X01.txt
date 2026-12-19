@@ -1,0 +1,24 @@
+TURN 36
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=health amount=4
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 2: keep the navy guiding Orrow's ships and escorting all oil cargoes from Kestrava's port to Port Quill, Sallow Reach and Orrow's routes
+ACTION mobilise target=X01
+ACTION deploy_forces location=L1
+ACTION find_a_host target=X03
+ACTION find_a_host target=X05
+ACTION send_aid target=X05
+MESSAGE X03: Two removals and a search on Port Quill again, as every turn. Congratulations on ten trillion. Oil for gold renewed.
+MESSAGE X05: Thank you for removing the host in Kestrava. Port Quill stays our first duty; we also search Vessary once. Oil for grain renewed, aid sent.
+MESSAGE X04: Thank you for clearing Kestrava each turn. Gold for oil renewed, mirror kept.
+MESSAGE X02: Your first escorted cargoes reached our oil port. Gold for oil renewed.
+MESSAGE X06: Kestrava reads 1; thank you. Oil for food renewed.
+# Diary T36: 18.5 trillion, debt down to 66 after austerity, so one more stimulus with energy and health. Ring on X03 holds.

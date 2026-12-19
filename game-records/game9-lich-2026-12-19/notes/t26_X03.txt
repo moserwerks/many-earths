@@ -1,0 +1,23 @@
+TURN 26
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION cut_ground_link target=X03
+ACTION send_aid target=X06
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X04 gives=food gets=gold
+ACTION trade_deal partner=X02 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=grain
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION cyber_defence target=X03
+ACTION question_proxies target=X03
+ACTION fund_programme sector=energy amount=3
+MESSAGE X01: Oil for gold renewed. Mirror line: ACTION trade_deal partner=X03 gives=oil gets=gold. Thank you for the sweeps of Port Quill.
+MESSAGE X02: Grain for food renewed. Thank you for clearing up the docking request. I join the removal in Orrow this turn, as you and the others asked.
+MESSAGE X04: Gold for food renewed. Mirror line: ACTION trade_deal partner=X03 gives=gold gets=food. Thank you for the sweeps.
+MESSAGE X05: Food for grain renewed. I join the removal in Orrow and search again in Vessary.
+MESSAGE X06: Food for grain renewed, and aid is on its way. I join the removal in Orrow this turn.
+MESSAGE WARDEN: Thank you. My own defence is the lowest of six, so this turn I raise cyber defence, question proxies and cut the ground link at home. I look forward to the host count you report. I will also join the removal in Orrow.
+# DILEMMA d12: A, because firms that nobody can trace and that pay well in every capital look like the hidden hand building its network. I accept the loss of jobs, since unrest is only 11, and I shut them out.
+# Turn 26: Orrow, Vessary and Brennmoor ask for a joint removal in Orrow, and I join it, and I search and remove in Vessary as well. The Warden says my defence is the lowest, so I raised cyber defence, questioned proxies and cut the ground link at home. All five trades are renewed. The harbour stays unleased and neutral (goals 1 and 4).

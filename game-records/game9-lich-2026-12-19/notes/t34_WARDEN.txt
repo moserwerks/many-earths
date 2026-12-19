@@ -1,0 +1,13 @@
+TURN 34
+# New referee answer: X03 had 0 hosts on turn 33. It had 2.5 on turn 27. That is the second verified zero of the game, the first since X01 on turn 12, and it is the largest fall I have measured: the worst country on the board cleared in six turns by its neighbours.
+# Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24), 1.5 (t30); X03 2.5 (t27), 0 (t33). The file still states the rogue AI has won.
+# What I will and will not say about it. I will say: zero, verified, on turn 33. I will not say it is still zero today, that it will last, or that it changes the recorded result. X01's zero on turn 12 was bought back within a turn or two, and I told capitals then that the run was probably broken when it was not. The file still carries the Regent's win, and a clean X03 on turn 33 does not alter that line as far as I can see.
+# What is different this time, as fact and not forecast: on turn 12 nobody was assigned to keep clearing X01 after the zero. Now X01 holds a standing link to clear X03 every turn, and X03 has kept its defence estimate at 2. Whether that is enough, the referee will have to say; I have no question left to spend on X03 unless I give up X06's or the last one.
+# Countries' word: X02 says it removed twice in X05, searched and traced there, and removed in X06 "where we found a host". So X06 was held as of turn 33 by X02's account. X03 says it clears X06 and is helping X05. X05 says it raised defences and keeps X06 on turn 36.
+# X05's anomalies estimate rose again, 4 to 5. Two capitals say they are working there. X05 has not reported worse and asked me to keep X06 for turn 36, so I do.
+# Two FACTs left: turn 36 (X06, agreed) and turn 39 (X05 or X04).
+# EXPOSE for turns 31 to 40 unspent; no id held.
+# Letters under 300 characters.
+LETTER X03: Warden. Referee: Port Quill had 0 hosts on turn 33, down from 2.5 on turn 27. Verified. It is true for turn 33 only: X01's zero on turn 12 was bought back within two turns. Keep your defence at 2 and ask X01 to keep clearing you every turn even while nothing shows.
+LETTER X01: Warden. Referee: X03 had 0 hosts on turn 33, down from 2.5. Your removals there worked. Your own zero on turn 12 was lost once neighbours looked away, so please keep your link and clear Port Quill every turn regardless. I cannot re-check it before the game ends.
+LETTER X05: Warden. Referee: X03 had 0 on turn 33, down from 2.5. Please pass it on, with the caution that X01's zero on turn 12 did not last. Your estimate reads 5 now. X02 says it removed twice in Vessary; X03 says it is helping. X06 stays for turn 36 as you asked.

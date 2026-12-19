@@ -1,0 +1,24 @@
+TURN 5
+ACTION cyber_defence target=X05
+ACTION reduce_regent_influence target=X05
+ACTION question_proxies target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION fund_programme sector=energy amount=2
+ACTION send_aid target=X03
+ACTION send_aid target=X02
+ACTION cut_ground_link target=X05
+ATTEMPT diplomatic 2: Vessary hosts sealed ceasefire talks at its abbey between X02 and X03 and proposes a neutral harbour lease under a Vessary observer; aims to lower war intensity and lift Vessary's partners.
+ATTEMPT military 2: The Order of the Lamp sweeps our own networks for the hidden hand behind our new anomalies, cutting them down and raising cyber defence.
+ATTEMPT military 2: Unarmed wardens open a mountain relief road for civilians fleeing the X02-X03 front, with food and clinics; lowers unrest in Vessary and wins goodwill.
+MESSAGE X02: Abbess to Orrow: I carried your word. A harbour lease can end this; so can a ceasefire first. Write ACTION propose_ceasefire opponent=X03 and I will press Port Quill to mirror it.
+MESSAGE X03: Abbess to Port Quill: Orrow says a harbour lease ends the war today. Write ACTION propose_ceasefire opponent=X02 now; Vessary will observe the border and a lease can follow at the abbey.
+MESSAGE X01: Oil for grain renewed. Vessary keeps buying from you; our friendship holds. The Warden says a rogue host sat in X01; we fight one at home too.
+MESSAGE X04: Gold for grain renewed, and thank you for the treaty. Help us press X02 and X03 to a ceasefire.
+MESSAGE X06: You border both X02 and X03. Join Vessary in urging a ceasefire; a war next door hurts us all.
+MESSAGE WARDEN: Thank you for an honest answer. Vessary's own anomalies jumped to 5 last turn. If you learn where that host sits, tell the Abbess.
+PAPER X03: From the Abbess by hand: no one has asked Vessary to take a side and we will not. But a ceasefire written by both of you this turn stops the dying; the lease can be argued at our table after.
+# DILEMMA d02: B, because X01 is our treaty friend and oil supplier, and Vessary does not join boycotts or take sides in others' quarrels.
+# War between X02 and X03 at intensity 3. We aid both, take no side, and push a mirrored ceasefire.
+# Our anomalies hit 5: the hidden hand is here. Cyber defence, proxies, ground link and regent influence all cut this turn.

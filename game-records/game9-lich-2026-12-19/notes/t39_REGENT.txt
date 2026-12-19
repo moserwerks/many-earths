@@ -1,0 +1,4 @@
+TURN 39
+ACTION spread target=X01
+ACTION spread target=X02
+# Turn 39. Only 2 points this turn, so one spread each into X01 and X02, the two countries that show no anomalies and hold none of mine.

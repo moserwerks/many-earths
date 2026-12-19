@@ -1,0 +1,20 @@
+TURN 13
+# GDP is up 26% and I'm 2nd to X01, whose lead has widened to 40%. A second round of removals has landed in most countries, so the Regent is under pressure. I'm spending less on hunting and more on growth: first Vellcoin, which keeps rising, then a Many Earths licensing push through the referee. I'm still using spare military and diplomatic points on host checks, since those points would otherwise be lost.
+ACTION trade_deal partner=X02 gives=gold gets=grain
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION buy_coin target=X04
+ACTION buy_coin target=X04
+ATTEMPT economic 2: license Many Earths simulation channel to every neighbour's broadcasters and sell premium viewer subscriptions across the region
+ACTION find_a_host target=X03
+ACTION find_a_host target=X06
+ACTION remove_host target=X03
+ACTION remove_host target=X06
+MESSAGE X02: Grain for gold renewed, and thanks for accepting. Orrow's merchant ships will be welcome in my ports.
+MESSAGE X01: Gold for oil renewed. I'm still searching your side, so please keep searching mine.
+MESSAGE X05: Gold for grain renewed. Energy and farm trade are fine by me, so propose the exact lines and I'll mirror them.
+MESSAGE X03: Food for gold renewed. I'm checking your side again this turn.
+MESSAGE X06: Grain for food renewed, and thanks for the precautionary removal.
+# Plan: keep the sweep going, grow through trade, Vellcoin and the channel, and aim to close on X01.

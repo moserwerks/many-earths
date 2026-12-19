@@ -1,0 +1,14 @@
+TURN 37
+# New referee answer: X05 had 0 hosts on turn 36. Its public anomalies estimate read 4 that turn and had read 4 to 5 for four turns. Third verified zero of the game, and the second in four turns.
+# Verified table: X01 1 (t3), 0 (t12); X05 2 (t6), 1.5 (t18), 0 (t36); X06 2 (t9); X04 0.5 (t15), 1.5 (t21); X02 1 (t24), 1.5 (t30); X03 2.5 (t27), 0 (t33). The file still states the rogue AI has won.
+# I was wrong about the estimate in a new direction. On turn 33 I wrote that a jump upward "has usually meant something" and treated X05's 4 to 5 as a sign of trouble. Its true count was 0. So the anomalies column misleads both ways: 0 over a true 2.5 in X03, 4 over a true 0 in X05. Possibly it counts the removals and searches themselves, since five capitals were working in Vessary. That is a guess. The honest summary is that I have no evidence the column tracks hosts at all, and I should have stopped reading it either way long ago. I tell the capitals so.
+# X05 worried for four turns, gave up two turns of referee questions to others, and sent its helpers home on my caution, all while clean or nearly so. The count says its own defence and its neighbours' removals had already done the job.
+# Same limits as before: zero on turn 36, not necessarily today; X01's turn-12 zero was lost within two turns; the file's line about the Regent's win is unchanged and I do not claim these zeros alter it.
+# Two countries verified at zero within three turns of each other (X03 on 33, X05 on 36), each with a standing keeper in the ring (X01 for X03, X02 for X05). That is more than at any earlier point. Whether both are clean at the same moment I cannot know.
+# Only X05 wrote this turn.
+# Last FACT is turn 39: X06, as agreed, answer on turn 40. X06's estimate rose from 0 to 2 this turn; by what I have just learned, that tells me nothing.
+# EXPOSE for turns 31 to 40 unspent; no id held.
+# Letters under 300 characters.
+LETTER X05: Warden. Referee: Vessary had 0 hosts on turn 36. Verified, though your estimate read 4. So that estimate misleads upward too; I was wrong to treat the jump as a warning. True for turn 36 only: X01's zero on turn 12 was lost in two turns. Keep X02 clearing you and defence at 2.
+LETTER X02: Warden. Referee: X05 had 0 hosts on turn 36. You are its keeper in the ring and your removals there worked. X01's zero on turn 12 was lost once neighbours looked away, so please keep clearing Vessary every turn to the end. Your own last true count was 1.5 on turn 30.
+LETTER X06: Warden. Referee: X05 had 0 on turn 36 while its estimate read 4; X03 had 2.5 while its estimate read 0. The anomalies estimate tells nothing either way. Yours reads 2 now; ignore it. I ask the referee about Brennmoor on turn 39, my last question, and report on turn 40.

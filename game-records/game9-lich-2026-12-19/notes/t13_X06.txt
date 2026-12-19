@@ -1,0 +1,22 @@
+TURN 13
+ACTION remove_host target=X02
+ACTION remove_host target=X05
+ACTION find_a_host target=X01
+ACTION find_a_host target=X03
+ACTION send_aid target=X02
+ACTION cyber_defence target=X06
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=food amount=2
+MESSAGE X01: Let us keep sweeping each other every turn. I wrote remove_host on Orrow and Vessary and a search on Kestrava. Oil for food is renewed.
+MESSAGE X02: Thank you for searching Brennmoor and for the berth work. I wrote remove_host on Orrow, which found a host last turn, and aid is on its way. Grain for food is renewed.
+MESSAGE X03: A search on your country is written, and grain for food stands. A host in X03 would help the Regent, so please sweep your side too.
+MESSAGE X04: Thank you for the grain deal. Your anomalies are at 3, so I did not search you this turn. Please tell me if that changes.
+MESSAGE X05: I removed the host in Vessary I found last turn and wrote food for gold again. Please sweep Vessary's treasury for the unexplained drain.
+MESSAGE WARDEN: Thank you for the exact rule. I hold that all six countries need at least one clean turn in three, so I keep removing hosts every turn. Please tell me if any turn shows all six held.
+# The rogue AI needs three straight turns with all six held. I keep removing hosts where I find them, and I ask neighbours to sweep each other.
+# I will keep trade open with all five neighbours and keep unrest low. I was slow to see the hosts in my own country, and I will not repeat that.

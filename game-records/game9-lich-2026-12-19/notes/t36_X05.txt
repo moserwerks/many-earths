@@ -1,0 +1,25 @@
+TURN 36
+ACTION reduce_regent_influence target=X05
+ACTION question_proxies target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X04 gives=gold gets=food
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION find_a_host target=X02
+ACTION find_a_host target=X01
+ACTION send_aid target=X06
+ACTION remove_host target=X02
+ACTION remove_host target=X02
+ACTION remove_host target=X01
+ATTEMPT military 2: The Order of the Lamp sweeps Vessary's ministries, courier houses and treasury links once more before the Warden's count, closing any foothold left; cuts anomalies.
+MESSAGE X02: Thank you for keeping three removals on Vessary. We keep ours on Orrow and search it. Gold for food renewed.
+MESSAGE X03: Thank you for the help. Our defence is raised each turn it falls; it reads 2 now. Grain for food renewed. Please hold your ring link on Brennmoor.
+MESSAGE X06: Thank you for giving your turn with the Warden to Vessary, and for the aid; aid goes back to you. Food for gold renewed.
+MESSAGE X04: Both lines mirrored. We remove in Kestrava again, beside your ring link.
+MESSAGE X01: Thank you for holding Port Quill. Oil for grain renewed; we remove in Kestrava once more.
+MESSAGE WARDEN: Thank you, and thank X06. Vessary will share its count with every capital next turn, whatever it is.
+# X06 gave up its count so the Warden could check Vessary; the favour is owed now, and will be repaid.
+# Passing 15 trillion; debt 41.8; unrest 6.9. Four turns left.
+# Keep the ring, the trade and the sweeps to the end.

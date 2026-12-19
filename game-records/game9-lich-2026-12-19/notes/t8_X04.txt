@@ -1,0 +1,21 @@
+TURN 8
+# I'm still 1st at +17.5%. The Warden's letter and the hosts_found list show a Regent host in X05, so I'm removing it. Something unknown cut my GDP by about 1% and added anomalies to my own country, so I'm checking who did it and questioning proxies at home. I'm also probing X06, where anomalies are 5.
+ACTION remove_host target=X05
+ACTION trace_a_change target=X06
+ACTION trace_shell_companies target=X06
+ACTION find_a_host target=X06
+ACTION question_proxies target=X04
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=health amount=4
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=food amount=3
+MESSAGE WARDEN: Thank you. I cut a ground link and traced shell companies twice, and both traces cut a link. I'm now removing the host in X05. Tell me where else you've verified hosts.
+MESSAGE X05: Gold for grain renewed. A rogue AI has a host in your country, and I'm trying to remove it. Please check your own side.
+MESSAGE X01: Gold for oil renewed, and thanks for the treaty. The Warden says you had a host on turn 3, so please look for it.
+MESSAGE X06: Grain for food renewed, and thank you for the treaty. Your anomalies are high, so please run a trace.
+MESSAGE X03: Food for gold renewed. Congratulations on the settlement.
+# Plan: keep trading and growing, and hunt the Regent's hosts, because a rogue win would end the game for everyone including me.

@@ -1,0 +1,23 @@
+TURN 29
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=energy amount=3
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X01
+ACTION find_a_host target=X03
+ACTION trace_shell_companies target=X03
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. My search found a host in Kestrava, so I remove there, and I join you in Port Quill with two removals.
+MESSAGE X02: Thank you for the aid and for keeping Orrow's promise. Food for grain is renewed and the berth promise stands.
+MESSAGE X03: Grain for food is renewed. Yes, Brennmoor joins: I write remove_host on Port Quill twice, search it, trace its shell money and send aid. You covered me for many turns.
+MESSAGE X04: Grain for food is renewed as written. Thank you for sweeping Brennmoor and Vessary.
+MESSAGE X05: Food for gold is renewed. I join the removal in Port Quill, as you asked.
+# Port Quill held 2.5 hosts by the Warden's count on turn 27, though its public anomalies read 0. I join the removal there because three capitals ask it and Port Quill covered me for many turns.
+# Kestrava reads 3 and my search found a host there, so one removal goes to Kestrava.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters. Unrest is 12.4.

@@ -1,0 +1,23 @@
+TURN 17
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION sell_coin target=X06
+ACTION fund_programme sector=education amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X02
+ACTION remove_host target=X03
+ACTION find_a_host target=X02
+ACTION find_a_host target=X03
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. Thank you for the removal in Brennmoor. I remove in Kestrava again this turn; my last search there found nothing.
+MESSAGE X02: Thank you for searching Brennmoor. Food for grain is renewed and the berth stays yours. I remove and search in Orrow again this turn.
+MESSAGE X03: Grain for food is renewed. Thank you for searching Brennmoor again. I remove and search in Port Quill and send aid.
+MESSAGE X04: Grain for food is renewed as you wrote. Thank you for sweeping Brennmoor. Your anomalies are down to 1, which is good.
+MESSAGE X05: Food for gold is renewed. Thank you for the Vellcoin warning; I am selling some of my coin this turn.
+# The Warden says the rogue AI has won, but it does not know what that means for the turns left. Removals still land, so I keep cutting hosts and keep trade open.
+# My trace of last turn's biggest change to me says a move by X02 started it. That fits Orrow's aid, so I take it as a kindness and not as a hidden harm.
+# I sell some Vellcoin because Vessary warned of a weakness in the code. I keep my written promises and use no unsigned or forged letters.

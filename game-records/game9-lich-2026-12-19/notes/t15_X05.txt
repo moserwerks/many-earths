@@ -1,0 +1,24 @@
+TURN 15
+ACTION cyber_defence target=X05
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X06 gives=gold gets=food
+ACTION fund_programme sector=education amount=2
+ACTION fund_programme sector=food amount=2
+ACTION find_a_host target=X04
+ACTION find_a_host target=X02
+ACTION send_aid target=X03
+ACTION remove_host target=X03
+ACTION remove_host target=X04
+ATTEMPT military 3: Wardens escort tithe and trade caravans through our X04 berth and over the mountain roads to X01 and X02, lifting GDP and partners and keeping unrest low.
+MESSAGE X01: Thank you for the aid and the removal tries. Oil for grain renewed. Your machine goods would be welcome in Vessary's few workshops.
+MESSAGE X03: A host was found in Port Quill again; we write remove_host on it this turn. Grain for food renewed, and aid on its way.
+MESSAGE X04: Gold for grain renewed. We write remove_host on Sallow Reach again and search it; the last removal was partial.
+MESSAGE X02: Gold for food renewed. We search Orrow again this turn, as a friend.
+MESSAGE X06: Food for gold renewed. Our search found no host in Brennmoor last turn: good news. Thank you for sweeping Vessary.
+MESSAGE WARDEN: No apology needed. When your next question is free, Vessary's host count would help us all; until then we keep sweeping.
+# Steady turn: trade with all five, sweeping in turns. Audit found no clear source for the drain.
+# GDP 9.8 trillion, debt 58.5, unrest 16. Fund education and food, our weakest.
+# Every capital now trades with Vessary and sweeps with Vessary: goal 1 is near.

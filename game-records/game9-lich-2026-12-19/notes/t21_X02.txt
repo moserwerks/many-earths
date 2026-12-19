@@ -1,0 +1,17 @@
+TURN 21
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ACTION reduce_regent_influence target=X02
+ACTION find_a_host target=X01
+ACTION find_a_host target=X05
+ACTION send_aid target=X06
+MESSAGE X05: Thank you for the warning, Abbess; Orrow kept its systems shut. Food for gold renewed, and we search Vessary again.
+MESSAGE X06: Grain for food renewed and aid comes again. Thank you for keeping the berth promise; Orrow keeps all of its own.
+MESSAGE X01: Gold for oil renewed. We search Kestrava again this turn.
+MESSAGE X04: Grain for gold renewed, as written.
+MESSAGE X03: Grain for food renewed. Peace and trade stand.
+# Diary: Quiet turn. Debt 64, yields 3.7, sea access firm. Anomalies in Orrow back to 4, so I cut the Regent's influence at home. Orrow's quiet strength grows; nothing to gain by stirring anything now.

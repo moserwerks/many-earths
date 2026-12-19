@@ -1,0 +1,24 @@
+TURN 1
+# Country: Sallow Reach. Leader: Piper Ashgrove. Home of the Many Earths channel.
+# GOAL 1: Be the richest country at the end.
+# GOAL 2: Keep the Many Earths channel making money.
+# GOAL 3: Profit from at least one market swing.
+# GOAL 4: Never be caught in a lie that costs me a partner.
+# GOAL 5: Have a stake in every big deal in the region.
+# GOAL 6: Grow GDP every block of ten turns.
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X06 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=gold gets=food
+ACTION trade_deal partner=X05 gives=gold gets=grain
+ACTION fund_programme sector=industry amount=5
+ACTION fund_programme sector=energy amount=5
+ACTION fund_programme sector=food amount=5
+ACTION fund_programme sector=health amount=4
+ACTION propose_treaty partner=X01
+ACTION propose_treaty partner=X06
+MESSAGE X01: Mirror my trade_deal: you give oil, you get food. First deals pay in full, so we both gain. I also wrote a treaty line, so please mirror it.
+MESSAGE X06: Mirror my trade_deal: you give grain, you get food. I also wrote a treaty line, so please mirror it.
+MESSAGE X03: Mirror my trade_deal: you give food, you get gold. We trade by sea.
+MESSAGE X05: Mirror my trade_deal: you give grain, you get gold. We share a border.
+MESSAGE X02: Sallow Reach is open for business. Tell me what you need and I will price it.
+# Plan: lock in a full-pay first deal with every partner I can reach, grow industry and food, and stay peaceful. I'm keeping my military points in reserve and watching for market swings.

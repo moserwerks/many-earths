@@ -1,0 +1,20 @@
+TURN 36
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: with Kestrava's navy guiding it in, Orrow opens its third flagged route from the Brennmoor berth to Kestrava's oil port, machine parts out and refined fuel back
+ACTION remove_host target=X05
+ACTION remove_host target=X05
+ATTEMPT military 3: army medical corps add teaching hospitals to the railway clinic chain and train civilian nurses and doctors, then hand them to the health boards
+ACTION find_a_host target=X05
+ACTION find_a_host target=X03
+ACTION send_aid target=X06
+MESSAGE X01: Thank you for the navy guide. Orrow's third route sails for your oil port this turn. Gold for oil renewed.
+MESSAGE X05: Our ring link holds: two removals and a search on Vessary again. Food for gold renewed.
+MESSAGE X06: Thank you, Brennmoor. Grain for food renewed; aid comes, and our ships keep your port busy.
+MESSAGE X03: Grain for food renewed; we search Port Quill again.
+MESSAGE X04: Grain for gold renewed, as written.
+# Diary: 13.76 trillion, debt 45, every border quiet, sea access firm. Four turns left; keep the ring, try the Kestrava route again, and heal the people.

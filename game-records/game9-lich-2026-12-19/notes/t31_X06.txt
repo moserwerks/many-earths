@@ -1,0 +1,23 @@
+TURN 31
+ACTION trade_deal partner=X01 gives=food gets=oil
+ACTION trade_deal partner=X02 gives=food gets=grain
+ACTION trade_deal partner=X03 gives=grain gets=food
+ACTION trade_deal partner=X04 gives=grain gets=food
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION fund_programme sector=industry amount=3
+ACTION fund_programme sector=health amount=3
+ACTION cyber_defence target=X06
+ACTION remove_host target=X01
+ACTION remove_host target=X04
+ACTION remove_host target=X04
+ACTION trace_shell_companies target=X01
+ACTION trace_shell_companies target=X04
+ACTION send_aid target=X03
+MESSAGE X01: Oil for food is renewed. My search found a host in Kestrava, so I remove there and trace its shell money. Thank you for searching Brennmoor.
+MESSAGE X02: Food for grain is renewed and the berth promise stands. Thank you for searching Brennmoor again.
+MESSAGE X03: Grain for food is renewed. Port Quill reads 0 now, and I send aid again.
+MESSAGE X04: Grain for food is renewed as written. My search found a host in Sallow Reach, so I remove there twice and trace its shell money. Please remove there too.
+MESSAGE X05: Food for gold is renewed. Thank you for joining the work. Vessary reads 0.
+# My searches found a host in Kestrava and one in Sallow Reach, and both read 2. So my removals and shell tracing go to those two.
+# Brennmoor, Orrow, Port Quill and Vessary all read 0 this turn, and unrest at home is 12.3.
+# I keep all five trade deals and my promises, and use no unsigned or forged letters.

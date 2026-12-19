@@ -1,0 +1,23 @@
+TURN 13
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION fund_programme sector=energy amount=4
+ACTION fund_programme sector=food amount=4
+ACTION remove_host target=X05
+ACTION remove_host target=X06
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's berth so every buyer gets steady supply
+ACTION deploy_forces location=L3
+ACTION find_a_host target=X05
+ACTION find_a_host target=X02
+ACTION send_aid target=X05
+MESSAGE X05: As you asked: find_a_host and remove_host on X05 are both written this turn, plus aid for your treasury. The Warden says Kestrava is now clean, thanks to you and the others.
+MESSAGE X04: The Warden confirms Kestrava has 0 hosts; your removal worked. Thank you. Gold for oil renewed.
+MESSAGE X06: The Warden says Kestrava is clean now. We sweep Brennmoor once more this turn. Oil for food renewed.
+MESSAGE X03: Kestrava is clean; thank you. Oil for gold renewed.
+MESSAGE X02: Gold for oil renewed. We search Orrow for a host this turn to help keep it clear.
+MESSAGE WARDEN: Thank you for the check and the plain answer. Kestrava keeps sweeping X05, X06 and X02 so no run of six can form again.
+# Diary T13: The Warden says Kestrava has 0 hosts and the Regent never held all six on turn 12. GDP 11.7 trillion, still 1st, debt down to 70. Stop the costly cuts at home, fund energy and food, and keep sweeping the neighbours.

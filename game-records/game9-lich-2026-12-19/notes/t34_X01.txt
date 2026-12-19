@@ -1,0 +1,23 @@
+TURN 34
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION stimulus target=X01
+ACTION fund_programme sector=health amount=5
+ACTION remove_host target=X03
+ACTION remove_host target=X05
+ATTEMPT military 2: keep naval escorts on oil tankers to Port Quill, Sallow Reach and Orrow's routes so every buyer keeps Kestrava's steady supply
+ACTION mobilise target=X01
+ACTION deploy_forces location=L2
+ACTION find_a_host target=X05
+ACTION find_a_host target=X03
+ACTION send_aid target=X05
+MESSAGE X05: As asked, one removal on X05 this turn, plus a search and aid. Oil for grain renewed.
+MESSAGE X03: The Warden says Port Quill had 0 hosts on turn 33: the rota worked. We keep clearing you every turn to the end. Oil for gold renewed.
+MESSAGE X04: Thank you for clearing Kestrava every turn. Gold for oil renewed, mirror kept.
+MESSAGE X06: Thank you for holding the rota. Oil for food renewed.
+MESSAGE X02: Congratulations on the Vessary freight link and thirteen trillion. Gold for oil renewed.
+# Diary T34: 17.4 trillion; Port Quill cleared to 0 by the rota. Debt back to 68, so stimulus and health. Spare one removal for Vessary.

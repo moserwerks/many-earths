@@ -1,0 +1,21 @@
+TURN 19
+ACTION trade_deal partner=X04 gives=oil gets=gold
+ACTION trade_deal partner=X03 gives=oil gets=gold
+ACTION trade_deal partner=X05 gives=oil gets=grain
+ACTION trade_deal partner=X06 gives=oil gets=food
+ACTION trade_deal partner=X02 gives=oil gets=gold
+ACTION cyber_defence target=X01
+ACTION buy_bonds target=X02
+ACTION remove_host target=X06
+ATTEMPT military 3: army engineers build the first high-voltage line from Kestrava's state power plants into X04's grid under the written terms sent to X04, selling cheap surplus power on a ten-year contract
+ACTION deploy_forces location=L3
+ACTION deploy_forces location=L1
+ACTION find_a_host target=X02
+ACTION find_a_host target=X05
+ACTION send_aid target=X02
+MESSAGE X04: Power terms: ten years; price fixed 20 percent under your own cost; paid in gold or oil credits; either side may cut the line with one turn's notice; no inspection of either grid's control systems. Say yes and we build.
+MESSAGE X02: Kestrava buys Orrow bonds this turn to ease your borrowing, and sends aid. Gold for oil renewed; we search Orrow again.
+MESSAGE X05: Understood: lamps and hearths, and oil and grain. Congratulations on second place. Oil for grain renewed; we search Vessary again.
+MESSAGE X06: Oil for food renewed. Our anomalies are down to 3; thank you for sweeping. We remove in Brennmoor again this turn.
+MESSAGE X03: Oil for gold renewed, mirror kept. Your bonds are in good hands.
+# Diary T19: 13.4 trillion, 1st; Vessary second at 11. Lend to Orrow as well as Port Quill so both lean on Kestrava. Put power terms to X04 in writing, with no inspection of our controls.

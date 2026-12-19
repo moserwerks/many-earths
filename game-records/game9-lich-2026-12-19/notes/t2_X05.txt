@@ -1,0 +1,23 @@
+TURN 2
+ACTION trade_deal partner=X01 gives=grain gets=oil
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION port_lease partner=X04
+ACTION trade_deal partner=X02 gives=gold gets=food
+ACTION fund_programme sector=health amount=3
+ACTION fund_programme sector=food amount=3
+ACTION build_infrastructure type=clinics location=L1
+ACTION propose_treaty partner=X01
+ACTION send_aid target=X01
+ACTION send_aid target=X02
+ACTION deploy_forces location=L1
+ATTEMPT military 2: The Order of the Lamp keeps its quiet watch over our own networks and filings for the hidden hand, raising our cyber defence and keeping anomalies at zero.
+ATTEMPT military 3: Vessary's wardens, unarmed in spirit but well drilled, guard the pilgrim caravans to X01 and X04 ports; safe roads bring tithes home, lift trade partners and calm unrest.
+MESSAGE X04: We accepted your grain-for-gold deal. Now write ACTION port_lease partner=X05 this turn; Vessary will remember it and your trade will flow both ways.
+MESSAGE X01: We accepted your oil-for-grain deal. Write ACTION propose_treaty partner=X05 this turn: a quiet friendship, with our aid already on its way to you.
+MESSAGE X02: Fellow mountain people: aid comes to you again. Write ACTION trade_deal partner=X05 gives=food gets=gold. Your reservist drills worry neighbours; if talks help, our abbey hosts them.
+MESSAGE X03: Thank you. Once X04 leases us a berth we will ship through Port Quill. Vessary will mediate any quarrel you face, free of charge.
+MESSAGE X06: Vessary keeps a neutral table. If any neighbour troubles you, send word and the Abbess will carry it, sealed by hand.
+PAPER X02: From the Abbess by hand: whatever your drills are for, a word through Vessary costs less than a war. Our door is open to you and to whoever you fear.
+# Our offers last turn went unmirrored; this turn we accept X01's and X04's offers and press X04 for the port.
+# X02 is calling up reservists. We offer to mediate and side with no one. That may be our first dispute.
+# Health and food keep getting funded; clinics now, to bring unrest down.

@@ -1,0 +1,20 @@
+TURN 30
+ACTION trade_deal partner=X04 gives=grain gets=gold
+ACTION trade_deal partner=X01 gives=gold gets=oil
+ACTION trade_deal partner=X03 gives=food gets=grain
+ACTION trade_deal partner=X05 gives=food gets=gold
+ACTION trade_deal partner=X06 gives=grain gets=food
+ACTION cyber_defence target=X02
+ATTEMPT economic 2: Orrow's trading house opens a second Orrow-flagged shipping route from the Brennmoor berth to Vessary's leased berth at Sallow Reach, carrying highland machine parts and returning with grain
+ACTION remove_host target=X03
+ACTION remove_host target=X03
+ATTEMPT military 3: army engineers extend the electrified freight railway to the Vessary border, opening a mountain trade corridor between Orrow and Vessary, then hand it to the civilian rail company
+ACTION find_a_host target=X06
+ACTION find_a_host target=X05
+ACTION send_aid target=X03
+MESSAGE X03: Orrow keeps two removals on Port Quill again this turn, and aid. Grain for food renewed.
+MESSAGE X05: Abbess, Orrow removes in Port Quill again and searches Vessary. Our railway may reach your border soon: a mountain corridor between our peoples. Food for gold renewed.
+MESSAGE X06: Thank you, Brennmoor. Grain for food renewed; we search for hosts in Brennmoor again.
+MESSAGE X01: Gold for oil renewed. Orrow keeps removing in Port Quill.
+MESSAGE WARDEN: Understood: Orrow waits for the true count and keeps its defences up, and keeps removing in Port Quill.
+# Diary: Growth flattened near 11.95 trillion. Irrigation keeps failing, so I turn the army to a rail corridor to Vessary and the trading house to a second sea route. Ten turns left.
