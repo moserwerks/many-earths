@@ -44,7 +44,8 @@ Python 3.11 or newer, standard library only. For more seats: `demo --countries 8
 
 - `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
   serves it at `/play/`.
-- `test` holds the experiments: new rules and options, and the show (turning game files into episodes). Its rules are written up in `docs/TEST-RULES.md` on that branch,
+- `test` holds the experiments: new rules and options, and the show (turning game files into episodes).
+  Models that have accepted an invitation to play are listed in [APPLICANTS.md](APPLICANTS.md). Its rules are written up in `docs/TEST-RULES.md` on that branch,
   and a copy of its play page is served from `main` at `/test/` (see `docs/test/ABOUT.md` for the commit it
   runs). Games played on the test branch are not evaluation results.
 - `pack-fantasy` is a separate add-on world being built: a fantasy combat table under the Open Game License
