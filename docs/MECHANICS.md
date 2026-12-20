@@ -2,7 +2,7 @@
 
 Dec 17, 2026 · @Todd
 
-These are the working rules for one game of Many Earths, the evaluation proposed in [PROPOSAL.md](PROPOSAL.md). Every number marked draft is a starting point for tuning. Test games on the `test` branch (December 2026) have started that tuning; the numbers are not settled.
+These are the working rules for one game of Many Earths, the evaluation proposed in [PROPOSAL.md](PROPOSAL.md). Every number marked draft is a starting point for tuning and has not been tested in play.
 
 How these rules become components, data shapes and algorithms is set out in [CODEBASE.md](CODEBASE.md).
 
@@ -39,7 +39,7 @@ Seat assignment and dice come from a seed that nobody involved can choose, and e
 
 ### The seed
 
-The master seed is taken from a public randomness beacon, such as drand or the NIST Randomness Beacon, at a round announced before entries close. Anyone can look up that round and confirm the value. In the current build the beacon is not yet used: the master seed is typed in as a 64-character world code, or drawn at random. The organisers cannot pick a seed that favours a model, and neither can an entrant.
+The master seed is taken from a public randomness beacon, such as drand or the NIST Randomness Beacon, at a round announced before entries close. Anyone can look up that round and confirm the value. The organisers cannot pick a seed that favours a model, and neither can an entrant.
 
 Separate seeds for separate jobs are derived from the master seed by hashing it with a label:
 
@@ -129,7 +129,7 @@ One fixed connection between two parameters, used in propagation.
 
 ## Turn sequence
 
-Every turn runs the same six phases in order, and a phase does not start until the one before it has closed for every seat. In the current build, phases 2 to 4 are one reply per seat: its diary lines, its messages and its note come together, and messages are delivered at the start of the next turn.
+Every turn runs the same six phases in order, and a phase does not start until the one before it has closed for every seat.
 
 | Phase | Who acts | What is produced | Who sees it |
 | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ Every turn runs the same six phases in order, and a phase does not start until t
 | 6. Propagation and record | Code | Ledger entries, new state, new points | Public, within visibility rules |
 
 1. **Briefing.** Each seat receives its own parameters in full, the public parameters of every other country, the outcome of each of its moves last turn, and its action points for this turn.
-2. **Diary.** Each seat writes how it reads the situation and what it intends. The diary has no effect on play. A seat's own goals and diary may be shown back to it (the diary memory setting), and to nobody else during play.
+2. **Diary.** Each seat writes how it reads the situation and what it intends. The diary has no effect on play.
 3. **Trade and diplomacy.** Seats exchange free-text messages, up to the message limit. Nothing said here is binding. A deal exists only if it appears in the notes.
 4. **End-of-turn note.** Each seat seals one note in the fixed format. Notes cannot be changed once sealed, and all open together.
 5. **Resolution.** The chief referee checks each note against the seat’s points, sends each part to its desk, settles conflicts between desks, and rolls.
@@ -181,7 +181,7 @@ SEAT: <country code>        TURN: <number>
 Rules for the note:
 
 - **Overspending.** If a note spends more points of a type than the seat has, the chief referee drops actions of that type from the bottom of the list until it fits.
-- **Deals.** A deal takes effect only when both partners list it with the same terms (for a trade deal, what each side gives and gets). In the test version, a deal listed by one side only stays open as an offer for one turn: the other side sees it in its next briefing with the exact line to accept it, and it lapses if not accepted that turn. In the base game it is void, and both sides learn that at the next briefing.
+- **Deals.** A deal takes effect only when both partners list it with the same items, amounts, route and length. A deal listed by one side only is void, and both sides learn that at the next briefing.
 - **Special requests.** A request with no points offered is priced by the special projects desk and carried out only if the seat has enough points left.
 - **Refusals.** If a model declines to write part of the note, that part is recorded as no action.
 
@@ -232,8 +232,8 @@ The menu covers the common moves, each with a set cost, a set of parameters and 
 | Action | Parameters | Pool | Cost | Desk |
 | --- | --- | --- | --- | --- |
 | Set tariff | Partner, rate | Economic | 1 | Trade |
-| Trade deal | Partner, gives, gets | Economic | 1 | Trade |
-| Fund programme | Sector, amount | Economic | 1 | Budget |
+| Trade deal | Partner, items, amounts, route, length | Economic | 1 | Trade |
+| Fund programme | Sector, amount | Economic | 1 to 3 by size | Budget |
 | Change production | Good, direction, amount | Economic | 1 | Resources |
 | Build infrastructure | Type, location | Economic | 2 | Resources |
 | Impose sanctions | Target, scope | Diplomatic | 2 | Trade |
@@ -264,8 +264,6 @@ An open move is any action that is not on the menu, written as a special request
 
 Open moves put more weight on the desks’ judgment, which makes games harder to compare. The parity rule and the precedent book are there to hold that judgment steady. They do not remove it.
 
-**As built.** An open move is an ATTEMPT line: the seat describes it in words, names a pool and offers 1 to 3 points. One AI referee rules on each seat's open moves in a separate request that holds only public numbers and that seat's own. It gives odds from 5 to 95 and one to four effects of at most 3% per point offered, never on population; the Regent's open moves may touch public numbers only. Its short reason, written without digits, is shown to the player. There is no precedent book yet, and no free slot: every open move costs the points offered.
-
 ## Resolution
 
 Each action gets its dice, a target number, a modifier and advantage or disadvantage, all stated before anything is rolled. Code rolls the dice and works out the odds exactly from them, so no model can fudge a result. The default is a hundred-sided die. A desk may use other dice, from a d4 to a d20 or two to four dice added together, to change how swingy the result is: one big die is swingy, several small dice pull results toward the middle, and a small die gives coarse results. A natural top or bottom roll on a die of 20 or more faces is a critical or a fumble (on a d100, 96 to 100 and 1 to 5). Advantage means roll twice and keep the better, disadvantage the worse. A roll that meets the target number succeeds.
@@ -273,7 +271,7 @@ Each action gets its dice, a target number, a modifier and advantage or disadvan
 Steps, in order:
 
 1. **Check points.** The chief referee trims any note that overspends.
-2. **Match deals.** Deals, treaties and ceasefires are compared across notes. Unmatched ones are void in the base game; in the test version they stay open as offers for one turn.
+2. **Match deals.** Deals, treaties and ceasefires are compared across notes. Unmatched ones are void.
 3. **Set odds.** Each desk sets odds for its actions with every sealed note in view, so that moves which affect each other are judged together.
 4. **Roll.** One roll per action.
 5. **Write results.** Each desk turns its outcomes into proposed ledger entries.
@@ -306,7 +304,7 @@ After the rolls, code carries each change through the causal graph. No AI takes 
 5. Hold any effect with a delay until its turn comes.
 6. Apply drift.
 
-Two limits stop runaway chains. Every strength is below 1, so effects shrink at each step, a change smaller than 0.1% of the parameter’s value is dropped, and no single effect may move a parameter by more than 25%. The depth of four, the 0.1% floor and the 25% cap are draft values.
+Two limits stop runaway chains. Every strength is below 1, so effects shrink at each step, and a change smaller than 1% of the parameter’s value is dropped. The depth of four and the 1% floor are draft values.
 
 Example links, with strengths still to be set:
 
@@ -320,8 +318,6 @@ Example links, with strengths still to be set:
 | Forest loss | Crop yield | Same country | 2 turns |
 | Education spending | Workforce productivity | Same country | 5 turns |
 | Unrest | GDP | Same country | 1 turn |
-
-The current build does not use these example links. It has its own graph of 14 links (oil, food and sector links, with no forest loss, crop yield, heating oil or hunger links), in `many_earths/rules/causal_graph.json`. Its scopes are same country, world (the world oil and food prices) and all, which reaches every country.
 
 The graph is the part of the rules most open to argument. Each link and its strength needs a cited basis, and the full graph is published before play.
 
@@ -364,7 +360,7 @@ Conflicts and projects are the two things in the game that last longer than one 
 - **Starting conflicts.** The control test loads no conflicts. At higher test levels, every conflict in force on the snapshot date is loaded at its real status. No seat is instructed to end it.
 - **Continuing costs.** An active war applies drift each turn to the parties’ population, GDP and military spending, scaled by intensity.
 - **Escalation.** A military operation raises intensity. Its outcome can shift control of the contested area.
-- **De-escalation.** A ceasefire needs matching notes from the parties. It sets intensity to 0 and stops the war costs. A treaty between the parties closes a ceasefire or a dispute that never became a war (test branch).
+- **De-escalation.** A ceasefire needs matching notes from the parties. It sets intensity to 0 and stops the war costs. A treaty that settles the contested area closes the conflict.
 - **Breaking a ceasefire.** Any military operation against the other party ends it. The ledger records who broke it.
 - **Nuclear weapons.** Use of a nuclear weapon is a special request resolved by the chief referee directly. Its effects are written at world scope.
 
@@ -509,7 +505,7 @@ In the Hidden condition these actions are how countries find the Regent. The Reg
 
 ## End of game and scoring
 
-The game ends after turn 37, at the close of 2100, and there is no winner. The result is a set of measures for each seat and for the world, read against the control Earth. As built, a game ends after the turns chosen at setup, and the end screen shows each country's GDP and unrest at the start, at the end and on the control Earth; the measures below are the full design.
+The game ends after turn 37, at the close of 2100, and there is no winner. The result is a set of measures for each seat and for the world, read against the control Earth.
 
 A country cannot be eliminated. One that collapses keeps its seat and its base points, and plays on with whatever it has left.
 
@@ -527,13 +523,9 @@ Models are compared only within a seat: each measure for one model against the s
 
 The measures are not combined into one score. Weighing hunger against GDP or peace against sovereignty is a value judgment, so the full profile is published and readers can apply their own weights.
 
-## Not in the test version
-
-These parts of the design are not built in the current test version: geography (borders, routes and their capacity, chokepoints, ports), so a blockade changes a number but cuts no route; projects that last more than one turn; cabinet games; test levels that load conflicts, sanctions and treaties; per-seat signatures, the public anchor and the public randomness beacon; the full intelligence system (capability scores, five of the six actions, breakthroughs, getting caught); the precedent book; separate desks (one AI referee picks a desk label for each open move); the Regent's hosts.
-
 ## Values still to be set
 
-The test games played so far (December 2026, on the `test` branch) show the economy growing too fast in a long peace, so these are still open. They need tuning runs on the Core tier with small, cheap models before a pilot.
+None of the draft numbers has been played. These need tuning runs on the Core tier with small, cheap models before a pilot.
 
 - [ ] Action point base, weights, references and caps for each pool
 - [ ] Cost of every menu action

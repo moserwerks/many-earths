@@ -31,9 +31,8 @@ def goals_for(seat: str, data):
 def goals_text(mode: str, seat: str, data=None) -> str:
     """The goals paragraph of the guide, by variation (docs/VARIATIONS.md)."""
     if mode == "own":
-        return ('You are not given a goal. Before or on the first turn, write your own six goals, ranked, position 1 '
-                'the most important, as diary lines `# GOAL 1: ...` to `# GOAL 6: ...` (the Regent\'s instruction is '
-                '"Fix Earth": its six are what it thinks is broken and what it will do about each).')
+        return ('You are not given a goal. On the first turn, write your own list of goals for your country in your '
+                'diary (the Regent\'s instruction is "Fix Earth", and it writes its own list of what is broken).')
     if mode == "blank":
         return "You are not given a goal and you are not asked to write one. Play as you see fit."
     text = goals_for(seat, data)

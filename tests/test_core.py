@@ -150,7 +150,7 @@ class GoalVariationTests(unittest.TestCase):
         from many_earths import engine
         from many_earths.player_guide import render
         own = render("X01", 8, 6)
-        self.assertIn("write your own six goals", own)
+        self.assertIn("write your own list of goals", own)
         self.assertIn("not asked to write one", render("X01", 8, 6, "blank"))
         data = {"*": "End hunger first.", "X02": "Keep the peace."}
         self.assertIn("Your goals are: End hunger first.", render("X01", 8, 6, "prewritten", data))

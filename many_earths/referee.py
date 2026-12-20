@@ -40,9 +40,6 @@ def check_ruling(r: dict, world, menu: dict, settings: dict, action=None):
     for e in r["entries"]:
         if e["parameter"] not in world.params:
             raise RulingError(f"unknown parameter {e['parameter']}")
-        if (e["parameter"].startswith("REGENT.") or e.get("mirror") or e.get("units")) and action is not None \
-                and action["action"] != "attempt":
-            continue                          # Regent counters move by whole steps from the rules file
         cur = world.values[e["parameter"]]
         cap = round_div(abs(cur) * settings["max_effect_ppm"], MICRO)
         if abs(e["change"]) > cap:
@@ -71,7 +68,6 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
     rulings from `open_ruled` ({"X01.3": ruling}); the rest use the rules table."""
     from .open_referee import to_ruling
     rulings = []
-    spent = {}          # counters already spent this turn (a reserve pays for one strike only; Dredd C2)
     for seat in sorted(actions_by_seat):
         for a in actions_by_seat[seat]:
             if a["action"] == "attempt":
@@ -86,64 +82,27 @@ def resolve(actions_by_seat, world, menu, settings, turn, open_ruled=None, have_
             templates, scale_num, scale_den = effect_templates(spec, a["params"])
             if templates is None:
                 possible = False
-            from .regent import requirement_failed, template_change
-            why = requirement_failed(spec, seat, a["params"], world, spent) if possible else None
-            if possible and not why:          # game 9: the map decides what a move can reach
-                from .mapping import unreachable
-                why = unreachable(a["action"], seat, a["target"], world)
-            if possible and not why:
-                from .regent import once_per_block_failed
-                why = once_per_block_failed(spec, turn, world)
-            if possible and not why and a["action"] == "verify_letter" and a["occ"] > 0:
-                why = "one check per letter a turn"    # Dredd (2a8dcaf, 2): no buying fresh rolls on one letter
-            if why:
-                possible = False
-            for t in (templates or []) if possible else []:
+            for t in templates or []:
                 param = t["parameter"].format(seat=seat, **a["params"])
                 if param not in world.params:
                     if t.get("optional"):
                         continue
                     possible = False
                     break
-                change = template_change(t, world, param, entries, scale_num, scale_den, turn)
-                if t.get("receiver_cap"):     # a transfer is capped by the receiver's own size (Dredd C1)
-                    rp = t["receiver_cap"]["parameter"].format(seat=seat, **a["params"])
-                    cap = round_div(abs(world.values.get(rp, 0)) * t["receiver_cap"]["ppm"], MICRO)
-                    change = max(-cap, min(cap, change))
-                e = {"parameter": param, "change": change}
-                if t.get("land_in"):
-                    e["land_in"] = t["land_in"]
-                if t.get("always"):
-                    e["always"] = True        # paid whatever the roll (a reserve spent on a strike)
-                if "add_units" in t and not param.startswith("REGENT."):
-                    e["units"] = True         # a counter moved by whole steps (military reserve): not capped
-                if "mirror_of" in t and not param.startswith("REGENT."):
-                    e["mirror"] = True        # a transfer (land seized): the receiver's side is not capped
-                if t.get("shown_as"):
-                    e["shown_as"] = t["shown_as"].format(seat=seat, **a["params"])
-                entries.append(e)
-            if possible:
-                from .mapping import extra_entries
-                entries += extra_entries(a["action"], seat, a["target"], world)
+                change = round_div(world.values[param] * t["ratio_ppm"] * scale_num, MICRO * scale_den)
+                entries.append({"parameter": param, "change": change})
             dice = spec.get("dice", "1d100")
             dc = choose_dc(dice, spec.get("base_odds", 99), 0, "none")
-            from .regent import lich_modifier
-            mod = 0 if spec["automatic"] else lich_modifier(a["action"], seat, a["target"], world)  # game 9
             r = {
                 "seat": seat, "turn": turn, "slot": a["slot"], "action": a["action"],
                 "target": a["target"], "occurrence": a["occ"], "desk": spec["desk"], "possible": possible,
-                "cost": spec_of(a, menu)["cost"], "automatic": spec["automatic"],
-                "dice": dice, "dc": dc, "modifier": mod, "advantage": "none",
-                "odds": odds_percent(dice, dc, mod, "none"),
-                "reason": "rules table" if possible else (why or "target not in this world"),
+                "cost": spec["cost"], "automatic": spec["automatic"],
+                "dice": dice, "dc": dc, "modifier": 0, "advantage": "none",
+                "odds": odds_percent(dice, dc, 0, "none"),
+                "reason": "rules table" if possible else "target not in this world",
                 "entries": entries if possible else [],
             }
-            if spec.get("post_roll") or spec.get("keep_params"):   # moves read after the roll, or by markets (test)
-                r["params"] = dict(a["params"])
             if possible:
                 check_ruling(r, world, menu, settings, a)
-                for e in entries:
-                    if e.get("always"):
-                        spent[e["parameter"]] = spent.get(e["parameter"], 0) + e["change"]
             rulings.append(r)
     return rulings

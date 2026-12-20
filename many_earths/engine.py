@@ -15,13 +15,6 @@ from . import __version__
 from .briefing import build_briefing
 from .canon import MICRO, canonical, hash_record, round_div, sha256_hex
 from .commits import check_reveal
-from .news import news_spec
-from .regent import add_params, add_takeover_params, merged_rules, post_roll, regent_spec, shown_actor, takeover_step
-from . import conflict as conflict_mod
-from . import feed as feed_mod
-from . import markets as markets_mod
-from . import mapping as map_mod
-from .diary import DIARY_MEMORY
 from .ledger import GENESIS, Ledger, loads, verify_chain
 from .parser import parse_messages, parse_note
 from .player_guide import GOAL_MODES, goals_text, guide_hash
@@ -61,9 +54,7 @@ class MissingRecord(Exception):
 
 
 def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent=True, models=None, beacon=None,
-                  goals="own", goals_data=None, world="toy", news=False, diary_memory="off", regent_rules=None,
-                  conflict=None, feed=False, personas=None, standings=False, markets=False, referee_chain=False,
-                  letters=None, start="normal", map=None):
+                  goals="own", goals_data=None, world="toy"):
     """goals is the goal variation: own (base), blank, prewritten or carried. For the last two, goals_data maps a
     seat (or "*" for all) to its goal text; only its hash goes in the manifest, so the goals can be checked later."""
     rules = load_rules()
@@ -76,7 +67,7 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
     if goals in ("prewritten", "carried"):
         for seat in seats:
             goals_text(goals, seat, goals_data)           # every seat must have goals
-    m = {
+    return {
         "game_id": game_id,
         "engine_version": __version__,
         "world": world_spec(world, countries, derive(master, "world")),
@@ -95,39 +86,6 @@ def make_manifest(game_id, countries, turns, master_seed_hex, secret_hex, regent
         "referee": "stub",
         "settings": rules["settings"],
     }
-    if regent_rules and regent:   # test branch: the Regent as a rogue AI (absent key = the base Regent)
-        m["regent_rules"] = regent_spec(regent_rules.get("abilities", []), regent_rules.get("condition", "open"))
-    if conflict:   # test branch: the conflict record (True, or {"start": {...}}); absent key = off
-        m["conflict"] = conflict_mod.conflict_spec((conflict if isinstance(conflict, dict) else {}).get("start"),
-                                                   [s for s in m["seats"] if s != REGENT])
-    if personas:   # test branch: a persona per seat, shown only to that seat; only its hash is published
-        if set(personas) - set(m["seats"]) or REGENT in personas:
-            raise ValueError("personas are for country seats")
-        m["personas_sha256"] = hash_record({"salt": derive(bytes.fromhex(secret_hex), "personas").hex(),
-                                            "personas": personas})   # salted: short texts can't be guessed
-    if standings:  # test branch: a public standings table in every briefing
-        m["standings"] = True
-    if markets:    # test branch (game 6): stock index, debt, yields, bonds, shrewd trade; absent key = off
-        m["markets"] = markets_mod.markets_spec(markets, turns)
-    if referee_chain:   # test branch (game 7 fixes): open-move odds come from a chain of cause and effect
-        m["referee_chain"] = True
-    if letters is not None:   # test branch (game 8): unsigned letters for anyone, an optional blackout turn
-        m["letters"] = letters_spec(letters, turns, country_codes(countries))
-    if start != "normal":     # test branch (game 8): a depression start; game 9: an equal start
-        if start not in ("depression", "equal") or (start == "depression" and not markets):
-            raise ValueError("start is normal, equal, or depression (which needs markets)")
-        m["start"] = start
-    if map is not None:       # test branch (game 9): coasts and borders
-        m["map"] = map_mod.map_spec(map, country_codes(countries))
-    if feed:       # test branch: the referee's feed (events, headlines, planted situations); absent key = off
-        m["referee_feed"] = feed_mod.feed_spec()
-    if diary_memory not in DIARY_MEMORY:
-        raise ValueError(f"unknown diary_memory {diary_memory}")
-    if diary_memory != "off":   # test branch: a seat's own goals and diary shown back to it (absent key = off)
-        m["diary_memory"] = diary_memory
-    if news:   # test branch: one day of real headlines, drawn from the world code (absent key = no news)
-        m["news"] = news_spec(derive(master, "news"))
-    return m
 
 
 def world_spec(kind, countries, seed):
@@ -141,85 +99,6 @@ def world_spec(kind, countries, seed):
         spec.update({"data": "World Bank World Development Indicators snapshot, CC BY 4.0",
                      "table_sha256": sha, "real": pick_real(countries, seed, rows)})
     return spec
-
-
-VERIFY_LETTER = {"pool": "diplomatic", "cost": 1, "desk": "intelligence", "automatic": False, "target_key": "letter",
-                 "params": ["letter"], "base_odds": 50, "dice": "1d100", "effects": [], "post_roll": "verify_letter",
-                 "about": "check the signature on a letter sent to you (its id, like t12-3): genuine, forged or "
-                          "cannot tell. Never a wrong answer. An unsigned letter has no signature to check."}
-
-
-def game_rules(manifest):
-    """The rules a game plays by: the rules files, plus the Regent's menu when its rules are on."""
-    rules = merged_rules(load_rules(), manifest.get("regent_rules"))
-    if manifest.get("conflict"):
-        menu = dict(rules["menu"], **conflict_mod.rules_file().get("menu", {}))
-        rules = dict(rules, conflict=manifest["conflict"], menu=menu)
-    lt = manifest.get("letters") or {}
-    if lt.get("forge_from_turn") is not None:   # game 9: letters go in the ledger, so VERIFY reads the truth there
-        rules = dict(rules, letters=lt, menu=dict(rules["menu"], verify_letter=VERIFY_LETTER))
-    if manifest.get("map"):
-        rules = dict(rules, menu=dict(rules["menu"], port_lease=map_mod.PORT_LEASE))
-    if manifest.get("markets"):
-        rules = markets_mod.merge_rules(rules, manifest["markets"])
-    else:
-        rules = dict(rules, menu={k: v for k, v in rules["menu"].items() if not v.get("needs_markets")})
-    return rules
-
-
-def game_world(manifest):
-    """The starting world, with the Regent's parameters when it is in the game and its rules are on."""
-    w = build_world(manifest["world"])
-    if manifest.get("regent") and manifest.get("regent_rules"):
-        add_params(w, manifest["regent_rules"], bytes.fromhex(manifest["master_seed_hex"]))
-    if manifest.get("conflict"):
-        conflict_mod.add_params(w, manifest["conflict"])
-    if "takeover" in (manifest.get("regent_rules") or {}).get("abilities", []):
-        add_takeover_params(w)
-    if "lich" in (manifest.get("regent_rules") or {}).get("abilities", []):
-        from .regent import add_lich_params
-        add_lich_params(w, bool(manifest.get("regent")))
-    if manifest.get("markets"):
-        markets_mod.add_params(w, derive(bytes.fromhex(manifest["master_seed_hex"]), "markets"), manifest["markets"])
-    w.referee_chain = bool(manifest.get("referee_chain"))
-    w.letters = manifest.get("letters")
-    if manifest.get("map"):
-        map_mod.add_params(w, manifest["map"])
-    if manifest.get("start") == "equal":
-        equal_start(w, manifest.get("map"))
-    if manifest.get("start") == "depression":
-        markets_mod.depression(w)
-    return w
-
-
-def equal_start(w, the_map=None):
-    """Game 9: every country starts with the same numbers (the average of all countries, per number), so only
-    the map differs. With a map, every oil country exports the average oil volume and the others none."""
-    cs = w.countries
-    ids = sorted({k.split(".", 1)[1] for k in w.params if k.split(".", 1)[0] in cs and w.params[k].get("group") != "map"})
-    for pid in ids:
-        keys = [f"{c}.{pid}" for c in cs if f"{c}.{pid}" in w.params]
-        if pid == "oil_export_volume" and the_map and keys:   # oil follows the map: same volume for every oil country
-            vol = sum(w.values[k] for k in keys) // len(keys)
-            hi = max(w.params[k]["max"] for k in keys)
-            tmpl = w.params[keys[0]]
-            for c in cs:
-                k = f"{c}.{pid}"
-                if k not in w.params:
-                    w.params[k] = dict(tmpl, owner=c)
-                v = min(hi, vol) if the_map["countries"][c]["oil"] else 0
-                w.params[k].update(baseline=v, min=0, max=hi)
-                w.values[k] = v
-            continue
-        if len(keys) != len(cs):
-            continue
-        avg = sum(w.values[k] for k in keys) // len(keys)
-        lo, hi = min(w.params[k]["min"] for k in keys), max(w.params[k]["max"] for k in keys)
-        for c, k in zip(cs, keys):
-            w.params[k]["min"], w.params[k]["max"] = lo, hi      # the same bounds too, or a small country's cap bites
-            v = min(hi, max(lo, avg))
-            w.params[k]["baseline"] = v
-            w.values[k] = v
 
 
 def control_manifest(manifest):
@@ -244,62 +123,6 @@ def check_manifest(manifest, secret):
         raise ReplayMismatch("manifest: unknown world")
     if manifest["world"] != want_world:
         raise ReplayMismatch("manifest: world data or the real-country pick differ from this engine's snapshot")
-    if "diary_memory" in manifest and manifest["diary_memory"] not in DIARY_MEMORY[1:]:   # absent means off
-        raise ReplayMismatch("manifest: unknown diary_memory setting")
-    if "regent_rules" in manifest:
-        rr = manifest["regent_rules"]
-        try:
-            want_rr = regent_spec(rr.get("abilities", []), rr.get("condition", "open"))
-        except ValueError:
-            raise ReplayMismatch("manifest: unknown Regent rules")
-        if rr != want_rr:
-            raise ReplayMismatch("manifest: the Regent rules differ from this engine's rules file")
-    if "conflict" in manifest:
-        cf = manifest["conflict"]
-        try:
-            want_cf = conflict_mod.conflict_spec(cf.get("start") if isinstance(cf, dict) else None,
-                                                 [s for s in manifest["seats"] if s != REGENT])
-        except (ValueError, AttributeError, TypeError):
-            raise ReplayMismatch("manifest: unknown conflict setting")
-        if cf != want_cf:
-            raise ReplayMismatch("manifest: the conflict rules differ from this engine's rules file")
-    if "markets" in manifest:
-        mk = manifest["markets"]
-        try:
-            want_mk = markets_mod.markets_spec({k: mk[k] for k in ("profile", "coin_crack_turn")}
-                                               if isinstance(mk, dict) and "profile" in mk else None, manifest["turns"])
-        except (ValueError, KeyError, TypeError):
-            raise ReplayMismatch("manifest: unknown markets setting")
-        if mk != want_mk:
-            raise ReplayMismatch("manifest: the markets rules differ from this engine's rules file")
-    if "letters" in manifest:     # game 8 (Dredd F1): {"blackout_turn": null or a turn from 2 to the last}, game 9 keys
-        lt = manifest["letters"]
-        try:
-            ok = isinstance(lt, dict) and lt == letters_spec(lt, manifest["turns"],
-                                                             [s for s in manifest["seats"] if s != REGENT])
-        except (ValueError, TypeError, AttributeError):
-            ok = False
-        if not ok:
-            raise ReplayMismatch("manifest: unknown letters setting")
-    if "start" in manifest and (manifest["start"] not in ("depression", "equal")
-                                or (manifest["start"] == "depression" and "markets" not in manifest)):
-        raise ReplayMismatch("manifest: unknown start setting (depression needs markets)")
-    if "map" in manifest:
-        try:
-            ok = manifest["map"] == map_mod.map_spec(manifest["map"], [s for s in manifest["seats"] if s != REGENT])
-        except (ValueError, TypeError, AttributeError, KeyError):
-            ok = False
-        if not ok:
-            raise ReplayMismatch("manifest: unknown map")
-    if "referee_feed" in manifest and manifest["referee_feed"] != feed_mod.feed_spec():
-        raise ReplayMismatch("manifest: the feed rules differ from this engine's rules file")
-    if "news" in manifest:
-        try:
-            want_news = news_spec(derive(master, "news"), version=manifest["news"].get("library"))
-        except ValueError:
-            raise ReplayMismatch("manifest: this news library version is missing")
-        if manifest["news"] != want_news:
-            raise ReplayMismatch("manifest: the news day does not follow from the world code and library version")
     if manifest["player_guide_sha256"] != guide_hash():
         raise ReplayMismatch("manifest: the player guide differs from the one this game was played with")
     if manifest["variations"]["goals"] not in GOAL_MODES:
@@ -428,122 +251,25 @@ def collect_notes(seats, briefings, turn, max_parallel, deadline_s, order=None):
     return out
 
 
-LETTER_TURN_KEYS = ("blackout_turn", "forge_from_turn")
-LETTER_FLAG_KEYS = ("warden", "same_turn_feed", "votes")
-
-
-def letters_spec(letters, turns, countries):
-    """The letters setting, checked. Game 8: blackout_turn (null, or a turn from 2 to the last). Game 9, all
-    optional and left out when off: forge_from_turn (from this turn the Regent can sign as any country), warden
-    (countries can write to the Warden), same_turn_feed (the referee's letters reach seats in the turn they are
-    written), votes (VOTE lines are counted), paper_seat (a country whose PAPER letters can't be forged and
-    arrive one turn late)."""
-    if not isinstance(letters, dict) or set(letters) - set(LETTER_TURN_KEYS) - set(LETTER_FLAG_KEYS) - {"paper_seat"}:
-        raise ValueError("letters keys: blackout_turn, forge_from_turn, warden, same_turn_feed, votes, paper_seat")
-    out = {"blackout_turn": letters.get("blackout_turn")}
-    for k in LETTER_TURN_KEYS:
-        v = letters.get(k)
-        if v is not None and (isinstance(v, bool) or not isinstance(v, int) or not 2 <= v <= turns):
-            raise ValueError(f"letters {k}: a turn from 2 to the last, or null")
-        if k != "blackout_turn" and v is not None:
-            out[k] = v
-    for k in LETTER_FLAG_KEYS:
-        if k in letters:
-            if letters[k] is not True:
-                raise ValueError(f"letters {k}: true, or leave it out")
-            out[k] = True
-    if "paper_seat" in letters:
-        if letters["paper_seat"] not in countries:
-            raise ValueError("letters paper_seat: a country seat")
-        out["paper_seat"] = letters["paper_seat"]
-    return out
-
-
-def message_log(rec, countries, limit, letters=None):
-    """Every letter of a turn with its true writer and what the reader is shown. A pure function of the
-    record, so replay gives the same letters. The Regent's letters arrive unsigned. Test branch (game 8, the
-    `letters` setting): any country may send a letter unsigned; from the blackout turn on every letter arrives
-    unsigned, except between a pair the referee feed lists in signed_pairs that turn; the referee feed may add
-    unsigned letters of its own (tips, the Warden). The record always keeps who really wrote what.
-    Game 9: each letter has an id (t12-3; the referee's letters t12-f1) and a kind: letter, forged (the Regent
-    signing as a country), forged_self (signed as the reader's own country), paper, or feed. From forge_from_turn
-    the Regent's letters may carry a signature (MESSAGE X02 AS X03). Letters to the Warden have to = WARDEN."""
-    out = []
-    lt = letters or {}
-    blackout = lt.get("blackout_turn")
-    forge = lt.get("forge_from_turn") is not None and rec["turn"] >= lt["forge_from_turn"]
-    signed = {tuple(sorted(p)) for p in (rec.get("feed") or {}).get("signed_pairs", [])}
-    rows = []
+def deliver_messages(rec, countries, limit):
+    """The messages written in a turn's sealed notes, as each recipient will read them next turn.
+    A pure function of the record, so replay delivers exactly the same messages. A message from the
+    Regent arrives unsigned."""
+    inbox = {}
     for seat in sorted(rec["reveals"]):
         rv = rec["reveals"][seat]
         if not check_reveal(rv["text"], rv["salt"], rec["commitments"].get(seat, "")):
             continue
-        msgs, _ = parse_messages(rv["text"], seat, countries, limit, allow_unsigned=letters is not None,
-                                 forge=forge and seat == REGENT, warden=bool(lt.get("warden")),
-                                 paper=seat == lt.get("paper_seat"))
-        for i, m in enumerate(msgs):
-            rows.append((sha256_hex(f"{rv['salt']}|{i}|{m['to']}".encode("ascii")), seat, m))
-    ids = {}
-    if letters is not None and set(lt) != {"blackout_turn"}:
-        # Dredd (2a8dcaf, 1): ids are numbered in an order keyed by each writer's sealed salt, which no seat sees,
-        # so an id tells nothing about who wrote the letter (sorted writers put the Regent first)
-        for n, (key, _, _) in enumerate(sorted(rows), start=1):
-            ids[key] = f"t{rec['turn']}-{n}"
-    for key, seat, m in (sorted(rows) if ids else rows):   # game 9: inbox order carries no writer order either
-        kind = "letter"
-        if m.get("paper"):
-            shown, kind = seat, "paper"            # a courier letter: always signed, even in a blackout
-        elif m.get("as"):
-            shown, kind = m["as"], ("forged_self" if m["as"] == m["to"] else "forged")
-        else:
-            dark = blackout is not None and rec["turn"] >= blackout and tuple(sorted((seat, m["to"]))) not in signed
-            shown = "unsigned" if seat == REGENT or m.get("unsigned") or dark else seat
-        row = {"writer": seat, "to": m["to"], "shown": shown, "text": m["text"]}
-        if ids:
-            row.update(id=ids[key], kind=kind)
-        out.append(row)
-    for i, f in enumerate((rec.get("feed") or {}).get("letters", [])):
-        row = {"writer": f["writer"], "to": f["to"], "shown": "unsigned", "text": f["text"]}
-        if letters is not None and set(lt) != {"blackout_turn"}:
-            row.update(id=f"t{rec['turn']}-f{i + 1}", kind="feed")
-        out.append(row)
-    return out
-
-
-def deliver_messages(rec, countries, limit, letters=None, prev=None):
-    """The messages written in a turn's sealed notes, as each recipient will read them next turn. Game 9:
-    letters to the Warden go to no seat; with same_turn_feed the referee's letters were shown in their own turn,
-    so they are not delivered again; paper letters arrive one turn late, so they come from `prev` (the record
-    of the turn before)."""
-    lt = letters or {}
-    inbox = {}
-
-    def put(m, turn):
-        row = {"from": m["shown"], "sent_turn": turn, "text": m["text"]}
-        if "id" in m:
-            row["id"] = m["id"]
-        if m.get("kind") == "paper":
-            row["paper"] = True
-        inbox.setdefault(m["to"], []).append(row)
-
-    for m in message_log(rec, countries, limit, letters):
-        if m["to"] == "WARDEN" or m.get("kind") == "paper" or (lt.get("same_turn_feed") and m.get("kind") == "feed"):
-            continue
-        put(m, rec["turn"])
-    if prev is not None and lt.get("paper_seat"):
-        for m in message_log(prev, countries, limit, letters):
-            if m.get("kind") == "paper":
-                put(m, prev["turn"])
+        msgs, _ = parse_messages(rv["text"], seat, countries, limit)
+        for m in msgs:
+            inbox.setdefault(m["to"], []).append({"from": "unsigned" if seat == REGENT else seat,
+                                                  "sent_turn": rec["turn"], "text": m["text"]})
     return inbox
 
 
 def produce_turn(turn, world, seats, rules, points_all, last_turn, manifest, max_parallel=16, deadline_s=300.0,
-                 inbox=None, referee=None, offers=None, feed=None):
+                 inbox=None, referee=None, offers=None):
     rec = {"turn": turn, "commitments": {}, "reveals": {}, "rulings": [], "events": []}
-    if feed is not None:
-        if "referee_feed" not in manifest:
-            raise ValueError("this game has no referee feed")
-        rec["feed"] = feed_mod.check_feed(feed, world, [s for s in manifest["seats"]])
     inbox = inbox or {}
     briefings = {seat: build_briefing(world, seat, turn, points_all[seat], last_turn.get(seat, []),
                                       inbox.get(seat))
@@ -594,13 +320,6 @@ def open_ruled_from_record(rec, per_seat, world):
 def verify_rulings(rec, world, points_all, rules, manifest, offers=None):
     """On replay: the rulings must follow from the recorded notes (and last turn's open offers).
     Returns the recomputed events, so the next turn's offers come from the notes, not from the record."""
-    if "feed" in rec:
-        if "referee_feed" not in manifest:
-            raise ReplayMismatch(f"turn {rec['turn']}: a feed in a game without one")
-        try:
-            feed_mod.check_stored(rec["feed"], world, list(manifest["seats"]))
-        except ValueError as e:
-            raise ReplayMismatch(f"turn {rec['turn']}: feed: {e}")
     per_seat, events = actions_from_reveals(rec, points_all, rules, offers)
     recorded = [e for e in rec["events"] if e["event"] in NOTE_EVENTS]
     if recorded != events:      # catches the produce and replay paths disagreeing (Dredd Q2)
@@ -640,15 +359,7 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
         pending.append(e)
         return e
 
-    seeds_list, outcomes, landed = [], {}, []
-    if rules.get("letters"):          # game 9: every letter, its true writer and the name it shows (read by VERIFY)
-        for m in message_log(rec, world.countries, rules["settings"]["message_limit_total"], rules["letters"]):
-            new_entry(kind="letter", parameter=f"LETTER.{m['id']}", change=0, cause_type="letter", caused_by=None,
-                      actor=m["writer"], roll=None, land_turn=None, to=m["to"], shown_as=m["shown"],
-                      letter_kind=m["kind"], sha256=sha256_hex(m["text"].encode("utf-8")))
-    if rec.get("feed") is not None:   # the feed, text included, is in the ledger before any move (Dredd C3)
-        new_entry(kind="feed", parameter="FEED", change=0, cause_type="feed", caused_by=None, actor="REFEREE",
-                  roll=None, land_turn=None, sha256=hash_record(rec["feed"]))
+    seeds_list, outcomes = [], {}
     for r in sorted(rec["rulings"], key=lambda r: (r["seat"], r["slot"])):
         if not r["possible"]:
             outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": "impossible",
@@ -665,29 +376,14 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
             if rolls_out is not None:
                 rolls_out.append({"turn": turn, "seat": r["seat"], "action": r["action"],
                                   "target": r["target"], **detail})
-        out = {"action": r["action"], "outcome": label}
-        outcomes.setdefault(r["seat"], []).append(out)
-        landed.append((r, label))
+        outcomes.setdefault(r["seat"], []).append({"action": r["action"], "outcome": label})
         for e in r["entries"]:
-            ch = e["change"] if e.get("always") else scaled(e["change"], label)
+            ch = scaled(e["change"], label)
             if ch == 0:
-                continue
-            extra = {"shown_as": e["shown_as"]} if e.get("shown_as") else {}   # a framing; the actor stays true
-            if e.get("land_in"):            # a later hook (secret deal): scheduled now, lands as a delayed change
-                sched = new_entry(kind="scheduled", parameter=e["parameter"], change=ch, cause_type="move",
-                                  caused_by=None, actor=r["seat"], roll=detail, land_turn=turn + e["land_in"])
-                queue.append({"land_turn": turn + e["land_in"], "scheduled": sched["entry"],
-                              "parameter": e["parameter"], "change": ch, "actor": r["seat"], "depth": 0})
                 continue
             seeds_list.append((new_entry(kind="change", parameter=e["parameter"], change=ch, cause_type="move",
                                          caused_by=None, actor=r["seat"],
-                                         roll=detail, land_turn=None, **extra), 0))
-        spec = rules["menu"].get(r["action"], {})
-        if spec.get("post_roll"):
-            cond = rules.get("regent_rules", {}).get("condition", "open")
-            out.update(post_roll(dict(r, post_roll=spec["post_roll"]), label, world, ledger, new_entry, cond))
-    if rec.get("feed"):
-        seeds_list += feed_mod.apply(rec["feed"], snap, new_entry)
+                                         roll=detail, land_turn=None), 0))
     due = sorted((q for q in queue if q["land_turn"] == turn), key=lambda q: q["scheduled"])
     for q in due:
         queue.remove(q)
@@ -695,16 +391,6 @@ def apply_turn(world, ledger, queue, rec, rules, seeds, graph, rolls_out=None):
                                      cause_type="delayed", caused_by=q["scheduled"], actor=q["actor"],
                                      roll=None, land_turn=None), q["depth"]))
     propagate(seeds_list, snap, world, graph, turn, new_entry, queue, rules["settings"])
-    if rules.get("conflict"):
-        conflict_mod.step(landed, snap, world, new_entry, turn)
-    if "takeover" in (rules.get("regent_rules") or {}).get("abilities", []):
-        takeover_step(snap, world, new_entry)
-    if rules.get("lich"):
-        from .regent import lich_step
-        lich_step(snap, world, new_entry, turn, seeds.dice)
-    if rules.get("markets"):
-        markets_mod.step(landed, snap, world, new_entry, turn, seeds.dice, pending,
-                         rules["markets"] if isinstance(rules["markets"], dict) else None)
     for d in rules["drift"]:
         for c in world.countries:
             param = f"{c}.{d['id']}"
@@ -765,7 +451,7 @@ def run_game(game_dir, manifest, secret_hex, seat_factory=None, earth="earth", m
 
 
 def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel, deadline_s, referee=None):
-    rules = game_rules(manifest)
+    rules = load_rules()
     if rules["digest"] != manifest["rules_digest"]:
         raise ReplayMismatch("rules files differ from the ones this game was played with")
     secret = bytes.fromhex(secret_hex)
@@ -773,7 +459,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
         raise ReplayMismatch("organiser secret does not match its published commitment")
     check_manifest(manifest, secret)
     seeds = Seeds(bytes.fromhex(manifest["master_seed_hex"]), secret)
-    world = game_world(manifest)
+    world = build_world(manifest["world"])
     graph = Graph(rules["graph"])
     ledger, queue = Ledger(), []
     edir = Path(game_dir) / earth
@@ -782,7 +468,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
     existing = loads(chain_path.read_text()) if chain_path.exists() else []
     # the manifest is part of the chain: any edit to it changes every game head
     seats, game_head, last_turn = None, sha256_hex((GENESIS + hash_record(manifest)).encode("ascii")), {}
-    inbox, offers, prev_rec = {}, [], None
+    inbox, offers = {}, []
     for turn in range(1, manifest["turns"] + 1):
         points_all = {s: compute_points(world.values, s, rules["points"], regent=(s == REGENT))
                       for s in manifest["seats"]}
@@ -801,9 +487,7 @@ def _run_game(game_dir, manifest, secret_hex, seat_factory, earth, max_parallel,
             events = verify_rulings(rec, world, points_all, rules, manifest, offers)
             write_atomic(tpath, canonical(rec).decode("ascii") + "\n")
         last_turn = apply_turn(world, ledger, queue, rec, rules, seeds, graph)
-        inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"], manifest.get("letters"),
-                                 prev=prev_rec)
-        prev_rec = rec
+        inbox = deliver_messages(rec, world.countries, rules["settings"]["message_limit_total"])
         offers = offers_from(events)
         record_hash = hash_record(rec)
         game_head = sha256_hex((game_head + ledger.head + record_hash).encode("ascii"))

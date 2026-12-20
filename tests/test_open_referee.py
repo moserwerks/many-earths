@@ -195,68 +195,6 @@ class AnswerTests(unittest.TestCase):
         self.assertEqual(s.referee_warning(), "")
 
 
-class ChainTests(unittest.TestCase):
-    """Test branch (game 7 fixes): with referee_chain on, a chain of cause and effect sets the odds."""
-    def setUp(self):
-        self.s = session.Session(4, "X01", 2, M, S, referee="ai", referee_chain=True)
-        self.req = self.s._referee_request("ATTEMPT economic 2: build a port\n", {})["X01"]
-        self.world = self.s.game.world
-        self.chain = [{"link": "debt is high -> lenders are wary -> harder", "push": "down"},
-                      {"link": "a treaty with the builder -> trust -> easier", "push": "strong_up"}]
-
-    def errors(self, **ruling):
-        r = {"id": "X01.0", "possible": True, "desk": "resources", "dice": "1d100", "odds": 60,
-             "effects": [{"parameter": "X01.industry", "percent": 3}], "reason": "ok", "chain": self.chain}
-        r.update(ruling)
-        good, errs = open_referee.read_answer(json.dumps({"rulings": [r]}), self.req, self.world)
-        return good, errs
-
-    def test_off_by_default_and_on_in_the_manifest(self):
-        self.assertNotIn("referee_chain", session.Session(4, "X01", 2, M, S, referee="ai").manifest)
-        self.assertTrue(self.s.manifest["referee_chain"])
-        self.assertTrue(self.req["chain"])
-        self.assertIn("chain of cause and effect", open_referee.prompt_text(self.req))
-
-    def test_a_good_chain_sets_the_odds_and_is_kept(self):
-        good, errs = self.errors()
-        self.assertEqual(errs, [])
-        self.assertEqual(good["X01.0"]["chain"], self.chain)
-        self.assertEqual(open_referee.chain_odds(self.chain), 60)
-
-    def test_bad_chains_are_refused(self):
-        self.assertTrue(self.errors(odds=40)[1])                                  # not what the chain sets
-        self.assertTrue(self.errors(chain=None)[1])
-        self.assertTrue(self.errors(chain=self.chain[:1])[1])                     # at least two links
-        self.assertTrue(self.errors(chain=self.chain * 3)[1])                     # at most four
-        self.assertTrue(self.errors(chain=[{"link": "no arrow here", "push": "up"}] * 2, odds=70)[1])
-        self.assertTrue(self.errors(chain=[{"link": "debt at sixty -> wary", "push": "up"},
-                                           {"link": "debt 60 -> wary", "push": "up"}], odds=70)[1])   # digits
-        self.assertTrue(self.errors(chain=[{"link": "a -> b", "push": "sideways"}] * 2)[1])
-
-    def test_odds_stay_in_range(self):
-        self.assertEqual(open_referee.chain_odds([{"link": "", "push": "strong_up"}] * 4), 95)
-        self.assertEqual(open_referee.chain_odds([{"link": "", "push": "strong_down"}] * 4), 5)
-
-    def test_impossible_moves_need_no_chain(self):
-        good, errs = open_referee.read_answer(json.dumps({"rulings": [
-            {"id": "X01.0", "possible": False, "reason": "not this turn"}]}), self.req, self.world)
-        self.assertEqual(errs, [])
-
-    def test_a_game_with_the_chain_replays(self):
-        tmp = Path(tempfile.mkdtemp())
-        self.addCleanup(shutil.rmtree, tmp, ignore_errors=True)
-        m = engine.make_manifest("t", 3, 3, MASTER, SECRET, regent=False, referee_chain=True)
-        engine.write_manifest(tmp / "g", m)
-
-        def factory(manifest, rules):
-            master = bytes.fromhex(manifest["master_seed_hex"])
-            return lambda s: AttemptingSeat(s, master, rules["menu"])
-        engine.run_game(tmp / "g", m, SECRET, factory, "earth", referee=open_referee.ScriptedReferee())
-        rec = json.loads((tmp / "g" / "earth" / "turn_002.json").read_text())
-        self.assertTrue(all(r.get("chain") for r in rec["rulings"] if r["action"] == "attempt" and r["possible"]))
-        engine.run_game(tmp / "g", m, SECRET, None, "earth")              # replay from the record, no model
-
-
 class BothEarthsTests(unittest.TestCase):
     def test_same_percent_on_each_earth(self):
         s = session.Session(4, "X01", 2, M, S, referee="scripted")

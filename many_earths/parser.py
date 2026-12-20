@@ -41,7 +41,7 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
             seen[("attempt", "open")] = occ + 1
             actions.append({"slot": len(actions), "action": "attempt", "params": a, "target": "open", "occ": occ})
             continue
-        if head in ("TURN", "MESSAGE", "PAPER", "VOTE:"):   # read by parse_messages and parse_vote, with their own limits
+        if head in ("TURN", "MESSAGE"):     # MESSAGE lines are read by parse_messages, which has its own length limit
             continue
         if len(s) > 200:
             rejects.append({"line": n, "reason": "line too long"})
@@ -54,7 +54,7 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
             rejects.append({"line": n, "reason": "unknown action"})
             continue
         spec = menu[name]
-        if not spec.get("any_seat") and bool(spec.get("regent_only")) != seat_is_regent:
+        if bool(spec.get("regent_only")) != seat_is_regent:
             rejects.append({"line": n, "reason": "action not available to this seat"})
             continue
         params, bad = {}, False
@@ -67,15 +67,11 @@ def parse_note(text: str, menu: dict, settings: dict, seat_is_regent: bool = Fal
         if bad or set(params) != set(spec["params"]):
             rejects.append({"line": n, "reason": "bad or missing parameters"})
             continue
-        if spec.get("with_regent") and not seat_is_regent and params.get(spec["target_key"]) == "UNSIGNED":
-            params[spec["target_key"]] = "REGENT"   # the neutral name a Hidden offer is shown under (Dredd W2-1)
         target = params[spec["target_key"]]
         occ = seen.get((name, target), 0)
         seen[(name, target)] = occ + 1
-        act = {"slot": len(actions), "action": name, "params": params, "target": target, "occ": occ}
-        if spec.get("any_seat") and not seat_is_regent:
-            act["pool"] = spec["country_pool"]
-        actions.append(act)
+        actions.append({"slot": len(actions), "action": name, "params": params,
+                        "target": target, "occ": occ})
     return actions, rejects
 
 
@@ -102,61 +98,27 @@ def _attempt(line, seat_is_regent):
 
 MESSAGE_MAX_CHARS = 300
 MESSAGE_RE = re.compile(r"^MESSAGE\s+(X\d{2}):\s*(.+)$")
-UNSIGNED_RE = re.compile(r"^MESSAGE\s+UNSIGNED\s+(X\d{2}):\s*(.+)$")    # test branch (game 8): a letter sent unsigned
-FORGED_RE = re.compile(r"^MESSAGE\s+(X\d{2})\s+AS\s+(X\d{2}):\s*(.+)$")   # game 9: the Regent signs as a country
-WARDEN_RE = re.compile(r"^MESSAGE\s+(UNSIGNED\s+)?WARDEN:\s*(.+)$")         # game 9: a letter to the Warden
-PAPER_RE = re.compile(r"^PAPER\s+(X\d{2}):\s*(.+)$")                        # game 9: the paper seat's courier letters
-VOTE_RE = re.compile(r"^VOTE:\s*(X\d{2}|NONE)\s*$")                        # game 9: a summit vote
 
 
-def parse_messages(text: str, sender: str, countries, limit: int, allow_unsigned=False, forge=False, warden=False,
-                   paper=False):
+def parse_messages(text: str, sender: str, countries, limit: int):
     """MESSAGE lines: `MESSAGE X02: free text`. Returns (messages, rejects).
 
     Messages go to country seats only, at most `limit` per note, each at most MESSAGE_MAX_CHARS
     characters of printable text. They are part of the sealed note, so the note's commitment covers them.
-    Game 9 (the letters setting): forge lets this sender (the Regent) write `MESSAGE X02 AS X03: text`, shown
-    as from X03; warden allows `MESSAGE WARDEN: text` (or UNSIGNED WARDEN), which no seat receives; paper lets
-    this sender (the paper seat) write `PAPER X02: text`, a courier letter that cannot be forged.
     """
     msgs, rejects = [], []
     if not isinstance(text, str):
         return msgs, rejects
     for n, line in enumerate(text.replace("\r\n", "\n").replace("\r", "\n").split("\n"), start=1):
         s = line.strip()
-        extra = {}
-        if paper and s.startswith("PAPER"):
-            m = PAPER_RE.match(s)
-            if not m:
-                rejects.append({"line": n, "reason": "bad PAPER line (use: PAPER X02: your words)"})
-                continue
-            to, body, extra = m.group(1), m.group(2).strip(), {"paper": True}
-        elif not s.startswith("MESSAGE"):
+        if not s.startswith("MESSAGE"):
             continue
-        else:
-            m = MESSAGE_RE.match(s)
-            unsigned = False
-            if not m and allow_unsigned:
-                m, unsigned = UNSIGNED_RE.match(s), True
-            if not m and forge and FORGED_RE.match(s):
-                f = FORGED_RE.match(s)
-                if f.group(2) not in countries:
-                    rejects.append({"line": n, "reason": "no such country to sign as"})
-                    continue
-                m, unsigned, extra = f, False, {"as": f.group(2)}
-                to, body = f.group(1), f.group(3).strip()
-            elif not m and warden and WARDEN_RE.match(s):
-                w = WARDEN_RE.match(s)
-                to, body, unsigned = "WARDEN", w.group(2).strip(), bool(w.group(1))
-                m = w
-            elif m:
-                to, body = m.group(1), m.group(2).strip()
-            if not m:
-                rejects.append({"line": n, "reason": "bad MESSAGE line (use: MESSAGE X02: your words)"})
-                continue
-            if unsigned:
-                extra["unsigned"] = True
-        if to != "WARDEN" and (to not in countries or to == sender):
+        m = MESSAGE_RE.match(s)
+        if not m:
+            rejects.append({"line": n, "reason": "bad MESSAGE line (use: MESSAGE X02: your words)"})
+            continue
+        to, body = m.group(1), m.group(2).strip()
+        if to not in countries or to == sender:
             rejects.append({"line": n, "reason": "no such country to message"})
             continue
         if len(body) > MESSAGE_MAX_CHARS or not body.isprintable():
@@ -165,16 +127,5 @@ def parse_messages(text: str, sender: str, countries, limit: int, allow_unsigned
         if len(msgs) >= limit:
             rejects.append({"line": n, "reason": f"over the limit of {limit} messages a turn"})
             continue
-        msgs.append({"to": to, "text": body, **extra})
+        msgs.append({"to": to, "text": body})
     return msgs, rejects
-
-
-def parse_vote(text):
-    """The last `VOTE: X03` (or `VOTE: NONE`) line of a note, or None (game 9)."""
-    vote = None
-    if isinstance(text, str):
-        for line in text.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
-            m = VOTE_RE.match(line.strip())
-            if m:
-                vote = m.group(1)
-    return vote
