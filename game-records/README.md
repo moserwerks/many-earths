@@ -9,7 +9,7 @@ commentary, or an analysis of the data. Each folder has an `AGENT-PROMPT.md`: pa
 and pick a job (a new episode, an analysis, or your own idea). The record holds every move, message, roll and number on both Earths.
 How to make an episode, with the house rules: [show/](../show/README.md). The full producer's guide and paste-ready prompt: [show/SHOW-PROMPT.md](../show/SHOW-PROMPT.md).
 
-Each game ran on one version of the code. To check a game, clone this repository, check out that commit, and
+Games 1 to 4 ran on test version 1 or earlier. Games 5 to 9 ran on rules added after test version 1, which are part of the licensed Many Worlds version (see Licences in the main README); their records stay public here. Each game ran on one version of the code. To check a game, clone this repository, check out that commit, and
 replay the record there (each card says how). Newer code changes the player guide and the rules, so an old game
 only replays on its own commit.
 
