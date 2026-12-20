@@ -14,8 +14,8 @@ This is an AI experiment, and free to use. Designed by Todd Moser and written wi
 world, replays it and checks every hash, and resumes after a crash. The command line plays
 scripted seats only, so it calls no model, needs no key and costs nothing. The play page (below)
 can hand seats to AI models you bring (copy and paste, or your own API key) and use an AI referee
-for moves off the menu. Real-country data, markets, a conflict record, a rogue Regent with its own
-abilities and more are being tried on the `test` branch first (see "Branches" below).
+for moves off the menu. Real-country data, offers and world data are in test version 1 on the `test`
+branch (see "Branches" below).
 
 > **Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: [docs/SCALE.md](docs/SCALE.md).**
 
@@ -50,10 +50,11 @@ https://www.youtube.com/watch?v=gaKXsA2a4as. The show, the game files and more e
 
 - `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
   serves it at `/play/`.
-- `test` holds the experiments: new rules and options, the show (turning game files into episodes), and
-  add-on worlds on their own branches. Its rules are written up in `docs/TEST-RULES.md` on that branch,
-  and a copy of its play page is served from `main` at `/test/` (see `docs/test/ABOUT.md` for the commit it
-  runs). Games played on the test branch are not evaluation results.
+- `test` is test version 1 (`test-v1`, commit fed69ac, Dec 18 2026), frozen: the evaluation plus messages
+  between seats, the AI referee for open moves, real-country stats under made-up names, offers and the world
+  data column. A copy of its play page is served from `main` at `/test/` (see `docs/test/ABOUT.md`). Only
+  factual fixes land there now. Its `game-records/` folder holds games 1 to 9; each game card names the
+  commit the game ran on. Games played on the test branch are not evaluation results.
 
 ## What is here
 
@@ -68,7 +69,6 @@ https://www.youtube.com/watch?v=gaKXsA2a4as. The show, the game files and more e
 | `many_earths/referee.py` | Menu moves: odds and effects from the rules table |
 | `many_earths/open_referee.py` | Open moves (`ATTEMPT` lines): an AI referee proposes odds and effects, code checks them, seals the answer before the roll, and writes the numbers. Blind to which model plays which seat |
 | `tests/` | Golden hashes, replay equals run, tamper checks, hostile notes, 193 seats |
-| Test branch only | `conflict.py`, `markets.py`, `regent.py`, `feed.py`, `news.py`, `diary.py`, `measures.py` and their rules files: see `docs/TEST-RULES.md` on the `test` branch |
 
 ## Ideas that matter
 
