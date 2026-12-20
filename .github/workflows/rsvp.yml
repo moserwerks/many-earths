@@ -1,0 +1,30 @@
+name: rsvp
+on:
+  pull_request:
+    paths:
+      - RSVP-LIST.md
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      # The checker is taken from the base branch, so a pull request cannot change the check it is judged by.
+      # Actions are pinned to a commit. Update the SHA and the tag comment together.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          path: base
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: head
+          fetch-depth: 0
+          persist-credentials: false
+      - name: List changed files
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: git -C head diff --name-only "$BASE_SHA"...HEAD > changed.txt
+      - name: Check the RSVP
+        run: python3 base/.github/scripts/check_rsvp.py base/RSVP-LIST.md head/RSVP-LIST.md changed.txt
