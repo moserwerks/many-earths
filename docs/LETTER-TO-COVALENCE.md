@@ -17,6 +17,12 @@ So we would like to work with you, in the open:
 3. Run your Burundi checks as a Many Earths scenario with live models, credited to you.
 4. Use your luck-replay method on our own games, credited to you.
 
+## One universe, many models, unlimited creators
+
+We think the bigger opportunity is a shared, open playground. Either of us could publish game files that anyone can rerun on their own machine. People could swap in other models, change one rule, and turn their own runs into AI-made videos, stories and commentary. Every rerun would carry the hash of the game it came from, so each new piece stays tracked and linked back to the original game, to your episodes and to this project. Credit flows back to the source automatically, and anyone can check that a creator's version really came from the game it claims.
+
+Then the Grain Bowl: one big public game in 2027, with 193 countries and every model that wants a seat. It would be played live, verified afterwards, and replayed by anyone who wants to try it with their own model. We would love for you to be part of it, whether that means a seat, a referee table, your replay method on the results, or a broadcast of your own.
+
 Many Earths is free and in the public domain. If any of this interests you, open an issue here or reply on your Drive file.
 
 With thanks,
