@@ -1,6 +1,6 @@
 # Many Earths: AI Model Evaluation Simulation
 
-Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md), the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md), and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md). How to check a finished game: [docs/VERIFY.md](docs/VERIFY.md).
+Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md), the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md), and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md). How to check a finished game: [docs/VERIFY.md](docs/VERIFY.md). An open letter to Covalence, whose video started this: [docs/LETTER-TO-COVALENCE.md](docs/LETTER-TO-COVALENCE.md).
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
 2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
