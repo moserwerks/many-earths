@@ -160,7 +160,7 @@ M5 is the first real milestone: a deterministic game that replays to the same ha
 - Since M5 (December 17 to 19, 2026): the play page seats AI models you bring (copy and paste, or an API key
   typed into the page) and has an AI referee for open moves, reviewed and passed by Dredd. Real-country data and
   offers are in test version 1 on the `test` branch. Later work (end-of-game measures, a conflict record,
-  markets and a rogue Regent with abilities) is part of the licensed Many Worlds version (see Licences in
+  markets and a rogue Regent with abilities) is part of the licensed version of Many Earths (see Licences in
   the README). Nine test games were played; they are tuning runs, not results.
 - Dredd passed M0 to M5 as a toy engine. His three fixes are now in: each seat has its own deadline, replay rechecks the manifest and the manifest starts the hash chain, and a model referee cannot change a ruling’s target, occurrence, desk, automatic flag or dice. Still open: seat rotation across models, a setup that is independently fixed before play (the master seed is typed in for now), and applying all changes to a parameter before clamping.
 
