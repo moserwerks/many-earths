@@ -9,7 +9,7 @@
 > - `test` (this branch): test version 1, frozen.
 > - [game-records/](game-records/README.md): games 1 to 9. Each game ran on its own commit and replays
 >   only there (each card names it). Games 5 to 9 used rules added after test-v1: those rules are part of
->   the licensed Many Worlds version (see Licences). The records stay public and replay at their own commit.
+>   the licensed version of Many Earths (see Licences). The records stay public and replay at their own commit.
 
 Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md) the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md) and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md)
 
@@ -92,4 +92,4 @@ How to take part, with the house rules: [show/](show/README.md).
 
 Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
 
-**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as **Many Worlds**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
+**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as the licensed version of **Many Earths**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
