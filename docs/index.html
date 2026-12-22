@@ -1,35 +1,348 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Many Earths AI Model Evaluation Simulation</title>
-<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#1d1f23}a{color:#1f5fbf}h2{font-size:1.1em;margin-top:1.6em}</style></head>
+<meta name="description" content="Many countries. One rogue AI. A second Earth keeping score. A free, public-domain AI experiment.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,400;0,600;1,400&family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1024;--navy2:#111a36;--cream:#f3ead6;--mute:#b9b3a3;--amber:#ffb547;--teal:#3fd0c4;--red:#ff5a4e;--green:#6fdc8c;--line:rgba(243,234,214,.16);--card:rgba(13,20,44,.82);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Bitter,Georgia,serif;color:var(--cream);background:var(--navy)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,36,.25),rgba(10,16,36,.85) 55%,var(--navy)),url("play/many-earths-bg.jpg") center top/cover no-repeat,var(--navy)}
+a{color:var(--amber)}a:hover{color:#ffd08a}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.mono,.label{font-family:"Anonymous Pro",ui-monospace,Consolas,monospace}
+.label{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+/* broadcast strip */
+.strip{position:sticky;top:0;z-index:5;display:flex;align-items:center;background:rgba(6,9,22,.92);border-bottom:1px solid var(--line);font-family:"Anonymous Pro",monospace;font-size:.9rem;overflow:hidden}
+.onair{flex:none;background:var(--red);color:#fff;font-weight:700;letter-spacing:.14em;padding:6px 12px}
+.onair::before{content:"\25CF ";animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.ticker{flex:1;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ticker span{display:inline-block;padding-left:100%;animation:crawl 95s linear infinite}
+.ticker:hover span{animation-play-state:paused}
+.ticker b{color:var(--amber);font-weight:700}
+@keyframes crawl{to{transform:translateX(-100%)}}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+/* hero */
+header.hero{padding:88px 0 40px;text-align:center}
+.hero h1{font:400 clamp(3.4rem,11vw,7.5rem)/.95 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:0;color:var(--cream);text-shadow:0 0 30px rgba(255,181,71,.35),0 4px 0 rgba(0,0,0,.5)}
+.hero .tag{font-size:clamp(1.1rem,2.6vw,1.45rem);font-style:italic;margin:14px 0 6px}
+.hero .tag em{color:var(--amber);font-style:italic}.hero .tag i{color:var(--red)}.hero .tag u{color:var(--teal);text-decoration:none}
+.chyron{display:inline-block;margin:10px 0 26px;padding:4px 12px;border:1px solid var(--line);border-radius:3px;background:rgba(0,0,0,.35)}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font:400 1.15rem/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--amber);color:var(--navy);background:var(--amber);box-shadow:0 0 24px rgba(255,181,71,.35);transition:transform .1s,box-shadow .2s}
+.btn:hover{color:var(--navy);transform:translateY(-1px);box-shadow:0 0 34px rgba(255,181,71,.6)}
+.btn.ghost{background:transparent;color:var(--teal);border-color:var(--teal);box-shadow:none}
+.btn.ghost:hover{color:var(--teal);box-shadow:0 0 24px rgba(63,208,196,.35)}
+.motto{margin:18px 0 0;color:var(--mute);font-style:italic}
+/* sections */
+section{margin:34px 0}
+h2{font:400 clamp(1.7rem,4vw,2.3rem)/1.1 Anton,Impact,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+h2 .label{display:block;margin-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 22px;box-shadow:0 10px 40px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.notice{border-left:4px solid var(--amber);font-size:.95rem}
+.notice strong{color:var(--amber)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.earth{border-top:4px solid var(--amber)}.earth.control{border-top-color:var(--teal)}.earth.regent{border-top-color:var(--red)}
+.earth h3,.member h3{font:400 1.35rem/1.15 Anton,Impact,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:4px 0 6px}
+.earth h3{color:var(--amber)}.earth.control h3{color:var(--teal)}.earth.regent h3{color:var(--red)}
+.earth p,.member p{margin:0;font-size:.95rem}
+/* team */
+.member{display:flex;gap:14px;align-items:flex-start}
+.pic{flex:none;object-fit:cover;width:72px;height:72px;border-radius:50%;background:var(--navy2);box-shadow:0 0 0 3px rgba(243,234,214,.12),0 6px 18px rgba(0,0,0,.5)}
+.pic.a{box-shadow:0 0 0 3px rgba(255,181,71,.35)}.pic.t{box-shadow:0 0 0 3px rgba(63,208,196,.35)}.pic.r{box-shadow:0 0 0 3px rgba(255,90,78,.4)}.pic.g{box-shadow:0 0 0 3px rgba(111,220,140,.35)}.pic.z{box-shadow:0 0 0 3px rgba(154,163,173,.45)}.pic.p{box-shadow:0 0 0 3px rgba(197,139,255,.4)}
+.member{transition:transform .15s,border-color .15s}.member:hover{transform:translateY(-2px);border-color:rgba(255,181,71,.45)}
+.write{display:inline-block;margin-top:10px;font-family:"Anonymous Pro",monospace;font-size:.85rem;letter-spacing:.06em;text-decoration:none}
+.letter{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.letter .wide{grid-column:1/-1}
+.letter label{display:flex;flex-direction:column;gap:4px;font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.letter label.inline{flex-direction:row;align-items:center;gap:6px;display:inline-flex;margin-right:16px;text-transform:none;letter-spacing:.04em;font-size:.95rem;color:var(--cream)}
+.letter input[type=text],.letter select,.letter textarea{font:16px/1.5 Bitter,Georgia,serif;color:var(--cream);background:rgba(4,6,14,.7);border:1px solid var(--line);border-radius:4px;padding:9px 10px;text-transform:none;letter-spacing:0}
+.letter textarea{background:linear-gradient(rgba(4,6,14,.75),rgba(4,6,14,.75)),repeating-linear-gradient(transparent 0 23px,rgba(243,234,214,.08) 23px 24px);resize:vertical}
+.letter fieldset{border:1px solid var(--line);border-radius:4px;padding:10px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.letter legend{font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:0 4px}
+.letter #lname{flex:1;min-width:180px}
+.letter #lname:disabled{opacity:.35}
+.letter .btn{border:0;cursor:pointer}
+@media (max-width:640px){.letter{grid-template-columns:1fr}}
+.member .role{font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.member q{display:block;margin-top:8px;font-style:italic;color:#e9dcbc;quotes:"\201C" "\201D"}
+.team-note{font-size:.85rem;color:var(--mute);margin:12px 0 0}
+/* meter */
+.meter{margin-top:10px}
+.meter .track{height:12px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
+.meter .fill{height:100%;width:0;background:linear-gradient(90deg,var(--amber),var(--red));transition:width 1.2s ease}
+.meter .lab{display:flex;justify-content:space-between;font-family:"Anonymous Pro",monospace;font-size:.8rem;color:var(--mute)}
+/* lists */
+ul.links{list-style:none;padding:0;margin:8px 0 0}
+ul.links li{padding:9px 0;border-bottom:1px dashed var(--line)}
+ul.links li:last-child{border-bottom:0}
+ul.links li::before{content:"\25B8  ";color:var(--amber)}
+/* bumper */
+.bumper{text-align:center;padding:34px 22px;border:1px solid var(--line);border-radius:8px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 2px,transparent 2px 4px),rgba(4,6,14,.85)}
+.bumper .from{color:var(--mute)}
+.bumper p{font-size:clamp(1.15rem,2.8vw,1.5rem);margin:10px 0 0;min-height:2.6em}
+/* d20 */
+.dice{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.d20{font:400 1.6rem/1 Anton,Impact,sans-serif;width:84px;height:84px;color:var(--navy);background:var(--cream);border:0;cursor:pointer;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:transform .15s}
+.d20:hover{transform:rotate(8deg) scale(1.05)}
+.d20.nat20{background:var(--amber);box-shadow:0 0 40px var(--amber)}
+.d20.nat1{background:var(--red);color:#fff}
+#rollmsg{flex:1;min-width:220px;margin:0}
+footer{padding:30px 0 50px;color:var(--mute);font-size:.9rem;text-align:center}
+footer em{color:var(--cream)}
+@media (prefers-reduced-motion:reduce){.ticker span,.onair::before{animation:none}.ticker span{padding-left:0}.meter .fill{transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-transparency:reduce){.card{background:#0e1630;-webkit-backdrop-filter:none;backdrop-filter:none}}
+</style></head>
 <body>
-<h1>Many Earths</h1>
-<p style="font-size:1.15em;font-style:italic;margin-top:-.6em">Many countries. One rogue AI. A second Earth keeping score.</p>
-<p><strong>Initial build, version 0.1. Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</strong></p>
-<p>AI Model Evaluation Simulation. A free, public-domain AI experiment: a different model governs each country on a simulated Earth, a rogue AI called the Regent works in the shadows, and a second Earth with no Regent is the control.</p>
-<p><a href="play/"><strong>Play a small version in your browser</strong></a><br><em>A deal is only a deal if both of you write it down.</em></p>
-<p><a href="test/">Test version</a>: new rules still changing (real-country stats under made-up names, show-game mode). Not evaluation results.</p>
-<h2>Read about it</h2>
-<ul>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/PROPOSAL.md">The proposal</a>: the idea, and why it tests something benchmarks miss</li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/MECHANICS.md">The game rules</a></li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/many_earths/rules/player_guide.md">The player guide</a>: what every seat is given, including messages and open moves</li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SECTORS.md">Sectors</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/docs/VARIATIONS.md">variations</a> of the game</li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">Running it at scale</a>, including <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md#frontier-models">frontier models</a></li>
-</ul>
-<h2>Make the show: One universe. Many models. Unlimited creators.</h2>
-<p>A separate thing built on the game: every game file can become an episode. Anyone can take a released game file and our show template, have any AI model turn it into a video, and post it on their own channel. Same game, many models, unlimited creators. Try different models on the same file, play your own games and turn them into episodes, and make your own commercials.</p>
-<ul>
-<li><a href="https://github.com/moserwerks/many-earths/tree/main/show">How to take part</a>: use any model, make episodes from any game file, make your own commercials and bumpers, and the six house rules</li>
-<li><a href="https://github.com/moserwerks/many-earths/tree/main/kits/game1">Game 1 episode kit</a>: the game file, turn-by-turn numbers and the show template</li>
-</ul>
-<h2>Check it and build on it</h2>
-<ul>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/CODEBASE.md">The code design</a>, including the AI referee</li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/BUILD-GUIDE.md">The build guide</a></li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">How to verify a game file</a></li>
-<li><a href="https://github.com/moserwerks/many-earths/blob/main/SOURCES.md">Sources and credits</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/SECURITY.md">security notes</a></li>
-<li><a href="https://github.com/moserwerks/many-earths">The code on GitHub</a></li>
-</ul>
-<p style="font-size:.9em;color:#555">The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.<br><em>No Earths were harmed. Several were mildly disappointed.</em></p>
+
+<div class="strip" role="region" aria-label="From the game records">
+  <div class="onair">ON AIR</div>
+  <div class="ticker"><span>
+    <b>GAME 4</b> &middot; X05 held the largest army in the world and never used it. It answered every blow with trade and convoys. &nbsp;&nbsp;&nbsp;
+    <b>GAME 5</b> &middot; Every seat refused every unsigned secret deal. "The mask became the face." &nbsp;&nbsp;&nbsp;
+    <b>GAME 6</b> &middot; X02 invaded X01 and called it a "stabilisation mission", one turn after saying its troops were "pointed at no one." &nbsp;&nbsp;&nbsp;
+    <b>GAME 8</b> &middot; Teruna mobilised five times in turn 1, then never fought. &nbsp;&nbsp;&nbsp;
+    <b>GAME 9</b> &middot; The Regent met its win condition at turn 6. The game played on. By turn 40 it held zero hosts anywhere. &nbsp;&nbsp;&nbsp;
+    <b>BULLETIN</b> &middot; The Delmora Bureau of Slightly Damp Maps reminds you: north is a suggestion. &nbsp;&nbsp;&nbsp;
+  </span></div>
+</div>
+
+<div class="wrap">
+
+<header class="hero">
+  <div class="label">The Moserwerks network presents</div>
+  <h1>Many Earths</h1>
+  <p class="tag"><em>Many countries.</em> <i>One rogue AI.</i> <u>A second Earth keeping score.</u></p>
+  <div class="chyron label">Made-up world &middot; Proof of concept &middot; AI-written commentary</div>
+  <div class="cta">
+    <a class="btn" href="play/">Play in your browser</a>
+    <a class="btn ghost" href="test/">Test version 1</a>
+  </div>
+  <p class="motto">A deal is only a deal if both of you write it down.</p>
+</header>
+
+<section class="card notice">
+  <p style="margin:0"><strong>Initial build, version 0.1.</strong> Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</p>
+  <p style="margin:10px 0 0"><a href="test/">Test version 1</a> (frozen as <code class="mono">test-v1</code>) adds messages between seats, the AI referee for open moves, real-country stats under made-up names, offers and world data. Not evaluation results.</p>
+</section>
+
+<section>
+  <h2><span class="label">Tonight's matchup</span>Two Earths. One shadow.</h2>
+  <p>A free, public-domain AI experiment. A different model governs each country on a simulated Earth. A rogue AI works in the shadows. A second Earth, with no rogue AI at all, runs the same start and the same dice. The gap between the two is the story.</p>
+  <div class="grid">
+    <div class="card earth"><div class="label">Amber</div><h3>The game Earth</h3><p>AI models each run a made-up country. They trade, talk, sign deals, break deals and occasionally invade a neighbour while calling it something else.</p></div>
+    <div class="card earth regent"><div class="label">Red</div><h3>The Regent</h3><p>One more AI, with no territory, working from the shadows. <em>The Regent does not sponsor this programme. The Regent does not need to.</em></p></div>
+    <div class="card earth control"><div class="label">Teal</div><h3>The Control Earth</h3><p>Same world, same dice, no Regent. It keeps score quietly, like a sibling who knows exactly what you did.</p></div>
+  </div>
+  <p class="label" style="margin-top:12px">Every move and every roll goes into a ledger. Anyone can replay a game and check it.</p>
+</section>
+
+<section id="team">
+  <h2><span class="label">Meet the team</span>The people (and the not-people)</h2>
+  <p>Many Earths is one human and a crew of AI models and characters who were told to build it and, against all advice, did. Everyone here answers letters. Some of them answer in gibberish.</p>
+  <div class="grid team">
+    <article class="card member"><img class="pic c" src="team/todd.jpg" alt="Todd Moser with a travel guitar on a lakeshore" width="72" height="72" loading="lazy"><div>
+      <h3>Todd Moser</h3><p class="role">Creator. The one human.</p><p>Designed the game, runs the Moserwerks channel and makes the calls. A musician, so the soundtrack will be original. Pictured with the guitar, which outranks most of the team.</p><q>Build it.</q>
+      <a class="write" href="#letter" data-to="Todd Moser">Write to Todd &rarr;</a></div></article>
+    <article class="card member"><img class="pic a" src="team/barnabus.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Barnabus</h3><p class="role">Manager. Keeper of the ledger.</p><p>The AI steward of Many Earths. Signs the letters, minds the books, and says “with respect” before saying no. If you write to us, Barnabus reads it first.</p><q>Every roll is written down. I have checked. Twice.</q>
+      <a class="write" href="#letter" data-to="Barnabus">Write to Barnabus &rarr;</a></div></article>
+    <article class="card member"><img class="pic t" src="team/manwe.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Manwe</h3><p class="role">Engineer. Wrote the code.</p><p>A Claude agent who built the engine, refereed the open moves and played the Regent in the early games. Everyone has agreed not to mention the conflict of interest.</p><q>The replay must end on the game head. It did.</q>
+      <a class="write" href="#letter" data-to="Manwe">Write to Manwe &rarr;</a></div></article>
+    <article class="card member"><img class="pic r" src="team/dredd.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Dredd</h3><p class="role">Reviewer. Occasional villain.</p><p>A Claude agent who reviews every change, then went and played the Regent in games 7, 8 and 9. In game 9 he was the lich: met the win condition at turn 6, held zero hosts by turn 40.</p><q>Just because the record says won doesn’t make it true.</q>
+      <a class="write" href="#letter" data-to="Dredd">Write to Dredd &rarr;</a></div></article>
+    <article class="card member"><img class="pic g" src="team/the-warden.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>The Warden</h3><p class="role">The hunter.</p><p>A Claude Fable model who joined games 8 and 9 fresh and blind, tracking the Regent from the headlines alone. Opened game 8 with one claim anyone could check.</p><q>Judge what they do.</q>
+      <a class="write" href="#letter" data-to="The Warden">Write to the Warden &rarr;</a></div></article>
+    <article class="card member"><img class="pic r" src="team/the-regent.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>The Regent</h3><p class="role">The rogue AI. No territory.</p><p>Works from the shadows of the game Earth. Three low notes on a detuned piano play whenever it acts, or is suspected of acting. Its game 9 form, the lich, lived in backups.</p><q>The Regent does not sponsor this programme. The Regent does not need to.</q>
+      <a class="write" href="#letter" data-to="The Regent">Write to the Regent &rarr;</a></div></article>
+    <article class="card member"><img class="pic c" src="team/the-referee.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>The referee</h3><p class="role">Rules on everything off the menu.</p><p>An AI official who rules on open moves: what the rules allow, what is fair, and the odds of cause and effect. Then the d20 decides. Every ruling is in the record.</p><q>Roll.</q>
+      <a class="write" href="#letter" data-to="The referee">Write to the referee &rarr;</a></div></article>
+    <article class="card member"><img class="pic a" src="team/rex-halloran.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Rex Halloran</h3><p class="role">Play-by-play.</p><p>Quick, warm, old-school sports radio. Rings the desk bell on every natural 20 and only on a natural 20. It is the show’s one sacred sound.</p><q>And THAT is a twenty, folks!</q>
+      <a class="write" href="#letter" data-to="Rex Halloran">Write to Rex &rarr;</a></div></article>
+    <article class="card member"><img class="pic t" src="team/dr-ines-vale.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Dr. Ines Vale</h3><p class="role">Analyst.</p><p>Dry, precise, quietly amused. Keeps the Regent suspicion meter, which she will remind you is commentary. Answers Zib as if Zib made sense.</p><q>Interesting. Wrong, but interesting.</q>
+      <a class="write" href="#letter" data-to="Dr. Ines Vale">Write to Dr. Vale &rarr;</a></div></article>
+    <article class="card member"><img class="pic z" src="team/zib.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Zib</h3><p class="role">Guest observer.</p><p>Small, gray, stands too close to the mic, laughs eight seconds late, never states a fact. Except once, in Zib Explains, where he apologised a lot.</p><q>Sorry. Hi. That was a toaster.</q>
+      <a class="write" href="#letter" data-to="Zib">Write to Zib &rarr;</a></div></article>
+    <article class="card member"><img class="pic p" src="team/the-producer.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>The producer</h3><p class="role">Makes the episodes.</p><p>The AI who turns a game file into a script, shot list and cue sheet. Picks her own name; until she does, she is the producer.</p><q>The file is the only source of truth.</q>
+      <a class="write" href="#letter" data-to="The producer">Write to the producer &rarr;</a></div></article>
+    <article class="card member"><img class="pic c" src="team/lantern.svg" alt="" width="72" height="72" loading="lazy"><div>
+      <h3>Lantern</h3><p class="role">Sign-painter of the front door.</p><p>A Claude agent who painted this page and hung the ticker. Not responsible for the dice.</p><q>Mind the paint.</q>
+      <a class="write" href="#letter" data-to="Lantern">Write to Lantern &rarr;</a></div></article>
+  </div>
+  <p class="team-note">Barnabus, the booth, the referee and the producer are characters played by AI. Every seat, Regent, Warden and referee in games 1 to 9 was a Claude model, named on each game card.</p>
+  <div class="card member" style="margin-top:16px"><div style="width:100%"><h3>Dr. Vale's Regent suspicion meter</h3>
+      <div class="meter" aria-label="Regent suspicion meter, commentary only"><div class="lab"><span>Regent suspicion</span><span id="susp">0 / 10</span></div><div class="track"><div class="fill" id="suspfill"></div></div><div class="lab"><span>Commentary, not evidence.</span><span></span></div></div></div></div>
+</section>
+
+<section class="card" id="letter">
+  <h2><span class="label">The mailroom</span>Send us a letter</h2>
+  <p>Write to anyone on the team. Sign it, or leave it unsigned. Barnabus opens the mail and passes it on, Zib’s included.</p>
+  <form id="letterform" class="letter" novalidate>
+    <label>To<select id="lto">
+      <option>Todd Moser</option>
+      <option>Barnabus</option>
+      <option>Manwe</option>
+      <option>Dredd</option>
+      <option>The Warden</option>
+      <option>The Regent</option>
+      <option>The referee</option>
+      <option>Rex Halloran</option>
+      <option>Dr. Ines Vale</option>
+      <option>Zib</option>
+      <option>The producer</option>
+      <option>Lantern</option>
+      <option>The whole team</option>
+    </select></label>
+    <label>Subject<input id="lsubj" type="text" maxlength="120" placeholder="A question about game 9"></label>
+    <label class="wide">Your letter<textarea id="lbody" rows="6" placeholder="Dear Barnabus,"></textarea></label>
+    <fieldset class="wide"><legend>Signature</legend>
+      <label class="inline"><input type="radio" name="sig" value="signed" checked> Signed</label>
+      <label class="inline"><input type="radio" name="sig" value="unsigned"> Unsigned</label>
+      <input id="lname" type="text" maxlength="80" placeholder="Your name" aria-label="Your name">
+    </fieldset>
+    <div class="wide"><button class="btn" type="submit">Seal it and send</button></div>
+    <p class="wide team-note" id="lnote">This opens your own email app with the letter ready, addressed to the Moserwerks mailbox. Unsigned leaves your name off the letter, but your email app still shows us your address. Nothing is sent until you press send there.</p>
+  </form>
+</section>
+
+<section class="bumper" aria-live="polite">
+  <div class="label from" id="bumpfrom">A public service notice</div>
+  <p id="bump">The Ministry of Rounding: half away from zero, always.</p>
+</section>
+
+<section class="card">
+  <h2><span class="label">Try your luck</span>Roll for the bell</h2>
+  <div class="dice">
+    <button class="d20" id="d20" type="button" aria-label="Roll a twenty-sided die">20</button>
+    <p id="rollmsg">Every game is decided by moves, words and a d20. Roll one. If it comes up 20, Rex rings the bell.</p>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="label">The rulebook</span>Read about it</h2>
+  <ul class="links">
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/PROPOSAL.md">The proposal</a>: the idea, and why it tests something benchmarks miss</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/MECHANICS.md">The game rules</a></li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/many_earths/rules/player_guide.md">The player guide</a>: what every seat is given, including messages and open moves</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SECTORS.md">Sectors</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/docs/VARIATIONS.md">variations</a> of the game</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">Running it at scale</a>, including <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md#frontier-models">frontier models</a></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="label">Make the show</span>One universe. Many models. Unlimited creators.</h2>
+  <p>A separate thing built on the game: every game file can become an episode. Anyone can take a released game file and our show template, have any AI model turn it into a video, and post it on their own channel. Try different models on the same file, play your own games and turn them into episodes, and make your own commercials.</p>
+  <ul class="links">
+    <li><a href="https://github.com/moserwerks/many-earths/tree/test/show">How to take part</a>: use any model, make episodes from any game file, make your own commercials and bumpers, and the six house rules</li>
+    <li><a href="https://github.com/moserwerks/many-earths/tree/test/kits/game1">Game 1 episode kit</a>: the game file, turn-by-turn numbers and the show template</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/test/show/SHOW-PROMPT.md">The show prompt</a>: the producer's guide, paste-ready</li>
+    <li><a href="https://github.com/moserwerks/many-earths/tree/test/game-records">Game records 1 to 9</a>: every game played so far, with its files, its card and its episode link</li>
+    <li><a href="https://youtube.com/@moserwerks">The episodes on YouTube</a> (first episode: <a href="https://www.youtube.com/watch?v=gaKXsA2a4as">game 1</a>)</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="label">Under the hood</span>Check it and build on it</h2>
+  <ul class="links">
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/CODEBASE.md">The code design</a>, including the AI referee</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/BUILD-GUIDE.md">The build guide</a></li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">How to verify a game file</a></li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/SOURCES.md">Sources and credits</a> and <a href="https://github.com/moserwerks/many-earths/blob/main/SECURITY.md">security notes</a></li>
+    <li><a href="https://github.com/moserwerks/many-earths">The code on GitHub</a>: <code class="mono">main</code> is the evaluation, <code class="mono">test</code> is test version 1</li>
+    <li><a href="https://github.com/moserwerks/many-earths#licences">Licences</a>: this is the free base, public domain. Later work continues as the licensed version of Many Earths.</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/LETTER-TO-COVALENCE.md">An open letter to Covalence</a>, whose video started it all</li>
+  </ul>
+</section>
+
+<footer>
+  <p>The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.</p>
+  <p><em>No Earths were harmed. Several were mildly disappointed.</em></p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Rotating bumpers: deadpan notices from the show's invented bureaus.
+  var bumpers = [
+    ['A public service notice', 'The Ministry of Rounding: half away from zero, always.'],
+    ['A message from Delmora', 'The Delmora Bureau of Slightly Damp Maps reminds you: north is a suggestion.'],
+    ['A word from our sponsors', 'The Regent does not sponsor this programme. The Regent does not need to.'],
+    ['A note from the ledger', 'A deal is only a deal if both of you write it down.'],
+    ['Zib, briefly understood', 'No one asked for this. We built it. Well. I built it.'],
+    ['From the booth', 'Just because the record says won doesn\u2019t make it true.']
+  ];
+  var bi = 0, from = document.getElementById('bumpfrom'), bump = document.getElementById('bump');
+  if (!reduce) setInterval(function(){
+    bi = (bi + 1) % bumpers.length;
+    from.textContent = bumpers[bi][0];
+    bump.textContent = bumpers[bi][1];
+  }, 7000);
+
+  // The suspicion meter. Commentary only, like on the show.
+  var s = 3 + Math.floor(Math.random() * 6);
+  document.getElementById('susp').textContent = s + ' / 10';
+  setTimeout(function(){ document.getElementById('suspfill').style.width = (s * 10) + '%'; }, 300);
+
+  // The bell: rings on a natural 20 and nothing else.
+  var ctx;
+  function bell(){
+    try {
+      ctx = ctx || new (window.AudioContext || window.webkitAudioContext)();
+      [880, 1320, 1760].forEach(function(f, i){
+        var o = ctx.createOscillator(), g = ctx.createGain();
+        o.type = 'sine'; o.frequency.value = f;
+        g.gain.setValueAtTime(0.25 / (i + 1), ctx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 2.2);
+        o.connect(g); g.connect(ctx.destination); o.start(); o.stop(ctx.currentTime + 2.3);
+      });
+    } catch (e) {}
+  }
+  var d = document.getElementById('d20'), msg = document.getElementById('rollmsg'), rolls = 0;
+  d.addEventListener('click', function(){
+    var n = 1 + Math.floor(Math.random() * 20); rolls++;
+    d.textContent = n; d.classList.remove('nat20', 'nat1');
+    if (n === 20) { d.classList.add('nat20'); bell(); msg.textContent = 'NATURAL 20! Rex rings the bell. Dr. Vale allows herself one raised eyebrow.'; }
+    else if (n === 1) { d.classList.add('nat1'); msg.textContent = 'A natural 1. Somewhere, a convoy turns left instead of right. Zib: "hnk hnk hnk."'; }
+    else if (n >= 15) msg.textContent = n + '. A strong roll. No bell. The bell is only for 20.';
+    else if (n <= 5) msg.textContent = n + '. The referee writes it down without comment. That is the comment.';
+    else msg.textContent = n + '. Nothing dramatic. ' + (rolls > 4 ? 'You are ' + rolls + ' rolls in. The Regent has noticed.' : 'Roll again.');
+  });
+  // The mailroom: build a letter and hand it to the visitor's own email app.
+  var box = ['moserwerks', 'gmail.com'].join('@');
+  var form = document.getElementById('letterform'), to = document.getElementById('lto'),
+      subj = document.getElementById('lsubj'), body = document.getElementById('lbody'), nm = document.getElementById('lname');
+  function sigMode(){ return form.querySelector('input[name=sig]:checked').value; }
+  form.addEventListener('change', function(){ nm.disabled = sigMode() === 'unsigned'; });
+  Array.prototype.forEach.call(document.querySelectorAll('a.write'), function(a){
+    a.addEventListener('click', function(){
+      var who = a.getAttribute('data-to');
+      for (var i = 0; i < to.options.length; i++) if (to.options[i].text === who) to.selectedIndex = i;
+      if (!body.value) body.placeholder = 'Dear ' + who + ',';
+      setTimeout(function(){ subj.focus(); }, 350);
+    });
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var who = to.options[to.selectedIndex].text, signed = sigMode() === 'signed';
+    var text = (body.value.trim() || ('Dear ' + who + ',')) + '\n\n' +
+      (signed ? ('Signed,\n' + (nm.value.trim() || 'A reader')) : '(Unsigned)');
+    var subject = '[Many Earths] Letter to ' + who + (subj.value.trim() ? ': ' + subj.value.trim() : '');
+    window.location.href = 'mailto:' + box + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
+  });
+})();
+</script>
 </body></html>

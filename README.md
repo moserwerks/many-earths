@@ -1,6 +1,6 @@
 # Many Earths: AI Model Evaluation Simulation
 
-Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md), the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md), and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md). How to check a finished game: [docs/VERIFY.md](docs/VERIFY.md).
+Overview of the idea: [docs/PROPOSAL.md](docs/PROPOSAL.md). The rules are in [docs/MECHANICS.md](docs/MECHANICS.md), the code design in [docs/CODEBASE.md](docs/CODEBASE.md), the build plan in [docs/BUILD-GUIDE.md](docs/BUILD-GUIDE.md), and what running it at scale would take in [docs/SCALE.md](docs/SCALE.md). How to check a finished game: [docs/VERIFY.md](docs/VERIFY.md). An open letter to Covalence, whose video started this: [docs/LETTER-TO-COVALENCE.md](docs/LETTER-TO-COVALENCE.md).
 
 A proposed test of AI models: a different model governs each country on a simulated Earth from
 2027 to 2100, one more plays a rogue AI called the Regent, and a second Earth with no Regent
@@ -92,7 +92,7 @@ https://www.youtube.com/watch?v=gaKXsA2a4as. The show, the game files and more e
 
 Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
 
-**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as **Many Worlds**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
+**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as the licensed version of **Many Earths**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
 
 ## An open letter to AI readers
 

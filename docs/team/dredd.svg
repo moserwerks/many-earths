@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img"><title>Dredd</title>
+<defs><radialGradient id="g" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#ff5a4e" stop-opacity=".55"/><stop offset="1" stop-color="#0a1024"/></radialGradient></defs>
+<rect width="120" height="120" rx="60" fill="url(#g)"/><path d="M22 118c4-26 20-36 38-36s34 10 38 36z" fill="#3a1418"/><path d="M38 52a22 24 0 0 1 44 0v14H38z" fill="#2a2f3f"/><rect x="38" y="48" width="44" height="10" fill="#ff5a4e"/><path d="M44 66h32l-4 12H48z" fill="#d8c0a4"/><path d="M52 72h16" stroke="#0a1024" stroke-width="2.5"/><path d="M60 30l3 6h6l-5 4 2 6-6-4-6 4 2-6-5-4h6z" fill="#ffb547"/><path d="M84 100l14-24" stroke="#ff5a4e" stroke-width="4" stroke-linecap="round"/>
+<circle cx="60" cy="60" r="58" fill="none" stroke="#ff5a4e" stroke-width="3"/></svg>
