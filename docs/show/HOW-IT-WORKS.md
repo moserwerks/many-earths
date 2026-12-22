@@ -160,6 +160,12 @@ Each scene gives what to show, then the narration in quotes. Seconds are a guide
    "Many Earths is a fork of the Fix Earth simulation, by Covalence. Their video is linked below. One
    universe. Many models. Unlimited creators."
 
+18. Make your own. (14 s, always the last scene)
+   Show: MAKE YOUR OWN VIDEO. Then the address, large: GITHUB.COM/MOSERWERKS/MANY-EARTHS. Then: USE THE
+   FILES. ANY MODEL. SIGN YOURS IN THE CORNER. Your watermark glows once more.
+   "Make your own video. The game files, the scripts and the prompts are on GitHub, at github dot com, slash
+   moserwerks, slash many earths. Use the files. Any model can make one. Sign yours in the corner."
+
 MUST STAY TRUE
 - The example in scene 9 is from the record of game 6: the hurricane, Tessaly's request, and the referee's
   ruling of one twenty-sided die at 70 percent, needing a 7, and the roll of 16. Add nothing else about that
