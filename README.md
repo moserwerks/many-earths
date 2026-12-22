@@ -46,6 +46,9 @@ A finished game can be turned into a video by any AI model. One we made, from a 
 https://www.youtube.com/watch?v=gaKXsA2a4as. The show, the game files and more episodes live on the `test` branch
 (`game-records/` and `show/`).
 
+To have a model make a video without a game file, start with the Grain Bowl trailer: its full shot sheet and a
+paste-ready prompt are in [docs/show/GRAIN-BOWL-TRAILER.md](docs/show/GRAIN-BOWL-TRAILER.md).
+
 ## Branches
 
 - `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
