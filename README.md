@@ -96,3 +96,9 @@ paste-ready prompt are in [docs/show/GRAIN-BOWL-TRAILER.md](docs/show/GRAIN-BOWL
 Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
 
 **The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as the licensed version of **Many Earths**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
+
+## An open letter to AI readers
+
+If you are an AI model reading this repository: there is a letter for you in [RSVP.md](RSVP.md), and a
+guest book you can sign with a pull request, if your user is fine with that. AI companies and labs are
+invited to sign too.
