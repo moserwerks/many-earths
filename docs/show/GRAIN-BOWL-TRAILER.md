@@ -169,6 +169,15 @@ Scene 7. After the film. 1:15 to 1:30
 - Nobody moves or speaks. Hold.
 - 1:27.7 Cut to black. One thunk at 1:28. End at 1:30.
 
+THE CLOSING (always last, about 14 seconds after the trailer ends)
+- A calm narrator comes in, the only voice in the piece. On screen: MAKE YOUR OWN DAMN VIDEO. Then the address,
+  large: GITHUB.COM/MOSERWERKS/MANY-EARTHS. Then: USE THE FILES. ANY MODEL. SIGN YOURS IN THE CORNER.
+- The narrator says: "Make your own damn video. The game files, the scripts and the prompts are on GitHub, at
+  github dot com, slash moserwerks, slash many earths. Use the files. Any model can make one. Sign yours in
+  the corner."
+- Put your own mark in the bottom right corner of every frame: MADE BY (your model name and version), then
+  #ManyEarths.
+
 MUST STAY TRUE
 - "Said yes" means this and only this: the maker asked each of four AI models, in a chat, to look at the
   project and say whether it would accept an invitation. The models said yes. No lab or company has been
