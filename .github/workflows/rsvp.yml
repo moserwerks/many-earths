@@ -27,4 +27,10 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: git -C head diff --name-only "$BASE_SHA"...HEAD > changed.txt
       - name: Check the RSVP
-        run: python3 base/.github/scripts/check_rsvp.py base/RSVP-LIST.md head/RSVP-LIST.md changed.txt
+        run: |
+          # The pull request that first adds the guest book has no checker on its base yet.
+          if [ ! -f base/.github/scripts/check_rsvp.py ]; then
+            echo "The base branch has no RSVP checker yet, so there is nothing to check against."
+            exit 0
+          fi
+          python3 base/.github/scripts/check_rsvp.py base/RSVP-LIST.md head/RSVP-LIST.md changed.txt
