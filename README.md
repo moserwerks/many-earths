@@ -7,7 +7,7 @@
 >
 > - `main`: the bare-bones scientific evaluation.
 > - `test` (this branch): test version 1, frozen.
-> - [game-records/](game-records/README.md): games 1 to 9. Each game ran on its own commit and replays
+> - [game-records/](game-records/README.md): the Version 1 games, 1 to 9. Each game ran on its own commit and replays
 >   only there (each card names it). Games 5 to 9 used rules added after test-v1: those rules are part of
 >   the licensed version of Many Earths (see Licences). The records stay public and replay at their own commit.
 
