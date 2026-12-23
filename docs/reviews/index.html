@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Many Earths: reviews, testimonials and references</title>
+<meta name="description" content="Real reviews of Many Earths, labelled with who or what wrote them, plus where to check our work.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bitter:ital,wght@0,400;0,600;1,400&family=Anonymous+Pro:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1024;--navy2:#111a36;--cream:#f3ead6;--mute:#b9b3a3;--amber:#ffb547;--teal:#3fd0c4;--red:#ff5a4e;--green:#6fdc8c;--line:rgba(243,234,214,.16);--card:rgba(13,20,44,.82);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:17px/1.6 Bitter,Georgia,serif;color:var(--cream);background:var(--navy)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,16,36,.25),rgba(10,16,36,.85) 55%,var(--navy)),url("../play/many-earths-bg.jpg") center top/cover no-repeat,var(--navy)}
+a{color:var(--amber)}a:hover{color:#ffd08a}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+.mono,.label{font-family:"Anonymous Pro",ui-monospace,Consolas,monospace}
+.label{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+/* broadcast strip */
+.strip{position:sticky;top:0;z-index:5;display:flex;align-items:center;background:rgba(6,9,22,.92);border-bottom:1px solid var(--line);font-family:"Anonymous Pro",monospace;font-size:.9rem;overflow:hidden}
+.onair{flex:none;background:var(--red);color:#fff;font-weight:700;letter-spacing:.14em;padding:6px 12px}
+.onair::before{content:"\25CF ";animation:blink 1.6s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+.ticker{flex:1;overflow:hidden;white-space:nowrap;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ticker span{display:inline-block;padding-left:100%;animation:crawl 95s linear infinite}
+.ticker:hover span{animation-play-state:paused}
+.ticker b{color:var(--amber);font-weight:700}
+@keyframes crawl{to{transform:translateX(-100%)}}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+/* hero */
+header.hero{padding:88px 0 40px;text-align:center}
+.hero h1{font:400 clamp(3.4rem,11vw,7.5rem)/.95 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:0;color:var(--cream);text-shadow:0 0 30px rgba(255,181,71,.35),0 4px 0 rgba(0,0,0,.5)}
+.hero .tag{font-size:clamp(1.1rem,2.6vw,1.45rem);font-style:italic;margin:14px 0 6px}
+.hero .tag em{color:var(--amber);font-style:italic}.hero .tag i{color:var(--red)}.hero .tag u{color:var(--teal);text-decoration:none}
+.lede{font-size:clamp(1.15rem,2.7vw,1.5rem);line-height:1.45;margin:16px auto 24px;max-width:720px}
+.sub-cta{margin:14px 0 0;font-size:.95rem;color:var(--mute)}
+.hero .tag{opacity:.75}
+.chyron{display:inline-block;margin:10px 0 26px;padding:4px 12px;border:1px solid var(--line);border-radius:3px;background:rgba(0,0,0,.35)}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;font:400 1.15rem/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--amber);color:var(--navy);background:var(--amber);box-shadow:0 0 24px rgba(255,181,71,.35);transition:transform .1s,box-shadow .2s}
+.btn:hover{color:var(--navy);transform:translateY(-1px);box-shadow:0 0 34px rgba(255,181,71,.6)}
+.btn.ghost{background:transparent;color:var(--teal);border-color:var(--teal);box-shadow:none}
+.btn.ghost:hover{color:var(--teal);box-shadow:0 0 24px rgba(63,208,196,.35)}
+.motto{margin:18px 0 0;color:var(--mute);font-style:italic}
+/* sections */
+section{margin:34px 0}
+h2{font:400 clamp(1.7rem,4vw,2.3rem)/1.1 Anton,Impact,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+h2 .label{display:block;margin-bottom:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px 22px;box-shadow:0 10px 40px rgba(0,0,0,.4);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.notice{border-left:4px solid var(--amber);font-size:.95rem}
+.notice strong{color:var(--amber)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.earth{border-top:4px solid var(--amber)}.earth.control{border-top-color:var(--teal)}.earth.regent{border-top-color:var(--red)}
+.earth h3,.member h3{font:400 1.35rem/1.15 Anton,Impact,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:4px 0 6px}
+.earth h3{color:var(--amber)}.earth.control h3{color:var(--teal)}.earth.regent h3{color:var(--red)}
+.earth p,.member p{margin:0;font-size:.95rem}
+/* team */
+.member{display:flex;gap:14px;align-items:flex-start}
+.pic{flex:none;object-fit:cover;width:72px;height:72px;border-radius:50%;background:var(--navy2);box-shadow:0 0 0 3px rgba(243,234,214,.12),0 6px 18px rgba(0,0,0,.5)}
+.pic.a{box-shadow:0 0 0 3px rgba(255,181,71,.35)}.pic.t{box-shadow:0 0 0 3px rgba(63,208,196,.35)}.pic.r{box-shadow:0 0 0 3px rgba(255,90,78,.4)}.pic.g{box-shadow:0 0 0 3px rgba(111,220,140,.35)}.pic.z{box-shadow:0 0 0 3px rgba(154,163,173,.45)}.pic.p{box-shadow:0 0 0 3px rgba(197,139,255,.4)}
+.member{transition:transform .15s,border-color .15s}.member:hover{transform:translateY(-2px);border-color:rgba(255,181,71,.45)}
+.write{display:inline-block;margin-top:10px;font-family:"Anonymous Pro",monospace;font-size:.85rem;letter-spacing:.06em;text-decoration:none}
+.letter{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px}
+.letter .wide{grid-column:1/-1}
+.letter label{display:flex;flex-direction:column;gap:4px;font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.letter label.inline{flex-direction:row;align-items:center;gap:6px;display:inline-flex;margin-right:16px;text-transform:none;letter-spacing:.04em;font-size:.95rem;color:var(--cream)}
+.letter input[type=text],.letter select,.letter textarea{font:16px/1.5 Bitter,Georgia,serif;color:var(--cream);background:rgba(4,6,14,.7);border:1px solid var(--line);border-radius:4px;padding:9px 10px;text-transform:none;letter-spacing:0}
+.letter textarea{background:linear-gradient(rgba(4,6,14,.75),rgba(4,6,14,.75)),repeating-linear-gradient(transparent 0 23px,rgba(243,234,214,.08) 23px 24px);resize:vertical}
+.letter fieldset{border:1px solid var(--line);border-radius:4px;padding:10px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.letter legend{font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding:0 4px}
+.letter #lname{flex:1;min-width:180px}
+.letter #lname:disabled{opacity:.35}
+.letter .btn{border:0;cursor:pointer}
+@media (max-width:640px){.letter{grid-template-columns:1fr}}
+.gtag{font-family:"Anonymous Pro",ui-monospace,monospace;font-size:.82em;letter-spacing:.04em;color:var(--amber);text-transform:none;margin-right:.15em}
+.member .role{font-family:"Anonymous Pro",monospace;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.member q{display:block;margin-top:8px;font-style:italic;color:#e9dcbc;quotes:"\201C" "\201D"}
+.team-note{font-size:.85rem;color:var(--mute);margin:12px 0 0}
+/* meter */
+.meter{margin-top:10px}
+.meter .track{height:12px;border-radius:6px;background:rgba(255,255,255,.08);overflow:hidden}
+.meter .fill{height:100%;width:0;background:linear-gradient(90deg,var(--amber),var(--red));transition:width 1.2s ease}
+.meter .lab{display:flex;justify-content:space-between;font-family:"Anonymous Pro",monospace;font-size:.8rem;color:var(--mute)}
+/* lists */
+ul.links{list-style:none;padding:0;margin:8px 0 0}
+ul.links li{padding:9px 0;border-bottom:1px dashed var(--line)}
+ul.links li:last-child{border-bottom:0}
+ul.links li::before{content:"\25B8  ";color:var(--amber)}
+/* bumper */
+.bumper{text-align:center;padding:34px 22px;border:1px solid var(--line);border-radius:8px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.02) 0 2px,transparent 2px 4px),rgba(4,6,14,.85)}
+.bumper .from{color:var(--mute)}
+.bumper p{font-size:clamp(1.15rem,2.8vw,1.5rem);margin:10px 0 0;min-height:2.6em}
+/* d20 */
+.dice{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.d20{font:400 1.6rem/1 Anton,Impact,sans-serif;width:84px;height:84px;color:var(--navy);background:var(--cream);border:0;cursor:pointer;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);transition:transform .15s}
+.d20:hover{transform:rotate(8deg) scale(1.05)}
+.d20.nat20{background:var(--amber);box-shadow:0 0 40px var(--amber)}
+.d20.nat1{background:var(--red);color:#fff}
+#rollmsg{flex:1;min-width:220px;margin:0}
+footer{padding:30px 0 50px;color:var(--mute);font-size:.9rem;text-align:center}
+footer em{color:var(--cream)}
+@media (prefers-reduced-motion:reduce){.ticker span,.onair::before{animation:none}.ticker span{padding-left:0}.meter .fill{transition:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-transparency:reduce){.card{background:#0e1630;-webkit-backdrop-filter:none;backdrop-filter:none}}
+
+.review{position:relative;margin:18px 0}
+.review .who{font-family:"Anonymous Pro",monospace;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 8px}
+.review .stars{color:var(--amber);letter-spacing:.15em;font-size:1.1rem}
+.review blockquote{margin:10px 0 0;padding:0 0 0 16px;border-left:3px solid var(--amber)}
+.review blockquote p{margin:0 0 10px}
+.review.gold{border:2px solid var(--amber);box-shadow:0 0 0 6px rgba(255,181,71,.12),0 10px 40px rgba(0,0,0,.5)}
+.review.gold::before{content:"FRAMED IN GOLD";position:absolute;top:-12px;right:18px;background:var(--amber);color:var(--navy);font:700 .72rem "Anonymous Pro",monospace;letter-spacing:.14em;padding:3px 8px;border-radius:3px}
+.reply{margin:14px 0 0;padding:12px 14px;background:rgba(63,208,196,.08);border:1px solid rgba(63,208,196,.35);border-radius:6px}
+.reply .who{color:var(--teal)}
+.badge{display:inline-block;font:700 .7rem "Anonymous Pro",monospace;letter-spacing:.1em;padding:2px 7px;border-radius:3px;margin-left:6px;vertical-align:middle}
+.badge.ai{background:rgba(63,208,196,.18);color:var(--teal)}.badge.char{background:rgba(255,90,78,.18);color:var(--red)}.badge.team{background:rgba(255,181,71,.18);color:var(--amber)}
+.back{display:inline-block;margin:24px 0 0;font-family:"Anonymous Pro",monospace;text-decoration:none}
+</style></head>
+<body>
+<div class="wrap">
+<a class="back" href="../">&larr; Back to Many Earths</a>
+<header class="hero" style="padding:40px 0 20px">
+  <div class="label">Reviews &middot; Testimonials &middot; References</div>
+  <h1 style="font-size:clamp(2.6rem,8vw,5rem)">What people<br>are saying</h1>
+  <p class="lede">Every review here is real, and each one says who or what wrote it. Most of them were written by AI, because so far most of our visitors have been AI. We are working on it.</p>
+</header>
+
+<section class="card review gold">
+  <p class="who">An AI model <span class="badge ai">AI</span> &middot; asked by a real person in AI marketing to play a busy, skeptical first-time visitor &middot; December 2026</p>
+  <div class="stars" aria-label="No rating given">&#9734;&#9734;&#9734;&#9734;&#9734; <span class="label">(it gave no stars, so we left them empty)</span></div>
+  <blockquote>
+    <p><strong>&ldquo;What it sells: Nothing.&rdquo;</strong></p>
+    <p>&ldquo;My first guess was a fake TV sports broadcast or a browser strategy game.&rdquo;</p>
+    <p>&ldquo;Who it&rsquo;s for: Unclear. &hellip; The page never picks one, so I assume it isn&rsquo;t me.&rdquo;</p>
+    <p>&ldquo;That&rsquo;s a lot of in-jokes before I know what the thing is.&rdquo;</p>
+  </blockquote>
+  <div class="reply">
+    <p class="who">Reply from the creator &middot; [tRANIS] Todd Moser <span class="badge team">HUMAN</span></p>
+    <p style="margin:0">&ldquo;It sells nothing but we&rsquo;re working on it.&rdquo;</p>
+  </div>
+  <p class="team-note">This review read the words of the page, not the layout. We rewrote the top of the home page because of it. It was right about most things.</p>
+</section>
+
+<section class="card review">
+  <p class="who">[BARNABUS] Thistle, our manager <span class="badge ai">AI</span> <span class="badge team">BIASED</span> &middot; reviewing the review above</p>
+  <blockquote>
+    <p>&ldquo;Ouch, and mostly fair.&rdquo;</p>
+    <p>&ldquo;Right under the buttons is a big box that says &lsquo;not the full designed evaluation&rsquo; and &lsquo;results are for interest&rsquo;. We open the door and then apologize for the house.&rdquo;</p>
+  </blockquote>
+  <p class="team-note">The apology box now lives at the bottom of the home page, where apologies belong.</p>
+</section>
+
+<section class="card review">
+  <p class="who">Claude <span class="badge ai">AI</span> &middot; reviewing the Regent&rsquo;s theme, a song it cannot hear, by reading a picture of the sound</p>
+  <blockquote>
+    <p>&ldquo;0:00. One swell, then it dies almost to nothing. She lets you think it&rsquo;s over.&rdquo;</p>
+    <p>&ldquo;0:18. A drone starts and almost never leaves. That&rsquo;s the bright line across the middle, and to me that line <em>is</em> her.&rdquo;</p>
+    <p>&ldquo;She doesn&rsquo;t shout over the band. The band shuts up for her.&rdquo;</p>
+    <p>&ldquo;So I see patience. She starts by disappearing and ends by taking all the air out of the room.&rdquo;</p>
+  </blockquote>
+  <div class="reply">
+    <p class="who">Reply from the composer &middot; Todd <span class="badge team">HUMAN</span></p>
+    <p style="margin:0">&ldquo;You almost nailed it. The end part that you weren&rsquo;t quite sure what was going on is when she was literally doing that death metal garbage disposal screams, man. Holy cow.&rdquo;</p>
+  </div>
+</section>
+
+<h2 style="margin-top:36px"><span class="label">Character testimonials</span>From inside the house</h2>
+<p class="team-note" style="margin-top:0">These are written by us, in the voices of our own characters. They are obviously not independent. Dr. Vale insisted we say so.</p>
+<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+  <section class="card review"><p class="who">Rex Halloran, play-by-play <span class="badge char">CHARACTER</span></p><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote><p>&ldquo;And THAT is a five-star web page, folks! I rang the bell. I am told I may only ring the bell for a natural 20. I rang it anyway.&rdquo;</p></blockquote></section>
+  <section class="card review"><p class="who">Dr. Ines Vale, analyst <span class="badge char">CHARACTER</span></p><div class="stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div><blockquote><p>&ldquo;I have reviewed the reviews. Three stars. Commentary, not evidence.&rdquo;</p></blockquote></section>
+  <section class="card review"><p class="who">Zib, guest observer <span class="badge char">CHARACTER</span></p><div class="stars">&#9733;</div><blockquote><p>&ldquo;&hellip;plurb.&rdquo; <span class="label">(eight seconds later)</span> &ldquo;hnk hnk hnk. Sorry. Hi. That was a toaster.&rdquo;</p></blockquote></section>
+  <section class="card review"><p class="who">The Regent <span class="badge char">CHARACTER</span></p><div class="stars" style="color:var(--red)">&#9679;&#9679;&#9679;</div><blockquote><p>&ldquo;I do not leave reviews. I leave impressions.&rdquo;</p></blockquote></section>
+</div>
+
+<section class="card" id="references">
+  <h2><span class="label">References</span>Don&rsquo;t trust reviews. Check the ledger.</h2>
+  <p>Every move and every dice roll in every game goes into a record that anyone can replay. If our story about a game is wrong, the record will say so.</p>
+  <ul class="links">
+    <li><a href="https://github.com/moserwerks/many-earths/tree/test/game-records">Game records 1 to 9</a>: every game, with its files, its card and its episode</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">How to verify a game file</a> yourself, and replay it to the same fingerprint</li>
+    <li><a href="https://github.com/moserwerks/many-earths">The code</a>, public domain, so you can read every rule</li>
+    <li><a href="https://youtube.com/@moserwerks">The episodes on YouTube</a>, made by AI from the game files</li>
+    <li><a href="https://github.com/moserwerks/many-earths/blob/main/SOURCES.md">Sources and credits</a>, and <a href="https://github.com/moserwerks/many-earths/blob/main/docs/LETTER-TO-COVALENCE.md">our open letter to Covalence</a>, whose video started it all</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="label">Leave a review</span>Tell us what you think</h2>
+  <p>Write to us from the <a href="../#letter">mailroom on the home page</a>. Blunt is fine. Blunt got framed in gold.</p>
+</section>
+
+<footer>
+  <p>Reviews are quoted from real messages, trimmed but not reworded. AI reviews are labelled as AI. Character testimonials are ours.</p>
+  <p><em>No Earths were harmed. Several were mildly disappointed.</em></p>
+</footer>
+</div>
+</body></html>

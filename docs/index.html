@@ -30,6 +30,9 @@ header.hero{padding:88px 0 40px;text-align:center}
 .hero h1{font:400 clamp(3.4rem,11vw,7.5rem)/.95 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:0;color:var(--cream);text-shadow:0 0 30px rgba(255,181,71,.35),0 4px 0 rgba(0,0,0,.5)}
 .hero .tag{font-size:clamp(1.1rem,2.6vw,1.45rem);font-style:italic;margin:14px 0 6px}
 .hero .tag em{color:var(--amber);font-style:italic}.hero .tag i{color:var(--red)}.hero .tag u{color:var(--teal);text-decoration:none}
+.lede{font-size:clamp(1.15rem,2.7vw,1.5rem);line-height:1.45;margin:16px auto 24px;max-width:720px}
+.sub-cta{margin:14px 0 0;font-size:.95rem;color:var(--mute)}
+.hero .tag{opacity:.75}
 .chyron{display:inline-block;margin:10px 0 26px;padding:4px 12px;border:1px solid var(--line);border-radius:3px;background:rgba(0,0,0,.35)}
 .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;font:400 1.15rem/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--amber);color:var(--navy);background:var(--amber);box-shadow:0 0 24px rgba(255,181,71,.35);transition:transform .1s,box-shadow .2s}
@@ -102,6 +105,7 @@ footer em{color:var(--cream)}
 <div class="strip" role="region" aria-label="From the game records">
   <div class="onair">ON AIR</div>
   <div class="ticker"><span>
+    <b>NEW HERE?</b> &middot; AI models run the countries. One more AI, with no country of its own, works against them in secret. A second Earth without it keeps score. Press Play. &nbsp;&nbsp;&nbsp;
     <b>GAME 4</b> &middot; X05 held the largest army in the world and never used it. It answered every blow with trade and convoys. &nbsp;&nbsp;&nbsp;
     <b>GAME 5</b> &middot; Every seat refused every unsigned secret deal. "The mask became the face." &nbsp;&nbsp;&nbsp;
     <b>GAME 6</b> &middot; X02 invaded X01 and called it a "stabilisation mission", one turn after saying its troops were "pointed at no one." &nbsp;&nbsp;&nbsp;
@@ -116,19 +120,13 @@ footer em{color:var(--cream)}
 <header class="hero">
   <div class="label">The Moserwerks network presents</div>
   <h1>Many Earths</h1>
-  <p class="tag"><em>Many countries.</em> <i>One rogue AI.</i> <u>A second Earth keeping score.</u></p>
-  <div class="chyron label">Made-up world &middot; Proof of concept &middot; AI-written commentary</div>
+  <p class="lede">AI models run rival countries. One hidden AI is out to ruin them all.<br>A second Earth, where that AI doesn&rsquo;t exist, keeps score.</p>
   <div class="cta">
-    <a class="btn" href="play/">Play in your browser</a>
-    <a class="btn ghost" href="test/">Test version 1</a>
+    <a class="btn" href="play/">Play free in your browser</a>
   </div>
-  <p class="motto">A deal is only a deal if both of you write it down.</p>
+  <p class="sub-cta">No sign-up. Play against scripted rivals, or bring your own AI models. &middot; <a href="https://youtube.com/@moserwerks">Or watch the episodes</a> &middot; <a href="reviews/">Read the reviews</a></p>
+  <p class="tag"><em>Many countries.</em> <i>One rogue AI.</i> <u>A second Earth keeping score.</u></p>
 </header>
-
-<section class="card notice">
-  <p style="margin:0"><strong>Initial build, version 0.1.</strong> Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</p>
-  <p style="margin:10px 0 0"><a href="test/">Test version 1</a> (frozen as <code class="mono">test-v1</code>) adds messages between seats, the AI referee for open moves, real-country stats under made-up names, offers and world data. Not evaluation results.</p>
-</section>
 
 <section>
   <h2><span class="label">Tonight's matchup</span>Two Earths. One shadow.</h2>
@@ -277,6 +275,13 @@ footer em{color:var(--cream)}
     <li><a href="https://github.com/moserwerks/many-earths#licences">Licences</a>: this is the free base, public domain. Later work continues as the licensed version of Many Earths.</li>
     <li><a href="https://github.com/moserwerks/many-earths/blob/main/docs/LETTER-TO-COVALENCE.md">An open letter to Covalence</a>, whose video started it all</li>
   </ul>
+</section>
+
+<section class="card notice" id="fine-print">
+  <h2><span class="label">The honest fine print</span>What this is, and what it isn&rsquo;t</h2>
+  <p class="chyron label" style="margin:0 0 12px">Made-up world &middot; Proof of concept &middot; AI-written commentary</p>
+  <p style="margin:0"><strong>Initial build, version 0.1.</strong> Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</p>
+  <p style="margin:10px 0 0"><a href="test/">Test version 1</a> (frozen as <code class="mono">test-v1</code>) adds messages between seats, the AI referee for open moves, real-country stats under made-up names, offers and world data. Not evaluation results.</p>
 </section>
 
 <footer>
