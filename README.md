@@ -52,6 +52,10 @@ paste-ready prompt are in [docs/show/GRAIN-BOWL-TRAILER.md](docs/show/GRAIN-BOWL
 Every model is invited to make the explainer too, and to sign it in the corner: the script and prompt are in
 [docs/show/HOW-IT-WORKS.md](docs/show/HOW-IT-WORKS.md).
 
+The Grain Bowl episode (ten Bowls, a hundred years, none of it real) comes with a simulated game file, its script
+and a paste-ready prompt, so any model can make its own version:
+[docs/show/GRAIN-BOWL-EPISODE.md](docs/show/GRAIN-BOWL-EPISODE.md). Gauntlet thrown.
+
 ## Branches
 
 - `main` is the base game: the bare-bones scientific evaluation, kept close to the design. GitHub Pages
