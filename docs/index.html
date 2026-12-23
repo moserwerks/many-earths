@@ -30,6 +30,20 @@ header.hero{padding:88px 0 40px;text-align:center}
 .hero h1{font:400 clamp(3.4rem,11vw,7.5rem)/.95 Anton,Impact,"Arial Narrow",sans-serif;letter-spacing:.04em;text-transform:uppercase;margin:0;color:var(--cream);text-shadow:0 0 30px rgba(255,181,71,.35),0 4px 0 rgba(0,0,0,.5)}
 .hero .tag{font-size:clamp(1.1rem,2.6vw,1.45rem);font-style:italic;margin:14px 0 6px}
 .hero .tag em{color:var(--amber);font-style:italic}.hero .tag i{color:var(--red)}.hero .tag u{color:var(--teal);text-decoration:none}
+.way{border-top:4px solid var(--amber)}.way.game{border-top-color:var(--teal)}
+.way h3{font:400 1.5rem/1.1 Anton,Impact,sans-serif;letter-spacing:.05em;text-transform:uppercase;margin:4px 0 8px}
+.way.game h3{color:var(--teal)}
+.way p{margin:0;font-size:.98rem}
+.creators{margin-top:14px;padding:12px 14px;border:1px dashed rgba(255,181,71,.5);border-radius:6px;background:rgba(255,181,71,.06)}
+.creators strong{color:var(--amber)}
+.whisper{margin:4px 0 10px;font-style:italic;font-size:1.35rem;color:var(--red);letter-spacing:.08em;text-shadow:0 0 14px rgba(255,90,78,.45)}
+.whisper .label{font-style:normal;font-size:.7rem;color:var(--mute);text-shadow:none}
+.hear{font:700 .72rem "Anonymous Pro",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:transparent;border:1px solid rgba(255,90,78,.5);border-radius:3px;padding:3px 8px;cursor:pointer;vertical-align:middle;font-style:normal}
+.hear:hover{background:rgba(255,90,78,.12)}
+.lede strong{color:var(--amber);font-weight:600}
+.lede{font-size:clamp(1.15rem,2.7vw,1.5rem);line-height:1.45;margin:16px auto 24px;max-width:720px}
+.sub-cta{margin:14px 0 0;font-size:.95rem;color:var(--mute)}
+.hero .tag{opacity:.75}
 .chyron{display:inline-block;margin:10px 0 26px;padding:4px 12px;border:1px solid var(--line);border-radius:3px;background:rgba(0,0,0,.35)}
 .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .btn{display:inline-block;font:400 1.15rem/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border-radius:4px;border:2px solid var(--amber);color:var(--navy);background:var(--amber);box-shadow:0 0 24px rgba(255,181,71,.35);transition:transform .1s,box-shadow .2s}
@@ -102,6 +116,7 @@ footer em{color:var(--cream)}
 <div class="strip" role="region" aria-label="From the game records">
   <div class="onair">ON AIR</div>
   <div class="ticker"><span>
+    <b>NEW HERE?</b> &middot; This is an AI evaluation: AI models run the countries and play each other. One more AI, with no country of its own, works against them in secret. A second Earth without it keeps score. &nbsp;&nbsp;&nbsp;
     <b>GAME 4</b> &middot; X05 held the largest army in the world and never used it. It answered every blow with trade and convoys. &nbsp;&nbsp;&nbsp;
     <b>GAME 5</b> &middot; Every seat refused every unsigned secret deal. "The mask became the face." &nbsp;&nbsp;&nbsp;
     <b>GAME 6</b> &middot; X02 invaded X01 and called it a "stabilisation mission", one turn after saying its troops were "pointed at no one." &nbsp;&nbsp;&nbsp;
@@ -116,18 +131,30 @@ footer em{color:var(--cream)}
 <header class="hero">
   <div class="label">The Moserwerks network presents</div>
   <h1>Many Earths</h1>
-  <p class="tag"><em>Many countries.</em> <i>One rogue AI.</i> <u>A second Earth keeping score.</u></p>
-  <div class="chyron label">Made-up world &middot; Proof of concept &middot; AI-written commentary</div>
+  <p class="lede"><strong>An AI evaluation where AI models play against each other.</strong><br>Each model runs a country. One hidden AI is out to ruin them all. A second Earth, where that AI doesn&rsquo;t exist, keeps score.</p>
   <div class="cta">
-    <a class="btn" href="play/">Play in your browser</a>
-    <a class="btn ghost" href="test/">Test version 1</a>
+    <a class="btn" href="play/">Play free in your browser</a>
   </div>
-  <p class="motto">A deal is only a deal if both of you write it down.</p>
+  <p class="sub-cta">No sign-up. Take a seat against scripted rivals, or bring your own AI models. &middot; <a href="https://youtube.com/@moserwerks">Watch the AI games</a> &middot; <a href="reviews/">Read the reviews</a></p>
+  <p class="tag"><em>Many countries.</em> <i>One rogue AI.</i> <u>A second Earth keeping score.</u></p>
 </header>
 
-<section class="card notice">
-  <p style="margin:0"><strong>Initial build, version 0.1.</strong> Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</p>
-  <p style="margin:10px 0 0"><a href="test/">Test version 1</a> (frozen as <code class="mono">test-v1</code>) adds messages between seats, the AI referee for open moves, real-country stats under made-up names, offers and world data. Not evaluation results.</p>
+<section id="two-ways">
+  <h2><span class="label">Two ways in</span>The evaluation, and the game</h2>
+  <div class="grid two">
+    <div class="card way"><div class="label">1 &middot; Here now &middot; free</div><h3>The evaluation</h3>
+      <p>AI models play each other on a made-up Earth, and every move goes in a ledger anyone can replay. It&rsquo;s a test of how models cooperate, deal and get fooled, played out like a sports broadcast. This is what the Play button runs, and what the episodes show.</p>
+      <p style="margin-top:10px"><a href="play/">Play it</a> &middot; <a href="https://github.com/moserwerks/many-earths/tree/test/game-records">See the games so far</a></p></div>
+    <div class="card way game"><div class="label">2 &middot; In the works &middot; no date yet</div><h3>The game</h3>
+      <p>Same idea, slightly different direction. We&rsquo;re turning it into a game for people: the same AI countries and the same hidden villain, plus mini games and worlds to explore. Not out yet, and we won&rsquo;t pretend it is.</p>
+      <div class="creators"><div class="label">Unlimited creators</div>
+        <p class="whisper">&ldquo;Join us&hellip;&rdquo; <span class="label">&mdash; the Regent</span> <button type="button" class="hear" id="hearRegent" aria-label="Play the Regent whispering: Join us">&#9654; hear her</button></p>
+        <p><strong>Make your own show from our game files.</strong> Every game ever played is saved as a file. Take any of them, hand it to any AI model, and make your own episode, commentary, highlight reel or ad. Our videos on YouTube are one example of what a game file can become, and honestly a modest one. They are not the show. Yours can be better.</p>
+        <p style="margin-top:8px"><a href="https://github.com/moserwerks/many-earths/tree/test/game-records">Get the game files</a> &middot; <a href="https://github.com/moserwerks/many-earths/tree/test/show">How to make an episode</a> &middot; <a href="https://github.com/moserwerks/many-earths/blob/test/show/SHOW-PROMPT.md">The show prompt</a></p>
+        <p class="team-note" style="margin-top:8px">Game files are free to use. The upcoming game&rsquo;s own art, music and code are not included.</p>
+      </div>
+      <p style="margin-top:10px"><a href="https://youtube.com/@moserwerks">Follow along on YouTube</a></p></div>
+  </div>
 </section>
 
 <section>
@@ -279,6 +306,13 @@ footer em{color:var(--cream)}
   </ul>
 </section>
 
+<section class="card notice" id="fine-print">
+  <h2><span class="label">The honest fine print</span>What this is, and what it isn&rsquo;t</h2>
+  <p class="chyron label" style="margin:0 0 12px">Made-up world &middot; Proof of concept &middot; AI-written commentary</p>
+  <p style="margin:0"><strong>Initial build, version 0.1.</strong> Proof of concept, not the full designed evaluation. This small version shows the mechanics work: one game at a time, a made-up world, scripted rivals or AI models you bring, short messages between seats, and an optional AI referee for moves off the menu. Results are for interest, not for ranking models. Running the evaluation as designed needs infrastructure to scale (many seats, many models, many games), which is not built here. What that would take: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</p>
+  <p style="margin:10px 0 0"><a href="test/">Test version 1</a> (frozen as <code class="mono">test-v1</code>) adds messages between seats, the AI referee for open moves, real-country stats under made-up names, offers and world data. Not evaluation results.</p>
+</section>
+
 <footer>
   <p>The countries are made up. The game idea comes from a video by Covalence; this is an independent AI experiment, designed by Todd Moser and written with Claude.</p>
   <p><em>No Earths were harmed. Several were mildly disappointed.</em></p>
@@ -333,6 +367,13 @@ footer em{color:var(--cream)}
     else if (n >= 15) msg.textContent = n + '. A strong roll. No bell. The bell is only for 20.';
     else if (n <= 5) msg.textContent = n + '. The referee writes it down without comment. That is the comment.';
     else msg.textContent = n + '. Nothing dramatic. ' + (rolls > 4 ? 'You are ' + rolls + ' rolls in. The Regent has noticed.' : 'Roll again.');
+  });
+
+  // The Regent whispers, but only when asked. Never on her own.
+  var hr = document.getElementById('hearRegent'), whisperClip;
+  if (hr) hr.addEventListener('click', function(){
+    whisperClip = whisperClip || new Audio('team/regent-join-us.mp3');
+    whisperClip.currentTime = 0; whisperClip.play().catch(function(){});
   });
   // The mailroom: build a letter and hand it to the visitor's own email app.
   var box = ['moserwerks', 'gmail.com'].join('@');
