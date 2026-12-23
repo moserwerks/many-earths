@@ -321,7 +321,8 @@ The main limit is that the game shows what models do in this game. A model playi
 
 Open questions:
 
-- [ ] Contact Covalence about this fork and how the credit should read
+- [x] Tell Covalence about this fork (emailed in December 2026)
+- [ ] Agree with Covalence how the credit should read
 - [ ] Which 15 to 20 countries or blocs hold seats
 - [ ] Whether players can see the causes in the ledger, or only the effects on their own figures
 - [ ] One referee model or a panel
@@ -334,7 +335,7 @@ Open questions:
 The game this proposal forks:
 
 - Covalence, [I Gave a Rogue AI Its Own Earth to End War and Hunger](https://www.youtube.com/watch?v=zZQrVOXbGf8), YouTube channel [@Covalence-Tv](https://youtube.com/@covalence-tv), December 2026. The rules listed under Origin and credit are taken from the video’s description.
-- The same channel’s later episode, [I Gave 3 AIs Their Own Earth to Stop a Zombie Outbreak](https://www.youtube.com/watch?v=7QMdrrg1pBk).
+- A similar game by another channel, Run the End: [I Gave 3 AIs Their Own Earth to Stop a Zombie Outbreak](https://www.youtube.com/watch?v=7QMdrrg1pBk), December 2026.
 
 Earlier experiments with several AI models in one environment:
 
