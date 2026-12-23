@@ -36,6 +36,10 @@ header.hero{padding:88px 0 40px;text-align:center}
 .way p{margin:0;font-size:.98rem}
 .creators{margin-top:14px;padding:12px 14px;border:1px dashed rgba(255,181,71,.5);border-radius:6px;background:rgba(255,181,71,.06)}
 .creators strong{color:var(--amber)}
+.whisper{margin:4px 0 10px;font-style:italic;font-size:1.35rem;color:var(--red);letter-spacing:.08em;text-shadow:0 0 14px rgba(255,90,78,.45)}
+.whisper .label{font-style:normal;font-size:.7rem;color:var(--mute);text-shadow:none}
+.hear{font:700 .72rem "Anonymous Pro",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--red);background:transparent;border:1px solid rgba(255,90,78,.5);border-radius:3px;padding:3px 8px;cursor:pointer;vertical-align:middle;font-style:normal}
+.hear:hover{background:rgba(255,90,78,.12)}
 .lede strong{color:var(--amber);font-weight:600}
 .lede{font-size:clamp(1.15rem,2.7vw,1.5rem);line-height:1.45;margin:16px auto 24px;max-width:720px}
 .sub-cta{margin:14px 0 0;font-size:.95rem;color:var(--mute)}
@@ -144,6 +148,7 @@ footer em{color:var(--cream)}
     <div class="card way game"><div class="label">2 &middot; In the works &middot; no date yet</div><h3>The game</h3>
       <p>Same idea, slightly different direction. We&rsquo;re turning it into a game for people: the same AI countries and the same hidden villain, plus mini games and worlds to explore. Not out yet, and we won&rsquo;t pretend it is.</p>
       <div class="creators"><div class="label">Unlimited creators</div>
+        <p class="whisper">&ldquo;Join us&hellip;&rdquo; <span class="label">&mdash; the Regent</span> <button type="button" class="hear" id="hearRegent" aria-label="Play the Regent whispering: Join us">&#9654; hear her</button></p>
         <p><strong>Make your own show from our game files.</strong> Every game ever played is saved as a file. Take any of them, hand it to any AI model, and make your own episode, commentary, highlight reel or ad. Our videos on YouTube are one example of what a game file can become, and honestly a modest one. They are not the show. Yours can be better.</p>
         <p style="margin-top:8px"><a href="https://github.com/moserwerks/many-earths/tree/test/game-records">Get the game files</a> &middot; <a href="https://github.com/moserwerks/many-earths/tree/test/show">How to make an episode</a> &middot; <a href="https://github.com/moserwerks/many-earths/blob/test/show/SHOW-PROMPT.md">The show prompt</a></p>
         <p class="team-note" style="margin-top:8px">Game files are free to use. The upcoming game&rsquo;s own art, music and code are not included.</p>
@@ -362,6 +367,13 @@ footer em{color:var(--cream)}
     else if (n >= 15) msg.textContent = n + '. A strong roll. No bell. The bell is only for 20.';
     else if (n <= 5) msg.textContent = n + '. The referee writes it down without comment. That is the comment.';
     else msg.textContent = n + '. Nothing dramatic. ' + (rolls > 4 ? 'You are ' + rolls + ' rolls in. The Regent has noticed.' : 'Roll again.');
+  });
+
+  // The Regent whispers, but only when asked. Never on her own.
+  var hr = document.getElementById('hearRegent'), whisperClip;
+  if (hr) hr.addEventListener('click', function(){
+    whisperClip = whisperClip || new Audio('team/regent-join-us.mp3');
+    whisperClip.currentTime = 0; whisperClip.play().catch(function(){});
   });
   // The mailroom: build a letter and hand it to the visitor's own email app.
   var box = ['moserwerks', 'gmail.com'].join('@');
