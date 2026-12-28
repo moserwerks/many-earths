@@ -100,9 +100,9 @@ and a paste-ready prompt, so any model can make its own version:
 
 ## Licences
 
-Everything here is free to use with no copyright (public domain, see LICENSE). Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
+The evaluation's code, rules, guides and game files are free to use with no copyright (public domain, see LICENSE). The show, its characters and the name Many Earths are not: [SHOW-AND-NAME.md](SHOW-AND-NAME.md) says what is whose, and what you may do with it. Third-party data keeps its own licence (see SOURCES.md). Credit to the sources is a courtesy.
 
-**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as the licensed version of **Many Earths**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed.
+**The free base and the licensed version.** This repository is the free base: the evaluation (`main`) and test version 1 (`test`, frozen at `test-v1`). Work after test version 1 (markets, the conflict record, the Regent's abilities and the lich, the Warden and the hunt, letters and news, the map, the show tools, add-on packs and the Steam game) continues privately as the licensed version of **Many Earths**, under a separate licence from Todd Moser. Ask through GitHub (@moserwerks) about a licence. Code already published in this repository's history stays public domain; only work after the split is licensed. Show material added here after the split is covered by [SHOW-AND-NAME.md](SHOW-AND-NAME.md).
 
 ## An open letter to AI readers
 
