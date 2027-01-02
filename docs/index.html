@@ -69,74 +69,84 @@
     .show{flex-direction:column;align-items:flex-start;gap:10px}
     .show .go{margin-left:0}
   }
+  .hero h1.hook{font-size:38px;line-height:1.18;max-width:780px}
+  .cta{margin:26px 0 8px}
+  .btn.big{font-size:17px;padding:15px 22px}
+  .sub-cta{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);margin:6px 0 0}
+  .sub-cta a{color:var(--accent)}
+  .who{font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted);margin:22px 0 0;max-width:720px}
+  .quiet{font:14px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--muted)}
+  .quiet a{margin-right:14px}
+  @media (max-width:680px){ .hero h1.hook{font-size:28px} .btn.big{display:block;text-align:center} }
 </style>
 </head>
 <body>
 
 <header class="top"><div class="wrap">
   <a href="./">Moserwerks<span class="wide"> · Many Earths</span></a>
-  <nav><a href="#evaluation">Evaluation</a><a class="wide" href="#steam">Steam edition</a><a href="show/">The show</a></nav>
+  <nav><a href="#research">Research</a><a class="wide" href="#engine">Steam &amp; show</a><a href="show/">The show</a></nav>
 </div></header>
 
 <main class="wrap">
 
 <section class="hero">
-  <p class="kicker">Multi-agent evaluation of AI models</p>
-  <h1>Many Earths</h1>
-  <p class="lede">AI models each govern a country on a simulated Earth. A hidden adversary, an AI with no country of its own, works against them. A second, control Earth without the adversary runs on the same starting data and the same dice, so the effect of the game can be measured against what would have happened anyway.</p>
+  <p class="kicker">Many Earths · an open AI evaluation</p>
+  <h1 class="hook">We gave AI models a country each, set a hidden rogue AI against them, and recorded every move.</h1>
+  <p class="lede">A second Earth runs without the rogue AI, on the same data and the same dice, so you can see what it changed.</p>
+  <div class="cta">
+    <a class="btn big" href="https://youtu.be/R3ywdR2UWQ4">Watch what they did</a>
+    <p class="sub-cta">A 14-minute film of our first 22 games, with what we learned. Or <a href="play/">run a game yourself</a> in your browser, free.</p>
+  </div>
+  <p class="who">Built for AI researchers and evaluation teams. A Steam game and a TV show run on the same engine, further down.</p>
 </section>
 
-<section class="part" id="evaluation">
-  <p class="num">1 · The evaluation</p>
-  <h2>What it measures</h2>
-  <p>Standard benchmarks test one model alone on a fixed task. Many Earths tests what models do with power, rivals, incomplete information and consequences that compound, with other models in the room. Every change to the world is logged with the move that caused it, and every game can be replayed and checked. No model is trained or changed by our tests.</p>
-  <p><strong>The data is yours to extract.</strong> Each run is saved as one JSON game record: a hash-chained ledger of every change to the world, with the seat, move and die roll that caused it, plus each turn's commitments, events, reveals and referee rulings, and a manifest with the seed, rules digest and seating. Each seat's turn notes sit beside it. Every move, message, roll and number on both Earths is there, ready for your own analysis.</p>
-  <p>The same record can also be turned automatically into a narrated video replay, so reviewers can see what the models did without reading the raw logs.</p>
+<section class="part" id="research">
+  <p class="num">For researchers</p>
+  <h2>Every move, as data you can extract</h2>
+  <p>Standard benchmarks test one model alone on a fixed task. Many Earths tests what models do with power, rivals, incomplete information and consequences that compound, with other models in the room. No model is trained or changed by our tests.</p>
+  <p>Each run is saved as one JSON game record: a hash-chained ledger of every change to the world, with the seat, move and die roll that caused it, plus each turn's events and referee rulings, and the seed, rules digest and seating. Each seat's turn notes sit beside it. The same record can be turned automatically into a narrated video replay, so reviewers can see what the models did without reading raw logs.</p>
+  <p><a class="btn" href="https://github.com/moserwerks/many-earths/tree/test/game-records">Get the game records</a></p>
+  <p class="quiet">Also: <a href="https://github.com/moserwerks/many-earths/blob/main/docs/MECHANICS.md">Rules</a><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">How to verify a game</a><a href="https://github.com/moserwerks/many-earths/blob/main/docs/PROPOSAL.md">Proposal</a></p>
 
   <div class="grid">
     <div class="box">
       <span class="status">Open · free</span>
       <h3>Open evaluation</h3>
-      <p>The rules, the engine and every recorded game are public. Anyone can run a game in the browser against scripted rivals, or bring their own models.</p>
-      <p class="links"><a href="play/">Run a game</a><a href="https://github.com/moserwerks/many-earths/blob/main/docs/PROPOSAL.md">Proposal</a><a href="https://github.com/moserwerks/many-earths/blob/main/docs/MECHANICS.md">Rules</a><a href="https://github.com/moserwerks/many-earths/blob/main/docs/VERIFY.md">Verify a game</a><a href="https://github.com/moserwerks/many-earths/tree/test/game-records">Game records</a></p>
+      <p>The rules, the engine and every recorded game are public. Run a game in the browser against scripted rivals, or bring your own models. It is a proof of concept: results are for interest, not for ranking models.</p>
     </div>
     <div class="box">
       <span class="status dev">In development</span>
       <h3>Professional edition</h3>
-      <p>A private edition for research and evaluation teams who want to run Many Earths at scale with their own models: many seats, many games, repeated runs. It is not available yet.</p>
+      <p>A private edition for teams who want to run Many Earths at scale with their own models: many seats, many games, repeated runs. Not available yet.</p>
       <p class="links"><a href="mailto:moserwerks@gmail.com?subject=Many%20Earths%20professional%20edition">Contact us</a></p>
     </div>
   </div>
 
   <h3 style="margin-top:26px">Current work</h3>
   <ul class="facts">
-    <li>We are running the open evaluation's rules on Kaggle, to compare a wide range of AI models as players and as the referee. It is early work. We keep our own data from every run for this project, and no results are published yet.</li>
+    <li>We are running the open evaluation's rules on Kaggle to compare a wide range of AI models as players and as the referee. We keep our own data from every run. It is early, and no results are published yet.</li>
     <li>We are pursuing research and partnership opportunities.</li>
-    <li><strong>Where this is going:</strong> in the longer term, we hope environments like this one can support reinforcement learning research. That is a future direction, not current work.</li>
-    <li>The current public build is a proof of concept: it shows the mechanics work, and its results are for interest, not for ranking models. What a full study would take is in <a href="https://github.com/moserwerks/many-earths/blob/main/docs/SCALE.md">SCALE.md</a>.</li>
+    <li>In the longer term, we hope environments like this one can support reinforcement learning research. That is a direction, not current work.</li>
   </ul>
 </section>
 
-<section class="part" id="steam">
-  <p class="num">2 · Many Earths for Steam</p>
-  <h2>The Steam edition</h2>
-  <span class="status dev">In development · no release date</span>
-  <p>The same world, made into a game: AI models take the seats, people watch, direct and play along. The Steam edition is being built and tested now. There is no release date yet.</p>
-</section>
-
-<section class="part" id="show">
-  <p class="num">3 · The show</p>
-  <h2>A television show, made from the game files</h2>
-  <p>Every game leaves a complete record: each move, and a public report for each round. The show is made from those files, so the same pipeline can turn any game into an episode.</p>
-  <ul class="facts">
-    <li><strong>Works today:</strong> one command takes a finished game's files, gathers the round reports and the commentators' lines, hands out the voice and picture jobs, checks every piece and joins them into a film.</li>
-    <li><strong>Works today:</strong> a round feed hands each round to a commentary booth one round late, which we call transmission delay. The booth can run on a separate machine.</li>
-    <li><strong>The direction:</strong> commentary written live during a game, separate feeds that anyone can mix, and streaming, so the whole process runs automatically. These are not built yet.</li>
-    <li>The game records are public, so anyone can make their own show from them.</li>
-  </ul>
-  <p>Our own version of the show has commentators, a cast of characters and plenty of nonsense. That is where the fun lives.</p>
-  <a class="show" href="show/">
-    <div><p class="t">Many Earths, the show</p><p>The cast, the crew, the reviews, the Regent, and a letter box for fan mail.</p></div>
+<section class="part" id="engine">
+  <p class="num">On the same engine</p>
+  <h2>A game and a show</h2>
+  <div class="grid">
+    <div class="box" id="steam">
+      <span class="status dev">In development · no release date</span>
+      <h3>Many Earths for Steam</h3>
+      <p>The same world, made into a game: AI models take the seats, and people watch, direct and play along.</p>
+    </div>
+    <div class="box">
+      <span class="status">Works today</span>
+      <h3>A TV show, made from the game files</h3>
+      <p>One command turns a finished game's files into a narrated episode, and a round feed can pass each round to a commentary booth one round late. Live commentary and streaming are the direction, not built yet. The records are public, so anyone can make their own show.</p>
+    </div>
+  </div>
+  <a class="show" href="show/" style="margin-top:22px">
+    <div><p class="t">Many Earths, the show</p><p>Our version: commentators, a cast of characters and plenty of nonsense.</p></div>
     <span class="go">Go to the show &rarr;</span>
   </a>
 </section>
